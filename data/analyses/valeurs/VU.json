@@ -53,7 +53,7 @@
    "score": 7,
    "valo": "PER 15,3 fois 2026 et 12,5 fois 2027 (Zonebourse, cours 125,5 € le 28/09). VE/CA 1,2 fois 2026. En février 2026, EuroLand Corporate calculait un PER 2025 de 23,9 fois : le titre est donc nettement moins cher qu'avant, après une baisse de 38,6 % depuis janvier. Oddo BHF parle d'environ 5,3 fois l'EBITDA 2027 en valeur d'entreprise. Moyenne sur 5 ans et comparaison chiffrée avec les pairs non trouvées. Consensus Zonebourse : 6 analystes, objectif moyen 203 € (fourchette 170 à 260 €)."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-11-05",
   "revisions": "Non trouvé ce soir (page consensus inaccessible).",
   "scenarios": [
    {
@@ -163,7 +163,11 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-11-05",
+  "aReviser": true,
+  "aReviserPour": "plan 2030 et objectif 2027 abaissé du 18/11",
+  "aReviserDepuis": "2026-12-17"
  },
  "capi": "2,06 Md€",
  "cours": 153.5,

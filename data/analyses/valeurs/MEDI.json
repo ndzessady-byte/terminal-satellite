@@ -1084,7 +1084,7 @@
   "m12": 38.6
  },
  "analyse": {
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-28",
   "verdict": "Medistim est une très belle petite entreprise : quasi seule sur sa niche, sans dette, avec une marge opérationnelle qui dépasse 30 % et une croissance de plus de 20 % portée par les États-Unis et l'imagerie. Le potentiel reste grand car seulement 40 % des pontages américains utilisent sa technologie. En contrepartie, l'action se paie environ 29 fois le bénéfice 2025 et la société dépend d'une seule application et d'un essai clinique (SmartFlow) dont l'issue n'est pas connue.",
   "conviction": "moyenne",
   "revisions": "Non confirmées : seuls 2 analystes suivent la valeur (objectif moyen de 332,50 NOK selon un agrégateur). Les publications récentes ont dépassé le rythme de 2025 en marge (32,3 % au T2 contre 28,0 % sur 2025), ce qui plaide pour des estimations orientées à la hausse, sans chiffre vérifiable.",
@@ -1221,7 +1221,8 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-28"
  },
  "societe": {
   "resume": "Medistim est une petite société norvégienne qui fabrique des appareils et des sondes à usage unique permettant au chirurgien de vérifier, pendant l'opération, que le sang circule bien dans un vaisseau qu'il vient de recoudre. Concrètement, lors d'un pontage coronarien, le chirurgien greffe un nouveau vaisseau pour contourner une artère bouchée du cœur ; avec la sonde Medistim, il mesure le débit sanguin et peut corriger un pontage défectueux avant de refermer le thorax. Ses appareils ajoutent aussi une imagerie par ultrasons pour voir l'intérieur du vaisseau.",

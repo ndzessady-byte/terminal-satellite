@@ -1,17 +1,23 @@
-# Passage automatique 3A Wealth (midi ou soir)
+# Passage automatique 3A Wealth (soir)
 
-Ce fichier est la consigne complète d'un passage. Les passages sont programmés à l'avance pour deux semaines (13h23 et 19h23, heure de Paris, jours de bourse) : un passage raté n'empêche donc pas les suivants.
+Ce fichier est la consigne complète d'un passage. Depuis le 17/12/2026, il y a UN passage par jour de bourse, le soir (19h23, heure de Paris), lancé par une tâche programmée récurrente : rien n'est à reprogrammer à la main. Un contrôle de fraîcheur (21h47) prévient Dylan si rien n'a été publié depuis 30 heures de bourse.
 
-0. Réserve : compte les passages encore programmés (list_triggers, noms « 3A Wealth passage »). S'il en reste moins de 10, programme avec send_later les suivants jusqu'à 14 jours de bourse devant, avec le message court habituel (« Passage 3A Wealth <midi|soir> : suis outils/passage.md »). Jamais deux passages au même horaire.
+Règles détaillées (sources, structure des fichiers, suivi de thèse, marché) : outils/regles_analyse.md.
+
 1. Si c'est un jour férié de la Bourse de Paris, arrête-toi là.
-2. Dans /home/claude/terminal-satellite (le recloner si absent) : git pull, puis git config user.name "3A Wealth" et git config user.email "app@3awealth.invalid" (la machine peut avoir été réinitialisée ; vérifier avec git config user.name avant tout commit). Suis outils/procedure_maj.md et les règles détaillées du prompt de l'ancienne tâche trig_01Qzw1dmriNeg5GEg8cWVtvr (list_triggers pour la relire).
-3. Midi = veille actu + géopolitique (geo.json) + snapshot. Soir = vérifier que « Cours du soir » a tourné (sinon workflow_dispatch prix.yml via l'API GitHub, en-tête Content-Type: application/json), python3 outils/maj_flux.py, veille actu, snapshot avec macro (mettre à jour asOf, semaine, semaineTexte et attention à chaque passage : rien ne doit rester d'une semaine précédente).
-3 bis. Avant la recherche : python3 outils/controle.py <YYYY-MM-DD>. Les MOUVEMENTS DU JOUR ≥ 5 % (calculés sur les cours, donc fiables seulement après le workflow de prix ; à midi, demander aux agents de vérifier le cours en séance des prioritaires) doivent avoir une cause notée dans faits. Les PRIORITÉS (zone d'intérêt, publication à J-2 à J+3, thèse cassée ou point ko) et les PUBLICATIONS MANQUÉES passent en premier, avec une recherche approfondie (communiqué de la société obligatoire) ; les autres valeurs ont une veille rapide.
-4. Recherche : sous-agents avec la consigne outils/consigne_veille.txt (indique-leur la date du jour et la période à couvrir dans ton message), toutes les valeurs à chaque passage (liste : ls data/analyses/valeurs, hors tickers.json), réparties en 3 groupes d'une dizaine + 1 agent macro/géo qui passe en revue LES 7 points chauds (un fait daté par point dès qu'il y a du neuf, sinon le dire), budgets serrés. Contrôle après fusion : relancer python3 outils/controle.py <date> ; TROUS et PUBLICATIONS MANQUÉES doivent être vides avant de publier (sinon relancer un agent ou couvrir soi-même). Si un trou persiste, publier quand même et le dire dans le message de commit. Si les sous-agents échouent (limite d'utilisation), veille réduite soi-même, et publier quand même.
-5. Fusion par script : python3 outils/merge.py <json> <YYYY-MM-DD> (le JSON des sous-agents à écrire dans le scratchpad), export_app, commit « Analyses du <date> <midi|soir> » signé 3A Wealth sans mention de Claude ni Co-Authored-By, push, vérifier git log -1.
-6. Alerte à Dylan via SendUserMessage seulement selon les critères (cassée, OPA, ±10 % séance, entrée en zone d'intérêt, suivi ko, point chaud passant à élevé).
-7. Rattrapage : si le dernier commit « Analyses du » date de plus de 30 heures de bourse, couvrir toute la période manquée.
+2. Dans /home/claude/terminal-satellite (le recloner si absent) : git pull, puis git config user.name "3A Wealth" et git config user.email "app@3awealth.invalid".
+3. Vérifier que « Cours du soir » a tourné (sinon workflow_dispatch prix.yml via l'API GitHub, en-tête Content-Type: application/json), puis python3 outils/maj_flux.py.
+4. python3 outils/controle.py <YYYY-MM-DD>. Lis PRIORITÉS, MOUVEMENTS DU JOUR, PUBLICATIONS MANQUÉES, RÉVISIONS DUES.
+5. VEILLE (léger, toutes les valeurs) : sous-agents avec outils/consigne_veille.txt (date du jour et période dans le message), 3 groupes d'une dizaine de valeurs (ls data/analyses/valeurs), plus 1 agent macro/géo qui passe en revue les 7 points chauds et le snapshot. Budgets serrés : sans nouvelle, une recherche rapide suffit. Fusion : python3 outils/merge.py <json> <date>. Un champ "resultats": true marque l'analyse à réviser.
+6. RÉVISION (lourd, seulement si due) : pour les 4 premières valeurs de RÉVISIONS DUES (priorités d'abord), un sous-agent par valeur avec outils/consigne_revision.txt, puis python3 outils/revision.py <json> <date>. Les autres attendent le passage suivant : la fiche affiche « À réviser » d'ici là, ce qui est honnête.
+7. Marché : geo.json et snapshot.json (asOf, majLe, macro, semaine, semaineTexte, attention, rien qui reste d'une semaine précédente). La première phrase de geo.lecture est le titre de l'écran Aujourd'hui.
+8. Contrôle après fusion : relancer controle.py ; TROUS et PUBLICATIONS MANQUÉES doivent être vides (sinon couvrir soi-même ; si un trou persiste, publier quand même et le dire dans le message de commit).
+9. python3 outils/export_app.py data/analyses, commit « Analyses du <date> soir » signé 3A Wealth sans mention de Claude ni Co-Authored-By, git push (si refus : git pull --rebase puis push), vérifier git log -1.
+10. Alerte à Dylan via SendUserMessage seulement si : thèse cassée, OPA, mouvement de plus de 10 % sur la séance, entrée en zone d'intérêt, suivi qui passe à « ko », point chaud qui passe à « eleve ». Sinon aucun message.
+11. Rattrapage : si le dernier commit « Analyses du » date de plus de 30 heures de bourse, couvrir toute la période manquée.
 
-Fiche complète d'une nouvelle valeur : consigne outils/consigne_fiche.txt.
+Une valeur sous OPA (analyse.opa) : veille sur le calendrier de l'offre seulement, pas de révision classique.
 
-Limite d'utilisation : si un passage échoue sur une limite (erreur 429 ou « weekly limit »), prévenir Dylan tout de suite via SendUserMessage quand la session reprend, puis rattraper toute la période. Le screener mensuel se fait avec UN seul sous-agent à la fois (pas trois en parallèle), en dehors des heures de passage, pour ne pas épuiser la limite.
+Limite d'utilisation : si un passage échoue sur une limite (429 ou « weekly limit »), prévenir Dylan via SendUserMessage dès que la session reprend, puis rattraper. Le screener mensuel (le 1er à 9h47) utilise UN seul sous-agent.
+
+Fiche complète d'une nouvelle valeur : outils/consigne_fiche.txt.

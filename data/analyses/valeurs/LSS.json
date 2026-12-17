@@ -53,7 +53,7 @@
    "score": 5,
    "valo": "PER 30 fois 2026 et 23,1 fois 2027, VE/CA 1,69 fois 2026, rendement 1,7 % (Zonebourse, 24/09). VE/EBITDA 2026 d'environ 11 fois (calcul : VE 838 M€ / EBITDA 76 M€). PER moyen sur 5 ans et comparaison chiffrée avec les pairs non trouvés. Consensus Boursorama : 5 analystes, objectif médian 23,90 €, soit environ 12 % au-dessus du cours."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-29",
   "revisions": "Stables sur 1 et 3 mois : BPA attendu 0,75 € en 2026 et 0,95 € en 2027 (Boursorama, lecture à confirmer).",
   "scenarios": [
    {
@@ -155,7 +155,8 @@
     "point": "chine-usa"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-29"
  },
  "capi": "903 M€",
  "cours": 20.2,

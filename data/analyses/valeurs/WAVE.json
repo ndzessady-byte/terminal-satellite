@@ -52,7 +52,7 @@
    "score": 6,
    "valo": "Au cours de 29,8 € : PER d'environ 9,4 fois pour 2026/27 et 8,1 fois pour 2027/28 (bénéfices par action de 3,17 € et 3,68 € selon Zonebourse), contre une moyenne d'environ 17 fois sur les cinq exercices 2021/22 à 2025/26 (18 ; 17,7 ; 20,7 ; 15,7 ; 13,7). Valeur d'entreprise sur EBITDA d'environ 4,7 fois pour 2026/27 et rendement du flux de trésorerie disponible proche de 13 % (Zonebourse). C'est l'une des valorisations les plus basses du secteur des services informatiques en France."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-30",
   "revisions": "Stables : BPA 2026 attendu à 3,35 €, identique il y a 1 et 3 mois ; 3,28 € en 2027 (Boursorama).",
   "scenarios": [
    {
@@ -150,7 +150,11 @@
     "point": "france"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-30",
+  "aReviser": true,
+  "aReviserPour": "résultats semestriels du 02/12",
+  "aReviserDepuis": "2026-12-17"
  },
  "capi": "730 M€",
  "cours": 44.4,

@@ -53,7 +53,7 @@
    "score": 7,
    "valo": "PER 13 fois 2026 et 12,3 fois 2027, VE/EBITDA 7,35 fois 2026, rendement 3,4 %, rendement du cash-flow libre 8,4 % (Zonebourse, cours 70 € le 25/09). Moyenne 2023-2025 de Zonebourse : PER 14,1 à 17 fois et VE/EBITDA 8,6 à 9,4 fois, donc le titre est sous ses multiples récents. Moyenne sur 5 ans complète et comparaison avec les pairs non trouvées. Consensus : 3 analystes, objectif moyen 92,67 € (91 à 94 €)."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-23",
   "revisions": "Stables : BPA 2026 attendu à 5,46 €, identique il y a 1 et 3 mois (3 analystes, Boursorama, page peut-être datée du 23/09).",
   "scenarios": [
    {
@@ -162,7 +162,11 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-23",
+  "aReviser": true,
+  "aReviserPour": "changement de directeur général du 27/11",
+  "aReviserDepuis": "2026-12-17"
  },
  "capi": "642 M€",
  "cours": 64.9,

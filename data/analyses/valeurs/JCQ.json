@@ -52,7 +52,7 @@
    "score": 5,
    "valo": "Au cours de 20,65 € : PER d'environ 15 fois pour 2026 et 9,9 fois pour 2027, valeur d'entreprise d'environ 562 M€ soit environ 5 fois l'EBITDA attendu en 2026 (111,6 M€), rendement du dividende d'environ 1 % (Zonebourse). La capitalisation (environ 420 M€) représente environ 0,63 fois les fonds propres, une décote classique pour une cyclique en bas de cycle. Moyenne de PER sur cinq ans non pertinente, les bénéfices ayant varié de 6 à 180 M€."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-11-04",
   "revisions": "Non trouvé : pas d'historique des estimations. BPA attendu 1,25 € en 2026 et 1,94 € en 2027 (ABC Bourse).",
   "scenarios": [
    {
@@ -160,7 +160,8 @@
     "point": "russie-ukraine"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-11-04"
  },
  "capi": "420 M€",
  "cours": 21.2,

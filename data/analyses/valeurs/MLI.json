@@ -1084,7 +1084,7 @@
   "m12": -7.9
  },
  "analyse": {
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-29",
   "verdict": "Mueller est une machine à cash : marge opérationnelle de plus de 20 %, aucune dette et 1,42 Md$ de trésorerie, avec une valorisation d'environ 14 fois les bénéfices 2026 attendus. La limite est que ces bénéfices sont gonflés par un cuivre très cher et par les droits de douane américains, donc proches d'un haut de cycle. Au T2 2026, le chiffre d'affaires bondit de 25 % mais le résultat opérationnel ne progresse que de 2 %, signe que la marge commence à plafonner. C'est un dossier de qualité à surveiller sur la marge plutôt que sur la croissance.",
   "conviction": "moyenne",
   "revisions": "Couverture très faible : 2 analystes, objectif moyen de 75 $ (MarketBeat). Au T2 2026, le BPA de 1,13 $ a dépassé le consensus de 1,09 $ ; au T4 2025, il l'avait manqué de 0,29 $ (avant division). Sens des révisions récentes non confirmé.",
@@ -1216,7 +1216,8 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-29"
  },
  "societe": {
   "resume": "Mueller Industries fabrique des tubes en cuivre, des raccords, des vannes et des pièces en laiton ou en aluminium, surtout pour la plomberie, le chauffage et la climatisation. Concrètement, quand un plombier américain installe le réseau d'eau d'une maison ou qu'un frigoriste pose une climatisation, il utilise très souvent des tubes et raccords Mueller. La société vend aussi des barres et pièces en métal à l'industrie et des composants pour les réseaux électriques.",

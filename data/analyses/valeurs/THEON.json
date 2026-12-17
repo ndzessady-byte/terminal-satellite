@@ -33,7 +33,7 @@
  "pub": "2026-11-09",
  "pubLabel": "Point d'activité du T3 2026 (après la clôture)",
  "src": "https://www.globenewswire.com/news-release/2026/09/07/3357256/0/en/publication-of-h1-2026-report.html",
- "notes": "Cours : clôture du 30/09/2026 (flux de cours, 28,76 €). PER 2026 et 2027 calculés avec le BPA du consensus MarketScreener (1,476 € et 1,721 €), une seule source : à confirmer. Marge opérationnelle = marge EBIT ajustée publiée par la société. Le bénéfice du S1 2026 contient un gain de juste valeur non récurrent.",
+ "notes": "Accord de Safran du 03/12/2026 à 47 € par action. Analyse remise en mode OPA le 17/12.",
  "yahoo": "THEON.AS",
  "compte": "PEA",
  "histo": [
@@ -1085,8 +1085,8 @@
  },
  "analyse": {
   "majLe": "2026-12-17",
-  "verdict": "Theon est une valeur de défense de grande qualité opérationnelle : croissance de plus de 30 %, marge EBIT ajustée de 26 % et carnet de commandes couvrant plus de deux ans de ventes. Le profil a pourtant changé en 2026 : la société est passée d'une trésorerie nette de 127 M€ à une dette nette de 238 M€ en six mois, et le rachat de HGH portera le levier vers 3 fois l'Ebitda. Le titre a reculé de 38 € à moins de 29 € depuis la mi-août, ce qui ramène la valorisation vers 17 fois les bénéfices 2027 attendus. La thèse tient tant que les commandes suivent et que la dette redescend comme promis.",
-  "conviction": "moyenne",
+  "verdict": "Theon est désormais un dossier d'OPA : Safran a signé le 03/12 un accord pour racheter les 70,1 % du fondateur à 47 € par action, soit 62 % de plus que le cours d'avant l'annonce, puis lancera une offre obligatoire au même prix pour tous les actionnaires. À 44,34 €, le titre cote environ 6 % sous le prix de l'offre : l'écart est plus large que pour une OPA classique car la clôture n'est attendue qu'au S2 2027 et dépend d'autorisations dans plusieurs pays. La thèse de long terme ne compte plus : l'enjeu est le calendrier et la réalisation de l'opération.",
+  "conviction": "faible",
   "revisions": "Sens non confirmé. Consensus MarketScreener : BPA 2026 de 1,476 €, 2027 de 1,721 €, 2028 de 2,048 € ; CA 2026 de 601 M€, en ligne avec l'objectif relevé à environ 600 M€. Objectif moyen des analystes d'environ 39,4 € (9 analystes, stockanalysis), non recoupé.",
   "fonda": {
    "score": 7,
@@ -1146,36 +1146,32 @@
   ],
   "scenarios": [
    {
-    "horizon": "12 mois",
+    "horizon": "2 mois",
     "unite": "€",
-    "bas": 22,
-    "central": 32,
-    "haut": 39,
-    "hypotheses": "Central : BPA 2027 de 1,72 € valorisé environ 18,5 fois, retour vers la moyenne 200 jours. Bas : commandes décevantes ou crainte sur la dette, PER 2027 vers 13 (environ 22 €, sous le plus bas de novembre 2025). Haut : grosses commandes au T4 et retour vers l'objectif moyen des analystes (environ 39 €)."
+    "bas": 42,
+    "central": 44.5,
+    "haut": 45.5,
+    "hypotheses": "Le cours suit l'offre avec un écart qui reflète le délai jusqu'au S2 2027. Bas : doute sur une autorisation. Haut : avancée du calendrier réglementaire."
    },
    {
-    "horizon": "5 ans",
-    "unite": "%/an",
-    "bas": -3,
-    "central": 12,
-    "haut": 21,
-    "hypotheses": "Central : BPA +15 %/an, PER qui se tasse de 19,5 vers 16 (environ -4 %/an), dividende 1,2 % = environ 12 %/an. Bas : fin du cycle de réarmement, BPA +5 %/an et PER vers 12 (environ -9 %/an), dividende 1 % = environ -3 %/an. Haut : objectif de 1 Md€ de CA atteint en 2029 avec marge de 26 %, BPA +20 %/an et PER stable = environ 21 %/an."
+    "horizon": "12 mois",
+    "unite": "€",
+    "bas": 29,
+    "central": 47,
+    "haut": 47,
+    "hypotheses": "Central : l'opération se réalise et l'actionnaire reçoit 47 € (clôture visée au S2 2027, donc peut-être un peu au-delà de 12 mois). Bas : l'accord échoue et le titre revient vers son cours d'avant l'annonce (29,18 € le 01/12). Pas de scénario de surenchère retenu : avec 70,1 % du capital acquis auprès du fondateur, Safran contrôle l'issue."
    }
   ],
   "zones": {
-   "interet": "25 à 28 € : sous les supports de février et mars 2026, soit un PER 2026 d'environ 17 à 19 et un PER 2027 d'environ 14,5 à 16, cohérent avec une croissance attendue d'environ 18 %/an.",
-   "invalidation": "Clôture durable sous 23,80 € (plus bas sur 52 semaines), ou rapport commandes sur ventes inférieur à 1 sur l'ensemble de 2026, ou levier qui ne redescend pas sous 3 fois l'Ebitda après l'intégration de HGH.",
+   "interet": "Aucune : le titre est sous accord de rachat et suit le prix de l'offre (47 €).",
+   "invalidation": "Échec de l'accord : refus d'une autorité ou rupture de l'accord avec le fondateur.",
    "sortie": [
-    "Levier supérieur à 3 fois l'Ebitda fin 2027 ou nouvelle augmentation de capital pour financer des rachats",
-    "Marge EBIT ajustée sous 24 % deux semestres de suite",
-    "Carnet de commandes en baisse deux trimestres de suite",
-    "PER au-dessus de 30 sans accélération des commandes"
+    "Apport à l'offre obligatoire ou vente sur le marché proche de 47 €, selon le calendrier publié."
    ],
    "catalyseurs": [
-    "Début novembre 2026 (date non confirmée) : point d'activité du T3 2026",
-    "T4 2026 et T1 2027 : grosses commandes attendues par la direction (forces terrestres européennes)",
-    "Début 2027 : finalisation du rachat de HGH",
-    "Février 2027 (date non confirmée) : résultats annuels 2026 et dividende"
+    "Autorisations réglementaires (défense, concurrence) dans les pays concernés.",
+    "Réalisation de la cession du bloc du fondateur.",
+    "Dépôt de l'offre obligatoire au même prix, clôture visée au S2 2027."
    ]
   },
   "cadres": [
@@ -1228,7 +1224,18 @@
     "point": "russie-ukraine"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "opa": {
+   "initiateur": "Safran",
+   "prix": 47,
+   "devise": "€",
+   "annonce": "2026-12-03",
+   "engagements": "70,1 % du capital (bloc du fondateur, accord de cession)",
+   "fin": "S2 2027",
+   "conditions": "rachat du bloc puis offre obligatoire au même prix ; autorisations réglementaires"
+  },
+  "revueLe": "2026-12-17",
+  "aReviser": false
  },
  "societe": {
   "resume": "Theon International conçoit et fabrique des lunettes de vision nocturne et des systèmes d'imagerie thermique pour les soldats, les véhicules et les forces de sécurité. Concrètement, quand une armée européenne équipe ses fantassins de lunettes pour voir et tirer de nuit, Theon fait partie des fournisseurs de référence (lunettes NYX, ORION). Le groupe, d'origine grecque et immatriculé à Chypre, élargit son offre aux nacelles optiques pour drones et à la détection de drones.",

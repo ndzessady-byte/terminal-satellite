@@ -53,7 +53,7 @@
    "score": 6.5,
    "valo": "PER 15,6 en 2026 et 14,2 en 2027, VE/EBITDA 9,0 en 2026 et 8,4 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 18 et VE/EBITDA environ 10,3. L'action est donc moins chère que son historique. Dividende 2025 de 3,25 € (2,25 € ordinaire et 1 € exceptionnel), soit environ 6 % au cours actuel, dont environ 4,1 % pour la part ordinaire. Rendement du flux de trésorerie libre attendu de 5,5 % en 2026."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-22",
   "revisions": "Non trouvé. Dernier avis repéré : JB Capital Achat, objectif 70 € (27/07).",
   "scenarios": [
    {
@@ -158,7 +158,8 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-22"
  },
  "capi": "2,5 Md€",
  "cours": 52.4,

@@ -53,7 +53,7 @@
    "score": 7,
    "valo": "PER 23,8 en 2026 et 19,7 en 2027, VE/EBITDA 14,6 en 2026 et 12,1 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 22 et VE/EBITDA environ 12,3. L'action est donc un peu plus chère que sa moyenne, ce qui se justifie par la croissance. Rendement du flux de trésorerie libre attendu faible en 2026 (1,7 %) à cause des investissements, puis 3,9 % en 2027. Comparaison avec les pairs nordiques (Scanfil, Incap) non vérifiée chiffre par chiffre."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-28",
   "revisions": "Non chiffré. Signes récents plutôt positifs : Pareto à Achat (objectif 100 NOK, 25/08), Danske Bank à Conserver (96 NOK, 14/08).",
   "scenarios": [
    {
@@ -160,7 +160,11 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-28",
+  "aReviser": true,
+  "aReviserPour": "journée investisseurs et objectifs 2027 du 08/12",
+  "aReviserDepuis": "2026-12-17"
  },
  "capi": "1,98 Md€",
  "cours": 93.3,

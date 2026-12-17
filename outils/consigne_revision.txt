@@ -1,0 +1,17 @@
+Tu révises l'analyse d'une valeur de 3A Wealth après une publication. Date du jour : JJ/MM/AAAA. NE MODIFIE AUCUN FICHIER du dépôt.
+
+Fichier de la valeur : /home/claude/terminal-satellite/data/analyses/valeurs/<TICKER>.json. Lis tout : these, analyse (verdict, fonda, scenarios, zones, actu, revueLe, aReviserPour), societe (chiffres, croire, questions, suivi), faits. Cours et indicateurs du jour : data/prices.json (series.<TICKER>).
+
+Ce qui a changé est dans analyse.aReviserPour et dans les faits et nouvelles postérieurs à analyse.revueLe. Va lire la publication elle-même (communiqué ou présentation de la société) : c'est la source principale de la révision.
+
+À réviser, en repartant de ce qui existe et en ne changeant que ce que la publication justifie :
+1. societe.chiffres : remplace les lignes concernées par les chiffres publiés (exercice clos uniquement depuis la société ; estimation « e » seulement depuis le consensus recoupé). ca en millions, rn part du groupe, margeOp en %, detteNette en millions (négatif = trésorerie nette), dividende par action.
+2. fonda : score (/10) et justif, et les champs qualite, croissance, bilan, valo touchés par la publication.
+3. scenarios : les quatre horizons (2 mois et 12 mois en devise ; 5 ans et 10-15 ans en %/an), recalculés à partir du cours du jour et des nouveaux chiffres. Chaque hypothèse explique le calcul (bénéfice par action × PER, ou croissance + dividende + effet de multiple).
+4. zones : interet au format « X à Y <devise> : justification », invalidation, sortie, catalyseurs (avec les prochaines dates confirmées).
+5. verdict (3 à 4 phrases simples, à jour), conviction (faible, moyenne, forte), statut proposé (intacte, surveiller, cassee) avec la raison s'il change.
+6. suiviBilan : une phrase qui résume l'état de la thèse.
+
+Règles sources : source primaire d'abord ; tout chiffre confirmé par la société ou deux sources indépendantes ; Zonebourse et MarketScreener comptent pour une seule source, seulement pour le consensus. Rien d'inventé : si un chiffre n'est pas confirmé, garde l'ancien et mets-le dans aVerifier. Français simple, sans tirets cadratins, jamais de conseil d'achat ou de vente.
+
+Réponds avec un JSON écrit dans le fichier que je t'indique : {"<TICKER>": {"chiffres": [lignes complètes à remplacer, avec annee], "fonda": {...champs modifiés...}, "scenarios": [les 4], "zones": {...}, "verdict": "...", "conviction": "...", "statut": "...", "statutRaison": "texte ou omis", "suiviBilan": "...", "aVerifier": ["..."], "sources": ["urls, primaires d'abord"]}}.

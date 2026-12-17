@@ -1084,7 +1084,7 @@
   "m12": 3.5
  },
  "analyse": {
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-28",
   "verdict": "USS est une entreprise de très grande qualité : quasi-monopole de fait sur les enchères professionnelles de voitures d'occasion au Japon, marge opérationnelle supérieure à 50 %, pas de dette et une politique de redistribution très généreuse. La croissance est lente mais régulière (bénéfice net +10 à 14 % par an ces trois dernières années, en partie grâce aux rachats d'actions). Autour de 18 fois les bénéfices attendus, le prix est correct sans être bon marché ; le principal risque vient de l'export, qui soutient les prix des voitures vendues.",
   "conviction": "moyenne",
   "revisions": "En hausse : la société a relevé ses prévisions annuelles et son dividende le 04/08 après un T1 record (montants exacts non lus). Le consensus MarketScreener (6 analystes) attend un bénéfice net de 44,4 Md¥ pour l'exercice en cours (contre 41,6 Md¥ guidés en mai) et 45,6 Md¥ pour le suivant. Objectif moyen 2 197 ¥ (environ +22 %).",
@@ -1216,7 +1216,11 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-28",
+  "aReviser": true,
+  "aReviserPour": "résultats du S1 du 10/11",
+  "aReviserDepuis": "2026-12-17"
  },
  "societe": {
   "resume": "USS organise chaque semaine des enchères de voitures d'occasion réservées aux professionnels de l'automobile au Japon, dans de grands centres et en ligne. Concrètement, un concessionnaire qui a repris la voiture d'un client la confie à USS, qui la fait inspecter puis la vend en quelques secondes à un autre garage ou à un exportateur ; USS touche une commission du vendeur et de l'acheteur. Le groupe reprend aussi des voitures aux particuliers (enseigne Rabbit) et recycle des véhicules.",

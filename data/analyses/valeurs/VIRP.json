@@ -52,7 +52,7 @@
    "score": 7.5,
    "valo": "PER 15,4 fois 2026 et 13,9 fois 2027, VE/EBITDA 8,7 fois 2026, rendement du cash-flow libre 2,9 % en 2026 puis 4,4 % en 2027 (Zonebourse, cours 314,5 € le 18/09). Sur 2023-2025, le PER était de 18 à 25 fois et le VE/EBITDA de 10 à 12,8 fois : le titre est nettement sous ses multiples récents. Zonebourse note moins de 9 fois l'EBITDA, sous les prix des rachats dans le secteur. Consensus : 8 analystes, objectif moyen 412,75 € (360 à 440 €)."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-19",
   "revisions": "Stables : BPA 2026 attendu à 20,74 € (comme il y a 1 mois, niveau proche il y a 3 mois), 22,92 € en 2027 (Boursorama).",
   "scenarios": [
    {
@@ -154,7 +154,11 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-19",
+  "aReviser": true,
+  "aReviserPour": "rachat d'Axiota",
+  "aReviserDepuis": "2026-12-17"
  },
  "capi": "2,54 Md€",
  "cours": 375.5,

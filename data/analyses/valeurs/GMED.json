@@ -1084,7 +1084,7 @@
   "m12": -9.2
  },
  "analyse": {
-  "majLe": "2026-12-17",
+  "majLe": "2026-11-06",
   "verdict": "Globus Medical est devenu, avec la fusion NuVasive, un poids lourd des implants pour la colonne vertébrale, très rentable (marge d'EBITDA ajustée de 35 % au T2), sans dette et avec 840 M$ de trésorerie. L'action a reculé d'environ 23 % depuis son sommet de 96,82 $ et se paie environ 15 fois le bénéfice ajusté 2026, ce qui est raisonnable pour une croissance du bénéfice proche de 8 % par an ensuite. Les deux points faibles sont Nevro et les robots, en recul en 2026, et l'écart entre bénéfice ajusté et bénéfice comptable.",
   "conviction": "moyenne",
   "revisions": "Orientées à la hausse : l'objectif de BPA ajusté 2026 de la société est passé de 4,30 à 4,40 $ (fin 2025) à 4,40 à 4,50 $ (février), 4,70 à 4,80 $ (mai) puis 4,95 à 5,05 $ (août). Objectif de ventes inchangé à 3,18 à 3,22 Md$. Objectif de cours moyen de 103,23 $ (15 analystes, fourchette 84 à 125 $), avec quelques baisses d'objectifs après le T2 (Wells Fargo de 103 à 99 $, Truist de 82 à 80 $).",
@@ -1225,7 +1225,8 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-11-06"
  },
  "societe": {
   "resume": "Globus Medical est une société américaine qui fabrique des implants pour la colonne vertébrale (vis, tiges, cages entre les vertèbres), des implants pour les fractures et des robots qui guident le chirurgien pendant l'opération. Concrètement, quand un patient se fait opérer d'une hernie discale grave ou d'une scoliose, le chirurgien pose souvent des vis et des tiges : Globus vend ces pièces, et son robot ExcelsiusGPS l'aide à les placer au millimètre près. Depuis 2025, elle vend aussi, via Nevro, des stimulateurs électriques contre les douleurs chroniques.",

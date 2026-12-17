@@ -40,7 +40,7 @@
    "Stades de Weinstein",
    "Modèle de tendance de Minervini"
   ],
-  "conviction": "forte",
+  "conviction": "faible",
   "fonda": {
    "bilan": "Trésorerie nette de 44,3 M€ fin juin 2026 (hors dette de loyers), après le rachat de Solutec. Le consensus prévoit 70,7 M€ fin 2026. Pas de dette nette : critère de Graham respecté.",
    "croissance": "Chiffre d'affaires 2025 de 601,6 M€ (+11,4 %) ; 1er semestre 2026 de 351,9 M€ (+30,8 %, dont +11,4 % en organique, le reste venant de l'acquisition de Solutec). Résultat net semestriel 17,2 M€ (+22,9 %) et bénéfice par action 1,36 € (+23,6 %). Objectif 2026 relevé à 695 à 705 M€. Consensus Zonebourse : bénéfice par action de 2,95 € en 2025, 3,73 € en 2026 et 4,10 € en 2027. Au sens de Lynch : une valeur de croissance régulière (stalwart rapide).",
@@ -56,36 +56,20 @@
   "revisions": "Non trouvé ce soir : aucune page de révisions lisible. Objectif moyen des analystes 68,08 € (Boursorama).",
   "scenarios": [
    {
-    "bas": 46,
-    "central": 53,
-    "haut": 58,
     "horizon": "2 mois",
-    "hypotheses": "Catalyseur : chiffre d'affaires du 3e trimestre (fin octobre 2026, date à confirmer). Bas : objectif technique de 46,47 € atteint dans un marché français sous pression. Haut : croissance organique confirmée au-dessus de 10 % et retour au-dessus des moyennes mobiles.",
-    "unite": "€"
+    "unite": "€",
+    "bas": 76,
+    "central": 79,
+    "haut": 80,
+    "hypotheses": "Le cours reste collé sous le prix de l'offre en attendant les autorisations. Bas : légère inquiétude sur le calendrier. Haut : écart presque refermé à l'approche de l'offre."
    },
    {
-    "bas": 44,
-    "central": 60,
-    "haut": 69,
     "horizon": "12 mois",
-    "hypotheses": "Objectif moyen des 3 analystes suivis par Zonebourse : 68,67 € (fourchette 68 à 70 €). Central : bénéfice par action 2027 d'environ 4,10 € valorisé 14 à 15 fois. Bas : ralentissement en France et PER ramené à 11 fois. Haut : objectifs 2026 atteints en haut de fourchette et PER de 16 à 17 fois.",
-    "unite": "€"
-   },
-   {
-    "bas": 4,
-    "central": 11,
-    "haut": 16,
-    "horizon": "5 ans",
-    "hypotheses": "Central : bénéfice par action +8 %/an (croissance organique de 5 à 7 % plus petites acquisitions), dividende d'environ 3 %, PER stable autour de 13 à 14 fois : 8 + 3 + 0 = environ 11 %. Bas : croissance ramenée à 3 %/an et PER vers 11 fois. Haut : croissance de 10 %/an et PER qui revient vers 16 fois (+3 %/an).",
-    "unite": "%/an"
-   },
-   {
-    "bas": 5,
-    "central": 9,
-    "haut": 12,
-    "horizon": "10-15 ans",
-    "hypotheses": "Sur longue période : croissance des bénéfices de 5 à 8 %/an plus un dividende de 2,5 à 3 %, sans effet de multiple. Bas : l'IA réduit fortement les besoins en prestation informatique. Haut : Aubay continue de gagner des parts de marché en Europe (Italie, Espagne, Benelux).",
-    "unite": "%/an"
+    "unite": "€",
+    "bas": 56,
+    "central": 80,
+    "haut": 84,
+    "hypotheses": "Central : l'offre aboutit au T2 2027 et l'actionnaire reçoit 80 €. Bas : l'offre échoue (autorisation refusée) et le titre revient vers son cours d'avant l'annonce (environ 56 € le 16/12). Haut : surenchère, hypothèse peu probable avec 44,3 % déjà engagés auprès de CGI (5 % de plus, purement illustratif)."
    }
   ],
   "sources": [
@@ -123,19 +107,17 @@
    "support": 46.47,
    "tendance": "neutre"
   },
-  "verdict": "Aubay est l'une des rares sociétés de services informatiques françaises en forte croissance (+11,4 % en organique au 1er semestre 2026), avec des objectifs relevés deux fois, une trésorerie nette et un PER d'environ 14 fois, nettement sous sa moyenne historique. Le principal frein est à court terme : le cours a formé un double sommet et reste sous ses moyennes mobiles, dans un contexte français (budget, taux) qui pèse sur les valeurs moyennes.",
+  "verdict": "Aubay est désormais un dossier d'OPA : CGI propose 80 € par action en numéraire (prime de 42,6 % sur la clôture du 16/12), les fondateurs et dirigeants s'engagent à apporter 44,3 % du capital et le conseil accueille l'offre favorablement. À 78,30 €, le titre cote environ 2 % sous le prix de l'offre : ce petit écart rémunère l'attente jusqu'au T2 2027 et le risque, faible, que l'opération échoue. La thèse de long terme ne compte plus : si l'offre aboutit, le titre sera retiré de la cote au prix de l'offre.",
   "zones": {
-   "catalyseurs": [
-    "Fin octobre 2026 (date à confirmer) : chiffre d'affaires du 3e trimestre.",
-    "10/11/2026 : paiement de l'acompte de 0,70 €.",
-    "Fin janvier 2027 (date à confirmer) : chiffre d'affaires annuel 2026."
-   ],
-   "interet": "Entre 46 et 50 € : environ 12 à 13 fois les bénéfices 2026, zone de l'objectif technique d'Investtech (46,47 €) et du plus bas récent (50,40 €). C'est là que le prix compense le mieux le risque de ralentissement.",
-   "invalidation": "Croissance organique qui repasse sous 3 % sur un trimestre ou objectif annuel revu à la baisse, signe que les gains de parts de marché s'arrêtent.",
+   "interet": "Aucune : le titre est sous offre publique et suit le prix de l'offre (80 €).",
+   "invalidation": "Échec de l'offre : refus d'une autorité, retrait de CGI ou engagements des fondateurs remis en cause.",
    "sortie": [
-    "Baisse des objectifs annuels ou marge opérationnelle annuelle sous 8,5 %.",
-    "Croissance organique négative deux trimestres de suite.",
-    "PER au-dessus de 20 fois sans accélération de la croissance."
+    "Apport à l'offre ou vente sur le marché proche de 80 €, selon le calendrier publié par l'AMF."
+   ],
+   "catalyseurs": [
+    "Dépôt du projet d'offre auprès de l'AMF.",
+    "Autorisations de concurrence et d'investissements étrangers.",
+    "T2 2027 : clôture visée de l'opération."
    ]
   },
   "expoGeo": [
@@ -146,7 +128,18 @@
     "point": "france"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "opa": {
+   "initiateur": "CGI",
+   "prix": 80,
+   "devise": "€",
+   "annonce": "2026-12-17",
+   "engagements": "44,3 % du capital (fondateurs et dirigeants)",
+   "fin": "T2 2027",
+   "conditions": "autorisations de concurrence, contrôle des investissements étrangers, AMF"
+  },
+  "revueLe": "2026-12-17",
+  "aReviser": false
  },
  "capi": "647 M€",
  "cours": 78.3,
@@ -1213,7 +1206,7 @@
   ]
  ],
  "nom": "Aubay",
- "notes": "Clôture du 28/09 non confirmée sur le web : cours du flux GitHub relevé à 15h33 (51,50), à remplacer par la vraie clôture au prochain flux. Dernier cours web 51,70 € (+1,77 %) à 12h49. Aucune nouvelle depuis le 16/09. CA T3 le 28/10.",
+ "notes": "OPA de CGI à 80 € annoncée le 17/12/2026 (communiqué de CGI). Analyse remise en mode OPA le 17/12.",
  "pays": "FR",
  "per26": 13.6,
  "per27": 12.4,
@@ -1490,7 +1483,7 @@
   "verifieLe": "2026-09-29"
  },
  "src": "https://www.boursorama.com/bourse/actualites/aubay-resultats-du-1er-semestre-2026-croissance-30-8-11-4-en-organique-amelioration-des-marges-operationnelles-relevement-confirme-des-objectifs-2026-f512a8114ca83765268c01f7e759255d",
- "statut": "intacte",
+ "statut": "surveiller",
  "these": "Croissance organique de +11,4 % au S1, objectifs relevés.",
  "ticker": "AUB",
  "yahoo": "AUB.PA",

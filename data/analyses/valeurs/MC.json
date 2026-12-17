@@ -51,7 +51,7 @@
    "score": 7,
    "valo": "Cours 383 € le 23/10/2026, capitalisation 188,8 Md€. PER 2026 de 16,5 et 2027 de 14,3 (ABC Bourse) ou 17,7 et 16,2 (Zonebourse, cours de référence 388,6 €) ; PER d'environ 17,5 sur le BPA 2025 publié de 21,85 € (calcul). Historiquement, le PER est descendu à 19,2 en 2022 au plus bas et a dépassé 33 en 2024 (Tout sur mes finances) : le titre est sous le bas de cette fourchette. Moyenne sur 10 ans non trouvée. Rendement du cash-flow libre : 6,0 % sur le cash-flow 2025 de 11 333 M€ (calcul), 5,3 % attendu en 2026 par Zonebourse, contre environ 3,5 % au cours de fin 2025 (645 €, calcul). VE/EBITDA 2026 de 8,95 contre environ 13,9 pour le secteur (Zonebourse). Rendement du dividende d'environ 3,4 % (13 €)."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-29",
   "revisions": "En baisse nette : l'objectif moyen des analystes est passé d'environ 646,7 € en mars (Tout sur mes finances) à 424,13 € (ABC Bourse, 23/10). Avant les ventes du T3, BofA a abaissé son objectif de 640 à 520 €, UBS de 645 à 525 € (achat maintenu) ; Goldman Sachs a démarré à l'achat avec 500 € ; RBC est neutre. Le BPA 2026 attendu était de 23,18 € en mars ; les chiffres actuels diffèrent selon les sources (environ 22 à 23,2 €).",
   "scenarios": [
    {
@@ -153,7 +153,8 @@
     "point": "taux"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-29"
  },
  "capi": "188,8 Md€",
  "compte": "PEA",

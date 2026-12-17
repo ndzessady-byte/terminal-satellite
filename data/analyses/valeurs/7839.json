@@ -1084,7 +1084,7 @@
   "m12": 29.6
  },
  "analyse": {
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-28",
   "verdict": "SHOEI est une petite entreprise de très grande qualité : marque de référence du casque moto premium, marge opérationnelle proche de 28 à 30 %, aucune dette et une trésorerie qui représente environ 18 % de sa capitalisation. Après deux années de baisse des volumes, l'exercice qui vient de se terminer s'annonce meilleur que la prévision officielle, en partie grâce au yen faible. À environ 17 fois les bénéfices, le prix est raisonnable, mais le titre est déjà au plus haut sur un an et les résultats de novembre devront confirmer la reprise.",
   "conviction": "moyenne",
   "revisions": "En hausse : le consensus IFIS attend un résultat ordinaire de 9,6 Md¥ (+7,9 %) contre 8,38 Md¥ (-5,8 %) dans la prévision de la société, non relevée au 31/07. Consensus MarketScreener (3 analystes) : bénéfice net de 6,62 Md¥ pour l'exercice clos en septembre 2026 et 7,0 Md¥ pour le suivant, objectif moyen 2 250 ¥ (environ +4 % au cours actuel). Un courtier japonais a relevé son objectif à 2 400 ¥ (IFIS).",
@@ -1223,7 +1223,11 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-28",
+  "aReviser": true,
+  "aReviserPour": "résultats annuels du 13/11",
+  "aReviserDepuis": "2026-12-17"
  },
  "societe": {
   "resume": "SHOEI fabrique des casques de moto haut de gamme, conçus et produits uniquement au Japon, et vendus dans le monde entier par des réseaux de distributeurs. Concrètement, un motard européen qui s'offre un casque intégral à 600 ou 800 € chez un concessionnaire a de bonnes chances de choisir un SHOEI, et des pilotes de MotoGP comme Marc Márquez portent la marque. La société produit aussi des casques pour l'administration japonaise.",

@@ -52,7 +52,7 @@
    "score": 7,
    "valo": "Au cours de 132,8 € : PER d'environ 9,1 fois pour 2025/26 et 8,2 fois pour 2026/27 (bénéfices par action de 14,60 € et 16,22 €), valeur d'entreprise sur EBITDA d'environ 4,6 fois, rendement du dividende d'environ 3 % et rendement du flux de trésorerie disponible de 12 à 14 % selon Zonebourse. Le PER moyen des cinq exercices 2020/21 à 2024/25 est d'environ 9,4 fois (15,2 ; 5,9 ; 8,2 ; 5,5 ; 12,2) : le titre est donc dans sa moyenne historique, mais bien sous des concurrents cotés aux États-Unis comme Thor ou Winnebago selon la page Zonebourse (écarts non chiffrés ici)."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-09-28",
   "revisions": "Légère baisse : UBS a réduit ses BPA d'environ 1 % le 24/09. Tendance du consensus sur 3 mois non trouvée.",
   "scenarios": [
    {
@@ -159,7 +159,11 @@
     "point": "france"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-09-28",
+  "aReviser": true,
+  "aReviserPour": "résultats annuels du 24/11",
+  "aReviserDepuis": "2026-12-17"
  },
  "capi": "2,53 Md€",
  "cours": 126.7,

@@ -53,7 +53,7 @@
    "score": 8,
    "valo": "PER 15,5 en 2026 et 14,2 en 2027, VE/EBITDA 7,7 en 2026 et 6,7 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 27 et VE/EBITDA environ 14. L'action est donc nettement moins chère que son historique. Rendement du flux de trésorerie libre attendu de 6,3 % en 2026 et 7,7 % en 2027. Comparaison fine avec les pairs européens (Capgemini, Sopra Steria, Alten) non vérifiée chiffre par chiffre."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-09-28",
   "revisions": "Sens non confirmé : MarketScreener évoque quelques baisses d'estimations après les publications, sans chiffre. Objectif moyen 153,36 € (11 analystes).",
   "scenarios": [
    {
@@ -150,7 +150,11 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-09-28",
+  "aReviser": true,
+  "aReviserPour": "résultats du T3 du 12/11",
+  "aReviserDepuis": "2026-12-17"
  },
  "capi": "4,4 Md€",
  "cours": 139.5,

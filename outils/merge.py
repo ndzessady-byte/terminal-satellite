@@ -2,7 +2,7 @@
 Usage : python3 outils/merge.py <fichier.json> <YYYY-MM-DD>   (depuis la racine du dépôt)
 Format d'entrée : {"<TICKER>": {"faits":[{d,t}], "actu":[{d,fait,impact,horizon,lecture}],
   "pub": "YYYY-MM-DD"|null, "pubLabel": "...", "suivi":[{element,etat,reponse,preuve,source}], "sources":[urls]}}
-Une entrée {"rien": true} date seulement la veille (analyse.veilleLe). "pub": null n'efface la date que si pubLabel est donné.
+"resultats": true marque l'analyse à réviser (analyse.aReviser). Une entrée {"rien": true} date seulement la veille (analyse.veilleLe). "pub": null n'efface la date que si pubLabel est donné.
 """
 import json, sys, difflib, re
 
@@ -44,7 +44,13 @@ for t, n in data.items():
     if n.get("actu"):
         a = v.setdefault("analyse", {})
         a["actu"] = fusion(a.get("actu", []), n["actu"], "fait")
-        a["majLe"] = date
+        a["actuLe"] = date
+    # une publication (résultats, CA, objectifs, OPA, changement de dirigeant) rend l'analyse à revoir
+    if n.get("resultats"):
+        a = v.setdefault("analyse", {})
+        a["aReviser"] = True
+        a["aReviserPour"] = n.get("resultatsQuoi") or "nouvelle publication"
+        a["aReviserDepuis"] = a.get("aReviserDepuis") or date
     # pub : une date remplace ; null n'efface que si pubLabel explique pourquoi
     if n.get("pub"):
         v["pub"] = n["pub"]

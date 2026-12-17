@@ -27,7 +27,7 @@ def zone(txt, px):
     return (a, b) if a >= px * .4 and b <= px * 2.5 else None
 
 px = json.load(open("data/prices.json")).get("series", {})
-prio, trous, pubs = [], [], []
+prio, trous, pubs, revs = [], [], [], []
 for f in sorted(glob.glob("data/analyses/valeurs/*.json")):
     v = json.load(open(f)); t = v["ticker"]; a = v.get("analyse", {})
     cours = (px.get(t) or {}).get("dernier") or v.get("cours")
@@ -47,6 +47,8 @@ for f in sorted(glob.glob("data/analyses/valeurs/*.json")):
     ko = [x for x in (v.get("societe", {}).get("suivi", {}).get("croire", []) + v.get("societe", {}).get("suivi", {}).get("questions", [])) if x.get("etat") == "ko"]
     if v.get("statut") == "cassee" or ko:
         raisons.append("thèse cassée" if v.get("statut") == "cassee" else f"{len(ko)} point(s) ko")
+    if a.get("aReviser"):
+        revs.append((a.get("aReviserDepuis") or "", f"{t} ({a.get('aReviserPour') or 'publication'}, depuis le {a.get('aReviserDepuis') or '?'})"))
     if raisons:
         prio.append(f"{t} ({', '.join(raisons)})")
     if max([x for x in (a.get("veilleLe"), a.get("majLe"), v.get("societe", {}).get("suivi", {}).get("le")) if x] or [""]) != jour.isoformat():
@@ -72,5 +74,7 @@ print("PRIORITÉS (à creuser en premier) :", "; ".join(prio) or "aucune")
 print("MOUVEMENTS DU JOUR ≥ 5 % (cause à trouver et à noter) :", "; ".join(mouv) or "aucun")
 print("PUBLICATIONS MANQUÉES :", "; ".join(pubs) or "aucune")
 print("POINTS CHAUDS EN RETARD (> 7 j) :", "; ".join(points) or "aucun")
+revs.sort()
+print("RÉVISIONS DUES (4 par passage, les plus anciennes d'abord, priorités avant) :", "; ".join(r[1] for r in revs) or "aucune")
 print("TROUS (valeurs non vérifiées aujourd'hui) :", ", ".join(trous) or "aucun")
 sys.exit(1 if (trous or pubs) else 0)

@@ -1084,7 +1084,7 @@
   "m12": 62.3
  },
  "analyse": {
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-28",
   "verdict": "Nakanishi est un champion mondial discret des instruments dentaires, très rentable et peu endetté, dont la croissance est repartie fortement en 2026 après une année 2025 plombée par la dépréciation de sa filiale américaine DCI. Valorisée environ 18 fois le bénéfice prévu pour 2026, l'action n'est pas chère pour sa qualité, mais elle a déjà progressé d'environ 43 % sur un an. Les points à suivre sont le redressement de DCI, l'effet des droits de douane américains et la part organique de la croissance.",
   "conviction": "moyenne",
   "revisions": "À la hausse côté société : l'objectif 2026 publié en février (ventes 88,2 Md¥, résultat opérationnel 15,6 Md¥, bénéfice net 10,9 Md¥) a été relevé en août à 94,5 Md¥, 18,6 Md¥ et 13,5 Md¥. Aucun consensus d'analystes vérifiable (réservé aux abonnés sur Yahoo Finance Japon).",
@@ -1210,7 +1210,11 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-28",
+  "aReviser": true,
+  "aReviserPour": "résultats du T3 du 13/11",
+  "aReviserDepuis": "2026-12-17"
  },
  "societe": {
   "resume": "Nakanishi est une société japonaise qui fabrique, sous la marque NSK, les instruments qui tournent à très grande vitesse dans la bouche du patient chez le dentiste (turbines, contre-angles, moteurs), ainsi que des fauteuils dentaires, des instruments pour la chirurgie et des broches pour l'industrie. Concrètement, quand un dentiste soigne une carie, la « fraise » qui siffle est souvent montée sur une turbine NSK. Elle vend dans le monde entier et réalise près de 90 % de ses ventes hors du Japon.",

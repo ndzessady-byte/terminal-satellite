@@ -52,7 +52,7 @@
    "score": 6,
    "valo": "PER 22 en 2026 et 16,9 en 2027 ; VE/EBITDA 14,2 puis 11,7 ; rendement du flux de tresorerie libre attendu a 7,3 % en 2026 ; rendement du dividende 5,5 %. Moyenne 2021-2025 : PER d'environ 20 et VE/EBITDA d'environ 13,8. L'action est donc un peu plus chere que sa moyenne sur 2026 mais moins chere sur 2027 si le rebond du benefice se confirme. Comparaison chiffree avec les concurrents (Infineon, STMicro, NXP) non verifiee."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-29",
   "revisions": "Non trouvé ce soir.",
   "scenarios": [
    {
@@ -155,7 +155,8 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-29"
  },
  "capi": "2,7 Md€",
  "cours": 56.05,

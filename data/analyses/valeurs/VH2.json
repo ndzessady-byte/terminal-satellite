@@ -52,7 +52,7 @@
    "score": 7,
    "valo": "PER 11,6 en 2026 et 11,3 en 2027 ; VE/EBITDA 5,0 puis 4,4 ; rendement du flux de tresorerie libre de 8,8 % ; dividende 2 %. Moyenne 2021-2025 : PER d'environ 22 et VE/EBITDA d'environ 7,7. L'action est donc nettement moins chere que son historique, ce qui reflete le doute sur les commandes futures. Multiples des concurrents non verifies."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-29",
   "revisions": "Non trouvé. BPA 2026 attendu vers 5,25 € (onvista), objectif moyen 90 € (wallstreet-online).",
   "scenarios": [
    {
@@ -155,7 +155,11 @@
     "point": "ormuz"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-29",
+  "aReviser": true,
+  "aReviserPour": "chiffres définitifs du T3 du 12/11",
+  "aReviserDepuis": "2026-12-17"
  },
  "capi": "1,3 Md€",
  "cours": 85.9,

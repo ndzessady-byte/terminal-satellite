@@ -52,7 +52,7 @@
    "score": 7,
    "valo": "PER 24,7 en 2026 et 20,1 en 2027 ; VE/EBITDA 16 puis 13,3 ; rendement du flux de tresorerie libre de 2,6 % ; dividende 1,9 %. Moyenne 2021-2025 : PER d'environ 26 et VE/EBITDA d'environ 16,4. L'action est donc a peu pres dans sa moyenne historique, qui est elle meme elevee. Multiples des concurrents non verifies."
   },
-  "majLe": "2026-12-17",
+  "majLe": "2026-10-30",
   "revisions": "Non trouvé. Consensus Achat, 4 analystes, objectif moyen 49,50 € (MarketScreener).",
   "scenarios": [
    {
@@ -157,7 +157,8 @@
     "point": "chine-usa"
    }
   ],
-  "veilleLe": "2026-12-17"
+  "veilleLe": "2026-12-17",
+  "revueLe": "2026-10-30"
  },
  "capi": "0,8 Md€",
  "cours": 36.3,
