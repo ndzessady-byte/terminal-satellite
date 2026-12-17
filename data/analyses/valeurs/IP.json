@@ -2,6 +2,20 @@
  "analyse": {
   "actu": [
    {
+    "d": "16/11",
+    "fait": "UBS reste neutre et Mediobanca positif, tous deux avec un objectif de cours légèrement relevé. UBS veut une preuve durable de reprise du Water Jetting, que la direction annonçait pour le T3 (une seule source).",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Les analystes saluent l'hydraulique et le cash, mais le Water Jetting reste le point qui bloque une revalorisation."
+   },
+   {
+    "d": "13/11",
+    "fait": "T3 2026 : CA 535,4 M€ (+7,3 %, organique +3,8 %), hydraulique +8 % en organique (5e trimestre de hausse), Water Jetting -4,2 %, Amérique du Nord en forte hausse. EBITDA 121,5 M€, marge 22,7 % contre 23,0 %. Bénéfice net 66,2 M€ (+20,4 %). Dette nette 276 M€. Objectifs 2026 confirmés (organique 1 à 3 %, marge d'EBITDA 22 à 22,5 %).",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "La croissance organique redevient nettement positive grâce à l'hydraulique, ce qu'attendait la thèse ; le Water Jetting freine encore et la marge baisse un peu, mais la dette continue de reculer malgré rachats et acquisitions."
+   },
+   {
     "d": "07/10",
     "fait": "Equita garde sa recommandation positive mais réduit son objectif de cours avant les résultats du T3.",
     "impact": "neutre",
@@ -14,20 +28,6 @@
     "impact": "neutre",
     "horizon": "moyen",
     "lecture": "Un départ de plus pendant la transition après le fondateur : seul, il ne change pas la thèse, mais d'autres départs seraient un signal."
-   },
-   {
-    "d": "06/08",
-    "fait": "Banca Akros relève sa recommandation sur le titre ; consensus de 8 analystes positif avec un objectif moyen de 46,81 €.",
-    "horizon": "court",
-    "impact": "positif",
-    "lecture": "Les analystes voient un potentiel d'environ 30 %, mais ils avaient aussi été pris de court en février."
-   },
-   {
-    "d": "05/08",
-    "fait": "Résultats T2 2026 : CA de 561,4 M€ (+1,1 %, organique -0,7 %), EBITDA de 128,4 M€ (-2,8 %, marge 22,9 %), bénéfice net +6,6 %, dette nette de 305,7 M€. Objectifs 2026 confirmés. Le titre a gagné environ 4 % le jour même.",
-    "horizon": "moyen",
-    "impact": "neutre",
-    "lecture": "Pas encore de reprise, mais pas de nouvelle dégradation : le point bas du cycle semble proche, ce qui est la condition pour que la valorisation remonte."
    }
   ],
   "cadres": [
@@ -53,7 +53,7 @@
    "score": 6,
    "valo": "PER 16,5 en 2026 et 14,8 en 2027, VE/EBITDA 8,1 en 2026 et 7,2 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 23 et VE/EBITDA environ 12. Zonebourse relève un plancher historique de valorisation vers 8 fois l'EBITDA, touché seulement lors du Covid et des craintes de droits de douane de 2025 : on y est. Rendement du flux de trésorerie libre attendu de 6,4 % en 2026. Le titre se paie moins cher que ses pairs américains cités par Zonebourse (IDEX, Graco), sans chiffres de pairs vérifiés ici."
   },
-  "majLe": "2026-10-28",
+  "majLe": "2026-12-17",
   "revisions": "Non chiffré (graphique MarketScreener seulement). Objectif moyen 46,81 € (8 analystes) ; Sadif passe à Conserver en septembre.",
   "scenarios": [
    {
@@ -90,6 +90,11 @@
    }
   ],
   "sources": [
+   "https://www.milanofinanza.it/news/interpump-ubs-e-mediobanca-alzano-il-target-price-ma-i-giudizi-sul-titolo-divergono-ecco-perche-202611161230255015",
+   "https://fr.investing.com/news/transcripts/interpump-group--hausse-des-ventes-au-t3-2026-le-titre-recule-93CH-3696020",
+   "https://www.investing.com/news/transcripts/earnings-call-transcript-interpump-group-q3-2026-sales-rise-stock-slips-93CH-5026121",
+   "https://www.soldionline.it/notizie/azioni-italia/conti-interpump-risultati-finanziari-primi-nove-mesi-2026",
+   "https://www.teleborsa.it/News/2026/11/13/interpump-utile-terzo-trimestre-20-4percent-divisione-olio-traina-confermata-la-guidance-139.html",
    "https://www.money.it/azioni-interpump-in-rialzo-del-3-per-gli-analisti-il-potenziale-supera-il-27",
    "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/interpump-cessato-il-rapporto-di-lavoro-con-il-dirigente-riccardo-mastronardi-189_2026-10-06_TLB.html?lang=it",
    "https://www.zonebourse.com/cours/action/INTERPUMP-GROUP-S-P-A-408413/",
@@ -106,18 +111,18 @@
   ],
   "tech": {
    "bas52": 30.98,
-   "cours": 38.24,
-   "coursLe": "2026-11-06",
+   "cours": 39.22,
+   "coursLe": "2026-12-16",
    "haut52": 51.0,
-   "lecture": "Cours de 38,24 au-dessus de sa moyenne 50 jours (36,30) et au-dessus de sa moyenne 200 jours (36,63). RSI 58,2 : élan neutre. Il se situe à 36 % de sa fourchette sur un an (de 30,98 à 51,00), performance sur 12 mois de -11,5 %. Clôture du 06/11/2026.",
-   "mm200": 36.63,
-   "mm50": 36.3,
+   "lecture": "Cours de 39,22 au-dessus de sa moyenne 50 jours (37,87) et au-dessus de sa moyenne 200 jours (35,96). RSI 54,6 : élan neutre. Il se situe à 41 % de sa fourchette sur un an (de 30,98 à 51,00), performance sur 12 mois de -15,4 %. Clôture du 16/12/2026.",
+   "mm200": 35.96,
+   "mm50": 37.87,
    "resistance": 36.7,
-   "rsi14": 58.2,
+   "rsi14": 54.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 1,
+   "stade": 2,
    "support": 33.7,
-   "tendance": "neutre"
+   "tendance": "haussiere"
   },
   "verdict": "Interpump reste un bel acteur industriel (pompes haute pression et hydraulique), bien géré et peu endetté, mais sa croissance est à l'arrêt depuis 2023 et le titre a perdu environ 23 % depuis janvier après des prévisions 2026 jugées prudentes. La valorisation est redevenue basse par rapport à son histoire ; il manque encore le signal de reprise de l'activité et une tendance boursière qui se retourne.",
   "zones": {
@@ -148,143 +153,31 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "3,7 Md€",
- "cours": 38.24,
- "coursLe": "2026-11-06",
+ "cours": 39.22,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
-   "d": "26/10",
-   "t": "Le titre gagne environ 3 % sans nouvelle de la société, après deux séances de baisse."
+   "d": "16/11",
+   "t": "UBS (neutre) et Mediobanca (positif) relèvent légèrement leur objectif de cours ; UBS attend encore la reprise du Water Jetting (une seule source, montants non repris)."
   },
   {
-   "d": "07/10",
-   "t": "Equita confirme son avis positif mais abaisse son objectif de cours."
+   "d": "13/11",
+   "t": "T3 : CA 535,4 M€ (+7,3 %, organique +3,8 %), EBITDA 121,5 M€ (marge 22,7 %), bénéfice net +20,4 %. Hydraulique +8 % en organique, Water Jetting -4,2 %."
   },
   {
-   "d": "06/10",
-   "t": "Départ de Riccardo Mastronardi, dirigeant avec responsabilités stratégiques, depuis le 05/10. Aucune raison donnée."
+   "d": "13/11",
+   "t": "9 mois : CA 1 621,7 M€ (organique +1,7 %), dette nette 276 M€, flux de trésorerie libre 171,6 M€. Objectifs 2026 confirmés : croissance organique de 1 à 3 % et marge d'EBITDA de 22 à 22,5 %."
   },
   {
-   "d": "21/09",
-   "t": "Sortie de l'indice FTSE All-World. Titre en baisse d'environ 24 % depuis janvier."
+   "d": "13/11",
+   "t": "La direction se dit plus confiante de finir dans le milieu ou le haut de la fourchette ; Teknoice rachetée environ 5 fois son résultat d'exploitation."
   }
  ],
  "histo": [
-  [
-   "29/10",
-   42.44
-  ],
-  [
-   "30/10",
-   42.86
-  ],
-  [
-   "31/10",
-   44.7
-  ],
-  [
-   "03/11",
-   44.14
-  ],
-  [
-   "04/11",
-   44.1
-  ],
-  [
-   "05/11",
-   44.6
-  ],
-  [
-   "06/11",
-   43.82
-  ],
-  [
-   "07/11",
-   42.34
-  ],
-  [
-   "10/11",
-   43.22
-  ],
-  [
-   "11/11",
-   43.74
-  ],
-  [
-   "12/11",
-   43.84
-  ],
-  [
-   "13/11",
-   43.4
-  ],
-  [
-   "14/11",
-   42.86
-  ],
-  [
-   "17/11",
-   42.12
-  ],
-  [
-   "18/11",
-   42.02
-  ],
-  [
-   "19/11",
-   42.06
-  ],
-  [
-   "20/11",
-   41.84
-  ],
-  [
-   "21/11",
-   41.74
-  ],
-  [
-   "24/11",
-   43.18
-  ],
-  [
-   "25/11",
-   43.58
-  ],
-  [
-   "26/11",
-   43.44
-  ],
-  [
-   "27/11",
-   43.46
-  ],
-  [
-   "28/11",
-   43.8
-  ],
-  [
-   "01/12",
-   44.04
-  ],
-  [
-   "02/12",
-   43.56
-  ],
-  [
-   "03/12",
-   43.46
-  ],
-  [
-   "04/12",
-   45.16
-  ],
-  [
-   "05/12",
-   45.1
-  ],
   [
    "08/12",
    44.46
@@ -1212,6 +1105,118 @@
   [
    "06/11",
    38.24
+  ],
+  [
+   "09/11",
+   38.72
+  ],
+  [
+   "10/11",
+   38.9
+  ],
+  [
+   "11/11",
+   39.88
+  ],
+  [
+   "12/11",
+   39.4
+  ],
+  [
+   "13/11",
+   38.5
+  ],
+  [
+   "16/11",
+   38.66
+  ],
+  [
+   "17/11",
+   37.66
+  ],
+  [
+   "18/11",
+   37.52
+  ],
+  [
+   "19/11",
+   37.4
+  ],
+  [
+   "20/11",
+   36.26
+  ],
+  [
+   "23/11",
+   37.88
+  ],
+  [
+   "24/11",
+   37.42
+  ],
+  [
+   "25/11",
+   36.72
+  ],
+  [
+   "26/11",
+   38.08
+  ],
+  [
+   "27/11",
+   38.6
+  ],
+  [
+   "30/11",
+   38.4
+  ],
+  [
+   "01/12",
+   38.54
+  ],
+  [
+   "02/12",
+   38.74
+  ],
+  [
+   "03/12",
+   39.58
+  ],
+  [
+   "04/12",
+   39.4
+  ],
+  [
+   "07/12",
+   38.86
+  ],
+  [
+   "08/12",
+   38.78
+  ],
+  [
+   "09/12",
+   39.34
+  ],
+  [
+   "10/12",
+   39.8
+  ],
+  [
+   "11/12",
+   39.96
+  ],
+  [
+   "14/12",
+   40.04
+  ],
+  [
+   "15/12",
+   39.2
+  ],
+  [
+   "16/12",
+   39.22
   ]
  ],
  "nom": "Interpump Group",
@@ -1220,9 +1225,9 @@
  "per26": 16.5,
  "per27": 14.8,
  "perf": {
-  "m1": 8.7,
-  "m3": 1.9,
-  "m12": -11.5
+  "m1": 4.1,
+  "m3": 11.2,
+  "m12": -15.4
  },
  "pub": "2026-11-13",
  "pubLabel": "Résultats du T3",
@@ -1413,53 +1418,53 @@
     {
      "c": "Que l'hydraulique (camions, construction, agriculture) sorte de son creux de 2024-2025 et que la croissance organique redevienne positive.",
      "etat": "ok",
-     "preuve": "T2 2026 : Hydraulique +6,2 % organique, 4e trimestre de croissance de suite ; Water Jetting -12,5 %.",
+     "preuve": "T3 2026 : CA 535,4 M€, organique +3,8 %, hydraulique +8 %, Water Jetting -4,2 %.",
      "prochain": "Résultats du T3 2026 le 13/11/2026",
-     "reponse": "L'hydraulique est bien sortie du creux, mais le Water Jetting compense encore à la baisse, d'où une croissance du groupe proche de zéro.",
-     "source": "https://www.investing.com/news/company-news/interpump-q2-2026-slides-hydraulics-strength-offsets-water-jetting-dip-93CH-4838555"
+     "reponse": "Oui : l'hydraulique progresse de 8 % en organique au T3, et la croissance organique du groupe redevient positive (+3,8 %).",
+     "source": "https://www.teleborsa.it/News/2026/11/13/interpump-utile-terzo-trimestre-20-4percent-divisione-olio-traina-confermata-la-guidance-139.html"
     },
     {
      "c": "Que la stratégie d'acquisitions continue de créer de la valeur, avec un bilan désormais peu endetté pour racheter au bon prix.",
      "etat": "ok",
-     "preuve": "Dette nette 305,7 M€ fin juin 2026, en baisse de 91,2 M€ sur un an ; flux de trésorerie libre T2 de 62 M€ (+35 %).",
+     "preuve": "Dette nette 276 M€ au 30/09 contre 291,1 M€ fin 2025 ; flux de trésorerie libre 171,6 M€ sur 9 mois.",
      "prochain": "Résultats du T3 2026 le 13/11/2026",
-     "reponse": "La stratégie continue avec des rachats de petite taille, et la dette baisse quand même : le bilan laisse de la marge pour acheter.",
-     "source": "https://www.investing.com/news/company-news/interpump-q2-2026-slides-hydraulics-strength-offsets-water-jetting-dip-93CH-4838555"
+     "reponse": "Oui : Teknoice achetée environ 5 fois son résultat d'exploitation, et la dette baisse encore malgré 55,1 M€ d'acquisitions et 47,4 M€ de rachats d'actions sur 9 mois.",
+     "source": "https://www.teleborsa.it/News/2026/11/13/interpump-utile-terzo-trimestre-20-4percent-divisione-olio-traina-confermata-la-guidance-139.html"
     },
     {
      "c": "Que la transition après Fulvio Montipò préserve la culture de marges élevées et de discipline de prix.",
      "etat": "watch",
-     "preuve": "Communiqué relayé par Teleborsa le 06/10/2026.",
+     "preuve": "Marge d'EBITDA T3 22,7 % ; objectif 2026 de 22 à 22,5 % confirmé.",
      "prochain": "Résultats du T3 2026 le 13/11/2026",
-     "reponse": "Un dirigeant stratégique part le 05/10 sans explication : rien ne montre un changement de discipline de prix, mais l'équipe de direction bouge encore.",
-     "source": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/interpump-cessato-il-rapporto-di-lavoro-con-il-dirigente-riccardo-mastronardi-189_2026-10-06_TLB.html?lang=it"
+     "reponse": "Le directeur général parle d'une réorganisation normale de l'équipe de direction après le départ de M. Mastronardi ; la marge reste dans la fourchette visée, mais aucun plan de succession n'est présenté.",
+     "source": "https://www.investing.com/news/transcripts/earnings-call-transcript-interpump-group-q3-2026-sales-rise-stock-slips-93CH-5026121"
     }
    ],
-   "le": "2026-10-09",
+   "le": "2026-12-17",
    "questions": [
     {
-     "etat": "watch",
-     "preuve": "T2 2026 : organique -0,7 % (Hydraulique +6,2 %, Water Jetting -12,5 %) ; prévision 2026 maintenue à -2 % à +3 %.",
+     "etat": "ok",
+     "preuve": "9 mois 2026 : organique +1,7 % ; objectif 2026 : croissance organique de 1 à 3 %.",
      "prochain": "Résultats du T3 2026 le 13/11/2026",
      "q": "La croissance organique revient-elle dans le haut de la fourchette annoncée pour 2026 (-2 % à +3 %) ?",
-     "reponse": "Pas encore : la croissance organique du groupe reste légèrement négative au T2, même si la direction se dit plus confiante pour finir dans la partie positive de la fourchette.",
-     "source": "https://www.investing.com/news/company-news/interpump-q2-2026-slides-hydraulics-strength-offsets-water-jetting-dip-93CH-4838555"
+     "reponse": "Plutôt oui : +3,8 % au T3 et +1,7 % sur 9 mois ; la direction vise désormais le milieu ou le haut d'une fourchette de 1 à 3 %.",
+     "source": "https://www.soldionline.it/notizie/azioni-italia/conti-interpump-risultati-finanziari-primi-nove-mesi-2026"
     },
     {
-     "etat": "watch",
-     "preuve": "T2 2026 : environ 6 M€ de coûts de droits de douane entièrement transférés aux clients selon la direction.",
+     "etat": "ok",
+     "preuve": "T3 2026 : Amérique du Nord +15 % en organique selon le communiqué relayé par Teleborsa.",
      "prochain": "Résultats du T3 2026 le 13/11/2026",
      "q": "Les droits de douane américains restent-ils entièrement répercutés aux clients sans perte de volumes en Amérique du Nord ?",
-     "reponse": "Les droits de douane sont bien répercutés aux clients, mais la société ne chiffre pas l'évolution des volumes en Amérique du Nord.",
-     "source": "https://www.investing.com/news/transcripts/earnings-call-transcript-interpump-group-q2-2026-profit-resilience-lifts-shares-93CH-4838510"
+     "reponse": "Oui pour l'instant : l'hydraulique croît fortement en Amérique du Nord et la société dit répercuter ses hausses de coûts par les prix ; elle ne compte pas sur des remboursements de droits de douane au T4.",
+     "source": "https://www.investing.com/news/transcripts/earnings-call-transcript-interpump-group-q3-2026-sales-rise-stock-slips-93CH-5026121"
     },
     {
      "etat": "watch",
-     "preuve": "T2 2026 : rachats de Padoan, Tutto Hidraulicos, Borghi Assali et F.A.R.M.A. (+2,4 % sur le CA), puis MVV et Teknoice fin juillet ; conseil renouvelé le 30/04/2026 jusqu'aux comptes 2028.",
+     "preuve": "Teknoice et MVV doivent ajouter environ 2,5 % au CA 2026.",
      "prochain": "Résultats du T3 2026 le 13/11/2026",
      "q": "Quelles acquisitions sont faites, à quel prix, et comment se prépare la succession du fondateur ?",
-     "reponse": "Beaucoup de petites acquisitions, sans prix publiés. Pas de plan de succession annoncé : Fulvio Montipò a été reconduit président exécutif et Fabio Marasi directeur général pour trois ans.",
-     "source": "https://www.investing.com/news/company-news/interpump-q2-2026-slides-hydraulics-strength-offsets-water-jetting-dip-93CH-4838555"
+     "reponse": "Un prix est enfin donné pour Teknoice (environ 5 fois le résultat d'exploitation) ; toujours aucun plan de succession publié.",
+     "source": "https://fr.investing.com/news/transcripts/interpump-group--hausse-des-ventes-au-t3-2026-le-titre-recule-93CH-3696020"
     }
    ]
   },

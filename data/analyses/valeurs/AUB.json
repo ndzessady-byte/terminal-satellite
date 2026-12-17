@@ -3,6 +3,13 @@
   "aVerifier": "Moyenne mobile 200 jours non confirmée (la page technique Investing lue n'était pas datée et affichait un cours ancien de 56,60 €). RSI 14 calculé par nous en moyenne simple sur les clôtures Investing. Support et résistance issus d'Investtech (analyse partielle, abonnement requis). ROE estimée par calcul. Taux d'intercontrat et effectifs non trouvés. Dates du chiffre d'affaires du 3e trimestre et annuel à confirmer.",
   "actu": [
    {
+    "d": "17/12",
+    "fait": "CGI annonce une offre publique d'achat sur Aubay à 80 € par action, soutenue par les fondateurs et dirigeants (44,3 % du capital), sous réserve des autorisations (concurrence, investissements étrangers, AMF).",
+    "impact": "positif",
+    "horizon": "court",
+    "lecture": "La thèse de long terme est remplacée par une opération de rachat : la valeur du titre dépend désormais surtout du prix de l'offre et de son succès. Avec 44,3 % déjà engagés et l'accueil favorable du conseil, le risque d'échec paraît limité, mais l'opération ne se termine pas avant le T2 2027."
+   },
+   {
     "d": "06/11",
     "fait": "Baisse sans nouvelle de la société, dans un recul des valeurs de services à Paris après l'avertissement de TP. Cause non confirmée.",
     "impact": "negatif",
@@ -22,13 +29,6 @@
     "impact": "neutre",
     "horizon": "court",
     "lecture": "Formalité réglementaire sans chiffre nouveau par rapport aux résultats du 16/09 ; elle ne change pas la thèse."
-   },
-   {
-    "d": "25/09",
-    "fait": "Investtech relève une figure de double sommet et une cassure sous 52,30 €, avec un objectif technique autour de 46,47 €.",
-    "horizon": "court",
-    "impact": "negatif",
-    "lecture": "Le signal est purement boursier : il ne remet pas en cause les résultats, mais peut offrir un meilleur point d'entrée."
    }
   ],
   "cadres": [
@@ -52,7 +52,7 @@
    "score": 7,
    "valo": "Au cours de 51,9 € : PER d'environ 13,9 fois pour 2026 et 12,7 fois pour 2027, valeur d'entreprise sur EBITDA d'environ 7,7 fois pour 2026, rendement du dividende d'environ 2,9 % et rendement du flux de trésorerie disponible de 7,6 % (Zonebourse). Le PER moyen des cinq années 2021 à 2025 est d'environ 18,7 fois (24,2 ; 18,3 ; 16,4 ; 15,4 ; 19,4) : le titre se paie donc nettement moins cher que d'habitude malgré une croissance supérieure."
   },
-  "majLe": "2026-11-06",
+  "majLe": "2026-12-17",
   "revisions": "Non trouvé ce soir : aucune page de révisions lisible. Objectif moyen des analystes 68,08 € (Boursorama).",
   "scenarios": [
    {
@@ -89,6 +89,8 @@
    }
   ],
   "sources": [
+   "https://www.ideal-investisseur.fr/actions-b/cgi-prepare-une-opa-sur-aubay-a-80-par-action-avec-des-engagements-dapport-sur-443-du-capital/31926.html",
+   "https://www.cgi.com/en/aubay-cgi-announce-proposal-combine-aubay-operations-with-cgi",
    "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-termine-en-baisse-wall-street-ne-rassure-qu-a-moitie_705783",
    "https://www.zonebourse.com/actualite-bourse/tp-s-effondre-les-analystes-doutent-de-son-redressement-ce785fddd18ff420",
    "https://www.webdisclosure.fr/press-release/aubay-epa-aub-chiffre-daffaires-du-troisieme-trimestre-2026-85-objectif-de-chiffre-daffaires-annuel-releve-a-705-710-m-eur-cmNekhPjNym",
@@ -108,18 +110,18 @@
   ],
   "tech": {
    "bas52": 40.5,
-   "cours": 49.55,
-   "coursLe": "2026-11-06",
+   "cours": 57.2,
+   "coursLe": "2026-12-16",
    "haut52": 61.3,
-   "lecture": "Cours de 49,55 en dessous de sa moyenne 50 jours (51,27) et en dessous de sa moyenne 200 jours (51,43). RSI 42,4 : élan neutre. Il se situe à 44 % de sa fourchette sur un an (de 40,50 à 61,30), performance sur 12 mois de -0,2 %. Clôture du 06/11/2026.",
-   "mm200": 51.43,
-   "mm50": 51.27,
+   "lecture": "Cours de 57,20 au-dessus de sa moyenne 50 jours (51,06) et au-dessus de sa moyenne 200 jours (51,64). RSI 72,8 : élan fort. Il se situe à 80 % de sa fourchette sur un an (de 40,50 à 61,30), performance sur 12 mois de 4,2 %. Clôture du 16/12/2026.",
+   "mm200": 51.64,
+   "mm50": 51.06,
    "resistance": 52.3,
-   "rsi14": 42.4,
+   "rsi14": 72.8,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 4,
+   "stade": 1,
    "support": 46.47,
-   "tendance": "baissiere"
+   "tendance": "neutre"
   },
   "verdict": "Aubay est l'une des rares sociétés de services informatiques françaises en forte croissance (+11,4 % en organique au 1er semestre 2026), avec des objectifs relevés deux fois, une trésorerie nette et un PER d'environ 14 fois, nettement sous sa moyenne historique. Le principal frein est à court terme : le cours a formé un double sommet et reste sous ses moyennes mobiles, dans un contexte français (budget, taux) qui pèse sur les valeurs moyennes.",
   "zones": {
@@ -144,143 +146,31 @@
     "point": "france"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "647 M€",
- "cours": 49.55,
- "coursLe": "2026-11-06",
+ "cours": 57.2,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
+   "d": "17/12",
+   "t": "OPA amicale de CGI : 80 € par action en numéraire, soit +42,6 % sur le cours du 16/12 et +56,0 % sur la moyenne de trois mois. Le titre bondit vers le prix proposé."
+  },
+  {
+   "d": "17/12",
+   "t": "Les fondateurs et principaux dirigeants s'engagent à apporter 44,3 % du capital. Seuil de réussite 50 % ; retrait de la cote visé si les conditions sont remplies."
+  },
+  {
+   "d": "17/12",
+   "t": "Le conseil d'Aubay accueille l'offre favorablement à l'unanimité ; avis définitif après le rapport de l'expert indépendant A2EF. Dépôt auprès de l'AMF prévu au T1 2027, clôture visée au T2 2027."
+  },
+  {
    "d": "06/11",
    "t": "Environ -5,6 % sans communiqué ni avis d'analyste, le jour où TP (ex-Teleperformance) chute de 15,3 % sur une baisse de prévision et où Capgemini recule de 2,8 % ; lien non confirmé par une source."
-  },
-  {
-   "d": "28/10",
-   "t": "T3 : CA 173,8 M€ (+8,5 %, tout en organique ; France +7,6 %, international +10 %). Objectif 2026 relevé à 705 à 710 M€, marge opérationnelle 9 à 10 % confirmée."
-  },
-  {
-   "d": "01/10",
-   "t": "Déclaration mensuelle des droits de vote au 30/09 (formalité)."
-  },
-  {
-   "d": "29/09",
-   "t": "Rapport financier semestriel 2026 déposé auprès de l'AMF et mis en ligne."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   50.0
-  ],
-  [
-   "03/11",
-   50.2
-  ],
-  [
-   "04/11",
-   49.8
-  ],
-  [
-   "05/11",
-   48.05
-  ],
-  [
-   "06/11",
-   48.05
-  ],
-  [
-   "07/11",
-   47.7
-  ],
-  [
-   "10/11",
-   48.45
-  ],
-  [
-   "11/11",
-   49.3
-  ],
-  [
-   "12/11",
-   49.65
-  ],
-  [
-   "13/11",
-   50.1
-  ],
-  [
-   "14/11",
-   49.25
-  ],
-  [
-   "17/11",
-   49.4
-  ],
-  [
-   "18/11",
-   48.2
-  ],
-  [
-   "19/11",
-   48.85
-  ],
-  [
-   "20/11",
-   48.55
-  ],
-  [
-   "21/11",
-   49.6
-  ],
-  [
-   "24/11",
-   50.1
-  ],
-  [
-   "25/11",
-   50.1
-  ],
-  [
-   "26/11",
-   50.1
-  ],
-  [
-   "27/11",
-   50.4
-  ],
-  [
-   "28/11",
-   50.9
-  ],
-  [
-   "01/12",
-   51.5
-  ],
-  [
-   "02/12",
-   51.4
-  ],
-  [
-   "03/12",
-   52.0
-  ],
-  [
-   "04/12",
-   52.6
-  ],
-  [
-   "05/12",
-   52.7
-  ],
-  [
-   "08/12",
-   52.6
-  ],
-  [
-   "09/12",
-   52.9
-  ],
   [
    "10/12",
    53.0
@@ -1208,6 +1098,118 @@
   [
    "06/11",
    49.55
+  ],
+  [
+   "09/11",
+   49.3
+  ],
+  [
+   "10/11",
+   49.55
+  ],
+  [
+   "11/11",
+   49.65
+  ],
+  [
+   "12/11",
+   51.0
+  ],
+  [
+   "13/11",
+   51.2
+  ],
+  [
+   "16/11",
+   50.9
+  ],
+  [
+   "17/11",
+   49.55
+  ],
+  [
+   "18/11",
+   49.4
+  ],
+  [
+   "19/11",
+   49.2
+  ],
+  [
+   "20/11",
+   49.25
+  ],
+  [
+   "23/11",
+   48.8
+  ],
+  [
+   "24/11",
+   49.95
+  ],
+  [
+   "25/11",
+   49.45
+  ],
+  [
+   "26/11",
+   50.2
+  ],
+  [
+   "27/11",
+   50.4
+  ],
+  [
+   "30/11",
+   49.6
+  ],
+  [
+   "01/12",
+   50.0
+  ],
+  [
+   "02/12",
+   51.0
+  ],
+  [
+   "03/12",
+   51.9
+  ],
+  [
+   "04/12",
+   53.0
+  ],
+  [
+   "07/12",
+   53.2
+  ],
+  [
+   "08/12",
+   54.0
+  ],
+  [
+   "09/12",
+   54.5
+  ],
+  [
+   "10/12",
+   54.2
+  ],
+  [
+   "11/12",
+   55.2
+  ],
+  [
+   "14/12",
+   57.1
+  ],
+  [
+   "15/12",
+   58.0
+  ],
+  [
+   "16/12",
+   57.2
   ]
  ],
  "nom": "Aubay",
@@ -1216,9 +1218,9 @@
  "per26": 13.6,
  "per27": 12.4,
  "perf": {
-  "m1": 2.2,
-  "m3": -13.4,
-  "m12": -0.2
+  "m1": 15.4,
+  "m3": 11.7,
+  "m12": 4.2
  },
  "pub": "2027-01-27",
  "pubLabel": "CA annuel 2026 (après bourse)",

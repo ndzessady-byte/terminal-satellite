@@ -3,6 +3,20 @@
   "aVerifier": "Capitalisation : 782 M€ selon Zonebourse (cours 21 €) contre 903 M€ dans la fiche d'origine. Plus bas sur 52 semaines de 15,02 € lu sur Investing.com et Zonebourse sans date précise. ROE calculé à partir des chiffres publiés, non donné par une source. Couverture des intérêts, PER moyen sur 5 ans, comparaison avec les pairs et Piotroski non trouvés. Détail de la sortie d'Apogy lu uniquement dans les titres Zonebourse.",
   "actu": [
    {
+    "d": "10/11",
+    "fait": "Berenberg commence à suivre Lectra à l'achat : selon lui, la direction passe des acquisitions à l'exécution, le SaaS gagne des appels d'offres (dont Columbia Sportswear) et les commandes de machines sont près de leur point bas (une seule source).",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Un avis opposé à celui d'Oddo BHF, qui jugeait trop ambitieux les +15 % par an du SaaS : le débat porte sur le rythme du SaaS, cœur de la thèse."
+   },
+   {
+    "d": "06/11",
+    "fait": "Lectra prolonge son programme de rachat d'actions avec un nouveau mandat de 14,04 M€ au plus, confié à Natixis à partir du 09/11.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Le rachat continue après la baisse d'octobre, ce qui soutient le titre sans changer l'activité."
+   },
+   {
     "d": "29/10",
     "fait": "Le titre perd environ 20 % au lendemain du T3. Le CA (121,6 M€) ressort sous les 126,5 M€ attendus par TP ICAP Midcap, les commandes d'équipements (18,9 M€) sous les 21 M€ attendus par Oddo BHF, et le carnet d'équipements recule de 23,4 à 21,4 M€. Oddo BHF baisse son CA 2026 attendu de 4 % et juge trop ambitieuse la croissance de 15 % par an de l'ARR SaaS ; TP ICAP Midcap estime que la thèse est « quelque peu » fragilisée.",
     "impact": "negatif",
@@ -15,20 +29,6 @@
     "impact": "negatif",
     "horizon": "moyen",
     "lecture": "La rentabilité s'améliore plus vite que prévu grâce aux économies et au récurrent, mais les commandes de machines baissent encore et le moteur SaaS ralentit : la thèse d'un groupe plus logiciel avance plus lentement que prévu."
-   },
-   {
-    "d": "28/09",
-    "fait": "Déclaration hebdomadaire du rachat d'actions : 51 095 actions achetées du 21 au 25 septembre à 21,19 € en moyenne, dans le cadre du mandat relevé à 25 M€.",
-    "impact": "neutre",
-    "horizon": "court",
-    "lecture": "Mise en œuvre normale du mandat, sans information nouvelle sur l'activité."
-   },
-   {
-    "d": "15/09",
-    "fait": "Lancement d'Apogy, première offre de Lectra basée sur l'IA agentique pour le développement de produits de mode.",
-    "horizon": "long",
-    "impact": "positif",
-    "lecture": "L'IA peut renforcer l'offre logicielle, mais c'est aussi un terrain où les concurrents avancent vite."
    }
   ],
   "cadres": [
@@ -53,7 +53,7 @@
    "score": 5,
    "valo": "PER 30 fois 2026 et 23,1 fois 2027, VE/CA 1,69 fois 2026, rendement 1,7 % (Zonebourse, 24/09). VE/EBITDA 2026 d'environ 11 fois (calcul : VE 838 M€ / EBITDA 76 M€). PER moyen sur 5 ans et comparaison chiffrée avec les pairs non trouvés. Consensus Boursorama : 5 analystes, objectif médian 23,90 €, soit environ 12 % au-dessus du cours."
   },
-  "majLe": "2026-10-29",
+  "majLe": "2026-12-17",
   "revisions": "Stables sur 1 et 3 mois : BPA attendu 0,75 € en 2026 et 0,95 € en 2027 (Boursorama, lecture à confirmer).",
   "scenarios": [
    {
@@ -90,6 +90,9 @@
    }
   ],
   "sources": [
+   "https://live.euronext.com/en/listview/company-press-release/027703",
+   "https://www.boursedirect.fr/fr/actualites/categorie/commentaires-sur-l-evolution-des-valeurs-en-cours-de-seance/berenberg-se-positionne-a-l-achat-sur-lectra-zone-bourse-fcea3e81d798a176a8242823a6585ae8c769ab49",
+   "https://mfn.se/all/a/lectra/lectra-continuation-of-the-share-buyback-program-293275fd",
    "https://fr.finance.yahoo.com/actualites/lectra-programme-rachat-d-actions-170000852.html",
    "https://www.tradingsat.com/lectra-FR0000065484/actualites/lectra-victime-de-l-attentisme-qui-frappe-les-groupes-de-logiciels-le-champion-des-systemes-de-decoupe-de-materiaux-pour-le-textile-et-l-automobile-lectra-plonge-de-19-en-bourse-1172747.html",
    "https://www.boursorama.com/bourse/actualites/le-benefice-de-lectra-bondit-au-3e-trimestre-24a2192ceec029d99b0f666beebcd628",
@@ -110,14 +113,14 @@
   ],
   "tech": {
    "bas52": 15.2,
-   "cours": 17.78,
-   "coursLe": "2026-11-06",
+   "cours": 20.0,
+   "coursLe": "2026-12-16",
    "haut52": 25.5,
-   "lecture": "Cours de 17,78 en dessous de sa moyenne 50 jours (20,90) et en dessous de sa moyenne 200 jours (19,01). RSI 32,2 : élan neutre. Il se situe à 25 % de sa fourchette sur un an (de 15,20 à 25,50), performance sur 12 mois de -21,8 %. Clôture du 06/11/2026.",
-   "mm200": 19.01,
-   "mm50": 20.9,
+   "lecture": "Cours de 20,00 en dessous de sa moyenne 50 jours (20,26) et au-dessus de sa moyenne 200 jours (18,94). RSI 49,1 : élan neutre. Il se situe à 47 % de sa fourchette sur un an (de 15,20 à 25,50), performance sur 12 mois de -14,5 %. Clôture du 16/12/2026.",
+   "mm200": 18.94,
+   "mm50": 20.26,
    "resistance": 23.4,
-   "rsi14": 32.2,
+   "rsi14": 49.1,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 3,
    "support": 20.5,
@@ -152,143 +155,31 @@
     "point": "chine-usa"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "903 M€",
- "cours": 17.78,
- "coursLe": "2026-11-06",
+ "cours": 20.0,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
+   "d": "14/12",
+   "t": "Rachats d'actions déclarés chaque semaine jusqu'au 11/12 ; aucune autre publication depuis le T3."
+  },
+  {
+   "d": "10/11",
+   "t": "Berenberg commence à suivre Lectra avec une recommandation à l'achat : SaaS porté par les appels d'offres de logiciels de mode, machines près du point bas (une seule source, objectif non repris)."
+  },
+  {
+   "d": "06/11",
+   "t": "Nouveau mandat de rachat d'actions confié à Natixis à partir du 09/11, pour 14,04 M€ au plus (dont 1,54 M€ restant du mandat précédent)."
+  },
+  {
    "d": "04/11",
    "t": "Encore environ -5,6 % depuis le 30/10, sans nouvelle de la société ni nouvel avis d'analyste."
-  },
-  {
-   "d": "29/10",
-   "t": "Le titre chute d'environ 20 %, vers 18,2 €, au lendemain du T3 : la plus forte baisse du SRD du jour."
-  },
-  {
-   "d": "28/10",
-   "t": "T3 : CA 121,6 M€ (stable, -2 % en comparable), SaaS +12 %, commandes d'équipements 18,9 M€ (-10 %), EBITDA courant 23,4 M€ (marge 19,3 % contre 17,4 %), résultat net 10,4 M€ (+45 %)."
-  },
-  {
-   "d": "28/10",
-   "t": "En 2026, la croissance de l'ARR SaaS et des contrats récurrents sera sous la trajectoire visée (environ +15 % et +5 à +8 %) ; la hausse de marge dépassera l'objectif de 120 à 180 points de base."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   23.0
-  ],
-  [
-   "03/11",
-   22.75
-  ],
-  [
-   "04/11",
-   23.0
-  ],
-  [
-   "05/11",
-   23.0
-  ],
-  [
-   "06/11",
-   23.0
-  ],
-  [
-   "07/11",
-   22.6
-  ],
-  [
-   "10/11",
-   22.6
-  ],
-  [
-   "11/11",
-   22.3
-  ],
-  [
-   "12/11",
-   22.75
-  ],
-  [
-   "13/11",
-   23.15
-  ],
-  [
-   "14/11",
-   22.55
-  ],
-  [
-   "17/11",
-   22.25
-  ],
-  [
-   "18/11",
-   21.75
-  ],
-  [
-   "19/11",
-   22.0
-  ],
-  [
-   "20/11",
-   22.3
-  ],
-  [
-   "21/11",
-   22.15
-  ],
-  [
-   "24/11",
-   23.25
-  ],
-  [
-   "25/11",
-   23.15
-  ],
-  [
-   "26/11",
-   23.0
-  ],
-  [
-   "27/11",
-   23.5
-  ],
-  [
-   "28/11",
-   24.3
-  ],
-  [
-   "01/12",
-   24.25
-  ],
-  [
-   "02/12",
-   24.75
-  ],
-  [
-   "03/12",
-   23.7
-  ],
-  [
-   "04/12",
-   23.8
-  ],
-  [
-   "05/12",
-   23.7
-  ],
-  [
-   "08/12",
-   23.3
-  ],
-  [
-   "09/12",
-   22.9
-  ],
   [
    "10/12",
    22.8
@@ -1216,6 +1107,118 @@
   [
    "06/11",
    17.78
+  ],
+  [
+   "09/11",
+   18.48
+  ],
+  [
+   "10/11",
+   19.14
+  ],
+  [
+   "11/11",
+   19.66
+  ],
+  [
+   "12/11",
+   19.74
+  ],
+  [
+   "13/11",
+   19.98
+  ],
+  [
+   "16/11",
+   20.8
+  ],
+  [
+   "17/11",
+   20.35
+  ],
+  [
+   "18/11",
+   20.3
+  ],
+  [
+   "19/11",
+   20.7
+  ],
+  [
+   "20/11",
+   20.25
+  ],
+  [
+   "23/11",
+   20.6
+  ],
+  [
+   "24/11",
+   21.0
+  ],
+  [
+   "25/11",
+   20.4
+  ],
+  [
+   "26/11",
+   21.0
+  ],
+  [
+   "27/11",
+   20.8
+  ],
+  [
+   "30/11",
+   20.25
+  ],
+  [
+   "01/12",
+   20.4
+  ],
+  [
+   "02/12",
+   20.5
+  ],
+  [
+   "03/12",
+   19.9
+  ],
+  [
+   "04/12",
+   20.0
+  ],
+  [
+   "07/12",
+   20.6
+  ],
+  [
+   "08/12",
+   20.3
+  ],
+  [
+   "09/12",
+   20.25
+  ],
+  [
+   "10/12",
+   19.62
+  ],
+  [
+   "11/12",
+   18.92
+  ],
+  [
+   "14/12",
+   19.62
+  ],
+  [
+   "15/12",
+   20.0
+  ],
+  [
+   "16/12",
+   20.0
   ]
  ],
  "nom": "Lectra",
@@ -1224,9 +1227,9 @@
  "per26": 30.4,
  "per27": 23.4,
  "perf": {
-  "m1": -13.1,
-  "m3": -23.7,
-  "m12": -21.8
+  "m1": -1.7,
+  "m3": -2.4,
+  "m12": -14.5
  },
  "pub": "2027-02-10",
  "pubLabel": "Résultats annuels 2026 (après bourse)",

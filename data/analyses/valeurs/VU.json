@@ -3,6 +3,20 @@
   "aVerifier": "MM50, MM200 et RSI datent du 18/09 (Investing.com, avant la hausse post-résultats). Haut sur 52 semaines : 212,4 € selon Zonebourse mais 262 € selon Investing.com, retenu 212,4 €. ROE et ROCE issus d'estimations EuroLand de février 2026. Couverture des intérêts, PER moyen sur 5 ans, comparaison avec les pairs et Piotroski non trouvés. Chiffres de la guidance 2027 non lus dans une source.",
   "actu": [
    {
+    "d": "18/11",
+    "fait": "Plan 2030 : CA presque doublé à 3 Md€, services multipliés par quatre et marge d'EBITDA portée de 19 % à 23 % ; nouveaux grands clients, surtout des épiciers américains, attendus pour environ 40 % du CA 2030, dont plus de la moitié déjà en test en magasin.",
+    "impact": "neutre",
+    "horizon": "long",
+    "lecture": "L'ambition confirme le passage vers des revenus récurrents, mais l'objectif 2027 est abaissé et l'essentiel de l'effort repose sur la seconde partie du plan, après la fin du gros contrat Walmart."
+   },
+   {
+    "d": "17/11",
+    "fait": "Rachat de Pricer, concurrent suédois, pour environ 88 M€ en numéraire.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "Ajoute des clients européens à qui vendre logiciels et services, mais rend la croissance 2027 moins lisible (part organique contre acquisition)."
+   },
+   {
     "d": "04/11",
     "fait": "Marks & Spencer choisit la plateforme de magasin connecté de Vusion pour ses nouveaux magasins, avec une extension possible. Montant non communiqué.",
     "impact": "positif",
@@ -15,20 +29,6 @@
     "impact": "positif",
     "horizon": "moyen",
     "lecture": "L'avis reprend la thèse mais reste une opinion ; la journée investisseurs du 18/11 devra donner les objectifs 2030."
-   },
-   {
-    "d": "29/10",
-    "fait": "Rachat d'In-Store Media finalisé après la levée de toutes les conditions. In-Store Media travaille avec plus de 1 600 marques dans neuf pays. Financement par un crédit-relais de 200 M€ (12 mois, deux prolongations possibles de 6 mois).",
-    "impact": "neutre",
-    "horizon": "moyen",
-    "lecture": "Le rachat renforce la publicité en magasin, un des services récurrents attendus par la thèse, mais il est payé par de la dette à court terme alors que la trésorerie nette a déjà baissé en 2026 : il faudra voir comment ce crédit-relais sera remplacé."
-   },
-   {
-    "d": "21/10",
-    "fait": "Le titre gagne environ 14 à 15 % en matinée après un recul de 2 % la veille ; Stifel et Oddo BHF saluent la trajectoire des commandes pour 2027. Le titre reste en baisse d'environ 32 % depuis janvier.",
-    "impact": "positif",
-    "horizon": "court",
-    "lecture": "Le marché est rassuré sur l'après Walmart, mais la hausse part d'un niveau bas. La journée investisseurs du 18/11 devient le prochain test."
    }
   ],
   "cadres": [
@@ -53,7 +53,7 @@
    "score": 7,
    "valo": "PER 15,3 fois 2026 et 12,5 fois 2027 (Zonebourse, cours 125,5 € le 28/09). VE/CA 1,2 fois 2026. En février 2026, EuroLand Corporate calculait un PER 2025 de 23,9 fois : le titre est donc nettement moins cher qu'avant, après une baisse de 38,6 % depuis janvier. Oddo BHF parle d'environ 5,3 fois l'EBITDA 2027 en valeur d'entreprise. Moyenne sur 5 ans et comparaison chiffrée avec les pairs non trouvées. Consensus Zonebourse : 6 analystes, objectif moyen 203 € (fourchette 170 à 260 €)."
   },
-  "majLe": "2026-11-05",
+  "majLe": "2026-12-17",
   "revisions": "Non trouvé ce soir (page consensus inaccessible).",
   "scenarios": [
    {
@@ -90,6 +90,11 @@
    }
   ],
   "sources": [
+   "https://www.ideal-investisseur.fr/en/stock-news/vusion-shares-rise-5-and-gain-24-in-one-month-after-two-analyst-updates/30295.html",
+   "https://www.abcbourse.com/marches/la-nouvelle-feuille-de-route-de-vusion-peine-a-convaincre_706309",
+   "https://www.abcbourse.com/marches/vusion-recule-en-bourse-apres-l-annonce-d-une-opa-amicale-sur-le-suedois-pricer_706219",
+   "https://www.abcbourse.com/marches/vusion-annonce-une-offre-publique-d-achat-recommandee-sur-pricer_706191",
+   "https://www.prnewswire.com/fr/communiques-de-presse/vusion-devoile-ses-ambitions-strategiques-a-lhorizon-2030-302942966.html",
    "https://www.tradingsat.com/vusion-ex-ses-imagotag-FR0010282822/actualites/vusion-ex-ses-imagotag-logiciels-publicite-en-magasin-comment-citi-voit-vusion-negocier-l-apres-walmart-et-son-titre-gagner-86-en-bourse-1172953.html",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-29-vusion-finalise-une-acquisition-pour-accelerer-dans-le-retail-media-en-magasin.html",
    "https://www.abcbourse.com/marches/vusion-finalise-lacquisition-din-store-media-financee-par-un-credit-relais-de_705224",
@@ -116,14 +121,14 @@
   ],
   "tech": {
    "bas52": 101.2,
-   "cours": 138.0,
-   "coursLe": "2026-11-06",
-   "haut52": 215.4,
-   "lecture": "Cours de 138,00 au-dessus de sa moyenne 50 jours (125,68) et au-dessus de sa moyenne 200 jours (124,78). RSI 60,5 : élan neutre. Il se situe à 32 % de sa fourchette sur un an (de 101,20 à 215,40), performance sur 12 mois de -35,6 %. Clôture du 06/11/2026.",
-   "mm200": 124.78,
-   "mm50": 125.68,
+   "cours": 146.2,
+   "coursLe": "2026-12-16",
+   "haut52": 209.0,
+   "lecture": "Cours de 146,20 au-dessus de sa moyenne 50 jours (138,22) et au-dessus de sa moyenne 200 jours (127,95). RSI 54,1 : élan neutre. Il se situe à 42 % de sa fourchette sur un an (de 101,20 à 209,00), performance sur 12 mois de -27,6 %. Clôture du 16/12/2026.",
+   "mm200": 127.95,
+   "mm50": 138.22,
    "resistance": 144,
-   "rsi14": 60.5,
+   "rsi14": 54.1,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 114,
@@ -158,143 +163,31 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "2,06 Md€",
- "cours": 138.0,
- "coursLe": "2026-11-06",
+ "cours": 146.2,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
-   "d": "05/11",
-   "t": "Clôture en baisse de 5,33 % sans nouvelle de la société, avec le recul des valeurs technologiques de Paris."
+   "d": "26/11",
+   "t": "Berenberg reste à l'achat et relève son objectif de 220 à 250 € ; AlphaValue reste à la vente (67,30 €). Le titre gagne environ 5 %, vers 154,60 €."
   },
   {
-   "d": "04/11",
-   "t": "Marks & Spencer va installer la plateforme de magasin connecté de Vusion dans ses nouveaux magasins, avec une extension possible ; montant non communiqué."
+   "d": "18/11",
+   "t": "Journée investisseurs : objectifs 2030 de CA d'environ 3 Md€, EBITDA de 0,7 Md€ (marge 23 %), services à valeur ajoutée d'environ 1,2 Md€ (40 % du CA), flux de trésorerie libre au-dessus de 10 % du CA. Pour 2027 : CA d'environ 2 Md€ (contre 2,2 Md€ visés auparavant)."
   },
   {
-   "d": "02/11",
-   "t": "Citi commence à suivre la valeur avec une recommandation positive et un objectif de 250 € (environ 134 € au 30/10)."
+   "d": "18/11",
+   "t": "Le titre perd jusqu'à 8,5 % en séance après la journée investisseurs : Invest Securities se demande si les 2 Md€ de 2027 incluent Pricer, ce qui voudrait dire une croissance organique presque nulle."
   },
   {
-   "d": "29/10",
-   "t": "Après la clôture, Vusion finalise le rachat d'In-Store Media (publicité en magasin, Barcelone), prix non communiqué, financé par un crédit-relais de 200 M€ sur 12 mois. Dans la séance, le titre avait gagné environ 5 % sans nouvelle de la société."
+   "d": "17/11",
+   "t": "OPA amicale en numéraire sur le suédois Pricer (étiquettes électroniques) à 6 couronnes par action, soit environ 980 M SEK (88 M€), prime de 29,6 % ; offre ouverte du 08/12/2026 au 05/01/2027, recommandée par le conseil de Pricer."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   241.6
-  ],
-  [
-   "03/11",
-   234.4
-  ],
-  [
-   "04/11",
-   223.2
-  ],
-  [
-   "05/11",
-   218.2
-  ],
-  [
-   "06/11",
-   216.4
-  ],
-  [
-   "07/11",
-   215.0
-  ],
-  [
-   "10/11",
-   215.2
-  ],
-  [
-   "11/11",
-   215.8
-  ],
-  [
-   "12/11",
-   214.4
-  ],
-  [
-   "13/11",
-   215.2
-  ],
-  [
-   "14/11",
-   215.4
-  ],
-  [
-   "17/11",
-   207.6
-  ],
-  [
-   "18/11",
-   205.0
-  ],
-  [
-   "19/11",
-   201.2
-  ],
-  [
-   "20/11",
-   202.4
-  ],
-  [
-   "21/11",
-   199.9
-  ],
-  [
-   "24/11",
-   198.9
-  ],
-  [
-   "25/11",
-   201.8
-  ],
-  [
-   "26/11",
-   203.2
-  ],
-  [
-   "27/11",
-   208.4
-  ],
-  [
-   "28/11",
-   208.8
-  ],
-  [
-   "01/12",
-   205.8
-  ],
-  [
-   "02/12",
-   202.6
-  ],
-  [
-   "03/12",
-   203.0
-  ],
-  [
-   "04/12",
-   206.0
-  ],
-  [
-   "05/12",
-   210.0
-  ],
-  [
-   "08/12",
-   212.0
-  ],
-  [
-   "09/12",
-   211.0
-  ],
   [
    "10/12",
    207.8
@@ -1222,6 +1115,118 @@
   [
    "06/11",
    138.0
+  ],
+  [
+   "09/11",
+   144.9
+  ],
+  [
+   "10/11",
+   142.0
+  ],
+  [
+   "11/11",
+   146.8
+  ],
+  [
+   "12/11",
+   150.0
+  ],
+  [
+   "13/11",
+   150.0
+  ],
+  [
+   "16/11",
+   158.1
+  ],
+  [
+   "17/11",
+   151.8
+  ],
+  [
+   "18/11",
+   142.9
+  ],
+  [
+   "19/11",
+   146.0
+  ],
+  [
+   "20/11",
+   144.0
+  ],
+  [
+   "23/11",
+   150.7
+  ],
+  [
+   "24/11",
+   145.8
+  ],
+  [
+   "25/11",
+   147.1
+  ],
+  [
+   "26/11",
+   158.5
+  ],
+  [
+   "27/11",
+   155.1
+  ],
+  [
+   "30/11",
+   145.3
+  ],
+  [
+   "01/12",
+   143.5
+  ],
+  [
+   "02/12",
+   145.0
+  ],
+  [
+   "03/12",
+   140.1
+  ],
+  [
+   "04/12",
+   139.6
+  ],
+  [
+   "07/12",
+   142.0
+  ],
+  [
+   "08/12",
+   142.3
+  ],
+  [
+   "09/12",
+   140.6
+  ],
+  [
+   "10/12",
+   139.1
+  ],
+  [
+   "11/12",
+   143.9
+  ],
+  [
+   "14/12",
+   143.0
+  ],
+  [
+   "15/12",
+   144.5
+  ],
+  [
+   "16/12",
+   146.2
   ]
  ],
  "nom": "Vusion",
@@ -1230,9 +1235,9 @@
  "per26": 15.3,
  "per27": 12.5,
  "perf": {
-  "m1": 15.0,
-  "m3": 7.6,
-  "m12": -35.6
+  "m1": -3.7,
+  "m3": 22.9,
+  "m12": -27.6
  },
  "pub": "2026-11-18",
  "pubLabel": "Journée investisseurs à Paris (objectifs à horizon 2030)",
@@ -1420,18 +1425,18 @@
     {
      "c": "Que Vusion saura remplacer le volume de la phase actuelle de Walmart (qui se termine fin 2026) par de nouveaux grands contrats, comme les plus d'un milliard d'euros de commandes attendues au second semestre 2026.",
      "etat": "watch",
-     "preuve": "T3 2026 : commandes 462 M€ (+10 %) ; objectif S2 maintenu.",
+     "preuve": "Communiqué du 18/11/2026 : nouveaux clients estimés à environ 40 % du CA 2030, plus de la moitié en test.",
      "prochain": "CA T3 le 20/10/2026, puis Investor Day le 18/11/2026",
-     "reponse": "Mieux qu'au S1 : commandes en hausse au T3 (+10 %) et Walmart ajoute le Canada au Mexique pour 2027. Mais il faut plus de 500 M€ de commandes au T4 pour tenir le milliard du S2.",
-     "source": "https://www.abcbourse.com/marches/vusion-accelere-au-troisieme-trimestre-avec-un-chiffre-d-affaires-en-hausse-de-2_704512"
+     "reponse": "Pas de chiffre de commandes du S2 donné ; la direction parle d'un portefeuille de nouveaux grands clients américains, et l'objectif 2027 de 2 Md€ (environ +20 %) pourrait inclure Pricer.",
+     "source": "https://www.prnewswire.com/fr/communiques-de-presse/vusion-devoile-ses-ambitions-strategiques-a-lhorizon-2030-302942966.html"
     },
     {
      "c": "Que les services récurrents (logiciel, caméras, données, publicité) vont monter en puissance et relever durablement les marges.",
      "etat": "ok",
-     "preuve": "Finalisation du rachat, crédit-relais de 200 M€.",
+     "preuve": "Objectifs 2030 présentés le 18/11/2026.",
      "prochain": "Investor Day le 18/11/2026",
-     "reponse": "Le rachat d'In-Store Media est bouclé le 29/10, ce qui doit faire monter la part de la publicité en magasin. Sa marge n'est toujours pas publiée.",
-     "source": "https://www.abcbourse.com/marches/vusion-finalise-lacquisition-din-store-media-financee-par-un-credit-relais-de_705224"
+     "reponse": "C'est le cœur du plan : services portés d'environ 0,3 Md€ en 2026 à 1,2 Md€ en 2030, dont 0,8 Md€ récurrents, et marge d'EBITDA de 19 % à 23 %. Ce sont des objectifs, pas encore des résultats.",
+     "source": "https://www.prnewswire.com/fr/communiques-de-presse/vusion-devoile-ses-ambitions-strategiques-a-lhorizon-2030-302942966.html"
     },
     {
      "c": "Que les chiffres publiés sont fiables et que les attaques de vendeurs à découvert resteront sans fondement.",
@@ -1442,23 +1447,23 @@
      "source": "https://www.abcbourse.com/marches/vusion-chute-de-11-en-bourse-apres-une-recommandation-de-vente-d-alphavalue_699713"
     }
    ],
-   "le": "2026-10-29",
+   "le": "2026-12-17",
    "questions": [
     {
      "etat": "watch",
-     "preuve": "Prises de commandes S1 2026 : 681 M€, en baisse de 22 % sur un an (effet de base des grosses commandes Walmart de 2025) ; Jysk : 4,2 millions d'étiquettes annoncées en juillet 2026.",
+     "preuve": "Prévision 2027 : CA d'environ 2 Md€, services proches de 30 % du CA.",
      "prochain": "CA T3 le 20/10/2026, puis Investor Day le 18/11/2026",
      "q": "Quelle part du chiffre d'affaires dépend encore de Walmart, et quels contrats prennent le relais en 2027 ?",
-     "reponse": "Vusion ne publie pas la part exacte de Walmart, mais AlphaValue l'estime à plus de 70 % des revenus. Les relais existent (Jysk en Europe, JB Hi-Fi en Australie, Carrefour) sans montant publié, et la direction vise plus d'un milliard d'euros de commandes au S2 2026.",
-     "source": "https://www.zonebourse.com/actualite-bourse/vusion-confirme-ses-ambitions-pour-2026-les-revenus-bondissent-mais-les-prises-de-commandes-reculen-ce7f50dade8ef62d"
+     "reponse": "La part de Walmart n'est pas chiffrée ; le relais 2027 repose sur des lancements de produits, de nouveaux clients et Pricer, sans contrat nommé.",
+     "source": "https://www.abcbourse.com/marches/la-nouvelle-feuille-de-route-de-vusion-peine-a-convaincre_706309"
     },
     {
      "etat": "watch",
-     "preuve": "9 mois 2026 : VAS récurrents 100 M€ (+77 %).",
+     "preuve": "Communiqué du 18/11/2026.",
      "prochain": "Investor Day le 18/11/2026 (nouvelles ambitions attendues, notamment en retail media)",
      "q": "Les revenus VAS récurrents progressent-ils vraiment et avec quelle marge une fois tous les coûts comptés ?",
-     "reponse": "Les revenus récurrents progressent vite (+77 % sur 9 mois), mais leur marge complète n'est toujours pas publiée.",
-     "source": "https://www.abcbourse.com/marches/vusion-accelere-au-troisieme-trimestre-avec-un-chiffre-d-affaires-en-hausse-de-2_704512"
+     "reponse": "Objectifs donnés (0,8 Md€ récurrents en 2030), mais pas de marge propre aux services publiée.",
+     "source": "https://www.prnewswire.com/fr/communiques-de-presse/vusion-devoile-ses-ambitions-strategiques-a-lhorizon-2030-302942966.html"
     },
     {
      "etat": "watch",

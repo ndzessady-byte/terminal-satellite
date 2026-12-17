@@ -3,6 +3,20 @@
   "aVerifier": "Cours du 28/09 non lu (dernier cours confirmé 303,5 € le 25/09, la fiche d'origine indique environ 309 €). MM50, MM200 et RSI non disponibles à jour (page Investing.com figée au 05/08), mis à null. Haut et bas sur 52 semaines lus sur Investing.com au 05/08. ROE et dette nette/EBITDA calculés à partir des ratios Zonebourse. Couverture des intérêts, comparaison avec les pairs et Piotroski non trouvés.",
   "actu": [
    {
+    "d": "25/11",
+    "fait": "Rachat d'Axiota pour 315 M$, soit environ 4,8 fois le CA (calcul), payé en numéraire.",
+    "impact": "neutre",
+    "horizon": "long",
+    "lecture": "Renforce les États-Unis et les bovins, mais c'est un prix élevé et une nouvelle intégration après Sasaeah, Mopsan et Thyronorm : le point « acquisitions bien intégrées » devient encore plus central."
+   },
+   {
+    "d": "23/11",
+    "fait": "Plus de 320 M€ d'investissements en France d'ici 2030, dont recherche et production.",
+    "impact": "neutre",
+    "horizon": "long",
+    "lecture": "Répond en partie à la question de l'effort de recherche, sans chiffre de dépenses de R&D annuelles."
+   },
+   {
     "d": "20/10",
     "fait": "Le titre réagit peu le matin puis finit à 345 € (+2,4 %). Le consensus visait déjà le haut de la fourchette ; il attend une marge de 16,8 %, un peu sous les 17 % visés par Virbac.",
     "impact": "neutre",
@@ -15,20 +29,6 @@
     "impact": "positif",
     "horizon": "moyen",
     "lecture": "La croissance dépasse le haut de la fourchette annuelle sur le trimestre, partout dans le monde : c'est le cœur de la thèse (gagner des parts dans une santé animale qui croît) qui se confirme."
-   },
-   {
-    "d": "19/10",
-    "fait": "Objectifs 2026 confirmés et relevés dans le ton : croissance visée dans le haut de la fourchette (+5,5 % à +7,5 %), marge d'EBIT ajusté vers 17 %, trésorerie générée vers 80 M€.",
-    "impact": "positif",
-    "horizon": "moyen",
-    "lecture": "Le seuil d'invalidation (objectif abaissé sous +5,5 %) s'éloigne nettement. Le prochain vrai test sera la marge réelle de l'année, publiée en mars."
-   },
-   {
-    "d": "19/10",
-    "fait": "Amérique du Nord : +9,5 % au T3, environ +17 % en sous-jacent hors déstockage des distributeurs, avec la reprise en juillet d'un contrat de façonnage suspendu pour raisons réglementaires. Moyen-Orient : moins de 0,5 % du CA, peu d'effet attendu grâce à la couverture énergétique.",
-    "impact": "positif",
-    "horizon": "moyen",
-    "lecture": "Les États-Unis, point faible du premier semestre, repartent : c'était une des questions de la thèse."
    }
   ],
   "cadres": [
@@ -52,7 +52,7 @@
    "score": 7.5,
    "valo": "PER 15,4 fois 2026 et 13,9 fois 2027, VE/EBITDA 8,7 fois 2026, rendement du cash-flow libre 2,9 % en 2026 puis 4,4 % en 2027 (Zonebourse, cours 314,5 € le 18/09). Sur 2023-2025, le PER était de 18 à 25 fois et le VE/EBITDA de 10 à 12,8 fois : le titre est nettement sous ses multiples récents. Zonebourse note moins de 9 fois l'EBITDA, sous les prix des rachats dans le secteur. Consensus : 8 analystes, objectif moyen 412,75 € (360 à 440 €)."
   },
-  "majLe": "2026-10-19",
+  "majLe": "2026-12-17",
   "revisions": "Stables : BPA 2026 attendu à 20,74 € (comme il y a 1 mois, niveau proche il y a 3 mois), 22,92 € en 2027 (Boursorama).",
   "scenarios": [
    {
@@ -89,6 +89,9 @@
    }
   ],
   "sources": [
+   "https://www.abcbourse.com/marches/virbac-annonce-plus-de-320-millions-deuros-dinvestissements-en-france-dici-20_706519",
+   "https://www.abcbourse.com/marches/virbac-rachete-pour-315-millions-de-dollars-l-americain-axiota-animal-health_706690",
+   "https://kyodonewsprwire.jp/release/202611261040",
    "https://www.tradingsat.com/virbac-FR0000031577/actualites/virbac-apres-un-troisieme-trimestre-dynamique-virbac-vise-toujours-le-haut-de-ses-objectifs-mais-la-bourse-reste-impassible-1172065.html",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-20-peu-de-reaction-du-titre-virbac-malgre-une-bonne-publication-et-des-objectifs-desormais-vises-dans-le-haut-de-la-fourchette.html",
    "https://www.globenewswire.com/news-release/2026/10/19/3383692/0/fr/virbac-solide-croissance-de-7-9-%C3%A0-tcc-%C3%A0-fin-septembre-2026-port%C3%A9e-par-la-croissance-%C3%A0-deux-chiffres-de-nos-plateformes-supercharge.html",
@@ -109,18 +112,18 @@
   ],
   "tech": {
    "bas52": 302.0,
-   "cours": 359.5,
-   "coursLe": "2026-11-06",
-   "haut52": 384.0,
-   "lecture": "Cours de 359,50 au-dessus de sa moyenne 50 jours (325,31) et au-dessus de sa moyenne 200 jours (342,22). RSI 77,4 : élan fort. Il se situe à 70 % de sa fourchette sur un an (de 302,00 à 384,00), performance sur 12 mois de 0,6 %. Clôture du 06/11/2026.",
-   "mm200": 342.22,
-   "mm50": 325.31,
+   "cours": 388.0,
+   "coursLe": "2026-12-16",
+   "haut52": 388.0,
+   "lecture": "Cours de 388,00 au-dessus de sa moyenne 50 jours (351,61) et au-dessus de sa moyenne 200 jours (342,34). RSI 73,9 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 302,00 à 388,00), performance sur 12 mois de 10,7 %. Clôture du 16/12/2026.",
+   "mm200": 342.34,
+   "mm50": 351.61,
    "resistance": 317,
-   "rsi14": 77.4,
+   "rsi14": 73.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 1,
+   "stade": 2,
    "support": 296,
-   "tendance": "neutre"
+   "tendance": "haussiere"
   },
   "verdict": "Virbac livre une croissance organique régulière (+7,4 % au S1) avec une marge en hausse et vise le haut de sa fourchette 2026, alors que le titre se paie environ 15 fois les bénéfices 2026, près de ses plus bas de valorisation depuis plusieurs années. La tendance boursière reste baissière, freinée par la prudence sur la santé animale (Zoetis) et par le doute sur les acquisitions, donc la patience est de mise.",
   "zones": {
@@ -151,13 +154,21 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "2,54 Md€",
- "cours": 359.5,
- "coursLe": "2026-11-06",
+ "cours": 388.0,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
+  {
+   "d": "25/11",
+   "t": "Accord pour racheter l'américain Axiota Animal Health (santé des bovins, environ 65 M$ de CA dont 80 % aux États-Unis) pour 315 M$ (environ 287 M€) en numéraire ; opération attendue d'ici fin janvier 2027, dite créatrice de croissance et de marge dès la première année."
+  },
+  {
+   "d": "23/11",
+   "t": "Plan de plus de 320 M€ d'investissements industriels et scientifiques en France sur 2025-2030 (Carros, Gard), dont 28 M€ pour agrandir le laboratoire de recherche en biologie, et plus de 110 emplois."
+  },
   {
    "d": "20/10",
    "t": "Réaction modeste au CA du T3 en séance ; Stifel reste à l'achat, Jefferies à conserver. Clôture à 345 € (+2,4 %)."
@@ -165,129 +176,9 @@
   {
    "d": "19/10",
    "t": "CA du T3 : 400 M€ (+9,8 % publié, +8,8 % à change et périmètre constants). Sur 9 mois : 1 168 M€ (+5,9 % publié, +7,9 % à change constant)."
-  },
-  {
-   "d": "19/10",
-   "t": "Objectifs 2026 confirmés, croissance visée dans le haut de la fourchette de +5,5 % à +7,5 % ; marge d'EBIT ajusté vers 17 % confirmée."
-  },
-  {
-   "d": "19/10",
-   "t": "Amérique du Nord : +9,5 % au T3 à change constant, environ +17 % en sous-jacent hors déstockage des distributeurs ; IMEA +17,8 %, Europe +8,7 %."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   354.5
-  ],
-  [
-   "03/11",
-   351.0
-  ],
-  [
-   "04/11",
-   346.0
-  ],
-  [
-   "05/11",
-   345.5
-  ],
-  [
-   "06/11",
-   338.0
-  ],
-  [
-   "07/11",
-   345.0
-  ],
-  [
-   "10/11",
-   345.5
-  ],
-  [
-   "11/11",
-   354.5
-  ],
-  [
-   "12/11",
-   357.5
-  ],
-  [
-   "13/11",
-   357.0
-  ],
-  [
-   "14/11",
-   352.5
-  ],
-  [
-   "17/11",
-   356.5
-  ],
-  [
-   "18/11",
-   353.5
-  ],
-  [
-   "19/11",
-   355.0
-  ],
-  [
-   "20/11",
-   347.0
-  ],
-  [
-   "21/11",
-   356.5
-  ],
-  [
-   "24/11",
-   358.0
-  ],
-  [
-   "25/11",
-   361.5
-  ],
-  [
-   "26/11",
-   362.5
-  ],
-  [
-   "27/11",
-   369.0
-  ],
-  [
-   "28/11",
-   368.0
-  ],
-  [
-   "01/12",
-   361.5
-  ],
-  [
-   "02/12",
-   357.0
-  ],
-  [
-   "03/12",
-   356.5
-  ],
-  [
-   "04/12",
-   356.0
-  ],
-  [
-   "05/12",
-   356.5
-  ],
-  [
-   "08/12",
-   348.5
-  ],
-  [
-   "09/12",
-   341.0
-  ],
   [
    "10/12",
    339.0
@@ -1215,6 +1106,118 @@
   [
    "06/11",
    359.5
+  ],
+  [
+   "09/11",
+   358.0
+  ],
+  [
+   "10/11",
+   357.5
+  ],
+  [
+   "11/11",
+   358.0
+  ],
+  [
+   "12/11",
+   357.5
+  ],
+  [
+   "13/11",
+   354.5
+  ],
+  [
+   "16/11",
+   356.5
+  ],
+  [
+   "17/11",
+   351.0
+  ],
+  [
+   "18/11",
+   348.0
+  ],
+  [
+   "19/11",
+   344.0
+  ],
+  [
+   "20/11",
+   342.0
+  ],
+  [
+   "23/11",
+   343.0
+  ],
+  [
+   "24/11",
+   345.5
+  ],
+  [
+   "25/11",
+   342.0
+  ],
+  [
+   "26/11",
+   356.0
+  ],
+  [
+   "27/11",
+   350.0
+  ],
+  [
+   "30/11",
+   350.0
+  ],
+  [
+   "01/12",
+   353.5
+  ],
+  [
+   "02/12",
+   356.5
+  ],
+  [
+   "03/12",
+   360.0
+  ],
+  [
+   "04/12",
+   371.0
+  ],
+  [
+   "07/12",
+   370.0
+  ],
+  [
+   "08/12",
+   370.5
+  ],
+  [
+   "09/12",
+   374.0
+  ],
+  [
+   "10/12",
+   368.5
+  ],
+  [
+   "11/12",
+   368.5
+  ],
+  [
+   "14/12",
+   366.0
+  ],
+  [
+   "15/12",
+   386.5
+  ],
+  [
+   "16/12",
+   388.0
   ]
  ],
  "nom": "Virbac",
@@ -1223,9 +1226,9 @@
  "per26": 14.7,
  "per27": 13.2,
  "perf": {
-  "m1": 13.9,
-  "m3": 5.7,
-  "m12": 0.6
+  "m1": 10.5,
+  "m3": 25.0,
+  "m12": 10.7
  },
  "pub": null,
  "pubLabel": "Résultats annuels 2026 (date non encore publiée)",
@@ -1449,13 +1452,13 @@
     {
      "c": "Que les acquisitions (Sasaeah au Japon, Mopsan en Turquie, Thyronorm) seront bien intégrées et rentabilisées.",
      "etat": "watch",
-     "preuve": "Communiqué du 19/10/2026.",
+     "preuve": "Communiqué du 25/11/2026 : Axiota, environ 65 M$ de CA, clôture attendue fin janvier 2027.",
      "prochain": "CA T3 le 19/10/2026",
-     "reponse": "Thyronorm apporte environ 1 point de croissance et 0,5 point d'EBIT ; rien de chiffré sur Sasaeah et Mopsan, l'Asie de l'Est reste stable au T3 et la Turquie tire l'Europe.",
-     "source": "https://www.globenewswire.com/news-release/2026/10/19/3383692/0/fr/virbac-solide-croissance-de-7-9-%C3%A0-tcc-%C3%A0-fin-septembre-2026-port%C3%A9e-par-la-croissance-%C3%A0-deux-chiffres-de-nos-plateformes-supercharge.html"
+     "reponse": "Une nouvelle acquisition s'ajoute (Axiota, 315 M$), annoncée comme améliorant croissance et marge dès la première année ; aucune donnée nouvelle sur la rentabilité des rachats précédents.",
+     "source": "https://kyodonewsprwire.jp/release/202611261040"
     }
    ],
-   "le": "2026-10-19",
+   "le": "2026-12-17",
    "questions": [
     {
      "etat": "ok",
@@ -1475,11 +1478,11 @@
     },
     {
      "etat": "watch",
-     "preuve": "S1 2026 : frais de R&D en baisse de 0,8 point en pourcentage du CA ; montant exact non lu.",
+     "preuve": "Plan d'investissement en France de plus de 320 M€ sur 2025-2030.",
      "prochain": "Présentation des résultats annuels 2026 (mars 2027) pour le montant de R&D",
      "q": "Quelles sont les nouvelles molécules en développement, et le groupe investit-il assez en recherche face aux géants ?",
-     "reponse": "Les nouveautés viennent surtout de partenariats : deux accords de distribution avec option d'achat (Porus-One pour les reins, Vetcare contre les coups de chaleur du chien), lancés en 2027. La R&D a été record en 2025 mais son poids dans le CA a baissé au S1 2026.",
-     "source": "https://www.globenewswire.com/news-release/2026/09/17/3364214/0/fr/virbac-une-marge-op%C3%A9rationnelle2-solide-de-18-8-port%C3%A9e-par-une-croissance-soutenue-du-chiffre-d-affaires-de-7-4.html"
+     "reponse": "Le groupe annonce 28 M€ pour agrandir son laboratoire de biologie avec une unité pilote de bioproduction en 2028 ; le montant annuel de R&D sera connu en mars 2027.",
+     "source": "https://www.abcbourse.com/marches/virbac-annonce-plus-de-320-millions-deuros-dinvestissements-en-france-dici-20_706519"
     }
    ]
   },

@@ -3,6 +3,13 @@
   "aVerifier": "Moyenne 200 jours non lue. Moyennes 50 jours et RSI lus sur la cotation Tradegate (meme action en euros). Support et resistance deduits (moyenne 100 jours et plus haut annuel), pas publies par une source. Objectif moyen des analystes deduit de l'ecart de +12,63 % affiche par Zonebourse (environ 49 €). Couverture des interets, F-score de Piotroski et multiples des concurrents non trouves. Date du T3 (29/10) issue du calendrier publie en 2025.",
   "actu": [
    {
+    "d": "09/12",
+    "fait": "Vente de 100 000 actions par Timo Harvia, dirigeant de la société, autour de 37 €.",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "Signal peu favorable de la part d'un initié, même si la raison n'est pas connue (patrimoine, diversification). Rien de nouveau sur l'activité avant les résultats annuels du 10/02/2027."
+   },
+   {
     "d": "30/10",
     "fait": "Après le T3, Inderes passe à Achat avec un objectif réduit à 46 € : il baisse ses prévisions de résultat (marge ajustée attendue 18,7 % en 2026, 20 % en 2027) mais juge que la chute du cours ouvre un point d'entrée. Nordea réduit aussi son objectif tout en restant positif.",
     "impact": "neutre",
@@ -22,13 +29,6 @@
     "impact": "negatif",
     "horizon": "moyen",
     "lecture": "Même avec les livraisons rattrapées, la marge ne remonte pas vers 20 % : le point central de la thèse (croissance et marge vers 20 %) est contredit pour 2026."
-   },
-   {
-    "d": "29/10",
-    "fait": "Amérique du Nord : +18,1 % au T3 (+22,5 % hors ajustement comptable), après +38,6 % au T2. Europe du Nord +23,5 %, Europe continentale +12,1 %, Asie-Pacifique et Moyen-Orient +12,3 %. Fin de l'agrandissement de l'usine de Lewisburg (États-Unis) au T4.",
-    "impact": "neutre",
-    "horizon": "moyen",
-    "lecture": "La croissance américaine reste forte mais ralentit nettement par rapport au T2 : il faudra voir si c'est un effet de base ou un essoufflement."
    }
   ],
   "cadres": [
@@ -52,7 +52,7 @@
    "score": 7,
    "valo": "PER 24,7 en 2026 et 20,1 en 2027 ; VE/EBITDA 16 puis 13,3 ; rendement du flux de tresorerie libre de 2,6 % ; dividende 1,9 %. Moyenne 2021-2025 : PER d'environ 26 et VE/EBITDA d'environ 16,4. L'action est donc a peu pres dans sa moyenne historique, qui est elle meme elevee. Multiples des concurrents non verifies."
   },
-  "majLe": "2026-10-30",
+  "majLe": "2026-12-17",
   "revisions": "Non trouvé. Consensus Achat, 4 analystes, objectif moyen 49,50 € (MarketScreener).",
   "scenarios": [
    {
@@ -89,6 +89,7 @@
    }
   ],
   "sources": [
+   "https://www.inderes.dk/en/releases/harvia-plc-managers-transactions-timo-harvia-6",
    "https://www.inderes.fi/research/harvia-q326-heikko-q3-avasi-ostopaikan",
    "https://www.investing.com/news/transcripts/earnings-call-transcript-harvia-q3-2026-revenue-rises-17-as-shares-fall-13-93CH-4982426",
    "https://za.investing.com/news/stock-market-news/earnings-call-transcript-harvia-q3-2026-revenue-rises-17-as-shares-fall-13-93CH-4534464",
@@ -113,14 +114,14 @@
   ],
   "tech": {
    "bas52": 31.8,
-   "cours": 40.95,
-   "coursLe": "2026-11-06",
+   "cours": 36.8,
+   "coursLe": "2026-12-16",
    "haut52": 45.7,
-   "lecture": "Cours de 40,95 en dessous de sa moyenne 50 jours (43,27) et au-dessus de sa moyenne 200 jours (40,13). RSI 42,8 : élan neutre. Il se situe à 66 % de sa fourchette sur un an (de 31,80 à 45,70), performance sur 12 mois de 16,8 %. Clôture du 06/11/2026.",
-   "mm200": 40.13,
-   "mm50": 43.27,
+   "lecture": "Cours de 36,80 en dessous de sa moyenne 50 jours (40,82) et en dessous de sa moyenne 200 jours (40,14). RSI 37,3 : élan neutre. Il se situe à 36 % de sa fourchette sur un an (de 31,80 à 45,70), performance sur 12 mois de -12,9 %. Clôture du 16/12/2026.",
+   "mm200": 40.14,
+   "mm50": 40.82,
    "resistance": 47.65,
-   "rsi14": 42.8,
+   "rsi14": 37.3,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 3,
    "support": 39.9,
@@ -156,13 +157,21 @@
     "point": "chine-usa"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "0,8 Md€",
- "cours": 40.95,
- "coursLe": "2026-11-06",
+ "cours": 36.8,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
+  {
+   "d": "09/12",
+   "t": "Un dirigeant, Timo Harvia, a vendu 100 000 actions les 07 et 08/12, vers 37 € (communiqué de la société)."
+  },
+  {
+   "d": "03/11",
+   "t": "Inderes augmente le poids de Harvia dans son portefeuille modèle ; recommandation Achat, objectif 46 € inchangé."
+  },
   {
    "d": "02/11",
    "t": "+5,5 % sans nouvelle de la société, rebond après la chute qui a suivi le T3."
@@ -170,129 +179,9 @@
   {
    "d": "30/10",
    "t": "Inderes relève sa recommandation (Achat contre Accumuler) mais baisse son objectif de 47 à 46 € et son résultat opérationnel ajusté attendu de 8 % pour 2026 et 6 % pour 2027 ; Nordea baisse aussi son objectif en restant positif. Titre stable."
-  },
-  {
-   "d": "29/10",
-   "t": "Conférence : le directeur financier ne prévoit pas de baisse des coûts ; hors ajustement comptable, la marge du T3 aurait été de 18,9 %. Objectifs de long terme maintenus (croissance à deux chiffres, marge ajustée au-dessus de 20 %). Clôture à 38,15 €."
-  },
-  {
-   "d": "29/10",
-   "t": "T3 : CA 53,9 M€ (+17,0 %, 100 % organique, 46,0 M€ un an plus tôt), résultat opérationnel ajusté 9,5 M€ (8,8 M€), marge ajustée 17,7 % (19,1 %), BPA 0,37 € (0,33 €)."
   }
  ],
  "histo": [
-  [
-   "24/10",
-   36.3
-  ],
-  [
-   "27/10",
-   36.25
-  ],
-  [
-   "28/10",
-   35.9
-  ],
-  [
-   "29/10",
-   35.5
-  ],
-  [
-   "30/10",
-   35.65
-  ],
-  [
-   "31/10",
-   36.25
-  ],
-  [
-   "03/11",
-   36.95
-  ],
-  [
-   "04/11",
-   35.8
-  ],
-  [
-   "05/11",
-   35.05
-  ],
-  [
-   "06/11",
-   42.95
-  ],
-  [
-   "07/11",
-   41.35
-  ],
-  [
-   "10/11",
-   41.6
-  ],
-  [
-   "11/11",
-   42.65
-  ],
-  [
-   "12/11",
-   42.65
-  ],
-  [
-   "13/11",
-   42.4
-  ],
-  [
-   "14/11",
-   41.8
-  ],
-  [
-   "17/11",
-   40.65
-  ],
-  [
-   "18/11",
-   39.85
-  ],
-  [
-   "19/11",
-   40.4
-  ],
-  [
-   "20/11",
-   40.2
-  ],
-  [
-   "21/11",
-   40.1
-  ],
-  [
-   "24/11",
-   40.4
-  ],
-  [
-   "25/11",
-   41.2
-  ],
-  [
-   "26/11",
-   40.85
-  ],
-  [
-   "27/11",
-   41.35
-  ],
-  [
-   "28/11",
-   41.5
-  ],
-  [
-   "01/12",
-   41.1
-  ],
-  [
-   "02/12",
-   41.0
-  ],
   [
    "03/12",
    41.6
@@ -1220,6 +1109,118 @@
   [
    "06/11",
    40.95
+  ],
+  [
+   "09/11",
+   41.75
+  ],
+  [
+   "10/11",
+   41.55
+  ],
+  [
+   "11/11",
+   41.45
+  ],
+  [
+   "12/11",
+   41.3
+  ],
+  [
+   "13/11",
+   41.4
+  ],
+  [
+   "16/11",
+   41.65
+  ],
+  [
+   "17/11",
+   41.25
+  ],
+  [
+   "18/11",
+   40.3
+  ],
+  [
+   "19/11",
+   39.95
+  ],
+  [
+   "20/11",
+   39.1
+  ],
+  [
+   "23/11",
+   40.35
+  ],
+  [
+   "24/11",
+   39.35
+  ],
+  [
+   "25/11",
+   38.15
+  ],
+  [
+   "26/11",
+   39.0
+  ],
+  [
+   "27/11",
+   39.85
+  ],
+  [
+   "30/11",
+   39.3
+  ],
+  [
+   "01/12",
+   38.8
+  ],
+  [
+   "02/12",
+   38.3
+  ],
+  [
+   "03/12",
+   38.15
+  ],
+  [
+   "04/12",
+   37.7
+  ],
+  [
+   "07/12",
+   37.3
+  ],
+  [
+   "08/12",
+   36.95
+  ],
+  [
+   "09/12",
+   38.0
+  ],
+  [
+   "10/12",
+   37.05
+  ],
+  [
+   "11/12",
+   36.65
+  ],
+  [
+   "14/12",
+   37.4
+  ],
+  [
+   "15/12",
+   36.95
+  ],
+  [
+   "16/12",
+   36.8
   ]
  ],
  "nom": "Harvia",
@@ -1228,9 +1229,9 @@
  "per26": 23.8,
  "per27": 19.4,
  "perf": {
-  "m1": -5.8,
-  "m3": -7.5,
-  "m12": 16.8
+  "m1": -10.8,
+  "m3": -13.7,
+  "m12": -12.9
  },
  "pub": "2027-02-10",
  "pubLabel": "Résultats annuels 2026",

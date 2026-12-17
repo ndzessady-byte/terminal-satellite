@@ -1,67 +1,74 @@
 {
- "asOf": "2026-11-06",
+ "asOf": "2026-12-17",
  "attention": [
-  "09/11 : point d'activité de Theon ; 10/11 : USS ; 10 et 11/11 : pourparlers Ukraine-Russie à Abou Dhabi ; 11/11 : SWCC.",
-  "12/11 : Friedrich Vorwerk et Reply ; 13/11 : Nakanishi ; 16/11 : Powell ; 18/11 : journée investisseurs de Vusion.",
-  "En zone d'intérêt : Kitron, Theon, Nakanishi, Mueller et Lectra (thèse de Lectra touchée)."
+  "18 ou 19/12 : adoption définitive visée du budget 2027 par 49.3 ; 18/12 : Banque du Japon (hausse attendue, une seule source).",
+  "Fin d'année : trêves annoncées en Ukraine (24 au 26/12 proposée, 31/12 au 02/01, 06 au 08/01) ; 01/01/2027 : interdiction iranienne visant les navires liés aux ports israéliens.",
+  "OPA : Aubay (CGI à 80 €, 17/12) et Theon (Safran à 47 €, 03/12). En zone d'intérêt : Powell (T4 très solide), USS, Vidrala."
  ],
  "etf": {
   "nom": "Amundi PEA Monde MSCI World (DCAM)",
-  "cours": 6.177,
-  "coursLe": "2026-11-06",
+  "cours": 6.033,
+  "coursLe": "2026-12-16",
   "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
  },
- "exclues": "Exail exclue : offre de Thales à 134 € par action, le cours suit le prix de l'offre.",
+ "exclues": "Exail exclue : offre de Thales à 134 € par action, le cours suit le prix de l'offre. Theon : accord de Safran du 03/12 à 47 € par action, offre obligatoire à suivre, le cours suit le prix de l'offre. Aubay : offre amicale de CGI du 17/12 à 80 € par action, le cours suit le prix de l'offre.",
  "macro": [
   {
    "label": "CAC 40",
-   "valeur": "8 139",
-   "var": "-0,81 %",
-   "sens": -1,
-   "note": "clôture du 06/11 (trois sources) ; environ +2 % sur la semaine (une source)"
+   "valeur": "8 074",
+   "var": "+0,77 %",
+   "sens": 1,
+   "note": "clôture du 17/12 (deux sources), fin d'une série de cinq baisses ; 8 013 le 16/12, 8 397 le 09/12 ; 8 139 le 06/11"
   },
   {
    "label": "OAT 10 ans",
-   "valeur": "vers 4,92 %",
-   "var": "baisse",
-   "sens": 1,
-   "note": "27/10, une seule source ; 5,03 % le 23/10"
+   "valeur": "vers 4,54 %",
+   "var": "+0,08 pt",
+   "sens": -1,
+   "note": "17/12, une seule source ; 4,41 % à la clôture du 16/12, plus bas de trois mois ; plus de 5 % en octobre"
   },
   {
    "label": "Écart OAT / Bund",
-   "valeur": "vers 154 pb",
+   "valeur": "vers 132 pb",
    "var": "baisse",
    "sens": 1,
-   "note": "calcul, non confirmé par la Banque de France"
+   "note": "131,8 pb à la clôture du 16/12, une seule source ; vers 136 pb le 17/12 par calcul (non confirmé) ; vers 154 pb fin octobre"
   },
   {
    "label": "BCE taux de dépôt",
-   "valeur": "2,50 %",
-   "var": "inchangé",
-   "sens": 0,
-   "note": "29/10, à l'unanimité ; hausse possible en décembre, Lagarde part le 07/02/2027"
+   "valeur": "2,75 %",
+   "var": "+0,25 pt",
+   "sens": -1,
+   "note": "décision du 17/12, effet au 23/12 (source BCE) ; troisième hausse de l'année"
   },
   {
    "label": "Brent",
-   "valeur": "vers 97,5 $",
-   "var": "-0,7 à -1 %",
-   "sens": -1,
-   "note": "clôture du 06/11, contrat de janvier ; plus de 10 % de baisse sur la semaine"
+   "valeur": "vers 89 $",
+   "var": "environ +3,6 %",
+   "sens": 1,
+   "note": "17/12 en séance, deux sources ; plus bas de quatre mois vers 83 $ le 15/12 ; 117,6 $ le 30/10"
   },
   {
    "label": "EUR/USD",
-   "valeur": "vers 1,123",
-   "var": "stable",
-   "sens": 0,
-   "note": "05/11, deux sources"
+   "valeur": "vers 1,070",
+   "var": "+0,3 %",
+   "sens": 1,
+   "note": "17/12, rebond après la BCE ; plus bas depuis février 2025 sous 1,07 le 16/12 ; 1,123 début novembre"
+  },
+  {
+   "label": "CAC Mid & Small",
+   "valeur": "14 128",
+   "var": "+1,03 %",
+   "sens": 1,
+   "note": "clôture du 17/12, une seule source ; -2,05 % depuis le 01/01 ; STOXX Europe Small 200 à 409,1 (-0,81 %) à la clôture précédente"
   }
  ],
- "majLe": "2026-10-28T21:00:00+01:00",
- "semaine": "5 au 9 octobre 2026",
+ "majLe": "2026-12-17T22:30:00+01:00",
+ "semaine": "semaine du 14 au 18 décembre",
  "semaineTexte": [
-  "Vendredi 06/11 : CAC 40 à 8 139 pts (-0,81 %), environ +2 % sur la semaine ; emploi américain bien plus fort que prévu (165 000 créations) ; vente mondiale des valeurs liées à l'IA.",
-  "Semaine : démocrates majoritaires au Congrès selon l'AP, inflation de la zone euro à 4,0 %, budget français rejeté à l'Assemblée, Banque d'Angleterre à 4 %, Brent passé de 114 à moins de 100 $.",
-  "Tes valeurs : Powell -27 % en deux séances (Texas, data centers), SWCC environ -20 % en deux séances, Globus abaisse sa prévision de ventes, Jacquet améliore ses marges sans volumes."
+  "Jeudi 17/12 : la BCE monte son taux de dépôt à 2,75 % et le CAC 40 rebondit à 8 074 points (+0,77 %) après cinq baisses de suite, porté par les valeurs liées à l'IA ; le Brent remonte vers 89 $ sur de nouvelles attaques dans le Golfe.",
+  "Plus tôt dans la semaine : censures de gauche rejetées et 49.3 en série sur le budget 2027, Brent à un plus bas de quatre mois le 15/12, euro sous 1,07 $ le 16/12 après des PMI décevants, cuivre au plus bas d'un an.",
+  "Bilan depuis le 06/11 : CAC 40 quasi stable (8 139 à 8 074) après un plus haut de trois mois vers 8 400 début décembre, Fed et BCE en hausse de taux, Brent en net recul (de 97,5 $ à environ 89 $), OAT détendue, euro en baisse de 1,12 à 1,07 $ et cuivre en chute d'environ 20 %."
  ],
  "watchlistValidee": false
 }

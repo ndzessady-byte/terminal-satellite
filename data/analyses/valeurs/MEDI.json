@@ -3,8 +3,8 @@
  "nom": "Medistim",
  "pays": "NO",
  "secteur": "Santé : contrôle du flux sanguin en chirurgie cardiaque",
- "cours": 306.0,
- "coursLe": "2026-11-06",
+ "cours": 340.0,
+ "coursLe": "2026-12-16",
  "devise": "NOK",
  "capi": "environ 4,6 Md NOK (18,3 millions d'actions)",
  "per26": null,
@@ -14,141 +14,29 @@
  "risque": "Très petite société concentrée sur une seule niche (les pontages) et dépendante du marché américain ; double risque de change (couronne et dollar), droits de douane possibles, valorisation déjà élevée (environ 29 fois le bénéfice 2025).",
  "faits": [
   {
+   "d": "09/12",
+   "t": "Calendrier : résultats du T4 2026 le 04/03/2027, assemblée générale le 03/05/2027."
+  },
+  {
+   "d": "06/11",
+   "t": "Swedbank Robur passe sous 5 % du capital après une vente (4,996 %)."
+  },
+  {
    "d": "26/10",
    "t": "Danske Bank et DNB Carnegie relèvent leur objectif de cours et gardent une recommandation positive après le T3 (une seule source)."
   },
   {
    "d": "23/10",
    "t": "T3 record : ventes 210,0 M NOK (+25,9 %, +34,6 % à change constant pour les produits maison) ; Amériques +51,7 % à change constant."
-  },
-  {
-   "d": "23/10",
-   "t": "T3 : EBIT 63,1 M NOK (+55,7 %), marge 30,1 % (24,3 % un an plus tôt). 9 mois : ventes 613,7 M NOK (+18,6 %), marge 30,2 %."
-  },
-  {
-   "d": "23/10",
-   "t": "Premier dividende trimestriel : 2,50 NOK par action, payé le 02/11. Trésorerie 175,6 M NOK, sans dette bancaire."
   }
  ],
- "pub": "2026-10-23",
- "pubLabel": "Résultats du T3 2026",
+ "pub": "2027-03-04",
+ "pubLabel": "Résultats du T4 2026",
  "src": "https://www.medistim.com/investor-news/results-for-the-second-quarter-first-half-2026",
  "notes": "Cours de clôture du 01/10/2026 (flux de cours). PER sur le bénéfice 2025 publié (8,71 NOK) : environ 29. Le PER 2026 d'environ 24 à 25 ne repose que sur un consensus agrégé de 2 analystes, non retenu. Société norvégienne (Espace économique européen) : éligible au PEA.",
  "yahoo": "MEDI.OL",
  "compte": "PEA",
  "histo": [
-  [
-   "24/10",
-   260.0
-  ],
-  [
-   "27/10",
-   273.0
-  ],
-  [
-   "28/10",
-   284.0
-  ],
-  [
-   "29/10",
-   278.0
-  ],
-  [
-   "30/10",
-   265.0
-  ],
-  [
-   "31/10",
-   273.0
-  ],
-  [
-   "03/11",
-   269.0
-  ],
-  [
-   "04/11",
-   269.0
-  ],
-  [
-   "05/11",
-   259.0
-  ],
-  [
-   "06/11",
-   250.0
-  ],
-  [
-   "07/11",
-   242.0
-  ],
-  [
-   "10/11",
-   253.0
-  ],
-  [
-   "11/11",
-   257.0
-  ],
-  [
-   "12/11",
-   248.0
-  ],
-  [
-   "13/11",
-   248.0
-  ],
-  [
-   "14/11",
-   236.0
-  ],
-  [
-   "17/11",
-   238.0
-  ],
-  [
-   "18/11",
-   252.0
-  ],
-  [
-   "19/11",
-   245.0
-  ],
-  [
-   "20/11",
-   249.0
-  ],
-  [
-   "21/11",
-   249.0
-  ],
-  [
-   "24/11",
-   246.0
-  ],
-  [
-   "25/11",
-   245.0
-  ],
-  [
-   "26/11",
-   245.0
-  ],
-  [
-   "27/11",
-   240.0
-  ],
-  [
-   "28/11",
-   251.0
-  ],
-  [
-   "01/12",
-   259.0
-  ],
-  [
-   "02/12",
-   257.0
-  ],
   [
    "03/12",
    251.0
@@ -1076,15 +964,127 @@
   [
    "06/11",
    306.0
+  ],
+  [
+   "09/11",
+   319.0
+  ],
+  [
+   "10/11",
+   314.0
+  ],
+  [
+   "11/11",
+   313.0
+  ],
+  [
+   "12/11",
+   315.0
+  ],
+  [
+   "13/11",
+   313.0
+  ],
+  [
+   "16/11",
+   315.0
+  ],
+  [
+   "17/11",
+   315.0
+  ],
+  [
+   "18/11",
+   319.0
+  ],
+  [
+   "19/11",
+   317.0
+  ],
+  [
+   "20/11",
+   319.0
+  ],
+  [
+   "23/11",
+   323.0
+  ],
+  [
+   "24/11",
+   326.0
+  ],
+  [
+   "25/11",
+   330.0
+  ],
+  [
+   "26/11",
+   333.0
+  ],
+  [
+   "27/11",
+   346.0
+  ],
+  [
+   "30/11",
+   354.0
+  ],
+  [
+   "01/12",
+   344.0
+  ],
+  [
+   "02/12",
+   351.0
+  ],
+  [
+   "03/12",
+   354.0
+  ],
+  [
+   "04/12",
+   355.0
+  ],
+  [
+   "07/12",
+   361.0
+  ],
+  [
+   "08/12",
+   356.0
+  ],
+  [
+   "09/12",
+   356.0
+  ],
+  [
+   "10/12",
+   348.0
+  ],
+  [
+   "11/12",
+   340.0
+  ],
+  [
+   "14/12",
+   347.0
+  ],
+  [
+   "15/12",
+   344.0
+  ],
+  [
+   "16/12",
+   340.0
   ]
  ],
  "perf": {
-  "m1": 12.9,
-  "m3": 32.5,
-  "m12": 18.1
+  "m1": 7.9,
+  "m3": 37.1,
+  "m12": 34.9
  },
  "analyse": {
-  "majLe": "2026-10-28",
+  "majLe": "2026-12-17",
   "verdict": "Medistim est une très belle petite entreprise : quasi seule sur sa niche, sans dette, avec une marge opérationnelle qui dépasse 30 % et une croissance de plus de 20 % portée par les États-Unis et l'imagerie. Le potentiel reste grand car seulement 40 % des pontages américains utilisent sa technologie. En contrepartie, l'action se paie environ 29 fois le bénéfice 2025 et la société dépend d'une seule application et d'un essai clinique (SmartFlow) dont l'issue n'est pas connue.",
   "conviction": "moyenne",
   "revisions": "Non confirmées : seuls 2 analystes suivent la valeur (objectif moyen de 332,50 NOK selon un agrégateur). Les publications récentes ont dépassé le rythme de 2025 en marge (32,3 % au T2 contre 28,0 % sur 2025), ce qui plaide pour des estimations orientées à la hausse, sans chiffre vérifiable.",
@@ -1100,21 +1100,28 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 de 196,2 M NOK sur une valeur d'entreprise d'environ 4,4 Md NOK) proche de 4,5 % : faible, l'action est chère sur ce critère ; le rendement du capital est en revanche très élevé (non calculé précisément)."
   },
   "tech": {
-   "cours": 306.0,
-   "coursLe": "2026-11-06",
-   "mm50": 269.36,
-   "mm200": 236.39,
-   "rsi14": 66.4,
-   "haut52": 308.0,
+   "cours": 340.0,
+   "coursLe": "2026-12-16",
+   "mm50": 316.3,
+   "mm200": 252.87,
+   "rsi14": 54.1,
+   "haut52": 361.0,
    "bas52": 188.0,
    "support": 240,
    "resistance": 263,
    "tendance": "haussiere",
    "stade": 2,
-   "lecture": "Cours de 306,00 au-dessus de sa moyenne 50 jours (269,36) et au-dessus de sa moyenne 200 jours (236,39). RSI 66,4 : élan neutre. Il se situe à 98 % de sa fourchette sur un an (de 188,00 à 308,00), performance sur 12 mois de 18,1 %. Clôture du 06/11/2026.",
+   "lecture": "Cours de 340,00 au-dessus de sa moyenne 50 jours (316,30) et au-dessus de sa moyenne 200 jours (252,87). RSI 54,1 : élan neutre. Il se situe à 88 % de sa fourchette sur un an (de 188,00 à 361,00), performance sur 12 mois de 34,9 %. Clôture du 16/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "06/11",
+    "fait": "Le fonds Swedbank Robur vend des actions et passe juste sous le seuil de 5 % du capital.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Un gros actionnaire allège après la forte hausse du titre ; rien sur l'activité."
+   },
    {
     "d": "26/10",
     "fait": "Deux courtiers norvégiens (Danske Bank, DNB Carnegie) relèvent leur objectif de cours après le T3 record. Montants non repris faute de seconde source.",
@@ -1135,13 +1142,6 @@
     "impact": "positif",
     "horizon": "moyen",
     "lecture": "La société a les moyens de verser en continu sans freiner sa croissance."
-   },
-   {
-    "d": "23/10",
-    "fait": "Selon le compte rendu de la conférence (une seule source) : recul des procédures de mesure de débit aux États-Unis au T3, compensé par les prix ; droits de douane compensés par les hausses de prix.",
-    "impact": "neutre",
-    "horizon": "moyen",
-    "lecture": "À vérifier dans le rapport complet : si les prix portent plus la croissance que l'adoption, la thèse s'affaiblirait."
    }
   ],
   "scenarios": [
@@ -1187,6 +1187,9 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://live.euronext.com/en/listview/company-press-release/127054",
+   "https://www.inderes.dk/en/releases/medi-financial-calendar-8",
+   "https://www.inderes.dk/releases/medi-notification-of-substantial-holding",
    "https://www.nordnet.no/aksjer/kurser/medistim-medi-xosl",
    "https://www.inderes.dk/releases/medi-financial-report-and-presentation-for-third-quarter-for-medistim-asa",
    "https://www.inderes.dk/releases/medi-quarterly-dividend-key-information",
@@ -1218,7 +1221,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "Medistim est une petite société norvégienne qui fabrique des appareils et des sondes à usage unique permettant au chirurgien de vérifier, pendant l'opération, que le sang circule bien dans un vaisseau qu'il vient de recoudre. Concrètement, lors d'un pontage coronarien, le chirurgien greffe un nouveau vaisseau pour contourner une artère bouchée du cœur ; avec la sonde Medistim, il mesure le débit sanguin et peut corriger un pontage défectueux avant de refermer le thorax. Ses appareils ajoutent aussi une imagerie par ultrasons pour voir l'intérieur du vaisseau.",

@@ -2,6 +2,13 @@
  "analyse": {
   "actu": [
    {
+    "d": "25/11",
+    "fait": "Acompte de 1,434 € par action, en espèces ou en actions nouvelles, payé le 21/12.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Conforme à l'annonce d'au moins 1,40 € ; aucune autre nouvelle de la société depuis les résultats du 22/10, le point faible reste l'énergie et le dollar."
+   },
+   {
     "d": "22/10",
     "fait": "Ventes en hausse et T3 record (335,7 M€), bénéfice net +2,9 % sur 9 mois, mais EBITDA 2026 abaissé une deuxième fois, à 290 à 295 M€ : le coût de l'énergie et des matières dérivées du pétrole n'est compensé qu'en partie par les hausses de prix. Publication après la clôture, le titre n'a pas encore réagi.",
     "impact": "negatif",
@@ -21,13 +28,6 @@
     "impact": "neutre",
     "horizon": "court",
     "lecture": "Premier point de contrôle après l'avertissement sur le bas de fourchette d'EBITDA : on verra si les hausses de prix du S2 compensent les coûts et le dollar."
-   },
-   {
-    "d": "en continu",
-    "fait": "Hausse des coûts d'énergie (gaz naturel) et des matières premières (peaux pour le collagène, plastiques), et effet devises négatif d'environ 10 points au premier semestre.",
-    "horizon": "court",
-    "impact": "negatif",
-    "lecture": "Ces pressions sont en partie temporaires ; si l'énergie se détend, les marges peuvent remonter vers 23 à 24 % comme l'ont connu 2024 et 2025."
    }
   ],
   "cadres": [
@@ -53,7 +53,7 @@
    "score": 6.5,
    "valo": "PER 15,6 en 2026 et 14,2 en 2027, VE/EBITDA 9,0 en 2026 et 8,4 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 18 et VE/EBITDA environ 10,3. L'action est donc moins chère que son historique. Dividende 2025 de 3,25 € (2,25 € ordinaire et 1 € exceptionnel), soit environ 6 % au cours actuel, dont environ 4,1 % pour la part ordinaire. Rendement du flux de trésorerie libre attendu de 5,5 % en 2026."
   },
-  "majLe": "2026-10-22",
+  "majLe": "2026-12-17",
   "revisions": "Non trouvé. Dernier avis repéré : JB Capital Achat, objectif 70 € (27/07).",
   "scenarios": [
    {
@@ -90,6 +90,8 @@
    }
   ],
   "sources": [
+   "https://ind.millenniumbcp.pt/pt/Particulares/Investimentos/Documents/eventos-corporativos/eventos-outros-emitentes/2026/11/VISCOFAN-SA_30nov26.pdf",
+   "https://www.ocu.org/inversiones/invertir/acciones/articulos/viscofan-dividendo-flexible-diciembre-2026",
    "https://www.bolsamania.com/noticias/resultados-anuncios/viscofan-gana-1117-millones-septiembre-mantiene-objetivos--23908918.html",
    "https://www.pressdigital.es/articulo/economia/2026-10-22/6062505-viscofan-logra-beneficio-1118-millones-hasta-septiembre-29",
    "https://www.eleconomista.es/retail-consumo/noticias/14022984/10/26/viscofan-eleva-un-29-su-beneficio-hasta-septiembre-con-ventas-record-de-965-millones.html",
@@ -107,19 +109,19 @@
    "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/viscofan-espera-alcanzar-1800-millones-de-euros-n-894213"
   ],
   "tech": {
-   "bas52": 51.6,
-   "cours": 55.6,
-   "coursLe": "2026-11-06",
+   "bas52": 52.5,
+   "cours": 52.5,
+   "coursLe": "2026-12-16",
    "haut52": 62.1,
-   "lecture": "Cours de 55,60 au-dessus de sa moyenne 50 jours (54,64) et en dessous de sa moyenne 200 jours (57,16). RSI 59,8 : élan neutre. Il se situe à 38 % de sa fourchette sur un an (de 51,60 à 62,10), performance sur 12 mois de 3,7 %. Clôture du 06/11/2026.",
-   "mm200": 57.16,
-   "mm50": 54.64,
+   "lecture": "Cours de 52,50 en dessous de sa moyenne 50 jours (54,24) et en dessous de sa moyenne 200 jours (56,70). RSI 36,2 : élan neutre. Il se situe à 0 % de sa fourchette sur un an (de 52,50 à 62,10), performance sur 12 mois de -1,9 %. Clôture du 16/12/2026.",
+   "mm200": 56.7,
+   "mm50": 54.24,
    "resistance": 57.8,
-   "rsi14": 59.8,
+   "rsi14": 36.2,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 1,
+   "stade": 4,
    "support": 53.11,
-   "tendance": "neutre"
+   "tendance": "baissiere"
   },
   "verdict": "Viscofan, leader mondial des boyaux pour charcuterie, offre un rendement élevé (environ 6 % en comptant le dividende exceptionnel) et un plan ambitieux à 2030, pour un PER d'environ 15,6, sous sa moyenne. Mais les marges souffrent de l'énergie, des matières premières et des devises en 2026, et le cours est au plus bas de l'année sous ses moyennes mobiles : la thèse est intacte, la tendance ne l'est pas encore.",
   "zones": {
@@ -156,13 +158,17 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "2,5 Md€",
- "cours": 55.6,
- "coursLe": "2026-11-06",
+ "cours": 52.5,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
+  {
+   "d": "25/11",
+   "t": "Acompte sur dividende fixé : 1,434 € brut par droit si l'on choisit les espèces, ou 1 action nouvelle pour 38 droits ; paiement le 21/12. Montant en baisse d'environ 3,3 % sur un an."
+  },
   {
    "d": "22/10",
    "t": "9 mois : CA 965,4 M€ (+3,1 %, +4,5 % en comparable), EBITDA 207,7 M€ (-4,9 %), bénéfice net 111,8 M€ (+2,9 %). T3 : CA record de 335,7 M€ (+5,5 %), EBITDA 73,2 M€ (stable)."
@@ -174,125 +180,9 @@
   {
    "d": "22/10",
    "t": "Acompte sur dividende d'au moins 1,40 € par action le 21/12/2026, en actions ou en espèces au choix."
-  },
-  {
-   "d": "22/09",
-   "t": "Le programme de rachat d'actions se poursuit, avec une déclaration chaque semaine à la CNMV."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   53.9
-  ],
-  [
-   "03/11",
-   53.7
-  ],
-  [
-   "04/11",
-   53.6
-  ],
-  [
-   "05/11",
-   53.3
-  ],
-  [
-   "06/11",
-   53.4
-  ],
-  [
-   "07/11",
-   53.3
-  ],
-  [
-   "10/11",
-   53.2
-  ],
-  [
-   "11/11",
-   53.4
-  ],
-  [
-   "12/11",
-   53.6
-  ],
-  [
-   "13/11",
-   53.8
-  ],
-  [
-   "14/11",
-   52.9
-  ],
-  [
-   "17/11",
-   52.8
-  ],
-  [
-   "18/11",
-   53.0
-  ],
-  [
-   "19/11",
-   53.0
-  ],
-  [
-   "20/11",
-   51.8
-  ],
-  [
-   "21/11",
-   52.3
-  ],
-  [
-   "24/11",
-   51.6
-  ],
-  [
-   "25/11",
-   53.0
-  ],
-  [
-   "26/11",
-   53.4
-  ],
-  [
-   "27/11",
-   53.4
-  ],
-  [
-   "28/11",
-   53.6
-  ],
-  [
-   "01/12",
-   53.4
-  ],
-  [
-   "02/12",
-   53.0
-  ],
-  [
-   "03/12",
-   53.0
-  ],
-  [
-   "04/12",
-   52.5
-  ],
-  [
-   "05/12",
-   52.8
-  ],
-  [
-   "08/12",
-   52.5
-  ],
-  [
-   "09/12",
-   52.4
-  ],
   [
    "10/12",
    52.2
@@ -1220,6 +1110,118 @@
   [
    "06/11",
    55.6
+  ],
+  [
+   "09/11",
+   55.1
+  ],
+  [
+   "10/11",
+   55.6
+  ],
+  [
+   "11/11",
+   55.6
+  ],
+  [
+   "12/11",
+   55.9
+  ],
+  [
+   "13/11",
+   56.6
+  ],
+  [
+   "16/11",
+   56.3
+  ],
+  [
+   "17/11",
+   56.0
+  ],
+  [
+   "18/11",
+   55.5
+  ],
+  [
+   "19/11",
+   54.6
+  ],
+  [
+   "20/11",
+   54.7
+  ],
+  [
+   "23/11",
+   53.9
+  ],
+  [
+   "24/11",
+   54.8
+  ],
+  [
+   "25/11",
+   53.3
+  ],
+  [
+   "26/11",
+   53.5
+  ],
+  [
+   "27/11",
+   53.6
+  ],
+  [
+   "30/11",
+   53.1
+  ],
+  [
+   "01/12",
+   53.7
+  ],
+  [
+   "02/12",
+   53.8
+  ],
+  [
+   "03/12",
+   53.7
+  ],
+  [
+   "04/12",
+   54.0
+  ],
+  [
+   "07/12",
+   54.1
+  ],
+  [
+   "08/12",
+   53.6
+  ],
+  [
+   "09/12",
+   52.9
+  ],
+  [
+   "10/12",
+   52.9
+  ],
+  [
+   "11/12",
+   52.9
+  ],
+  [
+   "14/12",
+   52.5
+  ],
+  [
+   "15/12",
+   52.6
+  ],
+  [
+   "16/12",
+   52.5
   ]
  ],
  "nom": "Viscofan",
@@ -1228,9 +1230,9 @@
  "per26": 15.6,
  "per27": 14.2,
  "perf": {
-  "m1": 2.2,
-  "m3": -2.3,
-  "m12": 3.7
+  "m1": -6.2,
+  "m3": -3.1,
+  "m12": -1.9
  },
  "pub": "2026-10-22",
  "pubLabel": "Résultats du T3 2026 (après la clôture)",

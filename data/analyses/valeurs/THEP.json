@@ -3,6 +3,20 @@
   "aVerifier": "Montant du CA S1 2026 contradictoire selon les sources (273,2 M€ ou 287,95 M€), seule la croissance a été retenue. Date de publication du CA du T3 non trouvée dans le calendrier lu. Nom et taille des sociétés acquises qui expliquent la croissance externe non trouvés. ROE calculé à partir des ratios Zonebourse. Couverture des intérêts, PER moyen sur 5 ans complet, comparaison avec les pairs et Piotroski non trouvés.",
   "actu": [
    {
+    "d": "17/12",
+    "fait": "Le cours remonte vers 64,90 €, au-dessus de 62 €, sans publication de la société sur l'activité.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "La thèse reste cassée : la condition de retour fixée était double (reprise organique visible et retour durable au-dessus de 63-67 €). Seule la partie bourse se rapproche ; le CA annuel attendu le 15/01/2027 dira si l'activité suit."
+   },
+   {
+    "d": "27/11",
+    "fait": "Le conseil remplace le directeur général Guillaume Robin par Xavier Isaac, pour 18 mois, en parlant d'un travail en cours sur la gouvernance de long terme. Les priorités annoncées : performance des filiales, nouveaux marchés, produits innovants et poursuite des acquisitions.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "Changement de dirigeant inattendu et sans explication, avec un mandat court qui annonce une autre étape. Continuité de culture (dirigeant maison), mais cela ne règle pas la question de fond : la reprise des ventes à périmètre constant."
+   },
+   {
     "d": "23/10",
     "fait": "Le titre clôture à 60,6 €, sous 62 € pour la quatrième fois en cinq séances et à son plus bas sur un an. Le seuil d'invalidation fixé dès le départ (« clôture durable sous 62 € ») est franchi, après un T3 décevant à périmètre constant (+0,6 %) et une direction qui attend une demande au mieux stable.",
     "impact": "negatif",
@@ -15,20 +29,6 @@
     "impact": "negatif",
     "horizon": "court",
     "lecture": "Une seule clôture ne fait pas une sortie durable : si le titre reste sous 62 € plusieurs séances, la partie technique de la thèse sera cassée et le statut réexaminé. Webconférence sur le T3 ce soir à 18h."
-   },
-   {
-    "d": "15/10",
-    "fait": "Croissance faible au T3 : +3,7 % en publié, +0,6 % à périmètre constant (129,0 M€). La direction l'explique par des commandes avancées fin juin avant les hausses de prix et une base de comparaison moins favorable ; activité très calme l'été, reprise sur les deux dernières semaines.",
-    "impact": "negatif",
-    "horizon": "court",
-    "lecture": "La reprise à périmètre constant du premier semestre (+4,2 % au T1, +7,0 % au T2) cale au T3 : ce sont surtout les acquisitions qui portent la croissance."
-   },
-   {
-    "d": "15/10",
-    "fait": "Pompes à chaleur et ventilation tiennent (Axelair +28,2 %), mais la rénovation et l'entretien sont en retrait et la sécheresse pèse sur l'irrigation (Odrea -7,6 %). La direction craint que la hausse des taux interrompe la reprise du neuf.",
-    "impact": "negatif",
-    "horizon": "moyen",
-    "lecture": "Le cœur de la thèse, la reprise du bâtiment et de la rénovation, n'est pas au rendez-vous : seule la niche pompes à chaleur et ventilation tient."
    }
   ],
   "cadres": [
@@ -53,7 +53,7 @@
    "score": 7,
    "valo": "PER 13 fois 2026 et 12,3 fois 2027, VE/EBITDA 7,35 fois 2026, rendement 3,4 %, rendement du cash-flow libre 8,4 % (Zonebourse, cours 70 € le 25/09). Moyenne 2023-2025 de Zonebourse : PER 14,1 à 17 fois et VE/EBITDA 8,6 à 9,4 fois, donc le titre est sous ses multiples récents. Moyenne sur 5 ans complète et comparaison avec les pairs non trouvées. Consensus : 3 analystes, objectif moyen 92,67 € (91 à 94 €)."
   },
-  "majLe": "2026-10-23",
+  "majLe": "2026-12-17",
   "revisions": "Stables : BPA 2026 attendu à 5,46 €, identique il y a 1 et 3 mois (3 analystes, Boursorama, page peut-être datée du 23/09).",
   "scenarios": [
    {
@@ -90,6 +90,10 @@
    }
   ],
   "sources": [
+   "https://www.ideal-investisseur.fr/agenda-bourse/thermador-groupe-FR0013333432.html",
+   "https://www.ideal-investisseur.fr/actions-b/thermador-sa-filiale-c2ai-rachete-le-distributeur-vendeen-diffusion-service-pour-200-k/30750.html",
+   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-30-xavier-isaac-prend-les-renes-de-thermador-groupe.html",
+   "https://www.abcbourse.com/marches/thermador-groupe-nomme-xavier-isaac-directeur-general-pour-18-mois_706821",
    "https://www.webdisclosure.com/press-release/thermador-groupe-epa-thep-thermador-groupe-ca-t3-2026-v3CtcnDZ8n7",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-16-thermador-groupe-legere-croissance-au-troisieme-trimestre-prudence-pour-la-suite.html",
    "https://www.abcbourse.com/marches/newsContent/704110",
@@ -110,18 +114,18 @@
   ],
   "tech": {
    "bas52": 60.3,
-   "cours": 62.6,
-   "coursLe": "2026-11-06",
+   "cours": 64.5,
+   "coursLe": "2026-12-16",
    "haut52": 81.8,
-   "lecture": "Cours de 62,60 en dessous de sa moyenne 50 jours (67,14) et en dessous de sa moyenne 200 jours (72,24). RSI 44,0 : élan neutre. Il se situe à 11 % de sa fourchette sur un an (de 60,30 à 81,80), performance sur 12 mois de -15,6 %. Clôture du 06/11/2026.",
-   "mm200": 72.24,
-   "mm50": 67.14,
+   "lecture": "Cours de 64,50 au-dessus de sa moyenne 50 jours (63,67) et en dessous de sa moyenne 200 jours (70,34). RSI 50,7 : élan neutre. Il se situe à 20 % de sa fourchette sur un an (de 60,30 à 81,80), performance sur 12 mois de -14,0 %. Clôture du 16/12/2026.",
+   "mm200": 70.34,
+   "mm50": 63.67,
    "resistance": 71.7,
-   "rsi14": 44.0,
+   "rsi14": 50.7,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 4,
+   "stade": 1,
    "support": 66.76,
-   "tendance": "baissiere"
+   "tendance": "neutre"
   },
   "verdict": "Thèse cassée le 23/10/2026 : clôture durable sous 62 € (seuil d'invalidation) après un T3 sans reprise à périmètre constant. Société saine, mais le scénario de reprise du bâtiment n'est pas au rendez-vous.",
   "zones": {
@@ -158,143 +162,31 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "642 M€",
- "cours": 62.6,
- "coursLe": "2026-11-06",
+ "cours": 64.5,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
+   "d": "17/12",
+   "t": "Clôture à 64,90 € (+1,41 %) : le titre est revenu au-dessus du seuil d'invalidation de 62 € et dans la zone 63-67 €, sans nouvelle sur une reprise des ventes."
+  },
+  {
+   "d": "30/11",
+   "t": "La filiale C2AI rachète Diffusion Service (Vendée, 221 k€ de CA, 2 salariés) pour 200 k€, payés en trésorerie."
+  },
+  {
+   "d": "27/11",
+   "t": "Changement de directeur général : Xavier Isaac (dans le groupe depuis 2000, dirigeant de Sectoriel) remplace Guillaume Robin, avec effet immédiat, pour un mandat de 18 mois. Raison du départ non donnée."
+  },
+  {
    "d": "23/10",
    "t": "Clôture à 60,6 €, quatrième clôture sous 62 € en cinq séances : le seuil d'invalidation technique (clôture durable sous 62 €) est franchi. Thèse cassée."
-  },
-  {
-   "d": "22/10",
-   "t": "Fin du programme de rachat d'actions lancé en août."
-  },
-  {
-   "d": "19/10",
-   "t": "Clôture à 61,4 €, plus bas sur un an, sous le seuil d'invalidation technique de 62 €."
-  },
-  {
-   "d": "16/10",
-   "t": "Clôture à 63,2 € (-3,8 %) au lendemain du chiffre d'affaires."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   76.4
-  ],
-  [
-   "03/11",
-   75.5
-  ],
-  [
-   "04/11",
-   74.6
-  ],
-  [
-   "05/11",
-   74.5
-  ],
-  [
-   "06/11",
-   72.7
-  ],
-  [
-   "07/11",
-   72.8
-  ],
-  [
-   "10/11",
-   74.0
-  ],
-  [
-   "11/11",
-   74.4
-  ],
-  [
-   "12/11",
-   74.2
-  ],
-  [
-   "13/11",
-   73.5
-  ],
-  [
-   "14/11",
-   73.5
-  ],
-  [
-   "17/11",
-   71.8
-  ],
-  [
-   "18/11",
-   72.1
-  ],
-  [
-   "19/11",
-   72.0
-  ],
-  [
-   "20/11",
-   72.7
-  ],
-  [
-   "21/11",
-   73.0
-  ],
-  [
-   "24/11",
-   72.4
-  ],
-  [
-   "25/11",
-   72.9
-  ],
-  [
-   "26/11",
-   72.8
-  ],
-  [
-   "27/11",
-   73.8
-  ],
-  [
-   "28/11",
-   75.4
-  ],
-  [
-   "01/12",
-   75.8
-  ],
-  [
-   "02/12",
-   76.7
-  ],
-  [
-   "03/12",
-   75.7
-  ],
-  [
-   "04/12",
-   77.6
-  ],
-  [
-   "05/12",
-   74.1
-  ],
-  [
-   "08/12",
-   75.0
-  ],
-  [
-   "09/12",
-   75.2
-  ],
   [
    "10/12",
    74.7
@@ -1222,6 +1114,118 @@
   [
    "06/11",
    62.6
+  ],
+  [
+   "09/11",
+   63.6
+  ],
+  [
+   "10/11",
+   64.5
+  ],
+  [
+   "11/11",
+   66.1
+  ],
+  [
+   "12/11",
+   65.9
+  ],
+  [
+   "13/11",
+   64.7
+  ],
+  [
+   "16/11",
+   66.1
+  ],
+  [
+   "17/11",
+   65.9
+  ],
+  [
+   "18/11",
+   64.9
+  ],
+  [
+   "19/11",
+   64.7
+  ],
+  [
+   "20/11",
+   62.7
+  ],
+  [
+   "23/11",
+   62.6
+  ],
+  [
+   "24/11",
+   63.3
+  ],
+  [
+   "25/11",
+   63.8
+  ],
+  [
+   "26/11",
+   65.1
+  ],
+  [
+   "27/11",
+   65.4
+  ],
+  [
+   "30/11",
+   63.5
+  ],
+  [
+   "01/12",
+   63.0
+  ],
+  [
+   "02/12",
+   62.4
+  ],
+  [
+   "03/12",
+   64.8
+  ],
+  [
+   "04/12",
+   63.4
+  ],
+  [
+   "07/12",
+   63.1
+  ],
+  [
+   "08/12",
+   64.6
+  ],
+  [
+   "09/12",
+   66.0
+  ],
+  [
+   "10/12",
+   65.5
+  ],
+  [
+   "11/12",
+   64.5
+  ],
+  [
+   "14/12",
+   65.1
+  ],
+  [
+   "15/12",
+   64.6
+  ],
+  [
+   "16/12",
+   64.5
   ]
  ],
  "nom": "Thermador Groupe",
@@ -1230,12 +1234,12 @@
  "per26": 13,
  "per27": 12.3,
  "perf": {
-  "m1": -3.7,
-  "m3": -20.6,
-  "m12": -15.6
+  "m1": -2.1,
+  "m3": -8.1,
+  "m12": -14.0
  },
- "pub": "2026-10-19",
- "pubLabel": "Webconférence sur l'activité du T3 le 19/10 à 18h",
+ "pub": "2027-01-15",
+ "pubLabel": "CA annuel 2026 (date donnée par un agrégateur, non encore confirmée par la société)",
  "risque": "Marché du bâtiment encore mou.",
  "secteur": "Distribution plomberie / chauffage",
  "societe": {

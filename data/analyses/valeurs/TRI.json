@@ -3,6 +3,20 @@
   "aVerifier": "Moyenne mobile 200 jours et RSI 14 non confirmés (la page technique Investing lue affichait un cours ancien de 154,90 €, donc écartée ; Boursorama indique seulement une survente). Résultat opérationnel et bénéfice exacts de 2025/26 non encore publiés (attendus le 24/11). ROE estimée par calcul. Comparaison chiffrée avec les concurrents non confirmée. Date du chiffre d'affaires du 1er trimestre à confirmer.",
   "actu": [
    {
+    "d": "25/11",
+    "fait": "Résultat opérationnel légèrement sous les attentes à cause des mobil-homes ; deux analystes baissent leur objectif tout en restant à l'achat. Le titre touche un plus bas sur un an vers 122,60 €.",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "Le marché attend la preuve d'une reprise des volumes ; le cours reste proche de la zone d'intérêt."
+   },
+   {
+    "d": "24/11",
+    "fait": "Bénéfice net +19 % et marge vers 9,6 %, trésorerie nette de 520 M€, mais le marché européen du camping-car recule (-2,5 % sur 9 mois) et la direction n'a de visibilité que sur le premier semestre, avec une production stable.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "La discipline de coûts et le retour à l'actionnaire sont confirmés ; la demande reste le point faible, sans signe de reprise pour 2027."
+   },
+   {
     "d": "25/09",
     "fait": "La flambée des rendements des emprunts d'État pèse de nouveau sur les actions ; le taux à 10 ans français a atteint 4,55 % le 18/09 et le taux américain à 10 ans dépasse 5 %.",
     "horizon": "moyen",
@@ -15,20 +29,6 @@
     "impact": "negatif",
     "horizon": "court",
     "lecture": "Les analystes restent positifs mais revoient leurs prévisions à la baisse : le marché anticipe un plateau des ventes en 2027."
-   },
-   {
-    "d": "24/09",
-    "fait": "UBS maintient une opinion positive mais baisse son objectif de 187 à 179 € : croissance organique 2027 revue de 3,4 % à 1,6 %, volumes de camping-cars attendus stables au 1er semestre 2027, hausse des taux qui freine les achats des professionnels.",
-    "horizon": "court",
-    "impact": "negatif",
-    "lecture": "Le marché anticipe un plateau des ventes : tant que les prévisions baissent, la valorisation basse peut rester basse."
-   },
-   {
-    "d": "23/09",
-    "fait": "Chiffre d'affaires annuel 2025/26 de 3,8 Md€ (+3,8 %), porté par les camping-cars (+4,2 %) et les caravanes (+14,7 %). Marge visée proche de 10 %, trésorerie nette d'environ 500 M€, poursuite des rachats d'actions et deuxième acompte de 2,40 € (détaché le 29/09). Les immatriculations de camping-cars neufs reculent de 6 % en France.",
-    "horizon": "moyen",
-    "impact": "positif",
-    "lecture": "L'exercice confirme la capacité à gagner de l'argent et à rendre du cash même dans un marché européen stable, ce qui soutient la thèse d'une valeur de rendement."
    }
   ],
   "cadres": [
@@ -52,7 +52,7 @@
    "score": 7,
    "valo": "Au cours de 132,8 € : PER d'environ 9,1 fois pour 2025/26 et 8,2 fois pour 2026/27 (bénéfices par action de 14,60 € et 16,22 €), valeur d'entreprise sur EBITDA d'environ 4,6 fois, rendement du dividende d'environ 3 % et rendement du flux de trésorerie disponible de 12 à 14 % selon Zonebourse. Le PER moyen des cinq exercices 2020/21 à 2024/25 est d'environ 9,4 fois (15,2 ; 5,9 ; 8,2 ; 5,5 ; 12,2) : le titre est donc dans sa moyenne historique, mais bien sous des concurrents cotés aux États-Unis comme Thor ou Winnebago selon la page Zonebourse (écarts non chiffrés ici)."
   },
-  "majLe": "2026-09-28",
+  "majLe": "2026-12-17",
   "revisions": "Légère baisse : UBS a réduit ses BPA d'environ 1 % le 24/09. Tendance du consensus sur 3 mois non trouvée.",
   "scenarios": [
    {
@@ -89,6 +89,11 @@
    }
   ],
   "sources": [
+   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-25-les-perspectives-de-trigano-nemballent-pas-les-analystes.html",
+   "https://www.ideal-investisseur.fr/actions-b/laction-trigano-enfonce-son-support-des-12360-et-chute-de-35/30231.html",
+   "https://www.abcbourse.com/marches/trigano-plonge-apres-avoir-a-manque-le-consensus-en-2025-2026_706671",
+   "https://www.abcbourse.com/marches/trigano-ameliore-sa-rentabilite-mais-les-clients-font-preuve-d-un-certain-atten_706615",
+   "https://www.webdisclosure.com/press-release/202526-annual-results-3VIJDLvocrm",
    "https://www.finanzwire.com/article/trigano-epa-tri-trigano-reports-transactions-on-own-shares-for-october-2026-PjW3iavtAaF",
    "https://www.tradingsat.com/actualites/avis-brokers/avis-d-analystes-france-trigano-covivio-et-du-luxe-au-programme-1170683.html",
    "https://www.abcbourse.com/marches/trigano-publie-un-chiffre-d-affaires-en-hausse-en-2025-2026-et-va-poursuivre-ses_703019",
@@ -105,15 +110,15 @@
    "https://www.xtb.com/fr/analyses-marches/dette-francaise-le-spread-oat-bund-franchit-100-points"
   ],
   "tech": {
-   "bas52": 123.6,
-   "cours": 135.6,
-   "coursLe": "2026-11-06",
+   "bas52": 122.6,
+   "cours": 129.6,
+   "coursLe": "2026-12-16",
    "haut52": 178.2,
-   "lecture": "Cours de 135,60 au-dessus de sa moyenne 50 jours (134,82) et en dessous de sa moyenne 200 jours (148,84). RSI 62,3 : élan neutre. Il se situe à 22 % de sa fourchette sur un an (de 123,60 à 178,20), performance sur 12 mois de -8,3 %. Clôture du 06/11/2026.",
-   "mm200": 148.84,
-   "mm50": 134.82,
+   "lecture": "Cours de 129,60 au-dessus de sa moyenne 50 jours (128,41) et en dessous de sa moyenne 200 jours (143,43). RSI 53,4 : élan neutre. Il se situe à 13 % de sa fourchette sur un an (de 122,60 à 178,20), performance sur 12 mois de -25,3 %. Clôture du 16/12/2026.",
+   "mm200": 143.43,
+   "mm50": 128.41,
    "resistance": 139.2,
-   "rsi14": 62.3,
+   "rsi14": 53.4,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 126,
@@ -154,143 +159,31 @@
     "point": "france"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "2,53 Md€",
- "cours": 135.6,
- "coursLe": "2026-11-06",
+ "cours": 129.6,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
-   "d": "26/10",
-   "t": "Rachats d'actions : 13 479 actions achetées du 19 au 25/10, à 127,76 € en moyenne."
+   "d": "25/11",
+   "t": "Le titre recule d'environ 3,5 %, vers 122,60 €, plus bas sur un an : résultat opérationnel un peu sous le consensus (364,2 M€ contre environ 371,5 M€). Portzamparc (Achat) passe de 175 à 163 €, Kepler Cheuvreux (Achat) de 165 à 150 €."
   },
   {
-   "d": "01/10",
-   "t": "Le titre recule de 2,79 % à 125,50 € le jour où l'OAT 10 ans touche son plus haut depuis 2002, sans nouvelle propre à la société ; il entre dans sa zone d'intérêt."
+   "d": "24/11",
+   "t": "Résultats 2025/26 : CA 3 800 M€ (+3,8 %), résultat opérationnel courant 364,2 M€ (marge 9,6 % contre 9,2 %), bénéfice net 285,7 M€ (+19,3 %), trésorerie nette 520 M€ hors IFRS 16."
   },
   {
-   "d": "29/09",
-   "t": "Détachement du 2e acompte de 2,40 € (confirmé), paiement le 01/10."
+   "d": "24/11",
+   "t": "Prudence : clients attentistes aux salons, production de camping-cars attendue stable au S1 2026/27 ; mobil-homes peu rentables (-6,1 % à périmètre constant), réseau français en recul. Dividende de 4,50 € (déjà versé en acomptes), annulation de 2,8 % du capital le 27/11."
   },
   {
-   "d": "24/09",
-   "t": "Après le CA annuel, Oddo BHF et Portzamparc baissent aussi leur objectif de cours et restent positifs (en plus d'UBS)."
+   "d": "24/11",
+   "t": "Prochain rendez-vous : CA du T1 2026/27 et assemblée générale le 06/01/2027. Le titre est à 126,70 € le 17/12."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   144.5
-  ],
-  [
-   "03/11",
-   143.5
-  ],
-  [
-   "04/11",
-   144.7
-  ],
-  [
-   "05/11",
-   148.4
-  ],
-  [
-   "06/11",
-   148.5
-  ],
-  [
-   "07/11",
-   147.9
-  ],
-  [
-   "10/11",
-   147.4
-  ],
-  [
-   "11/11",
-   148.3
-  ],
-  [
-   "12/11",
-   147.9
-  ],
-  [
-   "13/11",
-   146.2
-  ],
-  [
-   "14/11",
-   145.0
-  ],
-  [
-   "17/11",
-   144.2
-  ],
-  [
-   "18/11",
-   142.4
-  ],
-  [
-   "19/11",
-   142.5
-  ],
-  [
-   "20/11",
-   141.5
-  ],
-  [
-   "21/11",
-   144.3
-  ],
-  [
-   "24/11",
-   146.5
-  ],
-  [
-   "25/11",
-   147.3
-  ],
-  [
-   "26/11",
-   147.8
-  ],
-  [
-   "27/11",
-   171.4
-  ],
-  [
-   "28/11",
-   172.0
-  ],
-  [
-   "01/12",
-   175.4
-  ],
-  [
-   "02/12",
-   174.0
-  ],
-  [
-   "03/12",
-   173.0
-  ],
-  [
-   "04/12",
-   171.7
-  ],
-  [
-   "05/12",
-   172.7
-  ],
-  [
-   "08/12",
-   175.0
-  ],
-  [
-   "09/12",
-   169.5
-  ],
   [
    "10/12",
    168.7
@@ -1218,6 +1111,118 @@
   [
    "06/11",
    135.6
+  ],
+  [
+   "09/11",
+   135.4
+  ],
+  [
+   "10/11",
+   135.9
+  ],
+  [
+   "11/11",
+   134.9
+  ],
+  [
+   "12/11",
+   133.8
+  ],
+  [
+   "13/11",
+   135.0
+  ],
+  [
+   "16/11",
+   134.1
+  ],
+  [
+   "17/11",
+   132.0
+  ],
+  [
+   "18/11",
+   131.0
+  ],
+  [
+   "19/11",
+   128.8
+  ],
+  [
+   "20/11",
+   125.6
+  ],
+  [
+   "23/11",
+   127.7
+  ],
+  [
+   "24/11",
+   127.2
+  ],
+  [
+   "25/11",
+   122.6
+  ],
+  [
+   "26/11",
+   125.0
+  ],
+  [
+   "27/11",
+   124.0
+  ],
+  [
+   "30/11",
+   123.2
+  ],
+  [
+   "01/12",
+   122.6
+  ],
+  [
+   "02/12",
+   124.4
+  ],
+  [
+   "03/12",
+   124.8
+  ],
+  [
+   "04/12",
+   126.9
+  ],
+  [
+   "07/12",
+   127.4
+  ],
+  [
+   "08/12",
+   128.6
+  ],
+  [
+   "09/12",
+   128.4
+  ],
+  [
+   "10/12",
+   128.2
+  ],
+  [
+   "11/12",
+   129.0
+  ],
+  [
+   "14/12",
+   129.9
+  ],
+  [
+   "15/12",
+   131.2
+  ],
+  [
+   "16/12",
+   129.6
   ]
  ],
  "nom": "Trigano",
@@ -1226,12 +1231,12 @@
  "per26": 9.09,
  "per27": 8.3,
  "perf": {
-  "m1": 7.0,
-  "m3": -12.6,
-  "m12": -8.3
+  "m1": -1.8,
+  "m3": -5.9,
+  "m12": -25.3
  },
- "pub": "2026-11-24",
- "pubLabel": "Résultats annuels (indicatif)",
+ "pub": "2027-01-06",
+ "pubLabel": "CA du T1 2026/27 et assemblée générale",
  "risque": "Cyclique, sensible aux taux du crédit.",
  "secteur": "Camping-cars / loisirs",
  "societe": {
@@ -1456,29 +1461,29 @@
     {
      "c": "Que le camping-car reste un mode de vacances en croissance en Europe, porté par les jeunes retraités et le tourisme de proximité.",
      "etat": "watch",
-     "preuve": "Immatriculations européennes de camping-cars stables à 159 824 unités à fin août 2026 ; production prévue stable au S1 2026/27.",
+     "preuve": "Marché européen des camping-cars -2,5 % sur 9 mois à fin septembre (CIVD), -1,0 % sur 12 mois glissants.",
      "prochain": "Résultats annuels 2025/26 le 24/11/2026",
-     "reponse": "Le marché européen du camping-car est à l'arrêt en 2026 et la direction parle d'attentisme des particuliers, même si l'intérêt pour ce mode de vacances reste fort.",
-     "source": "https://www.webdisclosure.com/press-release/trigano-epa-tri-chiffre-daffaires-20252026-pIb17XYgO5x"
+     "reponse": "Le marché européen recule légèrement et les clients restent attentistes ; Trigano prévoit une production stable au S1 2026/27.",
+     "source": "https://www.webdisclosure.com/press-release/202526-annual-results-3VIJDLvocrm"
     },
     {
      "c": "Que Trigano garde sa discipline de coûts et remonte sa marge vers 10 à 12 % quand les volumes repartent.",
      "etat": "ok",
-     "preuve": "Marge opérationnelle courante 2025/26 annoncée proche de 10 % (9,2 % en 2024/25) ; 9,0 % au S1 contre 8,6 %.",
+     "preuve": "Résultat opérationnel courant 364,2 M€ (+8,4 %).",
      "prochain": "Résultats annuels 2025/26 le 24/11/2026",
-     "reponse": "La marge remonte vers 10 % malgré un marché plat, ce qui montre la discipline de coûts ; le haut de la fourchette (12 %) demandera une reprise des volumes.",
-     "source": "https://www.webdisclosure.com/press-release/trigano-epa-tri-chiffre-daffaires-20252026-pIb17XYgO5x"
+     "reponse": "Oui : marge de 9,6 % contre 9,2 %, grâce à une production de camping-cars en hausse de 12,6 % qui absorbe mieux les coûts fixes.",
+     "source": "https://www.webdisclosure.com/press-release/202526-annual-results-3VIJDLvocrm"
     },
     {
      "c": "Que la famille Feuillet continue de gérer le groupe dans l'intérêt des minoritaires (rachats d'actions, dividendes, acquisitions ciblées).",
      "etat": "ok",
-     "preuve": "Exercice 2025/26 : 60 M€ de rachats d'actions et 76 M€ de dividendes, trésorerie nette d'environ 500 M€, 2e acompte de 2,40 € payé le 01/10/2026.",
+     "preuve": "Annulation de 534 229 actions au 27/11/2026 ; dividende de 4,50 € proposé à l'AG du 06/01/2027.",
      "prochain": "Résultats annuels 2025/26 le 24/11/2026",
-     "reponse": "Oui : le groupe rend beaucoup de cash aux actionnaires tout en gardant une forte trésorerie nette.",
-     "source": "https://www.webdisclosure.com/press-release/trigano-epa-tri-chiffre-daffaires-20252026-pIb17XYgO5x"
+     "reponse": "Oui : 60,5 M€ de rachats, 76,2 M€ de dividendes, annulation de 2,8 % du capital et trésorerie nette en hausse à 520 M€.",
+     "source": "https://www.webdisclosure.com/press-release/202526-annual-results-3VIJDLvocrm"
     }
    ],
-   "le": "2026-09-29",
+   "le": "2026-12-17",
    "questions": [
     {
      "etat": "watch",
@@ -1490,19 +1495,19 @@
     },
     {
      "etat": "watch",
-     "preuve": "Immatriculations de camping-cars à fin août 2026 : France -6,0 %, Espagne +22,2 %, Italie +5,6 %, Suède +47,7 % ; réseaux de distribution intégrés en France -5 %.",
+     "preuve": "Performance du réseau intégré français en baisse d'environ 5 % ; marché français en recul.",
      "prochain": "Résultats annuels 2025/26 le 24/11/2026",
      "q": "Comment évolue la demande en France, qui a reculé en 2025/26, face à la croissance en Espagne, Italie ou Suède ?",
-     "reponse": "La France continue de reculer alors que l'Espagne, l'Italie et la Suède progressent fortement ; la France pèse encore environ un tiers des ventes.",
-     "source": "https://www.webdisclosure.com/press-release/trigano-epa-tri-chiffre-daffaires-20252026-pIb17XYgO5x"
+     "reponse": "La France reste faible : le réseau de distribution intégré français recule, même s'il reste rentable.",
+     "source": "https://www.webdisclosure.com/press-release/202526-annual-results-3VIJDLvocrm"
     },
     {
-     "etat": "nc",
-     "preuve": "Exercice 2025/26 : résidences mobiles 290,6 M€ (+2,9 %, +1,9 % en volume à périmètre constant).",
+     "etat": "ko",
+     "preuve": "Mobil-homes : CA 291 M€ (-6,1 % à périmètre constant) ; résultat des autres activités de loisirs -38,6 % à 12,7 M€.",
      "prochain": "Résultats annuels 2025/26 le 24/11/2026",
      "q": "Les mobil-homes rachetés en 2024 sont-ils aussi rentables que les camping-cars ?",
-     "reponse": "Trigano ne publie pas la marge des mobil-homes à part (ils sont regroupés avec les camping-cars). On sait seulement que les volumes progressent un peu et que la direction voit ce marché en bas de cycle, avec une reprise attendue en 2027.",
-     "source": "https://www.webdisclosure.com/press-release/trigano-epa-tri-chiffre-daffaires-20252026-pIb17XYgO5x"
+     "reponse": "Non : la rentabilité des mobil-homes est faible dans un marché en bas de cycle avec des prix sous pression ; c'est la cause du léger manque face aux attentes.",
+     "source": "https://www.webdisclosure.com/press-release/202526-annual-results-3VIJDLvocrm"
     }
    ]
   },

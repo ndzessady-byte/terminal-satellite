@@ -3,8 +3,8 @@
  "nom": "SWCC",
  "pays": "JP",
  "secteur": "Câbles électriques et de communication",
- "cours": 1668.0,
- "coursLe": "2026-11-06",
+ "cours": 2016.0,
+ "coursLe": "2026-12-17",
  "devise": "JPY",
  "capi": "environ 408 Md¥ (environ 2,3 Md€)",
  "per26": 17.4,
@@ -14,20 +14,20 @@
  "risque": "Prix du cuivre (gonfle le chiffre d'affaires puis peut le dégonfler), retournement des investissements dans les data centers, cours très volatil (de 1 412 à 3 806 ¥ en un an, après division).",
  "faits": [
   {
+   "d": "11/11",
+   "t": "S1 (avril à septembre) record : CA 160,1 Md¥ (+24,2 %), résultat opérationnel 17,9 Md¥ (+53,6 %), marge environ 11,2 %, bénéfice net 14,9 Md¥ (plus que doublé, aidé par un gain d'environ 4,8 Md¥ sur la vente d'Axio)."
+  },
+  {
+   "d": "11/11",
+   "t": "Prévision annuelle relevée : résultat opérationnel 36,0 Md¥ (33,0 avant), CA 333,0 Md¥ (330,0 avant) ; bénéfice net (23,0 Md¥) et dividende (62,20 ¥) inchangés."
+  },
+  {
+   "d": "11/11",
+   "t": "Moteurs cités : renouvellement du réseau électrique japonais, câbles optiques pour data centers américains, produits pour le test de semi-conducteurs. Restructuration prévue des activités peu rentables (fermeture d'une usine)."
+  },
+  {
    "d": "06/11",
    "t": "Nouvelle chute d'environ 10 % (vers 1 668 ¥) sans publication de la société, avec la vente des valeurs japonaises liées à l'IA et aux data centers ; environ -20 % en deux séances. Résultats semestriels le 11/11."
-  },
-  {
-   "d": "05/11",
-   "t": "Chute d'environ 10,7 % (vers 1 853 ¥, cours de clôture définitif) sans publication de la société : Tokyo vend les valeurs liées à l'IA (Advantest environ -15 %, Tokyo Electron environ -9,5 %)."
-  },
-  {
-   "d": "04/11",
-   "t": "Environ -5 % depuis le 30/10 sans publication de la société (Bourse de Tokyo fermée le 03/11) ; résultats semestriels le 11/11."
-  },
-  {
-   "d": "30/10",
-   "t": "Nouvelle baisse de plus de 5 % dans la séance (vers 2 217 ¥ selon une cotation différée), après +4,0 % la veille. Aucune publication de la société, cause non identifiée."
   }
  ],
  "pub": "2026-11-11",
@@ -37,118 +37,6 @@
  "yahoo": "5805.T",
  "compte": "CTO",
  "histo": [
-  [
-   "10/10",
-   1560.0
-  ],
-  [
-   "14/10",
-   1478.0
-  ],
-  [
-   "15/10",
-   1464.0
-  ],
-  [
-   "16/10",
-   1470.0
-  ],
-  [
-   "17/10",
-   1412.0
-  ],
-  [
-   "20/10",
-   1438.0
-  ],
-  [
-   "21/10",
-   1426.0
-  ],
-  [
-   "22/10",
-   1436.0
-  ],
-  [
-   "23/10",
-   1444.0
-  ],
-  [
-   "24/10",
-   1454.0
-  ],
-  [
-   "27/10",
-   1496.0
-  ],
-  [
-   "28/10",
-   1444.0
-  ],
-  [
-   "29/10",
-   1446.0
-  ],
-  [
-   "30/10",
-   1510.0
-  ],
-  [
-   "31/10",
-   1504.0
-  ],
-  [
-   "04/11",
-   1548.0
-  ],
-  [
-   "05/11",
-   1524.0
-  ],
-  [
-   "06/11",
-   1584.0
-  ],
-  [
-   "07/11",
-   1534.0
-  ],
-  [
-   "10/11",
-   1602.0
-  ],
-  [
-   "11/11",
-   1590.0
-  ],
-  [
-   "12/11",
-   1890.0
-  ],
-  [
-   "13/11",
-   2190.0
-  ],
-  [
-   "14/11",
-   2160.0
-  ],
-  [
-   "17/11",
-   2200.0
-  ],
-  [
-   "18/11",
-   2032.0
-  ],
-  [
-   "19/11",
-   2066.0
-  ],
-  [
-   "20/11",
-   2140.0
-  ],
   [
    "21/11",
    2052.0
@@ -1075,16 +963,128 @@
   ],
   [
    "06/11",
+   1762.5
+  ],
+  [
+   "09/11",
+   1869.5
+  ],
+  [
+   "10/11",
+   2053.5
+  ],
+  [
+   "11/11",
+   2153.0
+  ],
+  [
+   "12/11",
+   2070.0
+  ],
+  [
+   "13/11",
+   1995.5
+  ],
+  [
+   "16/11",
+   1848.5
+  ],
+  [
+   "17/11",
+   1849.5
+  ],
+  [
+   "18/11",
+   1876.5
+  ],
+  [
+   "19/11",
+   1844.0
+  ],
+  [
+   "20/11",
+   1669.5
+  ],
+  [
+   "24/11",
+   1757.5
+  ],
+  [
+   "25/11",
+   1596.5
+  ],
+  [
+   "26/11",
    1668.0
+  ],
+  [
+   "27/11",
+   1842.5
+  ],
+  [
+   "30/11",
+   1963.5
+  ],
+  [
+   "01/12",
+   2009.0
+  ],
+  [
+   "02/12",
+   2071.5
+  ],
+  [
+   "03/12",
+   2157.5
+  ],
+  [
+   "04/12",
+   2060.5
+  ],
+  [
+   "07/12",
+   1962.0
+  ],
+  [
+   "08/12",
+   1967.5
+  ],
+  [
+   "09/12",
+   1971.5
+  ],
+  [
+   "10/12",
+   2035.0
+  ],
+  [
+   "11/12",
+   1942.0
+  ],
+  [
+   "14/12",
+   1928.5
+  ],
+  [
+   "15/12",
+   1909.5
+  ],
+  [
+   "16/12",
+   1951.0
+  ],
+  [
+   "17/12",
+   2016.0
   ]
  ],
  "perf": {
-  "m1": -43.2,
-  "m3": -25.5,
-  "m12": 15.5
+  "m1": 9.0,
+  "m3": -25.9,
+  "m12": -10.0
  },
  "analyse": {
-  "majLe": "2026-11-05",
+  "majLe": "2026-12-17",
   "verdict": "SWCC est un câblier japonais qui a fortement amélioré sa rentabilité (ROE de 20,7 % sur l'exercice clos en mars 2026) grâce aux câbles haute tension et aux câbles optiques pour data centers. Le premier trimestre de l'exercice en cours a été très fort et la société vise maintenant un bénéfice net de 23 Md¥ (+22 %). À environ 17 fois les bénéfices attendus, la valorisation est raisonnable pour cette croissance, mais une partie de la hausse vient du prix du cuivre et le titre reste très volatil. Le dossier est cohérent tant que la marge tient autour de 10 %.",
   "conviction": "moyenne",
   "revisions": "Consensus en hausse après le T1 : la société a relevé sa propre prévision de bénéfice net de 18,5 à 23 Md¥ le 07/08, et le consensus MarketScreener (5 analystes) est à 23,4 Md¥ pour l'exercice en cours et 26 Md¥ pour le suivant. Objectif moyen 3 568 ¥ après division (environ +30 %). Mizuho est passé à l'achat le 22/06. En mai, la prévision initiale (bénéfice net -1,8 %) était sous les attentes, ce qui avait déclenché la baisse du titre.",
@@ -1100,21 +1100,28 @@
    "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 33 Md¥ / valeur d'entreprise de 433 Md¥) d'environ 7,6 % et ROIC visé de 13,8 % cette année : profil correct sur la formule magique, sans être exceptionnel."
   },
   "tech": {
-   "cours": 1668.0,
-   "coursLe": "2026-11-06",
-   "mm50": 2596.68,
-   "mm200": 2675.93,
-   "rsi14": 22.7,
+   "cours": 2016.0,
+   "coursLe": "2026-12-17",
+   "mm50": 2139.37,
+   "mm200": 2599.77,
+   "rsi14": 51.0,
    "haut52": 3806.0,
-   "bas52": 1444.0,
+   "bas52": 1596.5,
    "support": 2580,
    "resistance": 2940,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 1 668,00 en dessous de sa moyenne 50 jours (2 596,68) et en dessous de sa moyenne 200 jours (2 675,93). RSI 22,7 : élan faible. Il se situe à 9 % de sa fourchette sur un an (de 1 444,00 à 3 806,00), performance sur 12 mois de 15,5 %. Clôture du 06/11/2026.",
+   "lecture": "Cours de 2 016,00 en dessous de sa moyenne 50 jours (2 139,37) et en dessous de sa moyenne 200 jours (2 599,77). RSI 51,0 : élan neutre. Il se situe à 19 % de sa fourchette sur un an (de 1 596,50 à 3 806,00), performance sur 12 mois de -10,0 %. Clôture du 17/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "11/11",
+    "fait": "Semestre record et objectif de résultat opérationnel relevé de 33 à 36 Md¥, malgré la forte baisse des valeurs liées à l'IA début novembre.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Les chiffres montrent que la demande de câbles tient, aussi bien pour le réseau électrique que pour les data centers ; la marge dépasse 11 %. Le bénéfice net est gonflé par un gain ponctuel, d'où une prévision de bénéfice net inchangée."
+   },
    {
     "d": "05/11",
     "fait": "Deuxième séance de vente des valeurs japonaises liées à l'IA après les élections américaines ; les câbliers Furukawa et Fujikura avaient perdu environ 8 à 9 % le 04/11.",
@@ -1135,13 +1142,6 @@
     "impact": "negatif",
     "horizon": "court",
     "lecture": "Baisse sectorielle, comme le 15/10 : le cours reste très lié à l'enthousiasme pour les câbles et les data centers."
-   },
-   {
-    "d": "15/10",
-    "fait": "Le Nikkei chute fortement après l'effondrement le 14/10 des obligations de CoreWeave, qui fait craindre pour le financement des data centers d'IA, et un indice des prix américain au-dessus des attentes. SWCC termine vers 2 500 ¥. Aucune publication ni changement de prévision propre à la société.",
-    "impact": "negatif",
-    "horizon": "court",
-    "lecture": "La baisse vient du secteur, pas de la société, mais montre qu'une partie du cours repose sur l'enthousiasme pour les data centers. La partie câbles haute tension pour le réseau japonais n'est pas concernée."
    }
   ],
   "scenarios": [
@@ -1187,6 +1187,10 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://quartr.com/events/swcc-corporation-5805-q2-2027_F6JLlW9r",
+   "https://news.mynavi.jp/techplus/article/20261113-5316404/",
+   "https://s.kabutan.jp/news/k202611110065/",
+   "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261111572898.pdf",
    "https://en.fnnews.com/news/202611051102425549",
    "https://capacityglobal.com/news/fibre-makers-slide-as-us-midterms-rattle-tokyo-ai-supply-chain/",
    "https://www.ksat.com/business/2026/11/05/asian-shares-are-mixed-after-us-midterm-elections-as-ai-related-stocks-sink-in-japan-and-south-korea/",
@@ -1225,7 +1229,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "SWCC (anciennement Showa Electric Wire & Cable) fabrique des câbles électriques, notamment haute tension, des accessoires de raccordement, des câbles optiques et des composants pour l'électronique. Concrètement, quand un opérateur électrique japonais remplace une vieille ligne enterrée ou qu'un data center a besoin de milliers de fibres dans un espace réduit, SWCC fournit les câbles et les connecteurs. Elle vend aussi des sondes de test utilisées dans la fabrication des semi-conducteurs.",
@@ -1329,23 +1333,23 @@
    "Comment seront utilisés les 80 Md¥ prévus pour des acquisitions d'ici 2030, sans dégrader le bilan ?"
   ],
   "suivi": {
-   "le": "2026-10-16",
+   "le": "2026-12-17",
    "bilan": "Les trois conditions tiennent pour l'instant ; le point le plus fragile est la part du cuivre dans la croissance, que la société ne chiffre pas.",
    "croire": [
     {
      "c": "Que la demande de câbles haute tension (renouvellement du réseau électrique japonais) et de câbles optiques pour data centers reste forte plusieurs années, au-delà de l'effet du prix du cuivre.",
-     "etat": "watch",
-     "reponse": "Pas de donnée nouvelle de la société, mais le marché doute du financement des data centers d'IA après le choc CoreWeave ; la partie haute tension n'est pas concernée.",
-     "preuve": "15/10/2026 : obligations de CoreWeave en chute, fort recul du Nikkei.",
-     "source": "https://media.rakuten-sec.net/articles/-/53766",
+     "etat": "ok",
+     "reponse": "Oui pour l'instant : la société cite à la fois le réseau électrique et les câbles optiques pour data centers américains, et relève son objectif.",
+     "preuve": "S1 : CA +24,2 %, résultat opérationnel +53,6 % ; objectif annuel de résultat opérationnel relevé de 33 à 36 Md¥.",
+     "source": "https://news.mynavi.jp/techplus/article/20261113-5316404/",
      "prochain": "Résultats du premier semestre (mi-novembre 2026, date non confirmée)"
     },
     {
      "c": "Que la marge opérationnelle se maintient autour de 10 % ou plus, en route vers l'objectif d'au moins 12 % en 2030.",
      "etat": "ok",
-     "reponse": "Oui : la marge progresse depuis trois ans et dépasse 11 % au T1.",
-     "preuve": "Marge opérationnelle 9,8 % sur 2025-2026, 11,1 % au T1 (8,7 Md¥ sur 77,7 Md¥), 10,0 % visés sur l'année.",
-     "source": "https://www.daiwair.co.jp/td_download.cgi?c=5805&i=3274037",
+     "reponse": "Oui : la marge dépasse 11 % sur le semestre et la prévision annuelle implique environ 10,8 %.",
+     "preuve": "S1 : 17,9 Md¥ de résultat opérationnel pour 160,1 Md¥ de CA ; prévision 36,0 Md¥ pour 333,0 Md¥.",
+     "source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261111572898.pdf",
      "prochain": "Résultats du premier semestre"
     },
     {
@@ -1368,10 +1372,10 @@
     },
     {
      "q": "Les câbles optiques pour data centers (e-Ribbon) prennent-ils vraiment pied en Amérique du Nord, et à quelle vitesse ?",
-     "etat": "nc",
-     "reponse": "Le plan 2030 vise l'Amérique du Nord, l'Europe et l'Asie pour e-Ribbon, mais aucun chiffre de ventes à l'étranger par produit n'a été trouvé.",
-     "preuve": "Plan SWCC 2030 : objectif d'environ 20 % du CA à l'international en 2030.",
-     "source": "https://daiwair.webcdn.stream.ne.jp/www11/daiwair/qlviewer/pdf/2603025805x1edV2tC7.pdf",
+     "etat": "watch",
+     "reponse": "Les câbles optiques pour data centers américains font partie des moteurs du semestre, mais sans chiffre publié sur leur poids.",
+     "preuve": "Commentaire de résultats du S1 : croissance des câbles optiques pour data centers aux États-Unis.",
+     "source": "https://news.mynavi.jp/techplus/article/20261113-5316404/",
      "prochain": "Présentation des résultats semestriels"
     },
     {

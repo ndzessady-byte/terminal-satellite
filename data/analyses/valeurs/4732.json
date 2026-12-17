@@ -3,8 +3,8 @@
  "nom": "USS",
  "pays": "JP",
  "secteur": "Enchères de voitures d'occasion",
- "cours": 1849.0,
- "coursLe": "2026-11-06",
+ "cours": 1777.0,
+ "coursLe": "2026-12-17",
  "devise": "JPY",
  "capi": "environ 815 Md¥ (environ 4,6 Md€)",
  "per26": 18.4,
@@ -14,20 +14,20 @@
  "risque": "Croissance attendue modeste (environ +5 % de CA prévu), dépendance aux acheteurs étrangers des voitures exportées (sanctions, droits de douane, change), tendance de court terme baissière.",
  "faits": [
   {
+   "d": "10/11",
+   "t": "S1 (avril à septembre) : CA 62,8 Md¥ (+16,3 %), résultat opérationnel 32,2 Md¥ (+12,1 %), bénéfice net 21,8 Md¥ (+9,3 %). La marge opérationnelle recule un peu, à 51,3 % contre 53,2 %."
+  },
+  {
+   "d": "10/11",
+   "t": "Prévisions annuelles relevées une deuxième fois : CA 123,6 Md¥ (121,8 avant), résultat ordinaire 64,4 Md¥ (63,4 avant), bénéfice net 43,3 Md¥ (42,6 avant). Dividende annuel prévu relevé à 57,20 ¥ (56,40 ¥ avant)."
+  },
+  {
+   "d": "10/11",
+   "t": "Sur six mois, les voitures présentées aux enchères progressent de 9,5 % ; taux de vente du semestre 65,8 %."
+  },
+  {
    "d": "05/10",
    "t": "Enchères du T2 (juillet à septembre) : voitures présentées +14,7 %, voitures vendues +8,5 %, taux de vente 64,8 % contre 68,6 % un an plus tôt."
-  },
-  {
-   "d": "02/10",
-   "t": "La société annonce la fin d'une opération de rachat d'actions propres."
-  },
-  {
-   "d": "04/08",
-   "t": "T1 : CA 31,3 Md¥ (+14,1 %), résultat opérationnel +9,8 %, bénéfice net 10,9 Md¥ (environ +7 %), records ; prévisions annuelles et dividende relevés (montants non lus)."
-  },
-  {
-   "d": "06/07",
-   "t": "Volumes d'enchères du T1 en hausse (données mensuelles publiées par la société)."
   }
  ],
  "pub": "2026-11-10",
@@ -37,118 +37,6 @@
  "yahoo": "4732.T",
  "compte": "CTO",
  "histo": [
-  [
-   "10/10",
-   1699.0
-  ],
-  [
-   "14/10",
-   1694.5
-  ],
-  [
-   "15/10",
-   1710.0
-  ],
-  [
-   "16/10",
-   1693.0
-  ],
-  [
-   "17/10",
-   1705.5
-  ],
-  [
-   "20/10",
-   1694.5
-  ],
-  [
-   "21/10",
-   1696.0
-  ],
-  [
-   "22/10",
-   1710.5
-  ],
-  [
-   "23/10",
-   1715.5
-  ],
-  [
-   "24/10",
-   1715.5
-  ],
-  [
-   "27/10",
-   1720.0
-  ],
-  [
-   "28/10",
-   1701.0
-  ],
-  [
-   "29/10",
-   1685.5
-  ],
-  [
-   "30/10",
-   1692.5
-  ],
-  [
-   "31/10",
-   1702.0
-  ],
-  [
-   "04/11",
-   1695.5
-  ],
-  [
-   "05/11",
-   1710.0
-  ],
-  [
-   "06/11",
-   1696.5
-  ],
-  [
-   "07/11",
-   1722.0
-  ],
-  [
-   "10/11",
-   1725.0
-  ],
-  [
-   "11/11",
-   1720.0
-  ],
-  [
-   "12/11",
-   1698.5
-  ],
-  [
-   "13/11",
-   1692.0
-  ],
-  [
-   "14/11",
-   1716.5
-  ],
-  [
-   "17/11",
-   1723.0
-  ],
-  [
-   "18/11",
-   1690.0
-  ],
-  [
-   "19/11",
-   1696.5
-  ],
-  [
-   "20/11",
-   1695.0
-  ],
   [
    "21/11",
    1715.0
@@ -1075,16 +963,128 @@
   ],
   [
    "06/11",
-   1849.0
+   1824.5
+  ],
+  [
+   "09/11",
+   1860.0
+  ],
+  [
+   "10/11",
+   1851.0
+  ],
+  [
+   "11/11",
+   1833.0
+  ],
+  [
+   "12/11",
+   1847.5
+  ],
+  [
+   "13/11",
+   1868.5
+  ],
+  [
+   "16/11",
+   1859.0
+  ],
+  [
+   "17/11",
+   1826.0
+  ],
+  [
+   "18/11",
+   1822.0
+  ],
+  [
+   "19/11",
+   1829.5
+  ],
+  [
+   "20/11",
+   1806.0
+  ],
+  [
+   "24/11",
+   1783.5
+  ],
+  [
+   "25/11",
+   1835.0
+  ],
+  [
+   "26/11",
+   1835.0
+  ],
+  [
+   "27/11",
+   1832.5
+  ],
+  [
+   "30/11",
+   1819.5
+  ],
+  [
+   "01/12",
+   1798.0
+  ],
+  [
+   "02/12",
+   1801.0
+  ],
+  [
+   "03/12",
+   1761.5
+  ],
+  [
+   "04/12",
+   1761.0
+  ],
+  [
+   "07/12",
+   1796.0
+  ],
+  [
+   "08/12",
+   1771.5
+  ],
+  [
+   "09/12",
+   1792.0
+  ],
+  [
+   "10/12",
+   1803.5
+  ],
+  [
+   "11/12",
+   1806.0
+  ],
+  [
+   "14/12",
+   1793.0
+  ],
+  [
+   "15/12",
+   1784.5
+  ],
+  [
+   "16/12",
+   1773.0
+  ],
+  [
+   "17/12",
+   1777.0
   ]
  ],
  "perf": {
-  "m1": 2.5,
-  "m3": -6.7,
-  "m12": 7.8
+  "m1": -2.7,
+  "m3": -7.3,
+  "m12": 3.5
  },
  "analyse": {
-  "majLe": "2026-10-28",
+  "majLe": "2026-12-17",
   "verdict": "USS est une entreprise de très grande qualité : quasi-monopole de fait sur les enchères professionnelles de voitures d'occasion au Japon, marge opérationnelle supérieure à 50 %, pas de dette et une politique de redistribution très généreuse. La croissance est lente mais régulière (bénéfice net +10 à 14 % par an ces trois dernières années, en partie grâce aux rachats d'actions). Autour de 18 fois les bénéfices attendus, le prix est correct sans être bon marché ; le principal risque vient de l'export, qui soutient les prix des voitures vendues.",
   "conviction": "moyenne",
   "revisions": "En hausse : la société a relevé ses prévisions annuelles et son dividende le 04/08 après un T1 record (montants exacts non lus). Le consensus MarketScreener (6 analystes) attend un bénéfice net de 44,4 Md¥ pour l'exercice en cours (contre 41,6 Md¥ guidés en mai) et 45,6 Md¥ pour le suivant. Objectif moyen 2 197 ¥ (environ +22 %).",
@@ -1100,21 +1100,35 @@
    "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 61 Md¥ / valeur d'entreprise de 718 Md¥) d'environ 8,5 % et rendement du capital d'environ 31 % (Stockopedia) : profil favorable sur la formule magique."
   },
   "tech": {
-   "cours": 1849.0,
-   "coursLe": "2026-11-06",
-   "mm50": 1868.83,
-   "mm200": 1834.76,
-   "rsi14": 53.8,
+   "cours": 1777.0,
+   "coursLe": "2026-12-17",
+   "mm50": 1808.25,
+   "mm200": 1841.44,
+   "rsi14": 43.9,
    "haut52": 2064.0,
    "bas52": 1643.5,
    "support": 1795,
    "resistance": 1910,
-   "tendance": "neutre",
-   "stade": 3,
-   "lecture": "Cours de 1 849,00 en dessous de sa moyenne 50 jours (1 868,83) et au-dessus de sa moyenne 200 jours (1 834,76). RSI 53,8 : élan neutre. Il se situe à 49 % de sa fourchette sur un an (de 1 643,50 à 2 064,00), performance sur 12 mois de 7,8 %. Clôture du 06/11/2026.",
+   "tendance": "baissiere",
+   "stade": 4,
+   "lecture": "Cours de 1 777,00 en dessous de sa moyenne 50 jours (1 808,25) et en dessous de sa moyenne 200 jours (1 841,44). RSI 43,9 : élan neutre. Il se situe à 32 % de sa fourchette sur un an (de 1 643,50 à 2 064,00), performance sur 12 mois de 3,5 %. Clôture du 17/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "10/11",
+    "fait": "S1 record (CA +16,3 %, résultat opérationnel +12,1 %, bénéfice net +9,3 %) et deuxième relèvement des prévisions de l'année et du dividende.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Les volumes continuent de porter les commissions et la direction relève encore ses objectifs : le cœur de la thèse tient. La marge reste très élevée mais baisse un peu, car le CA progresse plus vite que les profits (activités annexes moins rentables)."
+   },
+   {
+    "d": "10/11",
+    "fait": "Dividende annuel prévu porté de 56,40 ¥ à 57,20 ¥ (28,20 ¥ au S1, 29,00 ¥ en fin d'année).",
+    "impact": "positif",
+    "horizon": "long",
+    "lecture": "La politique de retour aux actionnaires reste généreuse et le dividende continue de monter chaque année."
+   },
    {
     "d": "05/10",
     "fait": "Au T2, le nombre de voitures présentées aux enchères progresse de 14,7 % et le nombre de voitures vendues de 8,5 %, mais le taux de vente recule à 64,8 % contre 68,6 %.",
@@ -1128,20 +1142,6 @@
     "impact": "positif",
     "horizon": "moyen",
     "lecture": "Confirme que la prévision de mai (bénéfice net +0,6 %) était prudente ; les volumes restent bien orientés."
-   },
-   {
-    "d": "12/05",
-    "fait": "Exercice record, rachat d'actions de 18 Md¥ et 100 % du bénéfice redistribué sur l'exercice (dividendes et rachats).",
-    "impact": "positif",
-    "horizon": "long",
-    "lecture": "Le cœur de la thèse : une machine à cash qui rend presque tout à ses actionnaires et réduit son nombre d'actions."
-   },
-   {
-    "d": "12/05",
-    "fait": "Prévision initiale prudente : CA +5,2 %, résultat opérationnel +1,9 %, bénéfice net +0,6 % ; la direction cite la situation en Iran comme incertitude.",
-    "impact": "negatif",
-    "horizon": "court",
-    "lecture": "L'export (dont le Moyen-Orient) pèse sur les prix des voitures vendues et donc sur l'activité ; c'est le risque principal à surveiller."
    }
   ],
   "scenarios": [
@@ -1187,6 +1187,9 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://s.kabutan.jp/news/k202608040084/",
+   "https://www.rttnews.com/3712256/uss-co-ltd-h1-profit-advances.aspx",
+   "https://quartr.com/events/uss-co-ltd-4732-q2-2027_F4WrbOc7",
    "https://www.ad-hoc-news.de/boerse/news/nebenwerte/uss-reported-108-5-percent-q2-transactions-as-uss-stock-awaits-november-10-results/70407144",
    "https://japanir.jp/en/company/company-4732/",
    "https://finance.biggo.jp/news/jpx_tdnet_140120260512524281",
@@ -1213,7 +1216,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "USS organise chaque semaine des enchères de voitures d'occasion réservées aux professionnels de l'automobile au Japon, dans de grands centres et en ligne. Concrètement, un concessionnaire qui a repris la voiture d'un client la confie à USS, qui la fait inspecter puis la vend en quelques secondes à un autre garage ou à un exportateur ; USS touche une commission du vendeur et de l'acheteur. Le groupe reprend aussi des voitures aux particuliers (enseigne Rabbit) et recycle des véhicules.",
@@ -1321,7 +1324,7 @@
    "Les enchères en ligne et les plateformes concurrentes peuvent-elles faire baisser les commissions de USS ?"
   ],
   "suivi": {
-   "le": "2026-10-28",
+   "le": "2026-12-17",
    "bilan": "Les trois conditions tiennent ; le point à surveiller reste l'export, qui n'a pas encore pesé sur les volumes.",
    "croire": [
     {
@@ -1335,17 +1338,17 @@
     {
      "c": "Que le nombre de voitures mises aux enchères reste stable ou en hausse, même si la demande à l'export (Moyen-Orient, Afrique, Russie, Asie) se tasse.",
      "etat": "ok",
-     "reponse": "Oui : les volumes du T2 sont encore en hausse, mais le taux de vente baisse, ce qui demande de surveiller la demande.",
-     "preuve": "T2 : voitures présentées +14,7 %, vendues +8,5 %, taux de vente 64,8 % contre 68,6 %.",
+     "reponse": "Oui : les volumes du semestre sont en hausse et la société relève ses prévisions ; le taux de vente reste sous son niveau d'il y a un an.",
+     "preuve": "Six mois : voitures présentées +9,5 % ; taux de vente du semestre 65,8 % ; prévision de CA relevée à 123,6 Md¥.",
      "source": "https://japanir.jp/en/company/company-4732/",
      "prochain": "Statistiques mensuelles d'enchères"
     },
     {
      "c": "Que la politique de retour aux actionnaires reste aussi généreuse (au moins 60 % du bénéfice en dividendes et au moins 100 % redistribués sur trois ans avec les rachats d'actions).",
      "etat": "ok",
-     "reponse": "Oui : la politique a même été légèrement renforcée en août.",
-     "preuve": "Ratio de distribution de 61,4 % sur 2025-2026, 100 % redistribués avec les rachats, rachat de 18 Md¥ annoncé ; ratio relevé le 04/08.",
-     "source": "https://www.tipranks.com/news/company-announcements/uss-co-lifts-earnings-and-dividend-forecasts-on-strong-auction-performance",
+     "reponse": "Oui : le dividende prévu est encore relevé avec le bénéfice.",
+     "preuve": "Dividende annuel prévu 57,20 ¥ contre 56,40 ¥ (28,20 ¥ au S1, 29,00 ¥ en fin d'année).",
+     "source": "https://quartr.com/events/uss-co-ltd-4732-q2-2027_F4WrbOc7",
      "prochain": "Résultats annuels de mai 2027"
     }
    ],

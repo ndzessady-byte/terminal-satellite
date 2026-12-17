@@ -3,6 +3,13 @@
   "aVerifier": "Moyenne 200 jours non lue. Couverture des interets, F-score de Piotroski et multiples des concurrents non trouves. PER 2026 : 18,7 chez Zonebourse contre 15,2 chez Boursorama (definitions de BPA differentes). Date de fin du rachat d'actions (9/10) lue sur un site secondaire, a confirmer. Objectif moyen des analystes (45,36 €) date du 18/08.",
   "actu": [
    {
+    "d": "14/12",
+    "fait": "Barclays baisse légèrement son objectif (49 € contre 51 €) en restant positif ; aucune raison publiée.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Petit ajustement sans changement de fond. Le prochain vrai rendez-vous est le 23/02/2027, avec la dette nette et la marge de fin d'année."
+   },
+   {
     "d": "26/10",
     "fait": "Jefferies garde sa recommandation positive après le T3, sans changer son objectif de cours (une seule source, montant non repris).",
     "impact": "neutre",
@@ -22,13 +29,6 @@
     "impact": "neutre",
     "horizon": "court",
     "lecture": "Rien sur l'activité ; le point qui compte reste le chiffre d'affaires du T3 le 22/10."
-   },
-   {
-    "d": "30/09",
-    "fait": "Selon une seule source, ING garde sa recommandation à l'achat et relève nettement son objectif de cours après le premier semestre. Montants non repris faute de seconde source.",
-    "impact": "positif",
-    "horizon": "court",
-    "lecture": "Un analyste de plus voit le redressement des marges ; le vrai test reste le point d'activité du T3 le 22/10."
    }
   ],
   "cadres": [
@@ -52,7 +52,7 @@
    "score": 6,
    "valo": "PER 18,7 en 2026 et 15,8 en 2027 ; VE/EBITDA 8,9 puis 8,0 ; rendement du flux de tresorerie libre d'environ 4 % ; dividende 2,8 %. Moyenne 2021-2025 : PER d'environ 17 et VE/EBITDA d'environ 8,2. L'action est donc un peu au dessus de sa moyenne historique. Multiples des concurrents non verifies."
   },
-  "majLe": "2026-10-28",
+  "majLe": "2026-12-17",
   "revisions": "Non trouvé. Objectif moyen des analystes 45,36 € (Boursorama).",
   "scenarios": [
    {
@@ -89,6 +89,10 @@
    }
   ],
   "sources": [
+   "https://mfn.se/all/a/aalberts-n-v",
+   "https://aalberts.com/investors/financial-calendar",
+   "https://goldesel.de/aktien/news/aalberts-aktie-barclays-senkt-kursziel-auf-49-euro",
+   "https://www.beursgenoten.nl/koersen/euronext-aandelen-amsterdam/aalberts/adviezen/0",
    "https://www.trivano.com/aandeel/aalberts.319-103.beleggingsadvies",
    "https://cashcow.nl/beursblik-kbc-securities-verhoogt-koersdoel-aalberts-stevig/",
    "https://www.globenewswire.com/news-release/2026/10/22/3386031/0/en/aalberts-n-v-aalberts-reports-third-quarter-2026-results.html",
@@ -107,15 +111,15 @@
    "https://www.ad-hoc-news.de/boerse/news/corporate-news/aalberts-stock-heads-into-the-open-after-a-0-34-percent-gain/70163450"
   ],
   "tech": {
-   "bas52": 26.2,
-   "cours": 40.18,
-   "coursLe": "2026-11-06",
+   "bas52": 27.72,
+   "cours": 39.46,
+   "coursLe": "2026-12-16",
    "haut52": 45.08,
-   "lecture": "Cours de 40,18 en dessous de sa moyenne 50 jours (41,89) et au-dessus de sa moyenne 200 jours (38,12). RSI 40,7 : élan neutre. Il se situe à 74 % de sa fourchette sur un an (de 26,20 à 45,08), performance sur 12 mois de 47,3 %. Clôture du 06/11/2026.",
-   "mm200": 38.12,
-   "mm50": 41.89,
+   "lecture": "Cours de 39,46 en dessous de sa moyenne 50 jours (40,83) et au-dessus de sa moyenne 200 jours (38,97). RSI 43,9 : élan neutre. Il se situe à 68 % de sa fourchette sur un an (de 27,72 à 45,08), performance sur 12 mois de 41,1 %. Clôture du 16/12/2026.",
+   "mm200": 38.97,
+   "mm50": 40.83,
    "resistance": 45.5,
-   "rsi14": 40.7,
+   "rsi14": 43.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 3,
    "support": 38.78,
@@ -157,13 +161,21 @@
     "point": "chine-usa"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "4,5 Md€",
- "cours": 40.18,
- "coursLe": "2026-11-06",
+ "cours": 39.46,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
+  {
+   "d": "14/12",
+   "t": "Barclays baisse son objectif de cours de 51 à 49 € et garde sa recommandation positive (Surpondérer)."
+  },
+  {
+   "d": "09/12",
+   "t": "Aucun communiqué de la société depuis le T3 du 22/10. Résultats annuels 2026 prévus le 23/02/2027."
+  },
   {
    "d": "26/10",
    "t": "Jefferies garde sa recommandation positive après le T3, sans changer son objectif (une seule source)."
@@ -171,129 +183,9 @@
   {
    "d": "22/10",
    "t": "KBC Securities relève son objectif de 39 à 49 € (Accumuler) ; Degroof Petercam relève aussi le sien."
-  },
-  {
-   "d": "22/10",
-   "t": "T3 : CA 823,3 M€, croissance organique +13,0 % (contre +7,1 % au T2), EBITA 113,8 M€ (marge 13,8 %). Perspectives 2026 maintenues : croissance organique et marge en hausse."
-  },
-  {
-   "d": "22/10",
-   "t": "Rachat d'actions terminé le 09/10 : 2 068 007 actions pour 75 M€, qui seront annulées."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   27.58
-  ],
-  [
-   "03/11",
-   27.32
-  ],
-  [
-   "04/11",
-   26.54
-  ],
-  [
-   "05/11",
-   26.7
-  ],
-  [
-   "06/11",
-   26.16
-  ],
-  [
-   "07/11",
-   26.04
-  ],
-  [
-   "10/11",
-   26.6
-  ],
-  [
-   "11/11",
-   26.98
-  ],
-  [
-   "12/11",
-   27.28
-  ],
-  [
-   "13/11",
-   27.94
-  ],
-  [
-   "14/11",
-   27.18
-  ],
-  [
-   "17/11",
-   26.62
-  ],
-  [
-   "18/11",
-   26.2
-  ],
-  [
-   "19/11",
-   26.4
-  ],
-  [
-   "20/11",
-   26.24
-  ],
-  [
-   "21/11",
-   26.32
-  ],
-  [
-   "24/11",
-   26.9
-  ],
-  [
-   "25/11",
-   27.54
-  ],
-  [
-   "26/11",
-   27.66
-  ],
-  [
-   "27/11",
-   27.76
-  ],
-  [
-   "28/11",
-   27.7
-  ],
-  [
-   "01/12",
-   27.82
-  ],
-  [
-   "02/12",
-   27.3
-  ],
-  [
-   "03/12",
-   27.32
-  ],
-  [
-   "04/12",
-   28.28
-  ],
-  [
-   "05/12",
-   28.64
-  ],
-  [
-   "08/12",
-   28.66
-  ],
-  [
-   "09/12",
-   28.5
-  ],
   [
    "10/12",
    28.04
@@ -1221,6 +1113,118 @@
   [
    "06/11",
    40.18
+  ],
+  [
+   "09/11",
+   41.02
+  ],
+  [
+   "10/11",
+   41.3
+  ],
+  [
+   "11/11",
+   42.32
+  ],
+  [
+   "12/11",
+   41.68
+  ],
+  [
+   "13/11",
+   41.18
+  ],
+  [
+   "16/11",
+   40.34
+  ],
+  [
+   "17/11",
+   40.0
+  ],
+  [
+   "18/11",
+   40.02
+  ],
+  [
+   "19/11",
+   40.4
+  ],
+  [
+   "20/11",
+   38.5
+  ],
+  [
+   "23/11",
+   40.16
+  ],
+  [
+   "24/11",
+   38.78
+  ],
+  [
+   "25/11",
+   37.98
+  ],
+  [
+   "26/11",
+   39.12
+  ],
+  [
+   "27/11",
+   39.72
+  ],
+  [
+   "30/11",
+   40.22
+  ],
+  [
+   "01/12",
+   40.56
+  ],
+  [
+   "02/12",
+   40.84
+  ],
+  [
+   "03/12",
+   41.5
+  ],
+  [
+   "04/12",
+   41.06
+  ],
+  [
+   "07/12",
+   40.8
+  ],
+  [
+   "08/12",
+   41.0
+  ],
+  [
+   "09/12",
+   41.52
+  ],
+  [
+   "10/12",
+   40.8
+  ],
+  [
+   "11/12",
+   39.62
+  ],
+  [
+   "14/12",
+   39.9
+  ],
+  [
+   "15/12",
+   39.3
+  ],
+  [
+   "16/12",
+   39.46
   ]
  ],
  "nom": "Aalberts",
@@ -1229,12 +1233,12 @@
  "per26": 18.7,
  "per27": 15.8,
  "perf": {
-  "m1": -3.2,
-  "m3": -9.4,
-  "m12": 47.3
+  "m1": -1.3,
+  "m3": -3.0,
+  "m12": 41.1
  },
- "pub": "2026-10-22",
- "pubLabel": "Point d'activité du T3",
+ "pub": "2027-02-23",
+ "pubLabel": "Résultats annuels 2026",
  "risque": "Bâtiment cyclique et exposition au cycle des semi-conducteurs ; certains analystes restent négatifs.",
  "secteur": "Équipements industriels",
  "societe": {

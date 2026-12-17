@@ -3,6 +3,20 @@
   "aVerifier": "Moyenne mobile 200 jours non confirmée (Investing affichait 33,51 € le 09/09, chiffre incohérent avec une moyenne 100 jours de 37,92 € chez Zonebourse, donc écarté). RSI 14 calculé par nous en moyenne simple sur les clôtures Investing, pas lu sur un site. ROE estimée par calcul. Prix exact de Sand Cherry et taille totale du programme de rachat d'actions non confirmés. Date des résultats semestriels à confirmer. Piotroski non calculable faute de bilan détaillé.",
   "actu": [
    {
+    "d": "03/12",
+    "fait": "Rebond du titre après une ouverture en baisse ; analystes partagés mais positifs sur la valorisation.",
+    "impact": "positif",
+    "horizon": "court",
+    "lecture": "Le marché juge que le pire est passé ; il faudra le confirmer avec le CA du T3 le 01/02/2027."
+   },
+   {
+    "d": "02/12",
+    "fait": "Semestre faible (marge 9,1 %, bénéfice -41 %, trésorerie consommée par un changement de système informatique), mais objectif annuel de marge resserré autour de 12 % et prises de commandes jugées fortes d'ici la fin d'année.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "La rentabilité tient mieux que l'activité, mais la marge reste loin des 14 à 16 % visés pour 2030 ; le second semestre doit porter une forte remontée."
+   },
+   {
     "d": "30/10",
     "fait": "Le titre gagne environ 5,4 % en séance, vers 34,2 €, au lendemain du CA semestriel.",
     "impact": "positif",
@@ -15,20 +29,6 @@
     "impact": "positif",
     "horizon": "court",
     "lecture": "Premiers signes que le point bas est passé (activité, carnet, IA), mais la croissance reste quasi nulle hors effet jours et les prix baissent encore : le redressement n'est pas encore prouvé."
-   },
-   {
-    "d": "29/10",
-    "fait": "Marge opérationnelle récurrente du S1 attendue vers 9,1 %, alors que l'objectif annuel de 11 à 13 % est confirmé ; États-Unis et Royaume-Uni toujours en net recul ; France vers +5 %, Allemagne, Suisse et Autriche vers -5 %.",
-    "impact": "negatif",
-    "horizon": "moyen",
-    "lecture": "Pour tenir l'objectif, le S2 devra être nettement plus rentable que le S1 : la marge, point le plus fragile de la thèse, se jouera le 02/12 et au S2."
-   },
-   {
-    "d": "29/10",
-    "fait": "CA du 1er semestre 2026/27 publié : activité stable et objectifs annuels confirmés selon ABC Bourse ; une dépêche parle d'un semestre difficile et d'un nouveau souffle cherché dans l'IA. Communiqué officiel pas encore consulté.",
-    "impact": "neutre",
-    "horizon": "court",
-    "lecture": "Pas de nouvelle baisse des objectifs, ce qui écarte le pire. Mais une activité seulement stable ne montre pas encore la reprise que la thèse attend ; taux d'activité, prix et croissance organique à vérifier dans le communiqué."
    }
   ],
   "cadres": [
@@ -52,7 +52,7 @@
    "score": 6,
    "valo": "Au cours de 29,8 € : PER d'environ 9,4 fois pour 2026/27 et 8,1 fois pour 2027/28 (bénéfices par action de 3,17 € et 3,68 € selon Zonebourse), contre une moyenne d'environ 17 fois sur les cinq exercices 2021/22 à 2025/26 (18 ; 17,7 ; 20,7 ; 15,7 ; 13,7). Valeur d'entreprise sur EBITDA d'environ 4,7 fois pour 2026/27 et rendement du flux de trésorerie disponible proche de 13 % (Zonebourse). C'est l'une des valorisations les plus basses du secteur des services informatiques en France."
   },
-  "majLe": "2026-10-30",
+  "majLe": "2026-12-17",
   "revisions": "Stables : BPA 2026 attendu à 3,35 €, identique il y a 1 et 3 mois ; 3,28 € en 2027 (Boursorama).",
   "scenarios": [
    {
@@ -89,6 +89,9 @@
    }
   ],
   "sources": [
+   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-03-wavestone-se-reprend-les-analystes-partages-sur-le-rebond.html",
+   "https://www.abcbourse.com/marches/wavestone-affiche-une-marge-operationnelle-recurrente-de-9-1-au-1er-semestre_707032",
+   "https://www.abcbourse.com/marches/1er-semestre-202627-marge-operationnelle-recurrente-de-9-1-resultat-net-imp_707025",
    "https://www.boursorama.com/bourse/actualites/wavestone-chiffre-d-affaires-stable-au-1er-semestre-2026-27-457-2-m-eur-confirmation-des-objectifs-2026-27-revises-2a2174bd6e16e0f3c5faab8553506b1a",
    "https://www.webdisclosure.fr/press-release/wavestone-epa-wave-chiffre-daffaires-stable-au-1er-semestre-202627-4572-m-eur-confirmation-des-objectifs-202627-revises-Nahja90fZ9L",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-29-wavestone-cherche-un-nouveau-souffle-dans-lia-apres-un-semestre-difficile.html",
@@ -111,14 +114,14 @@
   ],
   "tech": {
    "bas52": 28.95,
-   "cours": 33.55,
-   "coursLe": "2026-11-06",
+   "cours": 40.65,
+   "coursLe": "2026-12-16",
    "haut52": 61.8,
-   "lecture": "Cours de 33,55 au-dessus de sa moyenne 50 jours (30,97) et en dessous de sa moyenne 200 jours (40,49). RSI 60,1 : élan neutre. Il se situe à 14 % de sa fourchette sur un an (de 28,95 à 61,80), performance sur 12 mois de -34,3 %. Clôture du 06/11/2026.",
-   "mm200": 40.49,
-   "mm50": 30.97,
+   "lecture": "Cours de 40,65 au-dessus de sa moyenne 50 jours (34,02) et au-dessus de sa moyenne 200 jours (38,43). RSI 78,3 : élan fort. Il se situe à 36 % de sa fourchette sur un an (de 28,95 à 61,80), performance sur 12 mois de -26,6 %. Clôture du 16/12/2026.",
+   "mm200": 38.43,
+   "mm50": 34.02,
    "resistance": 31.65,
-   "rsi14": 60.1,
+   "rsi14": 78.3,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 28.65,
@@ -147,143 +150,31 @@
     "point": "france"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "730 M€",
- "cours": 33.55,
- "coursLe": "2026-11-06",
+ "cours": 40.65,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
+   "d": "03/12",
+   "t": "Le titre perd environ 7 % en matinée puis termine en hausse de 4,37 % à 37 €. Portzamparc reste à l'achat (44 €), TP ICAP Midcap à conserver (49 €). Le titre est vers 42 € le 17/12."
+  },
+  {
+   "d": "02/12",
+   "t": "S1 2026/27 : CA 457,2 M€ (stable, -1 % à périmètre constant), marge opérationnelle récurrente 9,1 % (10,3 %), bénéfice net 18,1 M€ (-41 %) après une dépréciation de 13,1 M€ sur des clients automobiles de Q_PERIOR. Trésorerie nette 20,8 M€ (121,4 M€ fin mars)."
+  },
+  {
+   "d": "02/12",
+   "t": "Objectifs 2026/27 précisés : croissance totale de plus de 2,5 % (avec AI Builders et Sand Cherry), marge opérationnelle récurrente d'environ 12 % (11 à 13 % avant), trésorerie nette d'environ 120 M€ fin mars 2027. Prochain CA le 01/02/2027."
+  },
+  {
    "d": "30/10",
    "t": "Clôture en hausse d'environ 6,6 %, vers 34,5 € : seule nouvelle de la société, le CA semestriel du 29/10."
-  },
-  {
-   "d": "30/10",
-   "t": "Le titre monte d'environ 5,4 %, vers 34,2 € en début d'après-midi, au lendemain du CA semestriel (seule nouvelle de la société)."
-  },
-  {
-   "d": "29/10",
-   "t": "Communiqué officiel du S1 2026/27 : CA 457,2 M€ (458,1 M€), stable en publié et -1 % à périmètre et change constants ; T2 230,2 M€ (+1 % à périmètre et change constants, effet jours de +1,4 %), après -2 % au T1."
-  },
-  {
-   "d": "29/10",
-   "t": "Taux d'activité 72 % (71 % au T1), prix journalier 923 € (-1,6 %), carnet de 4,1 mois (3,6 un an plus tôt), IA 24 % du CA (17 % sur 2025/26). Marge opérationnelle récurrente du S1 attendue vers 9,1 % ; objectifs 2026/27 confirmés (CA de -1 % à légère croissance, marge de 11 à 13 %)."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   51.6
-  ],
-  [
-   "03/11",
-   51.3
-  ],
-  [
-   "04/11",
-   51.3
-  ],
-  [
-   "05/11",
-   50.1
-  ],
-  [
-   "06/11",
-   49.25
-  ],
-  [
-   "07/11",
-   49.05
-  ],
-  [
-   "10/11",
-   50.0
-  ],
-  [
-   "11/11",
-   50.3
-  ],
-  [
-   "12/11",
-   51.1
-  ],
-  [
-   "13/11",
-   51.3
-  ],
-  [
-   "14/11",
-   50.0
-  ],
-  [
-   "17/11",
-   48.6
-  ],
-  [
-   "18/11",
-   48.2
-  ],
-  [
-   "19/11",
-   48.3
-  ],
-  [
-   "20/11",
-   48.05
-  ],
-  [
-   "21/11",
-   48.05
-  ],
-  [
-   "24/11",
-   48.55
-  ],
-  [
-   "25/11",
-   48.5
-  ],
-  [
-   "26/11",
-   48.8
-  ],
-  [
-   "27/11",
-   49.6
-  ],
-  [
-   "28/11",
-   49.95
-  ],
-  [
-   "01/12",
-   50.0
-  ],
-  [
-   "02/12",
-   49.4
-  ],
-  [
-   "03/12",
-   56.3
-  ],
-  [
-   "04/12",
-   57.4
-  ],
-  [
-   "05/12",
-   56.5
-  ],
-  [
-   "08/12",
-   56.7
-  ],
-  [
-   "09/12",
-   57.5
-  ],
   [
    "10/12",
    56.8
@@ -1211,6 +1102,118 @@
   [
    "06/11",
    33.55
+  ],
+  [
+   "09/11",
+   33.7
+  ],
+  [
+   "10/11",
+   34.0
+  ],
+  [
+   "11/11",
+   34.2
+  ],
+  [
+   "12/11",
+   35.4
+  ],
+  [
+   "13/11",
+   35.4
+  ],
+  [
+   "16/11",
+   35.8
+  ],
+  [
+   "17/11",
+   34.45
+  ],
+  [
+   "18/11",
+   33.9
+  ],
+  [
+   "19/11",
+   33.35
+  ],
+  [
+   "20/11",
+   33.0
+  ],
+  [
+   "23/11",
+   33.35
+  ],
+  [
+   "24/11",
+   34.15
+  ],
+  [
+   "25/11",
+   34.05
+  ],
+  [
+   "26/11",
+   34.55
+  ],
+  [
+   "27/11",
+   34.85
+  ],
+  [
+   "30/11",
+   34.55
+  ],
+  [
+   "01/12",
+   35.4
+  ],
+  [
+   "02/12",
+   35.45
+  ],
+  [
+   "03/12",
+   37.0
+  ],
+  [
+   "04/12",
+   37.2
+  ],
+  [
+   "07/12",
+   37.3
+  ],
+  [
+   "08/12",
+   37.2
+  ],
+  [
+   "09/12",
+   37.3
+  ],
+  [
+   "10/12",
+   37.4
+  ],
+  [
+   "11/12",
+   37.75
+  ],
+  [
+   "14/12",
+   40.15
+  ],
+  [
+   "15/12",
+   41.2
+  ],
+  [
+   "16/12",
+   40.65
   ]
  ],
  "nom": "Wavestone",
@@ -1219,12 +1222,12 @@
  "per26": 9.38,
  "per27": 8.09,
  "perf": {
-  "m1": 15.5,
-  "m3": -2.9,
-  "m12": -34.3
+  "m1": 18.0,
+  "m3": 40.4,
+  "m12": -26.6
  },
- "pub": "2026-12-02",
- "pubLabel": "Résultats semestriels 2026/27",
+ "pub": "2027-02-01",
+ "pubLabel": "CA du T3 2026/27, après la clôture",
  "risque": "Conseil cyclique, -46 % depuis janvier, nouvelle direction.",
  "secteur": "Conseil",
  "societe": {
@@ -1461,10 +1464,10 @@
     {
      "c": "Que la vague de l'IA crée plus de missions de conseil (le groupe vise 25 % d'activité nouvelle) qu'elle n'en détruit.",
      "etat": "watch",
-     "preuve": "S1 2026/27 : IA 24 % du CA, CA total 457,2 M€.",
+     "preuve": "Activités liées à l'IA : 24 % du CA du S1 contre 17 % sur 2025/26.",
      "prochain": "CA du T2 le 29/10/2026",
-     "reponse": "Les activités liées à l'IA montent vite (24 % du CA du S1 contre 17 %), mais le CA total reste stable : l'IA remplace surtout d'autres missions pour l'instant.",
-     "source": "https://www.webdisclosure.fr/press-release/wavestone-epa-wave-chiffre-daffaires-stable-au-1er-semestre-202627-4572-m-eur-confirmation-des-objectifs-202627-revises-Nahja90fZ9L"
+     "reponse": "L'IA pèse 24 % du CA, mais la société reconnaît avoir été lente à saisir la vague ; un plan de redressement en deux volets est lancé.",
+     "source": "https://www.abcbourse.com/marches/1er-semestre-202627-marge-operationnelle-recurrente-de-9-1-resultat-net-imp_707025"
     },
     {
      "c": "Que Wavestone réussisse sa percée aux États-Unis et au Royaume-Uni par acquisitions (400 à 500 M€ prévus d'ici 2030) sans surpayer.",
@@ -1477,21 +1480,21 @@
     {
      "c": "Que la marge remonte de 12,6 % vers 14 à 16 % en 2030 malgré une croissance organique faible.",
      "etat": "ko",
-     "preuve": "Communiqué du 29/10/2026.",
+     "preuve": "Résultat opérationnel récurrent 41,6 M€ (-12 %) au S1 2026/27.",
      "prochain": "Résultats semestriels le 02/12/2026",
-     "reponse": "Toujours dans le mauvais sens : marge du S1 attendue vers 9,1 %, objectif annuel abaissé à 11 à 13 % confirmé. Chiffre définitif le 02/12.",
-     "source": "https://www.webdisclosure.fr/press-release/wavestone-epa-wave-chiffre-daffaires-stable-au-1er-semestre-202627-4572-m-eur-confirmation-des-objectifs-202627-revises-Nahja90fZ9L"
+     "reponse": "Toujours non : 9,1 % au S1 et environ 12 % visés pour l'année, en dessous des 12,6 % de 2025/26.",
+     "source": "https://www.abcbourse.com/marches/1er-semestre-202627-marge-operationnelle-recurrente-de-9-1-resultat-net-imp_707025"
     }
    ],
-   "le": "2026-10-30",
+   "le": "2026-12-17",
    "questions": [
     {
      "etat": "watch",
-     "preuve": "S1 2026/27 : taux d'activité 72 %, prix journalier 923 € (-1,6 %), CA -1 % à périmètre et change constants, T2 +1 %.",
+     "preuve": "Indicateurs du S1 2026/27.",
      "prochain": "CA du T2 le 29/10/2026",
      "q": "Le taux d'occupation des consultants et les prix journaliers remontent-ils, ou la croissance organique reste-t-elle proche de zéro ?",
-     "reponse": "En partie : le taux d'activité remonte à 72 % après 71 % au T1 et le T2 repasse en croissance (+1 % à périmètre et change constants), mais le prix journalier baisse encore et la croissance reste proche de zéro.",
-     "source": "https://www.webdisclosure.fr/press-release/wavestone-epa-wave-chiffre-daffaires-stable-au-1er-semestre-202627-4572-m-eur-confirmation-des-objectifs-202627-revises-Nahja90fZ9L"
+     "reponse": "Taux d'activité stable à 72 %, prix journalier en baisse de 1,6 %, croissance organique de -1 % ; la direction attend un taux d'activité élevé au T3.",
+     "source": "https://www.abcbourse.com/marches/1er-semestre-202627-marge-operationnelle-recurrente-de-9-1-resultat-net-imp_707025"
     },
     {
      "etat": "watch",

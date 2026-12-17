@@ -3,32 +3,32 @@
   "aVerifier": "Cours lu en seance le 28/09 a 11h29 (cloture du 25/09 non lue). Moyenne 200 jours datee du 14/09. RSI de 60 affiche par Boursorama peu coherent avec la baisse recente, a verifier. Plus haut et plus bas annuels differents selon la place (109,20/55,10 € Xetra, 108,40/55,65 € Tradegate). PEG calcule sur la croissance 2025-2028 (environ 9 %/an) car le BPA est quasi plat apres 2026. Couverture des interets sans objet (tresorerie nette), F-score de Piotroski et multiples des concurrents non trouves. Montant du rachat de Meter-Q non verifie.",
   "actu": [
    {
+    "d": "10/12",
+    "fait": "Vote au Bundestag du texte qui fait passer les nouvelles lignes de transport en aérien en priorité. Les grands projets déjà inscrits (SuedLink, SuedOstLink) restent en câbles enterrés.",
+    "impact": "negatif",
+    "horizon": "long",
+    "lecture": "Confirme le point contredit de la thèse pour les futurs projets électriques ; à court terme, les chantiers déjà engagés ne sont pas touchés."
+   },
+   {
+    "d": "16/11",
+    "fait": "Berenberg relève son objectif à 115 € ; le titre repart nettement et atteint fin novembre un plus haut depuis six mois.",
+    "impact": "positif",
+    "horizon": "court",
+    "lecture": "Les analystes restent très partagés (72 € chez Jefferies, 115 € chez Berenberg) : tout se jouera sur les commandes de 2027."
+   },
+   {
+    "d": "12/11",
+    "fait": "Chiffres définitifs du T3 : marges record, trésorerie nette de 262,7 M€, mais commandes sur 9 mois inférieures aux ventes et carnet en baisse sur un an. La direction annonce un bon début 2027 et une première activité aux États-Unis.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "Rien de nouveau sur les marges ; la question du carnet reste entière, et le relais américain est encore petit."
+   },
+   {
     "d": "21/10",
     "fait": "Après le T3, Jefferies garde son opinion Conserver et son objectif de 72 €, en citant la forte baisse des prises de commandes.",
     "impact": "neutre",
     "horizon": "moyen",
     "lecture": "Le débat porte sur le carnet de commandes, pas sur les marges : c'est la condition la plus fragile de la thèse."
-   },
-   {
-    "d": "21/10",
-    "fait": "Objectif 2026 relevé une deuxième fois après un T3 record ; marges portées par la baisse du coût des matières et la transition énergétique. Le carnet recule d'environ un cinquième sur un an ; Jefferies s'interroge sur la durée de ces bénéfices.",
-    "impact": "positif",
-    "horizon": "court",
-    "lecture": "Les marges restent bien au-dessus de la normale visée par la direction, mais la baisse du carnet renforce la crainte d'un sommet de cycle."
-   },
-   {
-    "d": "24/09",
-    "fait": "Berenberg reste positif avec un objectif de 110 € en citant le plan de relance budgetaire allemand, alors que Jefferies (26/08) reste neutre a 72 € en jugeant l'avenir incertain.",
-    "horizon": "court",
-    "impact": "neutre",
-    "lecture": "Ecart tres large entre analystes : le marche attend des signaux concrets (nouvelles commandes, texte de loi) pour trancher."
-   },
-   {
-    "d": "12/08",
-    "fait": "Une filiale rachete Meter-Q Solutions.",
-    "horizon": "moyen",
-    "impact": "neutre",
-    "lecture": "Petite acquisition qui peut diversifier l'activite, montant non verifie."
    }
   ],
   "cadres": [
@@ -52,7 +52,7 @@
    "score": 7,
    "valo": "PER 11,6 en 2026 et 11,3 en 2027 ; VE/EBITDA 5,0 puis 4,4 ; rendement du flux de tresorerie libre de 8,8 % ; dividende 2 %. Moyenne 2021-2025 : PER d'environ 22 et VE/EBITDA d'environ 7,7. L'action est donc nettement moins chere que son historique, ce qui reflete le doute sur les commandes futures. Multiples des concurrents non verifies."
   },
-  "majLe": "2026-10-29",
+  "majLe": "2026-12-17",
   "revisions": "Non trouvé. BPA 2026 attendu vers 5,25 € (onvista), objectif moyen 90 € (wallstreet-online).",
   "scenarios": [
    {
@@ -89,6 +89,12 @@
    }
   ],
   "sources": [
+   "https://www.cleanthinking.de/bundesbedarfsplangesetz/",
+   "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html",
+   "https://stock3.com/news/friedrich-vorwerk-neues-sechsmonatshoch-bestaetigt-den-aufwaertstrend-17416474",
+   "https://goldesel.de/aktien/news/frvorwerk-grp-se-inh-on-aktie-berenberg-hebt-kursziel-erholung-gewinnt-nach-prognoseplus-an-schwung",
+   "https://www.boerse-global.de/friedrich-vorwerk-aktie-zahlen-anleger-zu-viel-fuer-die-rekordmarge/845757",
+   "https://quartr.com/events/friedrich-vorwerk-group-se-vh2-q3-2026_F9aRpRFG",
    "https://www.boerse.de/nachrichten/JEFFERIES-Friedrich-Vorwerk-Group-hold/38680886",
    "https://www.wallstreet-online.de/nachricht/21559142-jefferies-stuft-friedrich-vorwerk-hold",
    "https://onvista.de/news/2026/10-21-roundup-friedrich-vorwerk-und-grossaktionaer-mbb-heben-erneut-jahresziele-0-10-26566672",
@@ -107,18 +113,18 @@
   ],
   "tech": {
    "bas52": 56.75,
-   "cours": 67.05,
-   "coursLe": "2026-11-06",
+   "cours": 86.2,
+   "coursLe": "2026-12-16",
    "haut52": 95.3,
-   "lecture": "Cours de 67,05 en dessous de sa moyenne 50 jours (67,77) et en dessous de sa moyenne 200 jours (71,58). RSI 46,3 : élan neutre. Il se situe à 27 % de sa fourchette sur un an (de 56,75 à 95,30), performance sur 12 mois de -26,0 %. Clôture du 06/11/2026.",
-   "mm200": 71.58,
-   "mm50": 67.77,
+   "lecture": "Cours de 86,20 au-dessus de sa moyenne 50 jours (74,47) et au-dessus de sa moyenne 200 jours (70,80). RSI 61,9 : élan neutre. Il se situe à 76 % de sa fourchette sur un an (de 56,75 à 95,30), performance sur 12 mois de 5,0 %. Clôture du 16/12/2026.",
+   "mm200": 70.8,
+   "mm50": 74.47,
    "resistance": 68.4,
-   "rsi14": 46.3,
+   "rsi14": 61.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 4,
+   "stade": 2,
    "support": 61,
-   "tendance": "baissiere"
+   "tendance": "haussiere"
   },
   "verdict": "Friedrich Vorwerk affiche des resultats records (EBITDA semestriel +70 %, objectif annuel releve a 180 a 200 M€), une tresorerie nette de 212 M€ et une valorisation basse (PER 2026 de 11,6, VE/EBITDA de 5). Mais le cours est en tendance baissiere depuis que l'Allemagne envisage de privilegier les lignes aeriennes aux cables enterres, ce qui menace la croissance future, et le consensus ne voit presque plus de hausse du benefice apres 2026.",
   "zones": {
@@ -149,143 +155,31 @@
     "point": "ormuz"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "1,3 Md€",
- "cours": 67.05,
- "coursLe": "2026-11-06",
+ "cours": 86.2,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
-   "d": "05/11",
-   "t": "Baisse d'environ 5,6 % sans communiqué ni nouvel avis d'analyste ; chiffres définitifs du T3 toujours annoncés pour le 12/11."
+   "d": "10/12",
+   "t": "Le Bundestag vote la réforme du plan de réseau qui donne la priorité aux lignes aériennes sur les câbles enterrés pour les nouveaux projets ; SuedLink et les projets déjà au plan gardent l'enterré. Le Bundesrat doit encore se prononcer."
   },
   {
-   "d": "21/10",
-   "t": "Jefferies reste à Conserver avec un objectif de 72 € : nouveau trimestre record, mais forte baisse des prises de commandes."
+   "d": "16/11",
+   "t": "Berenberg reste à l'achat et relève son objectif de 110 à 115 € ; le titre gagne environ 7 %, vers 78 €. Jefferies reste à Conserver (72 €) fin novembre."
   },
   {
-   "d": "21/10",
-   "t": "Deuxième relèvement de l'objectif 2026 : EBITDA 220 à 230 M€ (180 à 200 M€), CA 760 à 790 M€. T3 provisoire record : CA 228,3 M€ (+13 %), résultat opérationnel près de 81 M€ (51,3 M€). Le titre bondit de 8,8 %."
+   "d": "12/11",
+   "t": "Rapport du T3 publié : chiffres du 21/10 confirmés (9 mois : CA 565,6 M€, EBITDA ajusté 173,4 M€). Commandes 9 mois 451,4 M€ ; carnet 907,2 M€ hors coentreprises (1 245,5 M€ avec), sous l'an dernier. Trésorerie nette 262,7 M€."
   },
   {
-   "d": "21/10",
-   "t": "Carnet après 9 mois d'environ 1,25 Md€, près d'un cinquième de moins qu'un an plus tôt. Chiffres définitifs le 12/11."
+   "d": "12/11",
+   "t": "La direction dit que le volume de projets acquis prépare un bon début 2027 ; coentreprise aux États-Unis (5C-Tech Americas, soudure de pipelines au Texas), premier projet début 2027."
   }
  ],
  "histo": [
-  [
-   "29/10",
-   98.8
-  ],
-  [
-   "30/10",
-   96.7
-  ],
-  [
-   "31/10",
-   93.1
-  ],
-  [
-   "03/11",
-   91.7
-  ],
-  [
-   "04/11",
-   91.8
-  ],
-  [
-   "05/11",
-   92.1
-  ],
-  [
-   "06/11",
-   90.3
-  ],
-  [
-   "07/11",
-   85.9
-  ],
-  [
-   "10/11",
-   90.6
-  ],
-  [
-   "11/11",
-   87.5
-  ],
-  [
-   "12/11",
-   86.3
-  ],
-  [
-   "13/11",
-   87.5
-  ],
-  [
-   "14/11",
-   83.3
-  ],
-  [
-   "17/11",
-   85.2
-  ],
-  [
-   "18/11",
-   84.2
-  ],
-  [
-   "19/11",
-   87.1
-  ],
-  [
-   "20/11",
-   88.6
-  ],
-  [
-   "21/11",
-   85.5
-  ],
-  [
-   "24/11",
-   86.3
-  ],
-  [
-   "25/11",
-   82.6
-  ],
-  [
-   "26/11",
-   83.7
-  ],
-  [
-   "27/11",
-   80.7
-  ],
-  [
-   "28/11",
-   80.3
-  ],
-  [
-   "01/12",
-   76.7
-  ],
-  [
-   "02/12",
-   76.7
-  ],
-  [
-   "03/12",
-   79.1
-  ],
-  [
-   "04/12",
-   84.3
-  ],
-  [
-   "05/12",
-   84.7
-  ],
   [
    "08/12",
    87.0
@@ -1213,6 +1107,118 @@
   [
    "06/11",
    67.05
+  ],
+  [
+   "09/11",
+   71.0
+  ],
+  [
+   "10/11",
+   72.05
+  ],
+  [
+   "11/11",
+   74.65
+  ],
+  [
+   "12/11",
+   73.15
+  ],
+  [
+   "13/11",
+   73.7
+  ],
+  [
+   "16/11",
+   76.35
+  ],
+  [
+   "17/11",
+   76.1
+  ],
+  [
+   "18/11",
+   75.4
+  ],
+  [
+   "19/11",
+   73.15
+  ],
+  [
+   "20/11",
+   69.05
+  ],
+  [
+   "23/11",
+   75.1
+  ],
+  [
+   "24/11",
+   76.0
+  ],
+  [
+   "25/11",
+   76.55
+  ],
+  [
+   "26/11",
+   79.5
+  ],
+  [
+   "27/11",
+   83.8
+  ],
+  [
+   "30/11",
+   85.1
+  ],
+  [
+   "01/12",
+   85.95
+  ],
+  [
+   "02/12",
+   82.9
+  ],
+  [
+   "03/12",
+   83.2
+  ],
+  [
+   "04/12",
+   84.25
+  ],
+  [
+   "07/12",
+   85.65
+  ],
+  [
+   "08/12",
+   82.25
+  ],
+  [
+   "09/12",
+   82.95
+  ],
+  [
+   "10/12",
+   85.45
+  ],
+  [
+   "11/12",
+   81.8
+  ],
+  [
+   "14/12",
+   81.0
+  ],
+  [
+   "15/12",
+   83.25
+  ],
+  [
+   "16/12",
+   86.2
   ]
  ],
  "nom": "Friedrich Vorwerk",
@@ -1221,9 +1227,9 @@
  "per26": 12.5,
  "per27": 12.2,
  "perf": {
-  "m1": 7.9,
-  "m3": -1.5,
-  "m12": -26.0
+  "m1": 13.3,
+  "m3": 30.6,
+  "m12": 5.0
  },
  "pub": "2026-11-12",
  "pubLabel": "Résultats définitifs du T3",
@@ -1435,29 +1441,29 @@
     {
      "c": "Que les marges très élevées de 2025 et 2026 ne sont pas un sommet passager et que la société ne retombera pas dans le creux de 2022-2023.",
      "etat": "watch",
-     "preuve": "21/10/2026 : T3 provisoire et objectif relevé.",
+     "preuve": "EBITDA ajusté 9 mois 173,4 M€ contre 105,8 M€.",
      "prochain": "Point trimestriel T3 le 12/11/2026",
-     "reponse": "Les marges montent encore, mais le carnet baisse d'environ un cinquième sur un an.",
-     "source": "https://onvista.de/news/2026/10-21-roundup-friedrich-vorwerk-und-grossaktionaer-mbb-heben-erneut-jahresziele-0-10-26566672"
+     "reponse": "Les marges restent record (plus de 35 % au T3), en partie grâce aux coentreprises et au coût des matières plus bas ; la baisse du carnet entretient le doute sur leur durée.",
+     "source": "https://www.boerse-global.de/friedrich-vorwerk-aktie-zahlen-anleger-zu-viel-fuer-die-rekordmarge/845757"
     },
     {
      "c": "Que la loi sur la priorité aux câbles enterrés ne sera pas vidée de sa substance.",
      "etat": "ko",
-     "preuve": "Au 18/09/2026, le Bundesbedarfsplangesetz, qui doit abolir la priorité aux câbles enterrés pour les nouveaux réseaux de transport, n'est pas encore adopté ; l'électricité pesait 51,8 % des ventes 2025.",
+     "preuve": "Communiqué du ministère du 11/12/2026 : priorité de principe aux lignes aériennes sur les câbles enterrés.",
      "prochain": "Vote au Bundestag puis au Bundesrat, date non connue",
-     "reponse": "C'est l'inverse qui se prépare : le projet de loi du gouvernement supprime la priorité aux câbles enterrés pour les nouvelles lignes de transport. Il n'est pas encore voté, et les projets déjà engagés comme SuedLink ne sont pas remis en cause dans les sources lues.",
-     "source": "https://www.zfk.de/politik/deutschland/energiegesetze-ticker-deutschland-reiche"
+     "reponse": "Le texte qui supprime la priorité aux câbles enterrés pour les nouvelles lignes de transport a été voté au Bundestag le 10/12 ; seuls les projets déjà au plan, comme SuedLink, la gardent. Le Bundesrat doit encore se prononcer.",
+     "source": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html"
     }
    ],
-   "le": "2026-10-22",
+   "le": "2026-12-17",
    "questions": [
     {
      "etat": "watch",
-     "preuve": "S1 2026 : prises de commandes 321,2 M€ (+45,8 %) pour un CA de 337,3 M€ ; carnet 1 005,3 M€ fin juin 2026 (-9,0 % sur un an).",
+     "preuve": "Commandes 9 mois 451,4 M€ pour 565,6 M€ de CA ; carnet 907,2 M€ au 30/09 (environ 1 Md€ fin juin).",
      "prochain": "Point trimestriel T3 le 12/11/2026",
      "q": "Le carnet de commandes (environ 1 Md€ fin 2025, en baisse sur un an) se reconstitue-t-il assez vite pour soutenir la croissance ?",
-     "reponse": "Pas encore tout à fait : les prises de commandes rebondissent nettement mais restent un peu sous le chiffre d'affaires, donc le carnet continue de baisser sur un an. Des commandes arrivent (ex. une conduite d'hydrogène de 24 km Emden-Leer en juillet) mais pas au rythme des grosses années.",
-     "source": "https://de.marketscreener.com/boerse-nachrichten/friedrich-vorwerk-13-08-2026-halbjahresfinanzbericht-2026-202-kb-ce7859d9d88cf12d"
+     "reponse": "Pas encore : sur 9 mois, les commandes restent inférieures aux ventes et le carnet hors coentreprises tombe à 907 M€ ; la direction parle d'un bon début 2027.",
+     "source": "https://www.boerse-global.de/friedrich-vorwerk-aktie-zahlen-anleger-zu-viel-fuer-die-rekordmarge/845757"
     },
     {
      "etat": "ok",

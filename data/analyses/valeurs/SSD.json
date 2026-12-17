@@ -3,8 +3,8 @@
  "nom": "Simpson Manufacturing",
  "pays": "US",
  "secteur": "Industrie (produits de construction)",
- "cours": 195.905,
- "coursLe": "2026-11-06",
+ "cours": 181.8,
+ "coursLe": "2026-12-16",
  "devise": "USD",
  "capi": "7,0 Md USD (environ 6,2 Md EUR)",
  "per26": null,
@@ -37,114 +37,6 @@
  "yahoo": "SSD",
  "compte": "CTO",
  "histo": [
-  [
-   "27/10",
-   175.85
-  ],
-  [
-   "28/10",
-   186.43
-  ],
-  [
-   "29/10",
-   179.49
-  ],
-  [
-   "30/10",
-   174.76
-  ],
-  [
-   "31/10",
-   176.5
-  ],
-  [
-   "03/11",
-   173.74
-  ],
-  [
-   "04/11",
-   173.39
-  ],
-  [
-   "05/11",
-   169.67
-  ],
-  [
-   "06/11",
-   168.52
-  ],
-  [
-   "07/11",
-   170.76
-  ],
-  [
-   "10/11",
-   168.94
-  ],
-  [
-   "11/11",
-   167.96
-  ],
-  [
-   "12/11",
-   167.94
-  ],
-  [
-   "13/11",
-   166.32
-  ],
-  [
-   "14/11",
-   164.17
-  ],
-  [
-   "17/11",
-   158.51
-  ],
-  [
-   "18/11",
-   158.0
-  ],
-  [
-   "19/11",
-   159.12
-  ],
-  [
-   "20/11",
-   158.24
-  ],
-  [
-   "21/11",
-   162.74
-  ],
-  [
-   "24/11",
-   162.74
-  ],
-  [
-   "25/11",
-   166.25
-  ],
-  [
-   "26/11",
-   168.19
-  ],
-  [
-   "28/11",
-   167.38
-  ],
-  [
-   "01/12",
-   170.34
-  ],
-  [
-   "02/12",
-   167.4
-  ],
-  [
-   "03/12",
-   170.88
-  ],
   [
    "04/12",
    169.04
@@ -1075,13 +967,121 @@
   ],
   [
    "06/11",
-   195.91
+   196.89
+  ],
+  [
+   "09/11",
+   204.16
+  ],
+  [
+   "10/11",
+   201.43
+  ],
+  [
+   "11/11",
+   201.65
+  ],
+  [
+   "12/11",
+   198.77
+  ],
+  [
+   "13/11",
+   198.01
+  ],
+  [
+   "16/11",
+   198.57
+  ],
+  [
+   "17/11",
+   195.31
+  ],
+  [
+   "18/11",
+   196.98
+  ],
+  [
+   "19/11",
+   190.25
+  ],
+  [
+   "20/11",
+   188.17
+  ],
+  [
+   "23/11",
+   194.63
+  ],
+  [
+   "24/11",
+   194.46
+  ],
+  [
+   "25/11",
+   199.19
+  ],
+  [
+   "27/11",
+   201.5
+  ],
+  [
+   "30/11",
+   197.23
+  ],
+  [
+   "01/12",
+   195.31
+  ],
+  [
+   "02/12",
+   195.37
+  ],
+  [
+   "03/12",
+   197.3
+  ],
+  [
+   "04/12",
+   198.54
+  ],
+  [
+   "07/12",
+   197.1
+  ],
+  [
+   "08/12",
+   194.3
+  ],
+  [
+   "09/12",
+   195.2
+  ],
+  [
+   "10/12",
+   187.1
+  ],
+  [
+   "11/12",
+   190.21
+  ],
+  [
+   "14/12",
+   186.84
+  ],
+  [
+   "15/12",
+   181.95
+  ],
+  [
+   "16/12",
+   181.8
   ]
  ],
  "perf": {
-  "m1": 13.9,
-  "m3": 0.3,
-  "m12": 16.3
+  "m1": -8.4,
+  "m3": 5.4,
+  "m12": 7.6
  },
  "analyse": {
   "majLe": "2026-10-01",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 de 458,1 M$ / valeur d'entreprise d'environ 6,9 Md$) proche de 6,6 % et rendement du capital élevé : profil correct mais pas exceptionnel sur la formule magique. Piotroski non calculé (bilan 2024 complet non vérifié)."
   },
   "tech": {
-   "cours": 195.905,
-   "coursLe": "2026-11-06",
-   "mm50": 179.35,
-   "mm200": 185.84,
-   "rsi14": 59.5,
+   "cours": 181.8,
+   "coursLe": "2026-12-16",
+   "mm50": 190.02,
+   "mm200": 186.1,
+   "rsi14": 36.9,
    "haut52": 210.06,
-   "bas52": 158.0,
+   "bas52": 161.47,
    "support": 158.0,
    "resistance": 184.0,
    "tendance": "neutre",
-   "stade": 1,
-   "lecture": "Cours de 195,91 au-dessus de sa moyenne 50 jours (179,35) et au-dessus de sa moyenne 200 jours (185,84). RSI 59,5 : élan neutre. Il se situe à 73 % de sa fourchette sur un an (de 158,00 à 210,06), performance sur 12 mois de 16,3 %. Clôture du 06/11/2026.",
+   "stade": 3,
+   "lecture": "Cours de 181,80 en dessous de sa moyenne 50 jours (190,02) et en dessous de sa moyenne 200 jours (186,10). RSI 36,9 : élan neutre. Il se situe à 42 % de sa fourchette sur un an (de 161,47 à 210,06), performance sur 12 mois de 7,6 %. Clôture du 16/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1214,7 +1214,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "Simpson Manufacturing fabrique les pièces métalliques qui tiennent ensemble les charpentes en bois : équerres, sabots, connecteurs, vis et ancrages, sous la marque Strong-Tie. Concrètement, dans une maison américaine en ossature bois, ce sont ces petites pièces qui empêchent le toit de s'envoler lors d'un ouragan ou les murs de se déformer lors d'un séisme. Elle vend aussi des produits d'ancrage et de réparation pour le béton.",

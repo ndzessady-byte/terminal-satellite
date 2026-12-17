@@ -89,6 +89,8 @@
    }
   ],
   "sources": [
+   "https://www.ideal-investisseur.fr/actions-b/laction-alten-franchit-les-9070-et-signe-un-plus-haut-sur-un-an/31292.html",
+   "https://www.alten.com/fr/investisseurs/",
    "https://www.abcbourse.com/marches/alten-releve-ses-objectifs-pour-la-troisieme-fois-en-2026_704992",
    "https://www.webdisclosure.fr/press-release/alten-epa-ate-alten-activite-a-fin-septembre-2026-t4IIOCZkTmL",
    "https://www.alten.com/fr/resultats-semestriels-2026/",
@@ -106,14 +108,14 @@
   ],
   "tech": {
    "bas52": 51.6,
-   "cours": 87.25,
-   "coursLe": "2026-11-06",
-   "haut52": 90.25,
-   "lecture": "Cours de 87,25 au-dessus de sa moyenne 50 jours (79,16) et au-dessus de sa moyenne 200 jours (66,43). RSI 56,5 : élan neutre. Il se situe à 92 % de sa fourchette sur un an (de 51,60 à 90,25), performance sur 12 mois de 24,8 %. Clôture du 06/11/2026.",
-   "mm200": 66.43,
-   "mm50": 79.16,
+   "cours": 91.25,
+   "coursLe": "2026-12-16",
+   "haut52": 91.35,
+   "lecture": "Cours de 91,25 au-dessus de sa moyenne 50 jours (86,30) et au-dessus de sa moyenne 200 jours (69,34). RSI 62,5 : élan neutre. Il se situe à 100 % de sa fourchette sur un an (de 51,60 à 91,35), performance sur 12 mois de 25,7 %. Clôture du 16/12/2026.",
+   "mm200": 69.34,
+   "mm50": 86.3,
    "resistance": 83.2,
-   "rsi14": 56.5,
+   "rsi14": 62.5,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 75.3,
@@ -148,13 +150,21 @@
     "point": "russie-ukraine"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "2,65 Md€",
- "cours": 87.25,
- "coursLe": "2026-11-06",
+ "cours": 91.25,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
+  {
+   "d": "08/12",
+   "t": "Le titre dépasse 90 € et touche son plus haut sur un an, sans nouvelle de la société (seulement des formalités : droits de vote, rapport fiscal par pays)."
+  },
+  {
+   "d": "04/12",
+   "t": "Résultats annuels 2026 confirmés pour le 23/02/2027 après la clôture."
+  },
   {
    "d": "28/10",
    "t": "Le lendemain du CA du T3, le titre recule de 3,9 % à 85,00 €."
@@ -162,129 +172,9 @@
   {
    "d": "27/10",
    "t": "T3 : CA 1 055,2 M€ (+6,4 %, +3,6 % en organique). Objectifs 2026 relevés pour la 3e fois : organique vers +2 %, marge vers 9,3 %."
-  },
-  {
-   "d": "28/09",
-   "t": "Clôture à 79,75 € (+4,59 %). Invest Securities reste à l'achat, objectif 132 €."
-  },
-  {
-   "d": "25/09",
-   "t": "+7,7 % à 76,25 € dans la séance."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   71.45
-  ],
-  [
-   "03/11",
-   70.75
-  ],
-  [
-   "04/11",
-   69.5
-  ],
-  [
-   "05/11",
-   68.2
-  ],
-  [
-   "06/11",
-   67.0
-  ],
-  [
-   "07/11",
-   66.5
-  ],
-  [
-   "10/11",
-   67.95
-  ],
-  [
-   "11/11",
-   68.05
-  ],
-  [
-   "12/11",
-   69.9
-  ],
-  [
-   "13/11",
-   69.2
-  ],
-  [
-   "14/11",
-   68.4
-  ],
-  [
-   "17/11",
-   67.5
-  ],
-  [
-   "18/11",
-   65.15
-  ],
-  [
-   "19/11",
-   64.6
-  ],
-  [
-   "20/11",
-   64.4
-  ],
-  [
-   "21/11",
-   64.8
-  ],
-  [
-   "24/11",
-   67.1
-  ],
-  [
-   "25/11",
-   67.65
-  ],
-  [
-   "26/11",
-   67.05
-  ],
-  [
-   "27/11",
-   67.5
-  ],
-  [
-   "28/11",
-   67.25
-  ],
-  [
-   "01/12",
-   67.45
-  ],
-  [
-   "02/12",
-   66.45
-  ],
-  [
-   "03/12",
-   67.15
-  ],
-  [
-   "04/12",
-   68.5
-  ],
-  [
-   "05/12",
-   69.55
-  ],
-  [
-   "08/12",
-   68.5
-  ],
-  [
-   "09/12",
-   69.0
-  ],
   [
    "10/12",
    67.8
@@ -1212,6 +1102,118 @@
   [
    "06/11",
    87.25
+  ],
+  [
+   "09/11",
+   87.3
+  ],
+  [
+   "10/11",
+   86.2
+  ],
+  [
+   "11/11",
+   86.95
+  ],
+  [
+   "12/11",
+   87.55
+  ],
+  [
+   "13/11",
+   87.4
+  ],
+  [
+   "16/11",
+   85.75
+  ],
+  [
+   "17/11",
+   83.95
+  ],
+  [
+   "18/11",
+   83.4
+  ],
+  [
+   "19/11",
+   81.75
+  ],
+  [
+   "20/11",
+   82.45
+  ],
+  [
+   "23/11",
+   82.0
+  ],
+  [
+   "24/11",
+   84.0
+  ],
+  [
+   "25/11",
+   82.9
+  ],
+  [
+   "26/11",
+   83.3
+  ],
+  [
+   "27/11",
+   84.55
+  ],
+  [
+   "30/11",
+   83.8
+  ],
+  [
+   "01/12",
+   84.9
+  ],
+  [
+   "02/12",
+   86.45
+  ],
+  [
+   "03/12",
+   88.3
+  ],
+  [
+   "04/12",
+   90.7
+  ],
+  [
+   "07/12",
+   90.0
+  ],
+  [
+   "08/12",
+   91.35
+  ],
+  [
+   "09/12",
+   90.6
+  ],
+  [
+   "10/12",
+   89.45
+  ],
+  [
+   "11/12",
+   90.35
+  ],
+  [
+   "14/12",
+   89.5
+  ],
+  [
+   "15/12",
+   91.15
+  ],
+  [
+   "16/12",
+   91.25
   ]
  ],
  "nom": "Alten",
@@ -1220,12 +1222,12 @@
  "per26": 11.3,
  "per27": 10.1,
  "perf": {
-  "m1": 12.5,
-  "m3": 15.5,
-  "m12": 24.8
+  "m1": 8.7,
+  "m3": 38.0,
+  "m12": 25.7
  },
- "pub": null,
- "pubLabel": "Résultats annuels 2026 (février 2027, date non confirmée)",
+ "pub": "2027-02-23",
+ "pubLabel": "Résultats annuels 2026",
  "risque": "Automobile encore faible.",
  "secteur": "Ingénierie",
  "societe": {

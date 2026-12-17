@@ -3,6 +3,13 @@
   "aVerifier": "Dette nette au 30/06/2026 non trouvée (dernière donnée : 166,3 M€ au 31/03). RSI 14 calculé par nous en moyenne simple sur les clôtures Investing (Investing affichait 13,5, valeur incohérente avec l'évolution des cours, donc écartée). PEG de 0,4 peu fiable car calculé sur un rebond cyclique. ROE estimée par calcul. Dates des résultats du 3e trimestre et annuels à confirmer.",
   "actu": [
    {
+    "d": "13/11",
+    "fait": "Jacquet Metals continue de racheter ses propres actions : 17 359 titres du 4 au 10/11 à 20,39 € en moyenne.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "La famille continue d'utiliser le rachat d'actions malgré une dette en hausse ; montant faible, sans effet sur la thèse."
+   },
+   {
     "d": "04/11",
     "fait": "La rentabilité continue de monter grâce aux prix (EBITDA courant 95 M€, marge 6,4 %, résultat net 34 M€ contre 9 M€). JACQUET et STAPPERT progressent, mais IMS group recule encore (CA -1,5 %, volumes -5,4 %, Allemagne difficile). Le besoin en fonds de roulement monte et la dette nette passe à 214 M€.",
     "impact": "positif",
@@ -22,13 +29,6 @@
     "horizon": "moyen",
     "impact": "positif",
     "lecture": "La marge remonte malgré des volumes quasi stables : cela montre que le point bas du cycle est probablement passé pour le groupe."
-   },
-   {
-    "d": "01/07",
-    "fait": "Entrée en vigueur de la nouvelle protection européenne sur l'acier : quotas d'importation sans droits réduits d'environ 47 %, droit hors quota porté à 50 %, obligation de prouver le pays où l'acier a été coulé.",
-    "horizon": "long",
-    "impact": "positif",
-    "lecture": "Moins d'importations à bas prix soutient les prix de l'acier en Europe, ce qui aide les marges d'un distributeur qui détient des stocks, même si cela peut renchérir certains achats."
    }
   ],
   "cadres": [
@@ -52,7 +52,7 @@
    "score": 5,
    "valo": "Au cours de 20,65 € : PER d'environ 15 fois pour 2026 et 9,9 fois pour 2027, valeur d'entreprise d'environ 562 M€ soit environ 5 fois l'EBITDA attendu en 2026 (111,6 M€), rendement du dividende d'environ 1 % (Zonebourse). La capitalisation (environ 420 M€) représente environ 0,63 fois les fonds propres, une décote classique pour une cyclique en bas de cycle. Moyenne de PER sur cinq ans non pertinente, les bénéfices ayant varié de 6 à 180 M€."
   },
-  "majLe": "2026-11-04",
+  "majLe": "2026-12-17",
   "revisions": "Non trouvé : pas d'historique des estimations. BPA attendu 1,25 € en 2026 et 1,94 € en 2027 (ABC Bourse).",
   "scenarios": [
    {
@@ -89,6 +89,9 @@
    }
   ],
   "sources": [
+   "https://www.webdisclosure.fr/article/jacquet-metal-service-epa-jcq-rachat-dactions-par-jacquet-metals-sa-rapport-du-4-au-10-novembre-2026-4MbhaeBUwN4",
+   "https://www.jacquetmetals.com/fichiers/communiques/2026/JM_CP_T326_FR.pdf",
+   "https://www.jacquetmetals.com/en/financial-calendar/",
    "https://www.tradingsat.com/jacquet-metals-FR0000033904/actualites/jacquet-metals-jacquet-metals-ameliore-nettement-sa-rentabilite-sur-9-mois-1173173.html",
    "https://www.abcbourse.com/marches/newsContent/705621",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-09-10-jacquet-metals.html",
@@ -108,15 +111,15 @@
    "https://trade.ec.europa.eu/access-to-markets/fr/news/nouvelles-mesures-de-sauvegarde-de-lue-sur-les-importations-dacier-en-provenance-de-pays-tiers"
   ],
   "tech": {
-   "bas52": 17.2,
-   "cours": 20.9,
-   "coursLe": "2026-11-06",
+   "bas52": 19.5,
+   "cours": 21.3,
+   "coursLe": "2026-12-16",
    "haut52": 25.15,
-   "lecture": "Cours de 20,90 au-dessus de sa moyenne 50 jours (20,68) et en dessous de sa moyenne 200 jours (21,67). RSI 53,6 : élan neutre. Il se situe à 47 % de sa fourchette sur un an (de 17,20 à 25,15), performance sur 12 mois de 17,7 %. Clôture du 06/11/2026.",
-   "mm200": 21.67,
-   "mm50": 20.68,
+   "lecture": "Cours de 21,30 au-dessus de sa moyenne 50 jours (20,89) et en dessous de sa moyenne 200 jours (21,34). RSI 51,5 : élan neutre. Il se situe à 32 % de sa fourchette sur un an (de 19,50 à 25,15), performance sur 12 mois de 7,0 %. Clôture du 16/12/2026.",
+   "mm200": 21.34,
+   "mm50": 20.89,
    "resistance": 21.6,
-   "rsi14": 53.6,
+   "rsi14": 51.5,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 19.58,
@@ -157,13 +160,21 @@
     "point": "russie-ukraine"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "420 M€",
- "cours": 20.9,
- "coursLe": "2026-11-06",
+ "cours": 21.3,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
+  {
+   "d": "17/12",
+   "t": "Résultats annuels 2026 prévus le 17/03/2027 après la clôture (calendrier de la société). Aucune autre publication depuis le 04/11."
+  },
+  {
+   "d": "13/11",
+   "t": "Rachat d'actions : 17 359 titres achetés du 4 au 10/11 à 20,39 € en moyenne."
+  },
   {
    "d": "04/11",
    "t": "9 mois : CA 1 479 M€ (+3,7 %), EBITDA courant 95 M€ (marge 6,4 % contre 4,9 %), résultat net part du groupe 34 M€ contre 9 M€."
@@ -171,129 +182,9 @@
   {
    "d": "04/11",
    "t": "T3 seul : CA 478 M€ (+8,6 %), porté par les prix (+8,2 %) avec des volumes en léger recul (-0,6 %)."
-  },
-  {
-   "d": "04/11",
-   "t": "Dette nette 214 M€, soit 31,1 % des fonds propres (21,4 % fin 2025) ; stocks en hausse de 45 M€ à 613 M€. La direction prévoit des trimestres semblables au début d'année."
-  },
-  {
-   "d": "09/09",
-   "t": "S1 : CA 1 001 M€, EBITDA courant 60 M€ (6 %), résultat net 22 M€ contre 6 M€. Rachat d'Energy Steel Products (États-Unis)."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   17.52
-  ],
-  [
-   "03/11",
-   17.56
-  ],
-  [
-   "04/11",
-   17.52
-  ],
-  [
-   "05/11",
-   17.36
-  ],
-  [
-   "06/11",
-   17.46
-  ],
-  [
-   "07/11",
-   17.5
-  ],
-  [
-   "10/11",
-   17.56
-  ],
-  [
-   "11/11",
-   17.58
-  ],
-  [
-   "12/11",
-   17.76
-  ],
-  [
-   "13/11",
-   18.4
-  ],
-  [
-   "14/11",
-   18.3
-  ],
-  [
-   "17/11",
-   18.42
-  ],
-  [
-   "18/11",
-   17.52
-  ],
-  [
-   "19/11",
-   17.24
-  ],
-  [
-   "20/11",
-   17.2
-  ],
-  [
-   "21/11",
-   17.6
-  ],
-  [
-   "24/11",
-   17.96
-  ],
-  [
-   "25/11",
-   17.9
-  ],
-  [
-   "26/11",
-   17.76
-  ],
-  [
-   "27/11",
-   17.64
-  ],
-  [
-   "28/11",
-   17.58
-  ],
-  [
-   "01/12",
-   17.58
-  ],
-  [
-   "02/12",
-   17.72
-  ],
-  [
-   "03/12",
-   18.0
-  ],
-  [
-   "04/12",
-   17.88
-  ],
-  [
-   "05/12",
-   17.8
-  ],
-  [
-   "08/12",
-   18.0
-  ],
-  [
-   "09/12",
-   18.5
-  ],
   [
    "10/12",
    18.52
@@ -1221,6 +1112,118 @@
   [
    "06/11",
    20.9
+  ],
+  [
+   "09/11",
+   21.3
+  ],
+  [
+   "10/11",
+   21.75
+  ],
+  [
+   "11/11",
+   21.9
+  ],
+  [
+   "12/11",
+   21.65
+  ],
+  [
+   "13/11",
+   21.3
+  ],
+  [
+   "16/11",
+   21.15
+  ],
+  [
+   "17/11",
+   21.2
+  ],
+  [
+   "18/11",
+   20.85
+  ],
+  [
+   "19/11",
+   20.9
+  ],
+  [
+   "20/11",
+   20.4
+  ],
+  [
+   "23/11",
+   20.9
+  ],
+  [
+   "24/11",
+   20.7
+  ],
+  [
+   "25/11",
+   20.55
+  ],
+  [
+   "26/11",
+   21.15
+  ],
+  [
+   "27/11",
+   21.05
+  ],
+  [
+   "30/11",
+   21.0
+  ],
+  [
+   "01/12",
+   21.2
+  ],
+  [
+   "02/12",
+   21.25
+  ],
+  [
+   "03/12",
+   21.6
+  ],
+  [
+   "04/12",
+   21.5
+  ],
+  [
+   "07/12",
+   21.6
+  ],
+  [
+   "08/12",
+   21.45
+  ],
+  [
+   "09/12",
+   21.35
+  ],
+  [
+   "10/12",
+   21.2
+  ],
+  [
+   "11/12",
+   21.45
+  ],
+  [
+   "14/12",
+   21.7
+  ],
+  [
+   "15/12",
+   21.5
+  ],
+  [
+   "16/12",
+   21.3
   ]
  ],
  "nom": "Jacquet Metals",
@@ -1229,12 +1232,12 @@
  "per26": 15.4,
  "per27": 9.88,
  "perf": {
-  "m1": 4.9,
-  "m3": -0.7,
-  "m12": 17.7
+  "m1": 0.5,
+  "m3": -0.5,
+  "m12": 7.0
  },
- "pub": null,
- "pubLabel": "Résultats annuels 2026 (mars 2027, date non publiée)",
+ "pub": "2027-03-17",
+ "pubLabel": "Résultats annuels 2026 (après la clôture)",
  "risque": "La direction dit elle-même avoir peu de visibilité.",
  "secteur": "Distribution d'aciers spéciaux",
  "societe": {

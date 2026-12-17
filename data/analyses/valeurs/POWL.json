@@ -3,8 +3,8 @@
  "nom": "Powell Industries",
  "pays": "US",
  "secteur": "Équipements électriques (data centers, énergie)",
- "cours": 129.03,
- "coursLe": "2026-11-06",
+ "cours": 158.31,
+ "coursLe": "2026-12-16",
  "devise": "USD",
  "capi": "environ 6,7 Md$ (environ 5,9 Md€)",
  "per26": null,
@@ -14,20 +14,20 @@
  "risque": "Valorisation d'environ 35 fois les bénéfices des 12 derniers mois alors que le BPA ne progresse que d'environ 8 % et a manqué le consensus deux trimestres de suite ; dépendance encore forte au pétrole, au gaz et à la pétrochimie ; risque d'exécution sur les très grosses commandes ; risque de change sur le dollar.",
  "faits": [
   {
-   "d": "05/11",
-   "t": "Nouvelle chute d'environ 14,6 % sans communiqué de la société, le jour où le Nasdaq entre en correction : le marché vend à nouveau les valeurs liées à la construction des data centers après les victoires démocrates, dont celle au Texas."
+   "d": "17/11",
+   "t": "Capacité : nouveau site loué d'environ 275 000 pieds carrés prévu au T3 de l'exercice 2027 ; une usine neuve est encore à l'étude ; investissements 2027 vers 15 à 20 M$."
   },
   {
-   "d": "05/11",
-   "t": "Précision sur le Texas : pas de nouveau moratoire depuis l'élection, mais une pause existe déjà depuis août (nouveaux raccordements des data centers gelés, puis tous les permis environnementaux depuis le 21/09), jusqu'à la fin d'un audit du réseau texan, sans date de fin."
+   "d": "16/11",
+   "t": "T4 (juillet à septembre) : CA 396,7 M$ (+33 %), marge brute 34,9 % (31,4 %), bénéfice net 81,5 M$ (+59 %), BPA 2,23 $ (1,41 $)."
   },
   {
-   "d": "04/11",
-   "t": "Texas : la démocrate Gina Hinojosa bat Greg Abbott et devient gouverneure élue (CBS, Washington Post). Pendant la campagne, elle a demandé un moratoire sur les nouveaux data centers. C'est une promesse : aucun texte n'est en vigueur et elle n'est pas encore en fonction."
+   "d": "16/11",
+   "t": "Commandes du T4 710 M$ (+162 %), dont environ 250 M$ pour le GNL et 85 M$ pour un data center ; carnet record de 2,7 Md$ (+96 %)."
   },
   {
-   "d": "04/11",
-   "t": "Environ -12,9 % sans communiqué de la société, le jour où les valeurs liées aux data centers chutent après la victoire démocrate au Congrès (GE Vernova environ -11 %, Vertiv, Modine et Comfort Systems en forte baisse)."
+   "d": "16/11",
+   "t": "Exercice 2026 : CA 1 256 M$ (+14 %), marge brute 31,3 %, BPA 6,04 $ (4,95 $), commandes 2,6 Md$ ; trésorerie 860,8 M$ sans dette."
   }
  ],
  "pub": "2026-11-16",
@@ -37,114 +37,6 @@
  "yahoo": "POWL",
  "compte": "CTO",
  "histo": [
-  [
-   "27/10",
-   124.71
-  ],
-  [
-   "28/10",
-   128.09
-  ],
-  [
-   "29/10",
-   136.12
-  ],
-  [
-   "30/10",
-   125.9
-  ],
-  [
-   "31/10",
-   127.8
-  ],
-  [
-   "03/11",
-   130.23
-  ],
-  [
-   "04/11",
-   126.71
-  ],
-  [
-   "05/11",
-   131.92
-  ],
-  [
-   "06/11",
-   125.0
-  ],
-  [
-   "07/11",
-   121.79
-  ],
-  [
-   "10/11",
-   124.62
-  ],
-  [
-   "11/11",
-   121.07
-  ],
-  [
-   "12/11",
-   118.74
-  ],
-  [
-   "13/11",
-   109.4
-  ],
-  [
-   "14/11",
-   109.89
-  ],
-  [
-   "17/11",
-   105.94
-  ],
-  [
-   "18/11",
-   107.22
-  ],
-  [
-   "19/11",
-   95.1
-  ],
-  [
-   "20/11",
-   98.12
-  ],
-  [
-   "21/11",
-   94.02
-  ],
-  [
-   "24/11",
-   100.03
-  ],
-  [
-   "25/11",
-   104.18
-  ],
-  [
-   "26/11",
-   107.26
-  ],
-  [
-   "28/11",
-   107.74
-  ],
-  [
-   "01/12",
-   106.53
-  ],
-  [
-   "02/12",
-   107.5
-  ],
-  [
-   "03/12",
-   107.83
-  ],
   [
    "04/12",
    112.31
@@ -1075,16 +967,124 @@
   ],
   [
    "06/11",
-   129.03
+   133.12
+  ],
+  [
+   "09/11",
+   141.65
+  ],
+  [
+   "10/11",
+   138.21
+  ],
+  [
+   "11/11",
+   145.9
+  ],
+  [
+   "12/11",
+   141.77
+  ],
+  [
+   "13/11",
+   142.72
+  ],
+  [
+   "16/11",
+   151.2
+  ],
+  [
+   "17/11",
+   150.86
+  ],
+  [
+   "18/11",
+   154.95
+  ],
+  [
+   "19/11",
+   158.75
+  ],
+  [
+   "20/11",
+   148.18
+  ],
+  [
+   "23/11",
+   161.98
+  ],
+  [
+   "24/11",
+   153.88
+  ],
+  [
+   "25/11",
+   155.04
+  ],
+  [
+   "27/11",
+   158.57
+  ],
+  [
+   "30/11",
+   164.56
+  ],
+  [
+   "01/12",
+   182.48
+  ],
+  [
+   "02/12",
+   181.99
+  ],
+  [
+   "03/12",
+   183.13
+  ],
+  [
+   "04/12",
+   168.85
+  ],
+  [
+   "07/12",
+   162.57
+  ],
+  [
+   "08/12",
+   159.12
+  ],
+  [
+   "09/12",
+   167.41
+  ],
+  [
+   "10/12",
+   147.35
+  ],
+  [
+   "11/12",
+   148.78
+  ],
+  [
+   "14/12",
+   149.27
+  ],
+  [
+   "15/12",
+   146.06
+  ],
+  [
+   "16/12",
+   158.31
   ]
  ],
  "perf": {
-  "m1": -31.8,
-  "m3": -37.7,
-  "m12": 3.2
+  "m1": 4.7,
+  "m3": -10.4,
+  "m12": 42.8
  },
  "analyse": {
-  "majLe": "2026-11-05",
+  "majLe": "2026-12-17",
   "verdict": "Powell vit un changement d'échelle : le carnet de commandes a presque doublé en un an pour atteindre 2,4 Md$, tiré par les data centers et les réseaux électriques, avec un bilan sans dette et 634 M$ de trésorerie. Mais le bénéfice ne suit pas encore (BPA +8 % au T3, deux trimestres sous les attentes), et l'action reste chère à environ 35 fois les bénéfices des 12 derniers mois malgré sa chute de 43 % depuis mai. Le dossier dépend presque entièrement de la capacité à livrer ce carnet avec de bonnes marges en 2027 et 2028. À suivre de près, avec une marge de sécurité encore faible.",
   "conviction": "moyenne",
   "revisions": "Mouvement plutôt à la baisse sur les objectifs : Cantor Fitzgerald est passé de 320 $ à 235 $ le 14/08/2026. Objectif moyen de 280 $ pour 4 analystes selon StockAnalysis (une seule source). Le BPA du T3 (1,42 $) a manqué le consensus de 1,49 $, deuxième déception d'affilée.",
@@ -1100,21 +1100,35 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 de 217,9 M$ / valeur d'entreprise d'environ 6,1 Md$) d'environ 3,6 % : profil défavorable sur la formule magique malgré un rendement du capital élevé. Piotroski non calculé (bilan complet non vérifié)."
   },
   "tech": {
-   "cours": 129.03,
-   "coursLe": "2026-11-06",
-   "mm50": 174.95,
-   "mm200": 213.42,
-   "rsi14": 31.5,
+   "cours": 158.31,
+   "coursLe": "2026-12-16",
+   "mm50": 160.17,
+   "mm200": 211.2,
+   "rsi14": 49.8,
    "haut52": 322.05,
-   "bas52": 94.02,
+   "bas52": 105.77,
    "support": 170.5,
    "resistance": 195.0,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 129,03 en dessous de sa moyenne 50 jours (174,95) et en dessous de sa moyenne 200 jours (213,42). RSI 31,5 : élan neutre. Il se situe à 15 % de sa fourchette sur un an (de 94,02 à 322,05), performance sur 12 mois de 3,2 %. Clôture du 06/11/2026.",
+   "lecture": "Cours de 158,31 en dessous de sa moyenne 50 jours (160,17) et en dessous de sa moyenne 200 jours (211,20). RSI 49,8 : élan neutre. Il se situe à 24 % de sa fourchette sur un an (de 105,77 à 322,05), performance sur 12 mois de 42,8 %. Clôture du 16/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "17/11",
+    "fait": "Sur la conférence, le PDG qualifie encore les data centers d'« opportunistes » et signale une concurrence accrue pour la main-d'œuvre qualifiée ; la plus grosse commande du T4 vient du GNL (environ 250 M$). Nouveau site loué prévu au T3 de l'exercice 2027, usine neuve pas encore décidée.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "Le moteur data centers reste réel mais irrégulier, et l'énergie pèse toujours beaucoup ; les hausses de capacité sont financées sans dette."
+   },
+   {
+    "d": "16/11",
+    "fait": "T4 de l'exercice 2026 très au-dessus du trimestre précédent : CA +33 %, marge brute 34,9 %, BPA 2,23 $ contre 1,41 $. Commandes 710 M$, carnet record de 2,7 Md$, trésorerie de 860,8 M$ sans dette. La direction juge la marge de 2026 tenable en 2027, avec un premier trimestre plus calme.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Le carnet commence à se transformer en bénéfices, ce qui répond à la principale crainte de la thèse (un BPA qui ne suivait pas). Le cours est dans la zone d'intérêt (140 à 160 $)."
+   },
    {
     "d": "05/11",
     "fait": "Deuxième forte baisse de suite (environ -27 % en deux séances) sans nouvelle propre à Powell. Le Texas, où Powell est basé et qui compterait environ 27 % des capacités de data centers prévues aux États-Unis selon Wells Fargo, a élu une gouverneure qui a fait campagne pour un moratoire sur les nouveaux data centers, en plus de la pause administrative en place depuis août.",
@@ -1128,20 +1142,6 @@
     "impact": "negatif",
     "horizon": "moyen",
     "lecture": "Le Texas est le premier marché américain des data centers et Powell est basé à Houston : si la pause dure, des projets peuvent être retardés. À vérifier dans le carnet le 16/11."
-   },
-   {
-    "d": "04/11",
-    "fait": "Forte baisse sans nouvelle propre à Powell : après la victoire démocrate, le marché vend les fournisseurs des data centers, par crainte de plus d'enquêtes sur la course à l'IA et de moratoires locaux sur les nouveaux data centers. Une source isolée (The Motley Fool) évoque un moratoire défendu au Texas, qui porterait environ 27 % des capacités prévues aux États-Unis : non vérifié.",
-    "impact": "negatif",
-    "horizon": "moyen",
-    "lecture": "Le risque devient en partie politique : Powell est une société texane très exposée aux data centers et aux réseaux, donc un frein réglementaire toucherait le moteur de croissance de la thèse. Aucune annulation de commande n'est annoncée ; les résultats annuels (mi-novembre) diront si le carnet tient."
-   },
-   {
-    "d": "30/10",
-    "fait": "Nouvelle forte baisse sans communiqué, au milieu d'une vente générale des valeurs d'infrastructure pour l'IA : doutes sur le retour des dépenses d'IA après Amazon et Intel, commandes de nVent jugées faibles.",
-    "impact": "negatif",
-    "horizon": "court",
-    "lecture": "Le titre suit le sentiment sur les dépenses des data centers plus que ses propres chiffres ; la question du carnet transformé en bénéfices reste ouverte jusqu'aux résultats annuels."
    }
   ],
   "scenarios": [
@@ -1187,6 +1187,10 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://finviz.com/news/424228/powell-industries-crushes-q4-estimates-as-growth-accelerates-and-backlog-hits-27-billion-but-a-falling-stock-shows-the-market-already-doubted-the-story",
+   "https://www.nasdaq.com/articles/powell-powl-q4-2026-earnings-call-transcript",
+   "https://cryptobriefing.com/powell-industries-earnings-q4-fiscal-2026-2026-11/",
+   "https://www.globenewswire.com/news-release/2026/11/16/3404107/0/en/powell-industries-announces-fourth-quarter-and-full-year-fiscal-2026-results.html",
    "https://localnews8.com/money/cnn-business-consumer/2026/11/05/nasdaq-plunges-into-correction-territory-as-midterm-results-raise-fresh-questions-about-ai-boom/",
    "https://ginafortexas.com/2026/07/new-hinojosa-calls-on-greg-abbott-to-put-moratorium-on-data-centers-until-a-legislative-session-that-puts-texans-first/",
    "https://www.washingtonpost.com/elections/results/2026/11/03/texas-governor-abbott-hinojosa-live-updates/",
@@ -1233,7 +1237,7 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "Powell Industries conçoit et fabrique sur mesure les grosses armoires électriques, tableaux de distribution et postes électriques préfabriqués qui reçoivent le courant à haute tension et le répartissent dans un site. Concrètement, une raffinerie, un terminal de gaz naturel liquéfié, un poste d'une compagnie d'électricité ou un grand data center ont besoin de ces équipements pour alimenter leurs machines en toute sécurité. Chaque projet est unique et peut représenter des dizaines, voire des centaines de millions de dollars.",
@@ -1364,31 +1368,31 @@
    "La nouvelle usine de 275 000 à 300 000 pieds carrés sera-t-elle financée sans dette et sans écraser le flux de trésorerie ?"
   ],
   "suivi": {
-   "le": "2026-10-16",
+   "le": "2026-12-17",
    "bilan": "La demande et la diversification vers les data centers sont largement confirmées ; ce qui reste à prouver, c'est la transformation du carnet en bénéfices.",
    "croire": [
     {
      "c": "Que le carnet de commandes record (2,4 Md$) se transforme en chiffre d'affaires et en bénéfices en hausse nette dans les 12 à 24 prochains mois, sans dérapage de coûts sur les très grosses commandes.",
-     "etat": "watch",
-     "reponse": "Pas encore : le carnet bondit mais le CA ne progresse que de 9 % et le BPA de 8 % au T3, sous les attentes pour la deuxième fois.",
-     "preuve": "T3 2026 : CA 312 M$, BPA 1,42 $ contre 1,49 $ attendu ; carnet 2,4 Md$ (+69 %).",
-     "source": "https://www.globenewswire.com/news-release/2026/08/03/3337870/0/en/Powell-Industries-Announces-Third-Quarter-Fiscal-2026-Results.html",
+     "etat": "ok",
+     "reponse": "Oui au T4 : CA +33 % et bénéfice net +59 %, sans dérapage visible de la marge.",
+     "preuve": "T4 exercice 2026 : CA 396,7 M$, marge brute 34,9 %, BPA 2,23 $ ; carnet 2,7 Md$.",
+     "source": "https://www.globenewswire.com/news-release/2026/11/16/3404107/0/en/powell-industries-announces-fourth-quarter-and-full-year-fiscal-2026-results.html",
      "prochain": "Résultats de l'exercice 2026 (mi-novembre)"
     },
     {
      "c": "Que les data centers et les réseaux électriques deviennent un moteur durable, qui réduit la dépendance historique au pétrole, au gaz et à la pétrochimie.",
      "etat": "watch",
-     "reponse": "Les chiffres de la société n'ont pas changé, mais le marché s'inquiète de la solidité financière des clients data centers d'IA.",
-     "preuve": "14-15/10/2026 : chute des obligations de CoreWeave ; JP Morgan ramène son objectif à 250 $ le 13/10.",
-     "source": "https://www.gurufocus.com/news/9121564/powl-maintained-by-jp-morgan-price-target-lowered-to-250",
+     "reponse": "Les data centers restent un moteur, mais le PDG les dit encore « opportunistes » et la plus grosse commande du T4 vient du GNL.",
+     "preuve": "Commandes T4 : environ 250 M$ GNL et 85 M$ data center.",
+     "source": "https://www.nasdaq.com/articles/powell-powl-q4-2026-earnings-call-transcript",
      "prochain": "Résultats de l'exercice 2026"
     },
     {
      "c": "Que la marge brute reste autour de 30 % malgré la montée en cadence et l'ouverture de nouvelles capacités de production.",
      "etat": "ok",
-     "reponse": "Oui pour l'instant : la marge brute atteint 30,6 % au T3 2026.",
-     "preuve": "Bénéfice brut de 254,7 M$ sur 9 mois pour 859,5 M$ de CA (29,6 %).",
-     "source": "https://www.globenewswire.com/news-release/2026/08/03/3337870/0/en/Powell-Industries-Announces-Third-Quarter-Fiscal-2026-Results.html",
+     "reponse": "Oui, et même au-dessus : 31,3 % sur l'exercice et 34,9 % au T4 ; la direction juge ce niveau tenable en 2027.",
+     "preuve": "Marge brute exercice 2026 31,3 % (29,4 % en 2025).",
+     "source": "https://www.globenewswire.com/news-release/2026/11/16/3404107/0/en/powell-industries-announces-fourth-quarter-and-full-year-fiscal-2026-results.html",
      "prochain": "Résultats de l'exercice 2026"
     }
    ],
@@ -1396,25 +1400,25 @@
     {
      "q": "À quel rythme la commande data center de plus de 400 M$ sera-t-elle livrée et facturée, et avec quelle marge ?",
      "etat": "nc",
-     "reponse": "Calendrier de livraison non précisé dans les sources lues.",
-     "preuve": "Commande data center de plus de 400 M$ annoncée au T3 2026.",
-     "source": "https://www.globenewswire.com/news-release/2026/08/03/3337870/0/en/Powell-Industries-Announces-Third-Quarter-Fiscal-2026-Results.html",
+     "reponse": "La société ne donne ni calendrier ni marge pour cette commande ; elle dit seulement que les data centers se livrent plus vite grâce à des produits standardisés.",
+     "preuve": "Conférence du 17/11/2026.",
+     "source": "https://www.nasdaq.com/articles/powell-powl-q4-2026-earnings-call-transcript",
      "prochain": "Conférence des résultats de l'exercice 2026"
     },
     {
      "q": "Pourquoi le bénéfice par action ne progresse-t-il que d'environ 8 % alors que les commandes explosent : manque de capacité, prix fixés trop tôt ou simple décalage ?",
-     "etat": "watch",
-     "reponse": "La direction indique que les capacités déjà louées suffisent pour le carnet actuel : le décalage tient surtout au rythme normal de réalisation des projets.",
-     "preuve": "Note de Cantor Fitzgerald du 14/08/2026 reprenant les propos de la direction.",
-     "source": "https://www.investing.com/news/analyst-ratings/cantor-fitzgerald-cuts-powell-industries-stock-price-target-on-capacity-outlook-93CH-4861203",
+     "etat": "ok",
+     "reponse": "Le décalage se résorbe : le BPA progresse de 58 % au T4 et de 22 % sur l'exercice.",
+     "preuve": "BPA T4 2,23 $ contre 1,41 $ ; exercice 6,04 $ contre 4,95 $.",
+     "source": "https://www.globenewswire.com/news-release/2026/11/16/3404107/0/en/powell-industries-announces-fourth-quarter-and-full-year-fiscal-2026-results.html",
      "prochain": "Résultats de l'exercice 2026"
     },
     {
      "q": "La nouvelle usine de 275 000 à 300 000 pieds carrés sera-t-elle financée sans dette et sans écraser le flux de trésorerie ?",
-     "etat": "nc",
-     "reponse": "Coût et financement de la nouvelle usine non trouvés ; la trésorerie de 634 M$ laisse une large marge.",
-     "preuve": "Trésorerie et placements de 634 M$ au 30/06/2026.",
-     "source": "https://www.globenewswire.com/news-release/2026/08/03/3337870/0/en/Powell-Industries-Announces-Third-Quarter-Fiscal-2026-Results.html",
+     "etat": "watch",
+     "reponse": "L'usine neuve de 250 000 à 300 000 pieds carrés n'est pas encore décidée ; en attendant, un site loué d'environ 275 000 pieds carrés arrive, financé par la trésorerie, sans dette.",
+     "preuve": "Investissements 2027 attendus vers 15 à 20 M$ ; trésorerie 860,8 M$.",
+     "source": "https://www.nasdaq.com/articles/powell-powl-q4-2026-earnings-call-transcript",
      "prochain": "Rapport annuel de l'exercice 2026"
     }
    ]

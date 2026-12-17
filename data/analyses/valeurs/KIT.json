@@ -2,6 +2,20 @@
  "analyse": {
   "actu": [
    {
+    "d": "15/12",
+    "fait": "Kitron sépare sa région Nordiques et Amérique du Nord au 01/01/2027 : Rickard Vahlberg rejoint la direction du groupe pour les pays nordiques, Hans Petter Thomassen garde l'Amérique du Nord et le développement de la défense.",
+    "impact": "neutre",
+    "horizon": "long",
+    "lecture": "Organisation adaptée à la taille du groupe et à la défense, sans changement de stratégie."
+   },
+   {
+    "d": "08/12",
+    "fait": "Kitron confirme son objectif 2026 et fixe pour 2027 un CA de 1 250 à 1 350 M€ avec une marge d'EBIT au-dessus de 9 %, aussi objectif de long terme. L'ambition de 1,5 Md€ de CA pourrait être atteinte dès 2028, avec une défense et une aéronautique en hausse de 20 à 30 % par an.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "La croissance prévue reste forte (environ +20 % en 2027 au milieu de fourchette), mais la marge visée reste un peu sous 10 % et la dépendance à la défense continue d'augmenter."
+   },
+   {
     "d": "23/10",
     "fait": "Au lendemain de la baisse de 10 %, trois courtiers (DNB Carnegie, Danske Bank, Arctic) relèvent leur recommandation ; Pareto l'abaisse à neutre et ABG Sundal Collier reste neutre en baissant son objectif. Montants non repris faute de seconde source.",
     "impact": "positif",
@@ -14,20 +28,6 @@
     "impact": "negatif",
     "horizon": "court",
     "lecture": "Le marché sanctionne l'absence de nouveau relèvement ; croissance et marge du groupe (9,5 %) restent solides, mais la valorisation reposait sur une suite de bonnes surprises."
-   },
-   {
-    "d": "22/10",
-    "fait": "T3 solide (CA +59 %, marge 9,5 %, carnet +41 %), croissance plus large hors défense ; mais CA en baisse par rapport au T2 (295,7 M€), objectif 2026 confirmé sans nouveau relèvement, et flux de trésorerie presque nul à cause des stocks (une seule source). Le titre perd environ 4,5 %.",
-    "impact": "neutre",
-    "horizon": "court",
-    "lecture": "La rentabilité tient et la croissance s'élargit, mais le marché espérait un troisième relèvement de l'objectif."
-   },
-   {
-    "d": "29/09",
-    "fait": "Kitron lance la construction de sa nouvelle usine d'Örnsköldsvik, prévue en avril pour début 2027. Kitron sera propriétaire du bâtiment, qui double à peu près la surface actuelle. Le projet est porté par la demande défense, notamment de BAE Systems Hägglunds.",
-    "impact": "positif",
-    "horizon": "long",
-    "lecture": "Avancer le chantier montre que les commandes défense arrivent plus vite que prévu. Mais c'est une troisième extension en quelques semaines, après Longum et Horsens : les investissements et la dépendance à la défense augmentent."
    }
   ],
   "cadres": [
@@ -53,7 +53,7 @@
    "score": 7,
    "valo": "PER 23,8 en 2026 et 19,7 en 2027, VE/EBITDA 14,6 en 2026 et 12,1 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 22 et VE/EBITDA environ 12,3. L'action est donc un peu plus chère que sa moyenne, ce qui se justifie par la croissance. Rendement du flux de trésorerie libre attendu faible en 2026 (1,7 %) à cause des investissements, puis 3,9 % en 2027. Comparaison avec les pairs nordiques (Scanfil, Incap) non vérifiée chiffre par chiffre."
   },
-  "majLe": "2026-10-28",
+  "majLe": "2026-12-17",
   "revisions": "Non chiffré. Signes récents plutôt positifs : Pareto à Achat (objectif 100 NOK, 25/08), Danske Bank à Conserver (96 NOK, 14/08).",
   "scenarios": [
    {
@@ -90,6 +90,10 @@
    }
   ],
   "sources": [
+   "https://www.inderes.dk/en/releases/kit-financial-calendar-5",
+   "https://iconnect007.com/article/152760/kitron-expands-group-management/152757/aep",
+   "https://globenewswire.com/news-release/2026/12/08/3416916/0/en/kitron-targeting-continued-strong-growth.html",
+   "https://via.ritzau.dk/pressemeddelelse/15335942/kitron-asa?publisherId=90446",
    "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
    "https://e24.no/boers-og-finans/i/GrA2Wx/komplett-og-yara-faller-kraftig-paa-oslo-boers-etter-tallslipp",
    "https://www.globenewswire.com/news-release/2026/10/22/3386014/0/en/kitron-strong-and-broad-based-growth.html",
@@ -107,19 +111,19 @@
    "https://www.zonebourse.com/actualite-bourse/kitron-rehausse-ses-ambitions-de-croissance-apres-un-essor-accelere-du-secteur-de-la-defense-ce7d51d3dd81f024"
   ],
   "tech": {
-   "bas52": 57.9,
-   "cours": 85.9,
-   "coursLe": "2026-11-06",
+   "bas52": 66.7,
+   "cours": 93.5,
+   "coursLe": "2026-12-16",
    "haut52": 114.3,
-   "lecture": "Cours de 85,90 en dessous de sa moyenne 50 jours (95,88) et en dessous de sa moyenne 200 jours (97,56). RSI 37,8 : élan neutre. Il se situe à 50 % de sa fourchette sur un an (de 57,90 à 114,30), performance sur 12 mois de 18,5 %. Clôture du 06/11/2026.",
-   "mm200": 97.56,
-   "mm50": 95.88,
+   "lecture": "Cours de 93,50 au-dessus de sa moyenne 50 jours (91,72) et en dessous de sa moyenne 200 jours (97,15). RSI 55,1 : élan neutre. Il se situe à 56 % de sa fourchette sur un an (de 66,70 à 114,30), performance sur 12 mois de 38,1 %. Clôture du 16/12/2026.",
+   "mm200": 97.15,
+   "mm50": 91.72,
    "resistance": 101.2,
-   "rsi14": 37.8,
+   "rsi14": 55.1,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 4,
+   "stade": 1,
    "support": 89.3,
-   "tendance": "baissiere"
+   "tendance": "neutre"
   },
   "verdict": "Kitron profite à plein du réarmement européen : chiffre d'affaires en hausse de 72 % au deuxième trimestre, carnet de commandes record et objectifs 2026 relevés deux fois. Le dossier est solide mais déjà bien valorisé (PER 2026 proche de 24), donc le rendement futur dépendra surtout de la capacité à tenir la croissance après 2026.",
   "zones": {
@@ -156,143 +160,31 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "1,98 Md€",
- "cours": 85.9,
- "coursLe": "2026-11-06",
+ "cours": 93.5,
+ "coursLe": "2026-12-16",
  "devise": "NOK",
  "faits": [
   {
-   "d": "23/10",
-   "t": "Après la chute du 22/10, DNB Carnegie, Danske Bank et Arctic passent à une recommandation positive ; Pareto passe à neutre, ABG reste neutre (une seule source)."
+   "d": "15/12",
+   "t": "Direction : la région Nordiques et Amérique du Nord est coupée en deux au 01/01/2027 ; Rickard Vahlberg (Kitron Eltech) devient responsable des pays nordiques."
   },
   {
-   "d": "22/10",
-   "t": "Clôture à 85,45 NOK (-10,1 %) après le T3 : pas de relèvement d'objectif, flux de trésorerie opérationnel faible (3,1 M€) à cause des stocks."
+   "d": "08/12",
+   "t": "Présentation aux investisseurs : objectif 2026 confirmé (CA 1 050 à 1 150 M€, EBIT 97 à 112 M€) ; pour 2027, CA de 1 250 à 1 350 M€ et marge d'EBIT au-dessus de 9 %."
   },
   {
-   "d": "22/10",
-   "t": "T3 : CA 266,8 M€ (+59 %), EBIT 25,2 M€ (+73 %), marge 9,5 % (8,7 %), carnet 843,3 M€ (+41 %). Objectif 2026 inchangé : CA 1 050 à 1 150 M€, EBIT 97 à 112 M€."
+   "d": "08/12",
+   "t": "Objectif de 1,5 Md€ de CA possible dès 2028 ; la défense et l'aéronautique doivent croître de 20 à 30 % par an."
   },
   {
-   "d": "22/10",
-   "t": "Le titre recule d'environ 4,5 % en début de séance à Oslo."
+   "d": "27/11",
+   "t": "Résultats du T4 2026 prévus le 11/02/2027."
   }
  ],
  "histo": [
-  [
-   "24/10",
-   72.05
-  ],
-  [
-   "27/10",
-   75.25
-  ],
-  [
-   "28/10",
-   75.3
-  ],
-  [
-   "29/10",
-   76.2
-  ],
-  [
-   "30/10",
-   74.1
-  ],
-  [
-   "31/10",
-   75.5
-  ],
-  [
-   "03/11",
-   75.25
-  ],
-  [
-   "04/11",
-   74.05
-  ],
-  [
-   "05/11",
-   72.5
-  ],
-  [
-   "06/11",
-   71.6
-  ],
-  [
-   "07/11",
-   69.15
-  ],
-  [
-   "10/11",
-   69.8
-  ],
-  [
-   "11/11",
-   69.4
-  ],
-  [
-   "12/11",
-   67.95
-  ],
-  [
-   "13/11",
-   67.7
-  ],
-  [
-   "14/11",
-   66.6
-  ],
-  [
-   "17/11",
-   66.6
-  ],
-  [
-   "18/11",
-   65.2
-  ],
-  [
-   "19/11",
-   65.0
-  ],
-  [
-   "20/11",
-   65.5
-  ],
-  [
-   "21/11",
-   62.2
-  ],
-  [
-   "24/11",
-   61.1
-  ],
-  [
-   "25/11",
-   60.2
-  ],
-  [
-   "26/11",
-   57.9
-  ],
-  [
-   "27/11",
-   59.25
-  ],
-  [
-   "28/11",
-   60.3
-  ],
-  [
-   "01/12",
-   59.2
-  ],
-  [
-   "02/12",
-   60.85
-  ],
   [
    "03/12",
    61.15
@@ -1220,6 +1112,118 @@
   [
    "06/11",
    85.9
+  ],
+  [
+   "09/11",
+   90.9
+  ],
+  [
+   "10/11",
+   91.65
+  ],
+  [
+   "11/11",
+   92.85
+  ],
+  [
+   "12/11",
+   92.75
+  ],
+  [
+   "13/11",
+   90.65
+  ],
+  [
+   "16/11",
+   89.7
+  ],
+  [
+   "17/11",
+   89.75
+  ],
+  [
+   "18/11",
+   88.1
+  ],
+  [
+   "19/11",
+   89.45
+  ],
+  [
+   "20/11",
+   85.9
+  ],
+  [
+   "23/11",
+   88.65
+  ],
+  [
+   "24/11",
+   85.75
+  ],
+  [
+   "25/11",
+   81.85
+  ],
+  [
+   "26/11",
+   85.0
+  ],
+  [
+   "27/11",
+   87.05
+  ],
+  [
+   "30/11",
+   89.8
+  ],
+  [
+   "01/12",
+   92.0
+  ],
+  [
+   "02/12",
+   91.3
+  ],
+  [
+   "03/12",
+   93.85
+  ],
+  [
+   "04/12",
+   91.3
+  ],
+  [
+   "07/12",
+   90.2
+  ],
+  [
+   "08/12",
+   87.75
+  ],
+  [
+   "09/12",
+   90.7
+  ],
+  [
+   "10/12",
+   90.3
+  ],
+  [
+   "11/12",
+   91.5
+  ],
+  [
+   "14/12",
+   94.85
+  ],
+  [
+   "15/12",
+   93.25
+  ],
+  [
+   "16/12",
+   93.5
   ]
  ],
  "nom": "Kitron",
@@ -1228,12 +1232,12 @@
  "per26": 23.8,
  "per27": 19.7,
  "perf": {
-  "m1": -17.2,
-  "m3": -7.1,
-  "m12": 18.5
+  "m1": 4.2,
+  "m3": -4.7,
+  "m12": 38.1
  },
- "pub": "2026-10-22",
- "pubLabel": "Résultats T3",
+ "pub": "2027-02-11",
+ "pubLabel": "Résultats du T4 2026",
  "risque": "Valorisation déjà élevée, guidance 2026 non confirmée.",
  "secteur": "Sous-traitance électronique",
  "societe": {
@@ -1425,18 +1429,18 @@
     {
      "c": "Que le réarmement européen dure plusieurs années et que Kitron reste un fournisseur clé des industriels de la défense.",
      "etat": "ok",
-     "preuve": "T3 2026 : carnet 843,3 M€.",
+     "preuve": "Présentation du 08/12/2026 : défense et aéronautique attendues en hausse de 20 à 30 % par an.",
      "prochain": "Résultats T3 le 22/10/2026",
-     "reponse": "Oui : hausse exceptionnelle en défense et aéronautique, carnet +41 %.",
-     "source": "https://www.globenewswire.com/news-release/2026/10/22/3386014/0/en/kitron-strong-and-broad-based-growth.html"
+     "reponse": "Oui : la société prévoit 20 à 30 % de croissance par an en défense et aéronautique, son premier moteur.",
+     "source": "https://via.ritzau.dk/pressemeddelelse/15335942/kitron-asa?publisherId=90446"
     },
     {
      "c": "Que la direction atteigne son objectif 2026 (900 à 1 050 M€ de ventes, marge proche de 10 %) et intègre bien DeltaNordic.",
      "etat": "ok",
-     "preuve": "24/08/2026 : objectif 2026 relevé à 1 050 à 1 150 M€ de CA et 97 à 112 M€ d'EBIT ; Kitron Eltech a apporté 16,5 M€ de CA au T2 2026.",
+     "preuve": "2026 : CA 1 050 à 1 150 M€, EBIT 97 à 112 M€ ; 2027 : CA 1 250 à 1 350 M€.",
      "prochain": "Résultats T3 le 22/10/2026",
-     "reponse": "L'objectif cité dans la condition est dépassé : il a été relevé deux fois, et DeltaNordic (devenu Kitron Eltech) contribue comme prévu.",
-     "source": "https://www.inderes.fi/en/releases/kitron-revises-full-year-2026-outlook-upwards"
+     "reponse": "Oui : l'objectif 2026 relevé est confirmé et un objectif 2027 plus haut est donné.",
+     "source": "https://via.ritzau.dk/pressemeddelelse/15335942/kitron-asa?publisherId=90446"
     },
     {
      "c": "Que les marchés industriels et l'électrification (centres de données, réseaux) repartent après le déstockage de 2024.",
@@ -1447,7 +1451,7 @@
      "source": "https://www.investing.com/news/company-news/kitron-q2-2026-slides-defence-revenue-triples-margins-top-9-93CH-4785419"
     }
    ],
-   "le": "2026-10-22",
+   "le": "2026-12-17",
    "questions": [
     {
      "etat": "ok",
@@ -1458,12 +1462,12 @@
      "source": "https://www.investing.com/news/transcripts/earnings-call-transcript-kitron-posts-strong-q2-2026-growth-shares-fall-78-93CH-4785406"
     },
     {
-     "etat": "ok",
-     "preuve": "T3 2026 : EBIT 25,2 M€.",
+     "etat": "watch",
+     "preuve": "Présentation du 08/12/2026 : marge d'EBIT au-dessus de 9 % visée pour 2027.",
      "prochain": "Résultats T3 le 22/10/2026",
      "q": "La marge opérationnelle approche-t-elle vraiment 10 % en 2026, ou la croissance se fait-elle au prix de marges plus faibles ?",
-     "reponse": "La marge reste au-dessus de 9 % (9,5 % au T3), en hausse sur un an, sans atteindre 10 %.",
-     "source": "https://www.globenewswire.com/news-release/2026/10/22/3386014/0/en/kitron-strong-and-broad-based-growth.html"
+     "reponse": "La société vise une marge d'EBIT au-dessus de 9 % en 2027 et à long terme, pas 10 %.",
+     "source": "https://via.ritzau.dk/pressemeddelelse/15335942/kitron-asa?publisherId=90446"
     },
     {
      "etat": "watch",

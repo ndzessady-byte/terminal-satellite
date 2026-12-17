@@ -3,32 +3,32 @@
   "aVerifier": "PER 2026 et 2027 du consensus non confirmés : 16,5 et 14,3 (ABC Bourse, 23/10) contre 17,7 et 16,2 (Zonebourse, 22/10), d'où per26 et per27 laissés vides. PER moyen sur 10 ans non trouvé (seuls repères : 19,2 en 2022 et plus de 33 en 2024, une seule source). Croissance par zone au T3 (Asie hors Japon -5 %, Japon +6 %, Europe +4 %) lue dans une seule source (Journal du Luxe) ; seul États-Unis +5 % est confirmé par une deuxième source (CNBC cité par Culture Financière) ; le communiqué LVMH ne donne pas de chiffre par zone ni pour la Chine. Plus haut et plus bas sur un an en séance d'ABC Bourse (654,70 et 375,65 €), en clôture 652,10 et 378,55 € selon Culture Financière. MM50, MM200 et RSI à jour non disponibles. Rendement du cash-flow fin 2025 calculé avec le cours de 645 € et environ 493 millions d'actions (estimation). Effet exact des droits de douane américains sur LVMH non publié. Chiffres 2026 de Kering, Richemont et Prada non vérifiés.",
   "actu": [
    {
+    "d": "16/12",
+    "fait": "Le titre passe sous son plus bas d'octobre (375,6 €) dans une baisse générale du luxe européen, au plus bas depuis fin 2022, liée à une demande faible en Chine et aux États-Unis.",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "Le cours se rapproche de la zone d'intérêt (330 à 350 €) pour une raison sectorielle, pas pour une mauvaise nouvelle propre à LVMH ; les résultats annuels de fin janvier diront si la marge tient."
+   },
+   {
+    "d": "14/12",
+    "fait": "Barclays passe de surpondérer à neutre avec un objectif abaissé de 470 à 410 €, et devient négatif sur le secteur du luxe : les clients sont plus sélectifs sur les prix et les marques.",
+    "impact": "negatif",
+    "horizon": "moyen",
+    "lecture": "Les analystes repoussent la reprise du luxe à plus tard en 2027 et doutent de la marge de la Mode et Maroquinerie, deux points centraux de la thèse."
+   },
+   {
+    "d": "30/11",
+    "fait": "LVMH change le directeur général de Louis Vuitton : Damien Bertrand succède à Pietro Beccari au 01/01/2027. M. Beccari reste président de la marque et se concentre sur LVMH Fashion Group. Une revue de la direction en Chine serait aussi en cours (non confirmée).",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "La première marque du groupe change de patron en pleine baisse de la Mode et Maroquinerie : c'est un signe que le groupe veut relancer la marque, mais l'effet sur les ventes ne se verra pas avant plusieurs trimestres."
+   },
+   {
     "d": "23/10",
     "fait": "Les concurrents confirment un luxe à deux vitesses : Hermès ralentit à +4,3 % à changes constants au T3 (après +6,1 % au S1), Kering recule de 1 % en comparable avec Gucci à -6 %.",
     "impact": "negatif",
     "horizon": "moyen",
     "lecture": "Même Hermès voit l'Asie stagner : la faiblesse chinoise touche tout le secteur, ce qui rend moins probable à court terme la reprise de la mode et maroquinerie de LVMH."
-   },
-   {
-    "d": "13/10",
-    "fait": "Réaction en Bourse : ouverture en repli d'environ 1,5 % vers 378,70 €, près du plus bas annuel ; baisse de plus de 41 % sur l'année.",
-    "horizon": "court",
-    "impact": "negatif",
-    "lecture": "Le marché attendait mieux de la mode (8,40 Md€ attendus selon Dow Jones, 8,245 Md€ réalisés) : la déception confirme que la reprise du luxe n'est pas encore là."
-   },
-   {
-    "d": "12/10",
-    "fait": "CA du T3 de 18 504 M€, +1 % en organique après +3 % au T2. Mode et Maroquinerie -5 % (après +1 % au T2), Distribution sélective +8 %, Vins et Spiritueux +6 %, Montres et Joaillerie +6 %, Parfums et Cosmétiques +1 %.",
-    "horizon": "moyen",
-    "impact": "negatif",
-    "lecture": "Le cœur des profits recule de nouveau ; les autres divisions compensent en ventes mais sont bien moins rentables. Le T4 et les résultats annuels de fin janvier diront si la marge tient."
-   },
-   {
-    "d": "12/10",
-    "fait": "Par zone au T3 (organique) : Asie hors Japon -5 % (après +4 % au T2), États-Unis +5 %, Japon +6 %, Europe +4 %. Sur 9 mois, l'Asie hors Japon pèse 27 % des ventes et les États-Unis 25 %.",
-    "horizon": "moyen",
-    "impact": "negatif",
-    "lecture": "La Chine redevient le point faible, alors que les États-Unis portent la croissance : l'exposition aux droits de douane américains devient plus importante."
    }
   ],
   "cadres": [
@@ -51,7 +51,7 @@
    "score": 7,
    "valo": "Cours 383 € le 23/10/2026, capitalisation 188,8 Md€. PER 2026 de 16,5 et 2027 de 14,3 (ABC Bourse) ou 17,7 et 16,2 (Zonebourse, cours de référence 388,6 €) ; PER d'environ 17,5 sur le BPA 2025 publié de 21,85 € (calcul). Historiquement, le PER est descendu à 19,2 en 2022 au plus bas et a dépassé 33 en 2024 (Tout sur mes finances) : le titre est sous le bas de cette fourchette. Moyenne sur 10 ans non trouvée. Rendement du cash-flow libre : 6,0 % sur le cash-flow 2025 de 11 333 M€ (calcul), 5,3 % attendu en 2026 par Zonebourse, contre environ 3,5 % au cours de fin 2025 (645 €, calcul). VE/EBITDA 2026 de 8,95 contre environ 13,9 pour le secteur (Zonebourse). Rendement du dividende d'environ 3,4 % (13 €)."
   },
-  "majLe": "2026-10-29",
+  "majLe": "2026-12-17",
   "revisions": "En baisse nette : l'objectif moyen des analystes est passé d'environ 646,7 € en mars (Tout sur mes finances) à 424,13 € (ABC Bourse, 23/10). Avant les ventes du T3, BofA a abaissé son objectif de 640 à 520 €, UBS de 645 à 525 € (achat maintenu) ; Goldman Sachs a démarré à l'achat avec 500 € ; RBC est neutre. Le BPA 2026 attendu était de 23,18 € en mars ; les chiffres actuels diffèrent selon les sources (environ 22 à 23,2 €).",
   "scenarios": [
    {
@@ -72,6 +72,12 @@
    }
   ],
   "sources": [
+   "https://ad-hoc-news.de/boerse/news/corporate-news/lvmh-mo-t-hennessy-louis-vuitton-stock-bernstein-cuts-rating/70683145",
+   "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/lvmh-slips-to-within-0-6-prozent-of-its-52-week-low-as-brokers-turn-cautious-on-fashion-and-leather/70681181",
+   "https://aktiencheck.de/artikel/warum-faellt-lvmh-aktie-heute-16-dezember-2026",
+   "https://www.tradingsat.com/lvmh-FR0000121014/actualites/lvmh-l-annee-noire-se-poursuit-pour-lvmh-barclays-abaisse-son-conseil-1175576.html",
+   "https://www.businesstoday.com.my/2026/12/01/lvmh-changes-leadership-at-louis-vuitton-amid-luxury-market-slowdown/",
+   "https://fashionunited.fr/actualite/people/damien-bertrand-est-le-nouveau-directeur-general-de-louis-vuitton/2026113043726",
    "https://www.globenewswire.com/news-release/2026/10/27/3389483/0/en/lvmh-share-transactions-disclosure.html",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-23-kering-degringole-penalise-par-gucci.html",
    "https://www.journalduluxe.fr/fr/business/hermes-chiffres-ventes-troisieme-trimestre-2026",
@@ -96,19 +102,19 @@
    "https://www.zonebourse.com/cours/action/LVMH-124598502/agenda/"
   ],
   "tech": {
-   "bas52": 378.55,
-   "cours": 408.75,
-   "coursLe": "2026-11-06",
+   "bas52": 364.7,
+   "cours": 364.7,
+   "coursLe": "2026-12-16",
    "haut52": 652.1,
-   "lecture": "Cours de 408,75 au-dessus de sa moyenne 50 jours (401,03) et en dessous de sa moyenne 200 jours (465,14). RSI 58,5 : élan neutre. Il se situe à 11 % de sa fourchette sur un an (de 378,55 à 652,10), performance sur 12 mois de -36,8 %. Clôture du 06/11/2026.",
-   "mm200": 465.14,
-   "mm50": 401.03,
+   "lecture": "Cours de 364,70 en dessous de sa moyenne 50 jours (392,68) et en dessous de sa moyenne 200 jours (445,62). RSI 29,4 : élan faible. Il se situe à 0 % de sa fourchette sur un an (de 364,70 à 652,10), performance sur 12 mois de -41,9 %. Clôture du 16/12/2026.",
+   "mm200": 445.62,
+   "mm50": 392.68,
    "resistance": 390,
-   "rsi14": 58.5,
+   "rsi14": 29.4,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 1,
+   "stade": 4,
    "support": 375.65,
-   "tendance": "neutre"
+   "tendance": "baissiere"
   },
   "verdict": "LVMH reste le leader mondial du luxe avec une marge opérationnelle de 22,5 % au S1 2026, une dette faible et un cash-flow solide, mais sa Mode et Maroquinerie est retombée à -5 % en organique au T3 à cause de la Chine. Après une baisse de plus de 40 % depuis janvier, le titre se paie environ 16,5 à 17,7 fois les bénéfices 2026 et offre un rendement du cash-flow libre d'environ 5 à 6 %, contre environ 3,5 % fin 2025. Le cours de 383 € reste au-dessus de la zone d'intérêt (330 à 350 €) et la tendance est baissière : la patience est de mise tant que la mode ne se redresse pas.",
   "zones": {
@@ -147,144 +153,32 @@
     "point": "taux"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "188,8 Md€",
  "compte": "PEA",
- "cours": 408.75,
- "coursLe": "2026-11-06",
+ "cours": 364.7,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
-   "d": "06/11",
-   "t": "Clôture à 408,75 € (-2,36 %), parmi les plus fortes baisses du CAC 40, sans nouvelle de la société."
+   "d": "17/12",
+   "t": "Bernstein abaisse à son tour sa recommandation et son objectif, en citant la pression sur les clients de classe moyenne (une seule source, montants non repris)."
   },
   {
-   "d": "27/10",
-   "t": "LVMH déclare des rachats de ses propres actions du 19 au 23/10."
+   "d": "16/12",
+   "t": "Le titre recule nettement avec tout le luxe européen et passe sous son plus bas d'octobre (375,6 €), sans nouvelle de la société ; plus de 40 % de baisse depuis janvier."
   },
   {
-   "d": "23/10",
-   "t": "Kering recule d'environ 11 % après un T3 à -1 % en comparable (Gucci -6 %). Hermès ralentit à +4,3 % à changes constants au T3, avec une Asie hors Japon stable."
+   "d": "14/12",
+   "t": "Barclays abaisse son conseil de surpondérer à neutre et son objectif de 470 à 410 €, à cause des risques sur la croissance et la rentabilité de la Mode et Maroquinerie."
   },
   {
-   "d": "13/10",
-   "t": "Le titre ouvre en repli d'environ 1,5 % vers 378,70 € après les ventes du T3, près de son plus bas sur un an ; baisse de plus de 40 % depuis le 1er janvier."
+   "d": "30/11",
+   "t": "Louis Vuitton : Damien Bertrand, directeur général délégué, remplace Pietro Beccari comme directeur général au 01/01/2027 ; M. Beccari reste président de Louis Vuitton et dirige LVMH Fashion Group."
   }
  ],
  "histo": [
-  [
-   "31/10",
-   612.1
-  ],
-  [
-   "03/11",
-   616.8
-  ],
-  [
-   "04/11",
-   611.2
-  ],
-  [
-   "05/11",
-   612.8
-  ],
-  [
-   "06/11",
-   600.0
-  ],
-  [
-   "07/11",
-   603.2
-  ],
-  [
-   "10/11",
-   617.9
-  ],
-  [
-   "11/11",
-   632.9
-  ],
-  [
-   "12/11",
-   647.2
-  ],
-  [
-   "13/11",
-   636.8
-  ],
-  [
-   "14/11",
-   637.0
-  ],
-  [
-   "17/11",
-   624.0
-  ],
-  [
-   "18/11",
-   611.3
-  ],
-  [
-   "19/11",
-   609.6
-  ],
-  [
-   "20/11",
-   619.6
-  ],
-  [
-   "21/11",
-   623.0
-  ],
-  [
-   "24/11",
-   621.7
-  ],
-  [
-   "25/11",
-   619.3
-  ],
-  [
-   "26/11",
-   625.4
-  ],
-  [
-   "27/11",
-   627.4
-  ],
-  [
-   "28/11",
-   635.5
-  ],
-  [
-   "01/12",
-   642.7
-  ],
-  [
-   "02/12",
-   636.2
-  ],
-  [
-   "03/12",
-   630.3
-  ],
-  [
-   "04/12",
-   633.1
-  ],
-  [
-   "05/12",
-   628.1
-  ],
-  [
-   "08/12",
-   625.2
-  ],
-  [
-   "09/12",
-   616.3
-  ],
   [
    "10/12",
    618.8
@@ -1212,6 +1106,118 @@
   [
    "06/11",
    408.75
+  ],
+  [
+   "09/11",
+   402.45
+  ],
+  [
+   "10/11",
+   401.0
+  ],
+  [
+   "11/11",
+   403.1
+  ],
+  [
+   "12/11",
+   404.7
+  ],
+  [
+   "13/11",
+   403.45
+  ],
+  [
+   "16/11",
+   404.0
+  ],
+  [
+   "17/11",
+   393.0
+  ],
+  [
+   "18/11",
+   388.1
+  ],
+  [
+   "19/11",
+   391.9
+  ],
+  [
+   "20/11",
+   381.95
+  ],
+  [
+   "23/11",
+   388.8
+  ],
+  [
+   "24/11",
+   394.7
+  ],
+  [
+   "25/11",
+   391.0
+  ],
+  [
+   "26/11",
+   401.05
+  ],
+  [
+   "27/11",
+   400.95
+  ],
+  [
+   "30/11",
+   395.75
+  ],
+  [
+   "01/12",
+   398.0
+  ],
+  [
+   "02/12",
+   395.45
+  ],
+  [
+   "03/12",
+   398.8
+  ],
+  [
+   "04/12",
+   396.65
+  ],
+  [
+   "07/12",
+   399.0
+  ],
+  [
+   "08/12",
+   395.05
+  ],
+  [
+   "09/12",
+   395.85
+  ],
+  [
+   "10/12",
+   386.7
+  ],
+  [
+   "11/12",
+   388.0
+  ],
+  [
+   "14/12",
+   380.55
+  ],
+  [
+   "15/12",
+   370.4
+  ],
+  [
+   "16/12",
+   364.7
   ]
  ],
  "nom": "LVMH Moët Hennessy Louis Vuitton",
@@ -1220,9 +1226,9 @@
  "per26": null,
  "per27": null,
  "perf": {
-  "m1": 7.3,
-  "m3": -14.6,
-  "m12": -36.8
+  "m1": -7.2,
+  "m3": -9.5,
+  "m12": -41.9
  },
  "pub": null,
  "pubLabel": "Résultats annuels 2026 (fin janvier 2027, date non encore publiée) ; détachement de l'acompte de 5,50 € le 01/12/2026",
@@ -1420,10 +1426,10 @@
     {
      "c": "Que la Mode et Maroquinerie (Louis Vuitton, Dior, Celine, environ 46 % des ventes) retrouve une croissance organique positive en 2027 grâce au renouveau créatif (Jonathan Anderson chez Dior, Michael Rider chez Celine).",
      "etat": "ko",
-     "preuve": "Communiqué LVMH du 12/10/2026 : Mode et Maroquinerie T3 -5 % organique, 9 mois -2 %.",
+     "preuve": "Nomination de Damien Bertrand annoncée le 30/11/2026, effective au 01/01/2027.",
      "prochain": "Résultats annuels 2026 fin janvier 2027 (date non confirmée)",
-     "reponse": "Non pour l'instant : après -2 % au T1 et +1 % au T2, la division retombe à -5 % en organique au T3 (8 245 M€), sous les attentes, à cause de la Chine. Dior (Jonathan Anderson) et Celine (Michael Rider) sont cités comme des succès, mais Louis Vuitton déçoit.",
-     "source": "https://www.lvmh.com/en/publications/continued-growth-in-the-third-quarter-of-2026"
+     "reponse": "Pas encore de signe de reprise : LVMH change le directeur général de Louis Vuitton au 01/01/2027, et Barclays juge la croissance de la Mode et Maroquinerie à risque.",
+     "source": "https://fashionunited.fr/actualite/people/damien-bertrand-est-le-nouveau-directeur-general-de-louis-vuitton/2026113043726"
     },
     {
      "c": "Que la marge opérationnelle courante du groupe reste au-dessus d'environ 21 à 22 % malgré la baisse des ventes de mode et un change défavorable.",
@@ -1450,7 +1456,7 @@
      "source": "https://www.lalibre.be/economie/entreprises-startup/2026/04/23/succession-de-bernard-arnault-on-reparlera-de-tout-ca-dans-7-8-ans-lance-le-pdg-de-lvmh-devant-les-actionnaires-YFDMTCD4LVEZXAGX3JPYQKCJ44/"
     }
    ],
-   "le": "2026-10-25",
+   "le": "2026-12-17",
    "questions": [
     {
      "etat": "watch",

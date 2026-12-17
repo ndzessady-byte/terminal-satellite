@@ -3,8 +3,8 @@
  "nom": "SHOEI",
  "pays": "JP",
  "secteur": "Casques moto haut de gamme",
- "cours": 2309.0,
- "coursLe": "2026-11-06",
+ "cours": 2410.0,
+ "coursLe": "2026-12-17",
  "devise": "JPY",
  "capi": "environ 112 Md¥ (environ 630 M€)",
  "per26": 17.0,
@@ -14,20 +14,20 @@
  "risque": "Petite capitalisation peu liquide, dépendante de la moto haut de gamme et de la conjoncture européenne ; production 100 % japonaise, donc sensible au yen et aux droits de douane américains.",
  "faits": [
   {
+   "d": "01/12",
+   "t": "Dividende de fin d'exercice de 70 ¥ par action (60 ¥ un an plus tôt)."
+  },
+  {
+   "d": "13/11",
+   "t": "Exercice clos fin septembre 2026 : CA 34,8 Md¥ (+7,6 %), résultat opérationnel 9,94 Md¥ (+11,7 %, objectif de la société 8,37 Md¥), bénéfice net 7,22 Md¥ (6,32 Md¥ un an plus tôt)."
+  },
+  {
+   "d": "13/11",
+   "t": "Prévision 2026-2027 : CA 36,9 Md¥ (+6 %), mais résultat opérationnel 9,45 Md¥ et bénéfice net 6,85 Md¥ en baisse, avec un yen supposé plus fort (155 ¥ pour un dollar, 175 ¥ pour un euro), la fin d'un remboursement de droits de douane et plus de R&D."
+  },
+  {
    "d": "24/10",
    "t": "Annonce de nouveaux casques pour janvier 2027, dont le casque de course X-Fifteen 02 conforme à la nouvelle norme FIM."
-  },
-  {
-   "d": "01/10",
-   "t": "Hausse des prix des casques au Japon en vigueur, avec le service d'ajustement P.F.S. désormais inclus."
-  },
-  {
-   "d": "31/07",
-   "t": "9 mois (octobre 2025 à juin 2026) : CA 24,3 Md¥ (+6,2 %), résultat opérationnel 7,33 Md¥, bénéfice net 5,20 Md¥ ; 88 % de l'objectif annuel de résultat opérationnel déjà atteint."
-  },
-  {
-   "d": "31/07",
-   "t": "T3 seul (avril à juin) : CA 9,35 Md¥, résultat opérationnel 2,90 Md¥ (marge d'environ 31 %), aidé par un yen faible face au dollar et à l'euro."
   }
  ],
  "pub": null,
@@ -37,118 +37,6 @@
  "yahoo": "7839.T",
  "compte": "CTO",
  "histo": [
-  [
-   "10/10",
-   1675.0
-  ],
-  [
-   "14/10",
-   1652.0
-  ],
-  [
-   "15/10",
-   1684.0
-  ],
-  [
-   "16/10",
-   1678.0
-  ],
-  [
-   "17/10",
-   1675.0
-  ],
-  [
-   "20/10",
-   1684.0
-  ],
-  [
-   "21/10",
-   1685.0
-  ],
-  [
-   "22/10",
-   1682.0
-  ],
-  [
-   "23/10",
-   1686.0
-  ],
-  [
-   "24/10",
-   1695.0
-  ],
-  [
-   "27/10",
-   1689.0
-  ],
-  [
-   "28/10",
-   1668.0
-  ],
-  [
-   "29/10",
-   1630.0
-  ],
-  [
-   "30/10",
-   1641.0
-  ],
-  [
-   "31/10",
-   1639.0
-  ],
-  [
-   "04/11",
-   1677.0
-  ],
-  [
-   "05/11",
-   1682.0
-  ],
-  [
-   "06/11",
-   1680.0
-  ],
-  [
-   "07/11",
-   1690.0
-  ],
-  [
-   "10/11",
-   1704.0
-  ],
-  [
-   "11/11",
-   1711.0
-  ],
-  [
-   "12/11",
-   1742.0
-  ],
-  [
-   "13/11",
-   1759.0
-  ],
-  [
-   "14/11",
-   1745.0
-  ],
-  [
-   "17/11",
-   1830.0
-  ],
-  [
-   "18/11",
-   1818.0
-  ],
-  [
-   "19/11",
-   1777.0
-  ],
-  [
-   "20/11",
-   1807.0
-  ],
   [
    "21/11",
    1829.0
@@ -1075,16 +963,128 @@
   ],
   [
    "06/11",
-   2309.0
+   2262.0
+  ],
+  [
+   "09/11",
+   2332.0
+  ],
+  [
+   "10/11",
+   2355.0
+  ],
+  [
+   "11/11",
+   2317.0
+  ],
+  [
+   "12/11",
+   2296.0
+  ],
+  [
+   "13/11",
+   2301.0
+  ],
+  [
+   "16/11",
+   2372.0
+  ],
+  [
+   "17/11",
+   2366.0
+  ],
+  [
+   "18/11",
+   2364.0
+  ],
+  [
+   "19/11",
+   2355.0
+  ],
+  [
+   "20/11",
+   2384.0
+  ],
+  [
+   "24/11",
+   2394.0
+  ],
+  [
+   "25/11",
+   2448.0
+  ],
+  [
+   "26/11",
+   2450.0
+  ],
+  [
+   "27/11",
+   2452.0
+  ],
+  [
+   "30/11",
+   2459.0
+  ],
+  [
+   "01/12",
+   2459.0
+  ],
+  [
+   "02/12",
+   2489.0
+  ],
+  [
+   "03/12",
+   2505.0
+  ],
+  [
+   "04/12",
+   2492.0
+  ],
+  [
+   "07/12",
+   2488.0
+  ],
+  [
+   "08/12",
+   2416.0
+  ],
+  [
+   "09/12",
+   2411.0
+  ],
+  [
+   "10/12",
+   2451.0
+  ],
+  [
+   "11/12",
+   2419.0
+  ],
+  [
+   "14/12",
+   2429.0
+  ],
+  [
+   "15/12",
+   2457.0
+  ],
+  [
+   "16/12",
+   2432.0
+  ],
+  [
+   "17/12",
+   2410.0
   ]
  ],
  "perf": {
-  "m1": 2.2,
-  "m3": 14.9,
-  "m12": 37.0
+  "m1": 1.9,
+  "m3": 17.8,
+  "m12": 29.6
  },
  "analyse": {
-  "majLe": "2026-10-28",
+  "majLe": "2026-12-17",
   "verdict": "SHOEI est une petite entreprise de très grande qualité : marque de référence du casque moto premium, marge opérationnelle proche de 28 à 30 %, aucune dette et une trésorerie qui représente environ 18 % de sa capitalisation. Après deux années de baisse des volumes, l'exercice qui vient de se terminer s'annonce meilleur que la prévision officielle, en partie grâce au yen faible. À environ 17 fois les bénéfices, le prix est raisonnable, mais le titre est déjà au plus haut sur un an et les résultats de novembre devront confirmer la reprise.",
   "conviction": "moyenne",
   "revisions": "En hausse : le consensus IFIS attend un résultat ordinaire de 9,6 Md¥ (+7,9 %) contre 8,38 Md¥ (-5,8 %) dans la prévision de la société, non relevée au 31/07. Consensus MarketScreener (3 analystes) : bénéfice net de 6,62 Md¥ pour l'exercice clos en septembre 2026 et 7,0 Md¥ pour le suivant, objectif moyen 2 250 ¥ (environ +4 % au cours actuel). Un courtier japonais a relevé son objectif à 2 400 ¥ (IFIS).",
@@ -1100,21 +1100,28 @@
    "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel 2025 de 8,9 Md¥ / valeur d'entreprise d'environ 90 Md¥) proche de 10 % et rendement du capital très élevé (environ 20 % de ROE avec beaucoup de trésorerie inutilisée) : profil favorable sur la formule magique."
   },
   "tech": {
-   "cours": 2309.0,
-   "coursLe": "2026-11-06",
-   "mm50": 2173.8,
-   "mm200": 1881.61,
-   "rsi14": 58.9,
-   "haut52": 2350.0,
+   "cours": 2410.0,
+   "coursLe": "2026-12-17",
+   "mm50": 2344.9,
+   "mm200": 1973.27,
+   "rsi14": 50.9,
+   "haut52": 2505.0,
    "bas52": 1580.0,
    "support": 2040,
    "resistance": 2161,
    "tendance": "haussiere",
    "stade": 2,
-   "lecture": "Cours de 2 309,00 au-dessus de sa moyenne 50 jours (2 173,80) et au-dessus de sa moyenne 200 jours (1 881,61). RSI 58,9 : élan neutre. Il se situe à 95 % de sa fourchette sur un an (de 1 580,00 à 2 350,00), performance sur 12 mois de 37,0 %. Clôture du 06/11/2026.",
+   "lecture": "Cours de 2 410,00 au-dessus de sa moyenne 50 jours (2 344,90) et au-dessus de sa moyenne 200 jours (1 973,27). RSI 50,9 : élan neutre. Il se situe à 90 % de sa fourchette sur un an (de 1 580,00 à 2 505,00), performance sur 12 mois de 29,6 %. Clôture du 17/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "13/11",
+    "fait": "Résultats annuels nettement au-dessus de la prévision de la société (résultat opérationnel +11,7 % au lieu d'une baisse prévue), mais nouvelle prévision prudente en baisse pour 2026-2027.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Le pouvoir de prix et la reprise des volumes se confirment. La société répète sa méthode : hypothèse de yen fort et prévision prudente ; le vrai test sera la tenue des volumes (701 000 casques visés, +8,4 %)."
+   },
    {
     "d": "24/10",
     "fait": "SHOEI annonce pour janvier 2027 le X-Fifteen 02, version de son casque de course adaptée à la nouvelle norme de la fédération internationale de moto, et une nouvelle décoration du Z-9.",
@@ -1135,13 +1142,6 @@
     "impact": "positif",
     "horizon": "court",
     "lecture": "Sauf trimestre très faible, l'objectif annuel sera dépassé ; la société explique une partie de l'amélioration par le yen faible."
-   },
-   {
-    "d": "14/11/2025",
-    "fait": "Exercice 2025 : CA -9,6 %, résultat opérationnel -13,9 %, volumes -11,9 % (stocks trop élevés chez les distributeurs au Japon, changement de modèles en Europe, Chine en recul, droits de douane américains) ; dividende ramené de 70 à 60 ¥.",
-    "impact": "negatif",
-    "horizon": "moyen",
-    "lecture": "Montre que l'activité est cyclique ; la marge est restée très élevée (27,5 %) même dans une mauvaise année."
    }
   ],
   "scenarios": [
@@ -1187,6 +1187,9 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://japanir.jp/en/company/company-7839/",
+   "https://minkabu.jp/stock/7839/settlement_summary",
+   "https://quartr.com/events/shoei-co-ltd-7839-q4-2026_F3JfXl2f",
    "https://www.shoei.com/ir/news/",
    "https://response.jp/article/2026/10/24/418167.html",
    "https://www.shoei.com/news/",
@@ -1220,7 +1223,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "SHOEI fabrique des casques de moto haut de gamme, conçus et produits uniquement au Japon, et vendus dans le monde entier par des réseaux de distributeurs. Concrètement, un motard européen qui s'offre un casque intégral à 600 ou 800 € chez un concessionnaire a de bonnes chances de choisir un SHOEI, et des pilotes de MotoGP comme Marc Márquez portent la marque. La société produit aussi des casques pour l'administration japonaise.",
@@ -1348,15 +1351,15 @@
    "Comment la trésorerie abondante (environ 20 Md¥, sans dette) sera-t-elle utilisée : dividende, rachats d'actions ou nouvelles capacités de production ?"
   ],
   "suivi": {
-   "le": "2026-10-02",
+   "le": "2026-12-17",
    "bilan": "Les trois conditions tiennent ; le doute principal est la part du yen faible dans la reprise, qui sera mieux mesurée avec les résultats annuels de novembre.",
    "croire": [
     {
      "c": "Que la demande de casques moto haut de gamme repart durablement en Europe, au Japon et en Chine après la baisse des volumes de 2024 et 2025.",
      "etat": "ok",
-     "reponse": "La reprise est visible : le CA progresse sur 9 mois après deux années de baisse, et la société prévoyait une hausse des volumes de 4 %.",
-     "preuve": "9 mois : CA 24,3 Md¥ (+6,2 %) ; prévision de 661 000 casques contre 636 000 en 2025.",
-     "source": "https://www.tipranks.com/news/company-announcements/shoeis-third-quarter-earnings-rise-on-strong-sales-and-favorable-fx",
+     "reponse": "La reprise se confirme, surtout en Chine et en Asie, et la société vise encore plus de volumes l'an prochain.",
+     "preuve": "Volumes vendus +1,7 % sur l'exercice ; 701 000 casques visés en 2026-2027 (+8,4 %).",
+     "source": "https://quartr.com/events/shoei-co-ltd-7839-q4-2026_F3JfXl2f",
      "prochain": "Résultats annuels (mi-novembre 2026, date non confirmée)"
     },
     {
@@ -1370,19 +1373,19 @@
     {
      "c": "Que la marge opérationnelle reste autour de 25 à 30 % malgré un yen qui pourrait se renforcer, puisque toute la production est au Japon.",
      "etat": "ok",
-     "reponse": "Oui : la marge remonte au-dessus de 30 % sur 9 mois, mais le yen faible y contribue.",
-     "preuve": "Résultat opérationnel de 7 329 M¥ pour 24 348 M¥ de CA (30,1 %) ; hypothèses de change de la société : 145 ¥ pour un dollar et 174 ¥ pour un euro.",
-     "source": "https://finance.matsui.co.jp/stock/7839/settlement/index",
+     "reponse": "Oui : environ 28,6 % sur l'exercice, et environ 25,6 % dans la prévision prudente de l'an prochain.",
+     "preuve": "9,94 Md¥ de résultat opérationnel pour 34,8 Md¥ de CA ; prévision 9,45 Md¥ pour 36,9 Md¥.",
+     "source": "https://quartr.com/events/shoei-co-ltd-7839-q4-2026_F3JfXl2f",
      "prochain": "Résultats annuels"
     }
    ],
    "questions": [
     {
      "q": "Les résultats annuels de novembre confirmeront-ils que la prévision de la société (résultat opérationnel en baisse de 5,9 %) était trop prudente ?",
-     "etat": "watch",
-     "reponse": "Probablement oui : 88 % de l'objectif de résultat opérationnel est atteint après 9 mois, mais la société n'a pas relevé sa prévision.",
-     "preuve": "Résultat opérationnel sur 9 mois de 7 329 M¥ pour un objectif annuel de 8 370 M¥ ; consensus IFIS de résultat ordinaire à 9,6 Md¥.",
-     "source": "https://kabuyoho.ifis.co.jp/index.php?action=tp1&sa=report&bcode=7839",
+     "etat": "ok",
+     "reponse": "Oui : le résultat opérationnel progresse au lieu de baisser.",
+     "preuve": "Résultat opérationnel 9,94 Md¥ (+11,7 %) contre un objectif de 8,37 Md¥.",
+     "source": "https://quartr.com/events/shoei-co-ltd-7839-q4-2026_F3JfXl2f",
      "prochain": "Résultats annuels"
     },
     {
@@ -1396,9 +1399,9 @@
     {
      "q": "Comment la trésorerie abondante (environ 20 Md¥, sans dette) sera-t-elle utilisée : dividende, rachats d'actions ou nouvelles capacités de production ?",
      "etat": "watch",
-     "reponse": "Premiers pas : un programme de rachat d'actions a été autorisé et le ratio de distribution visé est de 50 % ; la société investit aussi dans son usine d'Ibaraki (terrain voisin racheté en 2024).",
-     "preuve": "Programme de rachat jusqu'à 1,7 million d'actions autorisé en novembre 2025 ; trésorerie de 19,9 Md¥ sans dette.",
-     "source": "https://www.shoei.com/ir/docs/35a515003510b12a84a7bb6660321a65977d1cda.pdf",
+     "reponse": "Surtout par le dividende (relevé à 70 ¥) et des rachats d'actions déjà faits ; la trésorerie a un peu baissé avec les placements à terme, les investissements et les rachats.",
+     "preuve": "Dividende 70 ¥ contre 60 ¥ ; trésorerie de fin d'exercice environ 18,0 Md¥.",
+     "source": "https://japanir.jp/en/company/company-7839/",
      "prochain": "Résultats annuels et politique de retour aux actionnaires"
     }
    ]

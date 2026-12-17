@@ -3,8 +3,8 @@
  "nom": "DNO ASA",
  "pays": "NO",
  "secteur": "Pétrole et gaz",
- "cours": 20.28,
- "coursLe": "2026-11-06",
+ "cours": 19.71,
+ "coursLe": "2026-12-16",
  "devise": "NOK",
  "capi": "environ 18,6 Md NOK (environ 1,95 Md$)",
  "per26": 6.0,
@@ -14,141 +14,29 @@
  "risque": "Très dépendant du prix du pétrole et du gaz ; Kurdistan irakien à l'arrêt ou vendu à bas prix ; fiscalité norvégienne lourde et risque de change entre dollar et couronne.",
  "faits": [
   {
+   "d": "09/12",
+   "t": "Calendrier : résultats du T4 2026 le 04/02/2027, assemblée générale le 03/06/2027."
+  },
+  {
+   "d": "03/12",
+   "t": "Premier pétrole sur Bestla en mer du Nord (DNO 39,3 %), en avance et sous le budget ; plateau attendu d'environ 10 000 barils équivalent par jour pour la part de DNO."
+  },
+  {
+   "d": "09/11",
+   "t": "L'offre de DNO sur Capricorn Energy devient caduque ; Genel reste seul acheteur."
+  },
+  {
    "d": "04/11",
    "t": "Environ -5,2 % sans nouvelle de la société : le Brent passe sous 100 $ (vers 95 $ en séance) après la victoire démocrate, vue comme réduisant le risque d'escalade avec l'Iran."
-  },
-  {
-   "d": "04/11",
-   "t": "Environ -6,5 % depuis le 30/10 sans nouvelle de la société, pendant que le Brent perd près de 10 % (dont -7,6 % le 02/11) sur l'espoir de discussions avec l'Iran. Le dividende de 0,375 NOK se détache le 06/11."
-  },
-  {
-   "d": "29/10",
-   "t": "Mer du Nord : les ressources d'Afrodite (DNO 10 %) sont plus que doublées (77 à 180 millions de barils équivalent) et le développement de Kjøttkake (DNO 40 %, premier pétrole en 2028) est lancé. Titre stable vers 24,1 NOK."
-  },
-  {
-   "d": "29/10",
-   "t": "Le conseil réexaminera la politique de versement aux actionnaires au T4 pour 2027 (rachats ou dividende exceptionnel possibles, rien de décidé)."
   }
  ],
- "pub": null,
- "pubLabel": "Résultats du T4 2026 (date non encore publiée)",
+ "pub": "2027-02-04",
+ "pubLabel": "Résultats du T4 2026",
  "src": "https://www.globenewswire.com/news-release/2026/08/13/3344212/0/en/dno-reports-record-revenue-as-it-chases-new-growth.html",
  "notes": "Cours : clôture du 30/09/2026 en couronnes (flux de cours). Les comptes sont publiés en dollars, le dividende est versé en couronnes. PER 2026 et 2027 : MarketScreener (6,06 et 5,56 au cours de 19,28 NOK), ajustés au cours du 30/09 ; une seule source. Date du 29/10 confirmée par le calendrier financier publié par DNO (11/05/2026) et MarketScreener. Vérifier que le courtier accepte le titre en PEA.",
  "yahoo": "DNO.OL",
  "compte": "PEA",
  "histo": [
-  [
-   "24/10",
-   13.06
-  ],
-  [
-   "27/10",
-   13.22
-  ],
-  [
-   "28/10",
-   13.07
-  ],
-  [
-   "29/10",
-   13.23
-  ],
-  [
-   "30/10",
-   13.61
-  ],
-  [
-   "31/10",
-   13.89
-  ],
-  [
-   "03/11",
-   14.03
-  ],
-  [
-   "04/11",
-   13.72
-  ],
-  [
-   "05/11",
-   13.8
-  ],
-  [
-   "06/11",
-   14.16
-  ],
-  [
-   "07/11",
-   14.9
-  ],
-  [
-   "10/11",
-   14.94
-  ],
-  [
-   "11/11",
-   15.28
-  ],
-  [
-   "12/11",
-   15.2
-  ],
-  [
-   "13/11",
-   14.78
-  ],
-  [
-   "14/11",
-   14.94
-  ],
-  [
-   "17/11",
-   15.58
-  ],
-  [
-   "18/11",
-   15.14
-  ],
-  [
-   "19/11",
-   14.91
-  ],
-  [
-   "20/11",
-   15.26
-  ],
-  [
-   "21/11",
-   14.63
-  ],
-  [
-   "24/11",
-   14.59
-  ],
-  [
-   "25/11",
-   14.4
-  ],
-  [
-   "26/11",
-   14.28
-  ],
-  [
-   "27/11",
-   14.39
-  ],
-  [
-   "28/11",
-   14.51
-  ],
-  [
-   "01/12",
-   14.79
-  ],
-  [
-   "02/12",
-   14.49
-  ],
   [
    "03/12",
    14.74
@@ -1076,15 +964,127 @@
   [
    "06/11",
    20.28
+  ],
+  [
+   "09/11",
+   20.6
+  ],
+  [
+   "10/11",
+   19.98
+  ],
+  [
+   "11/11",
+   20.86
+  ],
+  [
+   "12/11",
+   20.88
+  ],
+  [
+   "13/11",
+   21.12
+  ],
+  [
+   "16/11",
+   21.26
+  ],
+  [
+   "17/11",
+   21.22
+  ],
+  [
+   "18/11",
+   21.1
+  ],
+  [
+   "19/11",
+   21.2
+  ],
+  [
+   "20/11",
+   20.78
+  ],
+  [
+   "23/11",
+   20.46
+  ],
+  [
+   "24/11",
+   20.12
+  ],
+  [
+   "25/11",
+   20.16
+  ],
+  [
+   "26/11",
+   19.86
+  ],
+  [
+   "27/11",
+   20.12
+  ],
+  [
+   "30/11",
+   20.4
+  ],
+  [
+   "01/12",
+   20.72
+  ],
+  [
+   "02/12",
+   20.9
+  ],
+  [
+   "03/12",
+   20.58
+  ],
+  [
+   "04/12",
+   20.5
+  ],
+  [
+   "07/12",
+   20.6
+  ],
+  [
+   "08/12",
+   20.64
+  ],
+  [
+   "09/12",
+   21.14
+  ],
+  [
+   "10/12",
+   20.96
+  ],
+  [
+   "11/12",
+   19.7
+  ],
+  [
+   "14/12",
+   20.16
+  ],
+  [
+   "15/12",
+   19.76
+  ],
+  [
+   "16/12",
+   19.71
   ]
  ],
  "perf": {
-  "m1": 4.4,
-  "m3": 16.8,
-  "m12": 47.0
+  "m1": -7.1,
+  "m3": 0.5,
+  "m12": 30.3
  },
  "analyse": {
-  "majLe": "2026-11-04",
+  "majLe": "2026-12-17",
   "verdict": "DNO est devenu en 2025 un producteur de la mer du Nord grâce au rachat de Sval Energi, et c'est ce qui l'a protégé en 2026 : malgré l'arrêt presque total du Kurdistan depuis février, le groupe a dégagé un CA record et 290 M$ de trésorerie libre au T2. Valorisé environ 6 fois les bénéfices 2026 attendus avec un rendement d'environ 7,9 %, le titre est bon marché, mais ce prix reflète une forte dépendance au pétrole et une fiscalité norvégienne très lourde. La discipline montrée sur Capricorn et Genel est un bon signe pour l'actionnaire.",
   "conviction": "moyenne",
   "revisions": "Sens non confirmé. Consensus MarketScreener au 25/09 : bénéfice net de 348 M$ en 2026 et 376 M$ en 2027, CA de 2,89 Md$ puis 2,84 Md$, dette nette de 362 M$ fin 2026 et 224 M$ fin 2027. Arctic et Clarksons Platou visent 23 NOK (opinion favorable), objectif moyen non trouvé.",
@@ -1100,21 +1100,35 @@
    "greenblatt": "Rendement bénéficiaire avant impôt (résultat opérationnel / valeur d'entreprise) très élevé, plus de 25 % sur la base du premier semestre 2026, mais trompeur : l'impôt norvégien d'environ 78 % ramène la rentabilité réelle pour l'actionnaire à un niveau bien plus modeste. Profil flatteur sur la formule magique à prendre avec prudence."
   },
   "tech": {
-   "cours": 20.28,
-   "coursLe": "2026-11-06",
-   "mm50": 20.42,
-   "mm200": 18.39,
-   "rsi14": 38.0,
+   "cours": 19.71,
+   "coursLe": "2026-12-16",
+   "mm50": 21.29,
+   "mm200": 19.04,
+   "rsi14": 39.9,
    "haut52": 24.44,
-   "bas52": 13.8,
+   "bas52": 14.74,
    "support": 18.1,
    "resistance": 19.75,
    "tendance": "neutre",
    "stade": 3,
-   "lecture": "Cours de 20,28 en dessous de sa moyenne 50 jours (20,42) et au-dessus de sa moyenne 200 jours (18,39). RSI 38,0 : élan neutre. Il se situe à 61 % de sa fourchette sur un an (de 13,80 à 24,44), performance sur 12 mois de 47,0 %. Clôture du 06/11/2026.",
+   "lecture": "Cours de 19,71 en dessous de sa moyenne 50 jours (21,29) et au-dessus de sa moyenne 200 jours (19,04). RSI 39,9 : élan neutre. Il se situe à 51 % de sa fourchette sur un an (de 14,74 à 24,44), performance sur 12 mois de 30,3 %. Clôture du 16/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "03/12",
+    "fait": "Bestla entre en production plus tôt et moins cher que prévu, avec environ 10 000 barils équivalent par jour attendus pour DNO au plateau.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Renforce la production en mer du Nord, qui finance seule le dividende, alors que le cours a baissé avec le prix du pétrole."
+   },
+   {
+    "d": "09/11",
+    "fait": "Fin formelle de l'offre sur Capricorn, DNO n'ayant pas surenchéri.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Confirme la discipline sur les rachats ; la question reste quelle sera la prochaine opération de croissance."
+   },
    {
     "d": "04/11",
     "fait": "Le Brent passe sous 100 $ pour la première fois depuis près d'un mois ; le marché parie sur un moindre engagement militaire américain contre l'Iran, les négociations ayant repris via le Qatar et le Pakistan.",
@@ -1128,20 +1142,6 @@
     "impact": "negatif",
     "horizon": "court",
     "lecture": "DNO suit le pétrole, comme prévu par la thèse : une paix avec l'Iran ferait baisser le prix du baril et donc la trésorerie libre, même si un Brent au-dessus de 65 $ suffit à couvrir le dividende."
-   },
-   {
-    "d": "29/10",
-    "fait": "Deux bonnes nouvelles en mer du Nord le jour des résultats : ressources d'Afrodite plus que doublées, développement de Kjøttkake lancé (environ 20 000 barils par jour au plateau, premier pétrole en 2028).",
-    "impact": "positif",
-    "horizon": "long",
-    "lecture": "Cela soutient l'objectif de 100 000 barils par jour en mer du Nord en 2030, donc la durée de la thèse au-delà du cycle actuel des prix."
-   },
-   {
-    "d": "29/10",
-    "fait": "En conférence : exports du Kurdistan possibles par la Syrie et la Turquie sans calendrier, acquisitions étudiées en Norvège, en Égypte et au Kurdistan, environ 230 M$ d'impôts à payer au T4. Le président ne veut pas augmenter les versements pour devoir les réduire ensuite.",
-    "impact": "neutre",
-    "horizon": "moyen",
-    "lecture": "Pas de hausse du dividende tout de suite, mais la porte est ouverte pour 2027. Le marché avait déjà intégré le trimestre record."
    }
   ],
   "scenarios": [
@@ -1188,6 +1188,10 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://mfn.se/all/a/dno",
+   "https://www.worldoil.com/news/2026/11/9/dno-s-offer-for-capricorn-energy-lapses-leaving-genel-as-sole-bidder/",
+   "https://www.inderes.dk/en/releases/dno-financial-calendar-7",
+   "https://www.placera.se/pressmeddelanden/dno-dno-announces-first-oil-from-bestla-field-20261203",
    "https://www.nbcnews.com/business/energy/oil-prices-iran-war-midterms-rcna607448",
    "https://www.thenationalnews.com/business/energy/2026/11/04/brent-oil-slides-to-94-on-iran-uncertainty-after-us-midterms/",
    "https://www.investing.com/news/transcripts/earnings-call-transcript-dno-posts-record-q3-2026-revenue-as-shares-hover-near-high-93CH-4982250",
@@ -1223,7 +1227,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "DNO est la plus ancienne compagnie pétrolière norvégienne. Elle produit du pétrole et du gaz, aujourd'hui surtout en mer du Nord (Norvège et Royaume-Uni), et possède aussi de grands gisements au Kurdistan irakien et des parts en Afrique de l'Ouest. Concrètement, quand une raffinerie européenne se procure un cargo de pétrole de la mer du Nord, une partie peut venir des champs où DNO détient des parts.",
@@ -1354,15 +1358,15 @@
    "Le dividende de 1,50 NOK par an peut-il être relevé, ou la direction privilégiera-t-elle la dette et les rachats ?"
   ],
   "suivi": {
-   "le": "2026-10-29",
+   "le": "2026-12-17",
    "bilan": "Les trois conditions tiennent : la mer du Nord porte le groupe, les prix sont élevés et la direction a refusé de surpayer ; le point fragile reste la dépendance totale au prix du pétrole.",
    "croire": [
     {
      "c": "Que la mer du Nord (environ 85 000 barils équivalent par jour) continue de produire comme prévu et de financer seule le dividende, même si le Kurdistan reste à l'arrêt.",
      "etat": "ok",
-     "reponse": "Oui : 85 364 barils par jour au T3, environ 86 000 attendus en moyenne en 2026.",
-     "preuve": "Communiqué du T3 du 29/10/2026.",
-     "source": "https://www.globenewswire.com/news-release/2026/10/29/3390922/0/en/dno-races-ahead-on-stronger-production-higher-prices.html",
+     "reponse": "Oui : un nouveau champ entre en production en avance et sous le budget.",
+     "preuve": "Bestla : plateau d'environ 25 000 barils équivalent par jour, dont environ 10 000 pour DNO.",
+     "source": "https://www.placera.se/pressmeddelanden/dno-dno-announces-first-oil-from-bestla-field-20261203",
      "prochain": "Résultats du T3 le 29/10/2026"
     },
     {
@@ -1376,9 +1380,9 @@
     {
      "c": "Que la direction reste disciplinée sur les rachats (elle n'a pas surenchéri sur Capricorn et a renoncé à Genel) et continue de réduire la dette nette vers environ 200 à 350 M$.",
      "etat": "ok",
-     "reponse": "Oui : la dette nette tombe à 231,9 M$, dans la fourchette visée.",
-     "preuve": "Dette nette 231,9 M$ fin septembre contre 552,9 M$ fin juin.",
-     "source": "https://www.globenewswire.com/news-release/2026/10/29/3390922/0/en/dno-races-ahead-on-stronger-production-higher-prices.html",
+     "reponse": "Oui : DNO a laissé son offre sur Capricorn devenir caduque plutôt que de surenchérir.",
+     "preuve": "Offre caduque le 09/11, Genel seul acheteur à environ 436 M$.",
+     "source": "https://www.worldoil.com/news/2026/11/9/dno-s-offer-for-capricorn-energy-lapses-leaving-genel-as-sole-bidder/",
      "prochain": "Résultats du T3 le 29/10/2026 (dette nette)"
     }
    ],

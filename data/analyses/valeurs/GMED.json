@@ -3,8 +3,8 @@
  "nom": "Globus Medical",
  "pays": "US",
  "secteur": "Santé : implants rachidiens et robotique chirurgicale",
- "cours": 71.99,
- "coursLe": "2026-11-06",
+ "cours": 78.44,
+ "coursLe": "2026-12-16",
  "devise": "USD",
  "capi": "environ 10,0 Md$ (134,3 millions d'actions)",
  "per26": 14.9,
@@ -14,20 +14,20 @@
  "risque": "Nevro et la robotique reculent en 2026, la croissance hors acquisitions reste autour de 5 à 7 %, et le bénéfice comptable est nettement inférieur au bénéfice ajusté (PER d'environ 19 sur le comptable). Risque de change pour un investisseur en euros.",
  "faits": [
   {
+   "d": "30/11",
+   "t": "BTIG passe à l'achat (contre neutre), objectif 85 $ : selon le courtier, la faiblesse du T3 vient surtout de lancements retardés et d'un recrutement de commerciaux plus lent, pas d'une demande en baisse."
+  },
+  {
+   "d": "18/11",
+   "t": "Conférence Jefferies : le produit SCRIPT est lancé au T4 avec les premières opérations ; le nouveau stimulateur HFX Elite (Nevro) est prévu au S1 2027 ; pas d'objectif 2027 chiffré."
+  },
+  {
    "d": "06/11",
    "t": "Environ -11,6 % et plus bas sur un an après le T3 : BMO passe à neutre et baisse son objectif de 94 à 78 $ ; Needham reste positif mais baisse le sien de 117 à 100 $ ; Wells Fargo reste positif avec 100 $."
   },
   {
    "d": "05/11",
    "t": "T3 : ventes 763,7 M$ (-0,7 %), sous les attentes ; hors Nevro 690,0 M$ (+3,0 %) ; colonne vertébrale aux États-Unis +2 % (+7 % au T2) ; international -5,7 % ; Nevro -25,7 % ; robotique +24 %."
-  },
-  {
-   "d": "05/11",
-   "t": "BPA ajusté 1,23 $ (+4,4 %), marge d'EBITDA ajustée 34,3 % (32,8 %), trésorerie libre record de 224,8 M$ ; 500 M$ de rachats d'actions en plus autorisés."
-  },
-  {
-   "d": "05/11",
-   "t": "Prévision de ventes 2026 abaissée à 3,09 Md$ (contre 3,18 à 3,22 Md$) ; BPA ajusté 2026 maintenu à 4,95 à 5,05 $."
   }
  ],
  "pub": null,
@@ -37,114 +37,6 @@
  "yahoo": "GMED",
  "compte": "CTO",
  "histo": [
-  [
-   "27/10",
-   63.26
-  ],
-  [
-   "28/10",
-   62.75
-  ],
-  [
-   "29/10",
-   61.48
-  ],
-  [
-   "30/10",
-   60.72
-  ],
-  [
-   "31/10",
-   60.39
-  ],
-  [
-   "03/11",
-   61.2
-  ],
-  [
-   "04/11",
-   61.66
-  ],
-  [
-   "05/11",
-   61.51
-  ],
-  [
-   "06/11",
-   61.71
-  ],
-  [
-   "07/11",
-   83.89
-  ],
-  [
-   "10/11",
-   86.36
-  ],
-  [
-   "11/11",
-   84.94
-  ],
-  [
-   "12/11",
-   84.71
-  ],
-  [
-   "13/11",
-   83.99
-  ],
-  [
-   "14/11",
-   84.45
-  ],
-  [
-   "17/11",
-   83.64
-  ],
-  [
-   "18/11",
-   83.42
-  ],
-  [
-   "19/11",
-   83.82
-  ],
-  [
-   "20/11",
-   82.28
-  ],
-  [
-   "21/11",
-   86.02
-  ],
-  [
-   "24/11",
-   87.95
-  ],
-  [
-   "25/11",
-   91.18
-  ],
-  [
-   "26/11",
-   91.08
-  ],
-  [
-   "28/11",
-   91.04
-  ],
-  [
-   "01/12",
-   89.79
-  ],
-  [
-   "02/12",
-   89.03
-  ],
-  [
-   "03/12",
-   87.75
-  ],
   [
    "04/12",
    88.74
@@ -1075,16 +967,124 @@
   ],
   [
    "06/11",
-   71.99
+   71.05
+  ],
+  [
+   "09/11",
+   76.37
+  ],
+  [
+   "10/11",
+   75.23
+  ],
+  [
+   "11/11",
+   75.39
+  ],
+  [
+   "12/11",
+   72.3
+  ],
+  [
+   "13/11",
+   72.14
+  ],
+  [
+   "16/11",
+   70.5
+  ],
+  [
+   "17/11",
+   69.99
+  ],
+  [
+   "18/11",
+   70.53
+  ],
+  [
+   "19/11",
+   68.6
+  ],
+  [
+   "20/11",
+   66.89
+  ],
+  [
+   "23/11",
+   69.03
+  ],
+  [
+   "24/11",
+   70.55
+  ],
+  [
+   "25/11",
+   72.18
+  ],
+  [
+   "27/11",
+   72.85
+  ],
+  [
+   "30/11",
+   73.26
+  ],
+  [
+   "01/12",
+   73.82
+  ],
+  [
+   "02/12",
+   73.48
+  ],
+  [
+   "03/12",
+   73.43
+  ],
+  [
+   "04/12",
+   75.3
+  ],
+  [
+   "07/12",
+   75.05
+  ],
+  [
+   "08/12",
+   75.32
+  ],
+  [
+   "09/12",
+   75.63
+  ],
+  [
+   "10/12",
+   73.57
+  ],
+  [
+   "11/12",
+   78.14
+  ],
+  [
+   "14/12",
+   77.98
+  ],
+  [
+   "15/12",
+   77.89
+  ],
+  [
+   "16/12",
+   78.44
   ]
  ],
  "perf": {
-  "m1": -1.8,
-  "m3": -16.4,
-  "m12": 16.7
+  "m1": 11.3,
+  "m3": 5.8,
+  "m12": -8.6
  },
  "analyse": {
-  "majLe": "2026-11-06",
+  "majLe": "2026-12-17",
   "verdict": "Globus Medical est devenu, avec la fusion NuVasive, un poids lourd des implants pour la colonne vertébrale, très rentable (marge d'EBITDA ajustée de 35 % au T2), sans dette et avec 840 M$ de trésorerie. L'action a reculé d'environ 23 % depuis son sommet de 96,82 $ et se paie environ 15 fois le bénéfice ajusté 2026, ce qui est raisonnable pour une croissance du bénéfice proche de 8 % par an ensuite. Les deux points faibles sont Nevro et les robots, en recul en 2026, et l'écart entre bénéfice ajusté et bénéfice comptable.",
   "conviction": "moyenne",
   "revisions": "Orientées à la hausse : l'objectif de BPA ajusté 2026 de la société est passé de 4,30 à 4,40 $ (fin 2025) à 4,40 à 4,50 $ (février), 4,70 à 4,80 $ (mai) puis 4,95 à 5,05 $ (août). Objectif de ventes inchangé à 3,18 à 3,22 Md$. Objectif de cours moyen de 103,23 $ (15 analystes, fourchette 84 à 125 $), avec quelques baisses d'objectifs après le T2 (Wells Fargo de 103 à 99 $, Truist de 82 à 80 $).",
@@ -1100,21 +1100,28 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel comptable 2025 de 479,8 M$ sur une valeur d'entreprise d'environ 9,2 Md$) proche de 5 % : moyen, car le résultat comptable est réduit par l'amortissement des actifs de NuVasive. Rendement du capital non calculé."
   },
   "tech": {
-   "cours": 71.99,
-   "coursLe": "2026-11-06",
-   "mm50": 77.22,
-   "mm200": 83.15,
-   "rsi14": 39.8,
+   "cours": 78.44,
+   "coursLe": "2026-12-16",
+   "mm50": 75.8,
+   "mm200": 80.82,
+   "rsi14": 59.7,
    "haut52": 96.82,
-   "bas52": 61.71,
+   "bas52": 66.89,
    "support": 73.5,
    "resistance": 80,
-   "tendance": "baissiere",
-   "stade": 4,
-   "lecture": "Cours de 71,99 en dessous de sa moyenne 50 jours (77,22) et en dessous de sa moyenne 200 jours (83,15). RSI 39,8 : élan neutre. Il se situe à 29 % de sa fourchette sur un an (de 61,71 à 96,82), performance sur 12 mois de 16,7 %. Clôture du 06/11/2026.",
+   "tendance": "neutre",
+   "stade": 1,
+   "lecture": "Cours de 78,44 au-dessus de sa moyenne 50 jours (75,80) et en dessous de sa moyenne 200 jours (80,82). RSI 59,7 : élan neutre. Il se situe à 39 % de sa fourchette sur un an (de 66,89 à 96,82), performance sur 12 mois de -8,6 %. Clôture du 16/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "30/11",
+    "fait": "BTIG relève sa recommandation à l'achat (objectif 85 $) après discussion avec la direction : les causes du T3 seraient propres à la société et corrigeables.",
+    "impact": "positif",
+    "horizon": "court",
+    "lecture": "Lecture plutôt rassurante sur le point ko : le marché de la colonne vertébrale reste en croissance (environ 4 %), le problème serait l'exécution. Cela reste à prouver par les ventes du T4."
+   },
    {
     "d": "06/11",
     "fait": "Première dégradation d'avis après le T3 (BMO, objectif 78 $) et baisse d'objectif chez Needham (100 $) ; Wells Fargo relève légèrement le sien à 100 $. Le titre touche un plus bas sur un an alors que le marché américain monte.",
@@ -1135,13 +1142,6 @@
     "impact": "positif",
     "horizon": "moyen",
     "lecture": "La rentabilité et la discipline tiennent, mais le bénéfice protégé vient des marges et des rachats, pas de la croissance."
-   },
-   {
-    "d": "05/11",
-    "fait": "Pas d'objectif 2027 : le directeur général vise une croissance des ventes d'environ 5 à 10 %, avec un bénéfice qui monte plus vite et des dépenses de recherche en hausse.",
-    "impact": "neutre",
-    "horizon": "long",
-    "lecture": "2027 dépendra des nouveaux produits (SCRIPT, XLIF) et du redressement de Nevro, pas encore visibles."
    }
   ],
   "scenarios": [
@@ -1187,6 +1187,10 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://quartr.com/events/globus-medical-inc-gmed-jefferies-global-healthcare-conference_3PJok1WT",
+   "https://www.investors.globusmedical.com/news-events/press-releases",
+   "https://goldesel.de/aktien/news/globus-medical-aktie-btig-stuft-auf-kaufen-hoch-und-setzt-kursziel-bei-85-us-dollar",
+   "https://stockanalysis.com/stocks/gmed/ratings/",
    "https://www.dailypolitical.com/2026/11/06/globus-medical-nysegmed-stock-price-target-lowered-at-needham-company-llc.html",
    "https://www.investing.com/news/analyst-ratings/bmo-capital-downgrades-globus-medical-stock-rating-to-market-perform-93CH-5007167",
    "https://www.fool.com/earnings/call-transcripts/2026/11/06/globus-medical-gmed-q3-2026-earnings-call-transcript/",
@@ -1221,7 +1225,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "Globus Medical est une société américaine qui fabrique des implants pour la colonne vertébrale (vis, tiges, cages entre les vertèbres), des implants pour les fractures et des robots qui guident le chirurgien pendant l'opération. Concrètement, quand un patient se fait opérer d'une hernie discale grave ou d'une scoliose, le chirurgien pose souvent des vis et des tiges : Globus vend ces pièces, et son robot ExcelsiusGPS l'aide à les placer au millimètre près. Depuis 2025, elle vend aussi, via Nevro, des stimulateurs électriques contre les douleurs chroniques.",
@@ -1353,15 +1357,15 @@
    "Pourquoi l'écart reste-t-il si grand entre bénéfice ajusté (5,00 $ visés) et bénéfice comptable, et va-t-il se réduire ?"
   ],
   "suivi": {
-   "le": "2026-11-06",
+   "le": "2026-12-17",
    "bilan": "3 conditions sur 4 tiennent (parts de marché, marges, discipline financière) ; le point fragile est Nevro et la robotique, en recul cette année.",
    "croire": [
     {
      "c": "Que la colonne vertébrale (environ 95 % des ventes) continue de gagner des parts de marché aux États-Unis, avec une croissance supérieure à celle du marché.",
      "etat": "watch",
-     "reponse": "Plus vraiment ce trimestre : +2 % seulement aux États-Unis, probablement sous le marché ; la direction reconnaît des lancements retardés.",
-     "preuve": "T3 2026 : colonne vertébrale États-Unis +2 % (+7 % au T2), ventes hors Nevro +3,0 %.",
-     "source": "https://www.sec.gov/Archives/edgar/data/0001237831/000162828026071042/gmed-q32026ex991.htm",
+     "reponse": "Pas de nouveau chiffre de la société ; un courtier attribue le ralentissement à des lancements retardés et à un recrutement de commerciaux plus lent, dans un marché qui croît encore d'environ 4 %.",
+     "preuve": "BTIG, 30/11 : croissance du marché mondial de la colonne vertébrale environ 4,1 % au T3 ; lancements SCRIPT, XLIF Prone et EIQ à tenir.",
+     "source": "https://goldesel.de/aktien/news/globus-medical-aktie-btig-stuft-auf-kaufen-hoch-und-setzt-kursziel-bei-85-us-dollar",
      "prochain": "Résultats du T3 2026 (début novembre)"
     },
     {
@@ -1375,9 +1379,9 @@
     {
      "c": "Que Nevro (neurostimulation contre la douleur) et la robotique, en recul en 2026, se stabilisent puis repartent en 2027.",
      "etat": "watch",
-     "reponse": "Contrasté : la robotique repart (+24 %), mais Nevro se dégrade encore, sans croissance avant 2027.",
-     "preuve": "T3 2026 : Nevro 73,7 M$ (-25,7 %) ; robotique 34,9 M$ (+24 %).",
-     "source": "https://www.fool.com/earnings/call-transcripts/2026/11/06/globus-medical-gmed-q3-2026-earnings-call-transcript/",
+     "reponse": "La direction dit que les essais de stimulation se sont stabilisés après le recrutement de commerciaux, et prévoit HFX Elite au S1 2027 ; pas encore de chiffre de reprise.",
+     "preuve": "Conférence Jefferies du 18/11 (résumé).",
+     "source": "https://quartr.com/events/globus-medical-inc-gmed-jefferies-global-healthcare-conference_3PJok1WT",
      "prochain": "Résultats du T3 2026, puis objectifs 2027 en février"
     },
     {

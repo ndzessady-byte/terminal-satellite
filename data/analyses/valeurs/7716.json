@@ -3,8 +3,8 @@
  "nom": "Nakanishi (NSK)",
  "pays": "JP",
  "secteur": "Santé : instruments dentaires et chirurgicaux",
- "cours": 1373.0,
- "coursLe": "2026-11-06",
+ "cours": 1618.0,
+ "coursLe": "2026-12-17",
  "devise": "JPY",
  "capi": "environ 246 Md¥ (environ 166 millions d'actions après la division par deux)",
  "per26": 18.2,
@@ -14,20 +14,20 @@
  "risque": "La filiale américaine DCI (fauteuils dentaires) a déjà coûté une dépréciation de 13,8 Md¥ en 2025 ; dépendance au marché nord-américain (40 % des ventes), droits de douane américains et double risque de change (yen et dollar). Pas de consensus d'analystes vérifiable.",
  "faits": [
   {
+   "d": "13/11",
+   "t": "9 mois (janvier à septembre) : ventes 70,4 Md¥ (+19,8 %), résultat opérationnel 16,0 Md¥, soit environ 86 % de l'objectif annuel (18,6 Md¥)."
+  },
+  {
+   "d": "13/11",
+   "t": "Objectif annuel inchangé (ventes 94,5 Md¥, résultat opérationnel 18,6 Md¥, bénéfice net 13,5 Md¥), malgré une avance nette sur le calendrier."
+  },
+  {
    "d": "05/11",
    "t": "Plus de 5 % de hausse à Tokyo sans publication de la société, le jour où le marché japonais quitte les valeurs liées à l'IA pour le reste de la cote (Topix +1,2 %, Nikkei -1,8 %). Résultats du T3 annoncés pour le 13/11 par un calendrier boursier, non confirmés par la société."
   },
   {
    "d": "29/09",
    "t": "Division de l'action par deux (effet au 01/10/2026) : le cours passe d'environ 2 900 ¥ à environ 1 450 ¥, sans changement de valeur."
-  },
-  {
-   "d": "18/08",
-   "t": "Rachat de 1 244 100 actions propres (1,5 % du capital, avant division) pour environ 4,0 Md¥, en une seule opération en bourse."
-  },
-  {
-   "d": "07/08",
-   "t": "S1 2026 : ventes 47,2 Md¥ (+20,5 %), résultat opérationnel 10,0 Md¥ (+32,0 %), bénéfice net 8,1 Md¥ (+132 %). Objectif annuel relevé : ventes 94,5 Md¥, résultat opérationnel 18,6 Md¥, bénéfice net 13,5 Md¥."
   }
  ],
  "pub": "2026-11-13",
@@ -37,118 +37,6 @@
  "yahoo": "7716.T",
  "compte": "CTO",
  "histo": [
-  [
-   "10/10",
-   1055.0
-  ],
-  [
-   "14/10",
-   1029.5
-  ],
-  [
-   "15/10",
-   1044.5
-  ],
-  [
-   "16/10",
-   1050.0
-  ],
-  [
-   "17/10",
-   1044.0
-  ],
-  [
-   "20/10",
-   1046.5
-  ],
-  [
-   "21/10",
-   1046.5
-  ],
-  [
-   "22/10",
-   1045.5
-  ],
-  [
-   "23/10",
-   1059.0
-  ],
-  [
-   "24/10",
-   1083.0
-  ],
-  [
-   "27/10",
-   1085.0
-  ],
-  [
-   "28/10",
-   1053.5
-  ],
-  [
-   "29/10",
-   1028.0
-  ],
-  [
-   "30/10",
-   1033.0
-  ],
-  [
-   "31/10",
-   1021.5
-  ],
-  [
-   "04/11",
-   1037.5
-  ],
-  [
-   "05/11",
-   1012.0
-  ],
-  [
-   "06/11",
-   1028.0
-  ],
-  [
-   "07/11",
-   992.5
-  ],
-  [
-   "10/11",
-   1019.0
-  ],
-  [
-   "11/11",
-   1005.0
-  ],
-  [
-   "12/11",
-   1039.0
-  ],
-  [
-   "13/11",
-   1028.0
-  ],
-  [
-   "14/11",
-   1045.0
-  ],
-  [
-   "17/11",
-   1055.0
-  ],
-  [
-   "18/11",
-   1034.5
-  ],
-  [
-   "19/11",
-   1038.5
-  ],
-  [
-   "20/11",
-   1008.5
-  ],
   [
    "21/11",
    1021.5
@@ -1075,16 +963,128 @@
   ],
   [
    "06/11",
-   1373.0
+   1352.0
+  ],
+  [
+   "09/11",
+   1390.0
+  ],
+  [
+   "10/11",
+   1409.0
+  ],
+  [
+   "11/11",
+   1409.0
+  ],
+  [
+   "12/11",
+   1395.0
+  ],
+  [
+   "13/11",
+   1419.0
+  ],
+  [
+   "16/11",
+   1545.0
+  ],
+  [
+   "17/11",
+   1578.0
+  ],
+  [
+   "18/11",
+   1601.0
+  ],
+  [
+   "19/11",
+   1622.0
+  ],
+  [
+   "20/11",
+   1578.0
+  ],
+  [
+   "24/11",
+   1620.0
+  ],
+  [
+   "25/11",
+   1683.0
+  ],
+  [
+   "26/11",
+   1670.0
+  ],
+  [
+   "27/11",
+   1704.0
+  ],
+  [
+   "30/11",
+   1759.0
+  ],
+  [
+   "01/12",
+   1721.0
+  ],
+  [
+   "02/12",
+   1679.0
+  ],
+  [
+   "03/12",
+   1665.0
+  ],
+  [
+   "04/12",
+   1628.0
+  ],
+  [
+   "07/12",
+   1650.0
+  ],
+  [
+   "08/12",
+   1626.0
+  ],
+  [
+   "09/12",
+   1598.0
+  ],
+  [
+   "10/12",
+   1624.0
+  ],
+  [
+   "11/12",
+   1581.0
+  ],
+  [
+   "14/12",
+   1627.0
+  ],
+  [
+   "15/12",
+   1630.0
+  ],
+  [
+   "16/12",
+   1611.0
+  ],
+  [
+   "17/12",
+   1618.0
   ]
  ],
  "perf": {
-  "m1": -10.7,
-  "m3": -10.7,
-  "m12": 29.7
+  "m1": 2.5,
+  "m3": 9.5,
+  "m12": 62.3
  },
  "analyse": {
-  "majLe": "2026-10-28",
+  "majLe": "2026-12-17",
   "verdict": "Nakanishi est un champion mondial discret des instruments dentaires, très rentable et peu endetté, dont la croissance est repartie fortement en 2026 après une année 2025 plombée par la dépréciation de sa filiale américaine DCI. Valorisée environ 18 fois le bénéfice prévu pour 2026, l'action n'est pas chère pour sa qualité, mais elle a déjà progressé d'environ 43 % sur un an. Les points à suivre sont le redressement de DCI, l'effet des droits de douane américains et la part organique de la croissance.",
   "conviction": "moyenne",
   "revisions": "À la hausse côté société : l'objectif 2026 publié en février (ventes 88,2 Md¥, résultat opérationnel 15,6 Md¥, bénéfice net 10,9 Md¥) a été relevé en août à 94,5 Md¥, 18,6 Md¥ et 13,5 Md¥. Aucun consensus d'analystes vérifiable (réservé aux abonnés sur Yahoo Finance Japon).",
@@ -1100,21 +1100,28 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2026 visé de 18,6 Md¥ sur une valeur d'entreprise d'environ 220 Md¥) proche de 8,5 % : bon niveau. Rendement du capital non calculé."
   },
   "tech": {
-   "cours": 1373.0,
-   "coursLe": "2026-11-06",
-   "mm50": 1480.49,
-   "mm200": 1419.55,
-   "rsi14": 42.9,
-   "haut52": 1672.5,
-   "bas52": 957.5,
+   "cours": 1618.0,
+   "coursLe": "2026-12-17",
+   "mm50": 1515.92,
+   "mm200": 1485.02,
+   "rsi14": 53.0,
+   "haut52": 1759.0,
+   "bas52": 973.5,
    "support": 1450,
    "resistance": 1550,
-   "tendance": "neutre",
-   "stade": 3,
-   "lecture": "Cours de 1 373,00 en dessous de sa moyenne 50 jours (1 480,49) et en dessous de sa moyenne 200 jours (1 419,55). RSI 42,9 : élan neutre. Il se situe à 58 % de sa fourchette sur un an (de 957,50 à 1 672,50), performance sur 12 mois de 29,7 %. Clôture du 06/11/2026.",
+   "tendance": "haussiere",
+   "stade": 2,
+   "lecture": "Cours de 1 618,00 au-dessus de sa moyenne 50 jours (1 515,92) et au-dessus de sa moyenne 200 jours (1 485,02). RSI 53,0 : élan neutre. Il se situe à 82 % de sa fourchette sur un an (de 973,50 à 1 759,00), performance sur 12 mois de 62,3 %. Clôture du 17/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "13/11",
+    "fait": "Au T3, la croissance reste forte (ventes +19,8 % sur 9 mois) et 86 % de l'objectif de résultat opérationnel est déjà atteint ; la société ne relève pas son objectif.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "La reprise de 2026 se confirme et l'objectif paraît prudent. Le détail par activité, et notamment le redressement de DCI, reste à vérifier dans les résultats annuels de février."
+   },
    {
     "d": "29/09",
     "fait": "Division de l'action par deux, effective le 01/10/2026.",
@@ -1135,13 +1142,6 @@
     "impact": "positif",
     "horizon": "moyen",
     "lecture": "Le retour à une forte rentabilité après la perte de 2025 est confirmé ; reste à savoir quelle part vient des acquisitions et du yen faible."
-   },
-   {
-    "d": "07/08",
-    "fait": "Acquisitions d'Acra Cut et d'Intech, fabricants américains d'instruments chirurgicaux.",
-    "impact": "neutre",
-    "horizon": "long",
-    "lecture": "Renforce la chirurgie, l'activité la plus rentable, et la production aux États-Unis, ce qui peut limiter l'effet des droits de douane ; à surveiller après l'expérience DCI."
    }
   ],
   "scenarios": [
@@ -1186,6 +1186,7 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://quartr.com/events/nakanishi-inc-7716-q3-2026_FsA5emNO",
    "https://www.thestar.com.my/business/business-news/2026/11/05/japan039s-nikkei-tumbles-on-tech-rout-despite-strength-in-wider-market",
    "https://japanir.jp/en/company/company-7716/",
    "https://www.nakanishi-inc.jp/app/wp-content/uploads/2026/02/FY2025Q4_FR.pdf",
@@ -1209,7 +1210,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "Nakanishi est une société japonaise qui fabrique, sous la marque NSK, les instruments qui tournent à très grande vitesse dans la bouche du patient chez le dentiste (turbines, contre-angles, moteurs), ainsi que des fauteuils dentaires, des instruments pour la chirurgie et des broches pour l'industrie. Concrètement, quand un dentiste soigne une carie, la « fraise » qui siffle est souvent montée sur une turbine NSK. Elle vend dans le monde entier et réalise près de 90 % de ses ventes hors du Japon.",

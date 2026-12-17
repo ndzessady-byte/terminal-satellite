@@ -2,6 +2,20 @@
  "analyse": {
   "actu": [
    {
+    "d": "13/11",
+    "fait": "Intermonte confirme Achat, objectif abaissé à 185 €, prévision de croissance organique 2026 de 7,2 % et marge d'EBITDA 2026 relevée à 18,1 %.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Le jugement de l'analyste sur l'activité s'améliore ; la baisse d'objectif vient des taux, pas de la société."
+   },
+   {
+    "d": "12/11",
+    "fait": "Résultats à fin septembre : la croissance accélère au T3 (+12,9 %), la trésorerie nette reste proche de 400 M€, mais la marge d'EBITDA sur 9 mois recule légèrement (17,9 % contre 18,4 %).",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "La croissance confirme que l'IA apporte des projets ; le point à surveiller reste la marge, qui ne progresse toujours pas."
+   },
+   {
     "d": "10/08",
     "fait": "Finalisation de l'acquisition de Fedtec.",
     "horizon": "moyen",
@@ -14,20 +28,6 @@
     "horizon": "moyen",
     "impact": "neutre",
     "lecture": "La croissance reste solide mais la rentabilité ne progresse plus : il faut surveiller que les investissements dans l'IA ne rognent pas durablement les marges."
-   },
-   {
-    "d": "24/07",
-    "fait": "Alliance entre Comsysto Reply et Audi pour une plateforme de véhicules d'occasion B2B fondée sur des agents d'IA.",
-    "horizon": "long",
-    "impact": "positif",
-    "lecture": "Montre que Reply transforme l'IA en projets facturables chez de grands clients, ce qui répond à la crainte d'être dépassé par l'IA."
-   },
-   {
-    "d": "févr. à sept.",
-    "fait": "Le titre était tombé vers 97 € en février 2026 (contre 160 € un an plus tôt) sur la crainte que l'IA menace les sociétés de services informatiques, puis a rebondi d'environ 50 % en six mois.",
-    "horizon": "long",
-    "impact": "neutre",
-    "lecture": "C'est le vrai débat du dossier : si l'IA réduit le nombre de jours facturés, la croissance ralentira ; si Reply vend l'IA à ses clients, elle en profitera."
    }
   ],
   "cadres": [
@@ -53,7 +53,7 @@
    "score": 8,
    "valo": "PER 15,5 en 2026 et 14,2 en 2027, VE/EBITDA 7,7 en 2026 et 6,7 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 27 et VE/EBITDA environ 14. L'action est donc nettement moins chère que son historique. Rendement du flux de trésorerie libre attendu de 6,3 % en 2026 et 7,7 % en 2027. Comparaison fine avec les pairs européens (Capgemini, Sopra Steria, Alten) non vérifiée chiffre par chiffre."
   },
-  "majLe": "2026-09-28",
+  "majLe": "2026-12-17",
   "revisions": "Sens non confirmé : MarketScreener évoque quelques baisses d'estimations après les publications, sans chiffre. Objectif moyen 153,36 € (11 analystes).",
   "scenarios": [
    {
@@ -90,6 +90,9 @@
    }
   ],
   "sources": [
+   "https://www.teleborsa.it/News/2026/11/13/reply-intermonte-abbassa-target-price-e-conferma-buy-129.html",
+   "https://www.teleborsa.it/DettaglioNews/145_2026-11-12_TLB/Reply-nei-nove-mesi-ricavi-a-92-a-quasi-2-miliardi-Accelera-il-terzo-trimestre.html",
+   "https://www.reply.com/en/newsroom/financial-news/the-board-of-directors-approves-the-quarterly-financial-report-as-of-30-september-2026",
    "https://www.reply.com/it/newsroom/financial-news/company-events-2026-calendar",
    "https://www.reply.com/it/newsroom/financial-news/reply-launch-of-a-share-buyback-program-for-a-maximum-number-of-3607950-shares",
    "https://www.reply.com/it/newsroom/financial-news/share-buyback-program-july-2026",
@@ -105,14 +108,14 @@
   ],
   "tech": {
    "bas52": 77.15,
-   "cours": 130.6,
-   "coursLe": "2026-11-06",
-   "haut52": 134.4,
-   "lecture": "Cours de 130,60 au-dessus de sa moyenne 50 jours (123,78) et au-dessus de sa moyenne 200 jours (104,39). RSI 54,6 : élan neutre. Il se situe à 93 % de sa fourchette sur un an (de 77,15 à 134,40), performance sur 12 mois de 12,4 %. Clôture du 06/11/2026.",
-   "mm200": 104.39,
-   "mm50": 123.78,
+   "cours": 133.8,
+   "coursLe": "2026-12-16",
+   "haut52": 139.5,
+   "lecture": "Cours de 133,80 au-dessus de sa moyenne 50 jours (131,25) et au-dessus de sa moyenne 200 jours (109,56). RSI 52,6 : élan neutre. Il se situe à 91 % de sa fourchette sur un an (de 77,15 à 139,50), performance sur 12 mois de 14,6 %. Clôture du 16/12/2026.",
+   "mm200": 109.56,
+   "mm50": 131.25,
    "resistance": 118.6,
-   "rsi14": 54.6,
+   "rsi14": 52.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 114.4,
@@ -147,143 +150,31 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "capi": "4,4 Md€",
- "cours": 130.6,
- "coursLe": "2026-11-06",
+ "cours": 133.8,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "faits": [
   {
+   "d": "13/11",
+   "t": "Intermonte reste à l'achat mais baisse son objectif de 195 à 185 € (seulement à cause de taux sans risque plus hauts) et voit l'IA comme une chance pour Reply."
+  },
+  {
+   "d": "12/11",
+   "t": "9 mois : CA 1 987,9 M€ (+9,2 %), EBITDA 354,9 M€ (marge 17,9 % contre 18,4 %), EBIT 286,7 M€ (14,4 %), trésorerie nette 397,0 M€ au 30/09."
+  },
+  {
+   "d": "12/11",
+   "t": "T3 seul : CA 676,0 M€ (+12,9 %, avec l'apport des acquisitions comme FedTec), EBITDA 121,7 M€ (+8,8 %)."
+  },
+  {
    "d": "05/11",
    "t": "Le calendrier officiel confirme le conseil d'administration du 12/11 pour les comptes au 30/09/2026 (T3)."
-  },
-  {
-   "d": "10/08",
-   "t": "Rachat de FedTec (États-Unis, environ 100 M$ de CA, 400 salariés), prix non communiqué."
-  },
-  {
-   "d": "03/08",
-   "t": "Rachat en juillet : 203 146 actions à 97,14 € en moyenne ; Reply détient 2,90 % de son capital au 31/07."
-  },
-  {
-   "d": "30/07",
-   "t": "S1 : CA 1 311,9 M€ (+7,4 %), marge d'EBITDA 17,8 %, résultat avant impôt +8,2 %, trésorerie nette 402 M€."
   }
  ],
  "histo": [
-  [
-   "29/10",
-   121.0
-  ],
-  [
-   "30/10",
-   121.3
-  ],
-  [
-   "31/10",
-   121.6
-  ],
-  [
-   "03/11",
-   118.8
-  ],
-  [
-   "04/11",
-   119.2
-  ],
-  [
-   "05/11",
-   119.3
-  ],
-  [
-   "06/11",
-   115.9
-  ],
-  [
-   "07/11",
-   114.6
-  ],
-  [
-   "10/11",
-   116.2
-  ],
-  [
-   "11/11",
-   118.0
-  ],
-  [
-   "12/11",
-   119.4
-  ],
-  [
-   "13/11",
-   124.0
-  ],
-  [
-   "14/11",
-   117.1
-  ],
-  [
-   "17/11",
-   116.2
-  ],
-  [
-   "18/11",
-   111.7
-  ],
-  [
-   "19/11",
-   115.1
-  ],
-  [
-   "20/11",
-   113.2
-  ],
-  [
-   "21/11",
-   114.1
-  ],
-  [
-   "24/11",
-   115.7
-  ],
-  [
-   "25/11",
-   115.3
-  ],
-  [
-   "26/11",
-   114.1
-  ],
-  [
-   "27/11",
-   115.0
-  ],
-  [
-   "28/11",
-   114.6
-  ],
-  [
-   "01/12",
-   115.2
-  ],
-  [
-   "02/12",
-   113.9
-  ],
-  [
-   "03/12",
-   113.9
-  ],
-  [
-   "04/12",
-   116.1
-  ],
-  [
-   "05/12",
-   117.7
-  ],
   [
    "08/12",
    115.2
@@ -1211,6 +1102,118 @@
   [
    "06/11",
    130.6
+  ],
+  [
+   "09/11",
+   130.7
+  ],
+  [
+   "10/11",
+   131.2
+  ],
+  [
+   "11/11",
+   131.8
+  ],
+  [
+   "12/11",
+   139.1
+  ],
+  [
+   "13/11",
+   135.0
+  ],
+  [
+   "16/11",
+   132.8
+  ],
+  [
+   "17/11",
+   127.1
+  ],
+  [
+   "18/11",
+   129.9
+  ],
+  [
+   "19/11",
+   129.2
+  ],
+  [
+   "20/11",
+   128.3
+  ],
+  [
+   "23/11",
+   130.7
+  ],
+  [
+   "24/11",
+   129.2
+  ],
+  [
+   "25/11",
+   127.8
+  ],
+  [
+   "26/11",
+   130.2
+  ],
+  [
+   "27/11",
+   131.3
+  ],
+  [
+   "30/11",
+   130.7
+  ],
+  [
+   "01/12",
+   130.8
+  ],
+  [
+   "02/12",
+   130.8
+  ],
+  [
+   "03/12",
+   130.8
+  ],
+  [
+   "04/12",
+   134.0
+  ],
+  [
+   "07/12",
+   133.7
+  ],
+  [
+   "08/12",
+   136.4
+  ],
+  [
+   "09/12",
+   139.5
+  ],
+  [
+   "10/12",
+   136.3
+  ],
+  [
+   "11/12",
+   133.8
+  ],
+  [
+   "14/12",
+   135.8
+  ],
+  [
+   "15/12",
+   134.3
+  ],
+  [
+   "16/12",
+   133.8
   ]
  ],
  "nom": "Reply",
@@ -1219,9 +1222,9 @@
  "per26": 16.2,
  "per27": 14.8,
  "perf": {
-  "m1": 6.0,
-  "m3": 10.4,
-  "m12": 12.4
+  "m1": 5.3,
+  "m3": 14.3,
+  "m12": 14.6
  },
  "pub": "2026-11-12",
  "pubLabel": "Résultats du T3 2026",
@@ -1418,29 +1421,29 @@
     {
      "c": "Que l'intelligence artificielle est une source de nouveaux projets pour Reply (aider les clients à l'adopter) plutôt qu'une menace qui réduit le nombre d'heures facturées.",
      "etat": "ok",
-     "preuve": "S1 2026 : CA 1 311,9 M€ (+7,4 %) ; T2 : +8,7 % ; environ 40 nouvelles petites sociétés créées depuis le début de l'année, surtout sur l'IA.",
+     "preuve": "T3 2026 : CA 676,0 M€ contre 598,5 M€ ; 9 mois +9,2 %.",
      "prochain": "Résultats du T3 le 12/11/2026",
-     "reponse": "Pour l'instant oui : la croissance continue (+7,3 % à périmètre constant), la direction dit que les clients passent de l'essai à la mise en production de l'IA, et Reply a signé des projets d'agents IA (Audi).",
-     "source": "https://www.reply.com/contents/Reply_Earnings_Call_2026_Q2_transcript.pdf"
+     "reponse": "Oui : le CA accélère au T3 (+12,9 %) et le président décrit le passage aux agents IA qui exécutent des tâches.",
+     "source": "https://www.reply.com/en/newsroom/financial-news/the-board-of-directors-approves-the-quarterly-financial-report-as-of-30-september-2026"
     },
     {
      "c": "Que la famille Rizzante continuera à allouer le capital avec la même discipline (acquisitions petites et bien intégrées, trésorerie nette abondante, aucune dilution).",
      "etat": "ok",
-     "preuve": "Trésorerie nette de 402 M€ au 30/06/2026 ; rachat de 139 000 actions propres en avril 2026 (12,7 M€) ; FedTec : au plus environ 2 % du CA 2026.",
+     "preuve": "Trésorerie nette 397,0 M€ au 30/09 contre 402,0 M€ au 30/06.",
      "prochain": "Résultats du T3 le 12/11/2026",
-     "reponse": "Oui : la trésorerie nette reste très large même après le dividende, les rachats d'actions et l'achat de FedTec, payé à un prix de marché « normal » selon la direction. Aucune dilution n'a été annoncée.",
-     "source": "https://www.reply.com/en/newsroom/financial-news/the-board-of-directors-approves-the-half-year-financial-report-as-of-30-june-2026"
+     "reponse": "Oui : trésorerie nette quasi stable à 397 M€ après les acquisitions de l'été, aucune dilution annoncée.",
+     "source": "https://www.reply.com/en/newsroom/financial-news/the-board-of-directors-approves-the-quarterly-financial-report-as-of-30-september-2026"
     },
     {
      "c": "Que la croissance autour de 8 % par an et la marge opérationnelle autour de 15-16 % peuvent se maintenir malgré le ralentissement en Allemagne.",
      "etat": "watch",
-     "preuve": "S1 2026 : marge d'EBITDA 17,8 % contre 18,3 %, marge EBIT 14,5 % (EBIT 189,7 M€ contre 188,4 M€) ; Région Allemagne : +5,5 % au T2 après un T1 faible.",
+     "preuve": "9 mois 2026 : marge d'EBITDA 17,9 % (18,4 %), EBIT 286,7 M€ soit 14,4 % du CA.",
      "prochain": "Résultats du T3 le 12/11/2026",
-     "reponse": "La croissance tient (environ 7 à 8 %) et l'Allemagne se reprend un peu, mais la rentabilité ne progresse plus : la marge baisse légèrement.",
-     "source": "https://www.reply.com/en/newsroom/financial-news/the-board-of-directors-approves-the-half-year-financial-report-as-of-30-june-2026"
+     "reponse": "La croissance dépasse 8 %, mais la marge recule encore un peu : marge EBIT de 14,4 % sur 9 mois, sous la fourchette visée.",
+     "source": "https://www.teleborsa.it/DettaglioNews/145_2026-11-12_TLB/Reply-nei-nove-mesi-ricavi-a-92-a-quasi-2-miliardi-Accelera-il-terzo-trimestre.html"
     }
    ],
-   "le": "2026-09-29",
+   "le": "2026-12-17",
    "questions": [
     {
      "etat": "ok",

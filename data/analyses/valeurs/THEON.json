@@ -3,8 +3,8 @@
  "nom": "Theon International",
  "pays": "CY",
  "secteur": "Défense (vision nocturne et optronique)",
- "cours": 26.74,
- "coursLe": "2026-11-06",
+ "cours": 44.28,
+ "coursLe": "2026-12-16",
  "devise": "€",
  "capi": "environ 2,3 Md€",
  "per26": 19.5,
@@ -14,20 +14,20 @@
  "risque": "Endettement en forte hausse après une série de rachats (levier vers 3 fois l'Ebitda), commandes publiques irrégulières et forte dépendance aux budgets de défense européens.",
  "faits": [
   {
-   "d": "05/11",
-   "t": "Baisse d'environ 6 % sans communiqué, le jour où Rheinmetall abaisse sa prévision 2026 (grosse commande allemande de blindés Boxer reportée à 2027) et chute de plus de 17 %, entraînant la défense européenne."
+   "d": "03/12",
+   "t": "OPA : Safran signe un accord pour racheter les 70,1 % du fondateur à 47 € par action (prime de 62 % sur la moyenne de 3 mois), puis lancer une offre obligatoire au même prix sur le reste. Le conseil de Theon la recommande à l'unanimité. Clôture attendue au S2 2027 ; le titre est vers 44,3 € le 17/12."
   },
   {
-   "d": "29/10",
-   "t": "Feu vert des autorités pour le rachat de 80 % de MERIO (France, nacelles optiques stabilisées pour drones et véhicules), prix non communiqué ; commande d'environ 5 M€ déjà gagnée. Le titre gagne environ 7 %, vers 30,64 €."
+   "d": "02/12",
+   "t": "Rachat de HGH (imagerie infrarouge, France) finalisé, payé entièrement par dette bancaire ; prix non communiqué."
   },
   {
-   "d": "29/10",
-   "t": "Point d'activité du T3 2026 confirmé pour le 09/11 après la clôture."
+   "d": "16/11",
+   "t": "Nouvelles commandes européennes de lunettes de vision nocturne : environ 160 M€ fermes et environ 210 M€ d'options, livraisons de 2026 à 2028."
   },
   {
-   "d": "20/10",
-   "t": "Le communiqué de la société confirme le montant : environ 45 M€ de contrats de vision nocturne avec deux pays européens de l'OTAN, sous réserve des accords finaux des autorités."
+   "d": "09/11",
+   "t": "Point d'activité : CA 9 mois 382,8 M€ (+37,1 %), marge EBIT ajustée du T3 26,2 %, commandes 285,2 M€ (ratio commandes sur ventes de 0,74), carnet 1 377 M€, dette 1,6 fois l'EBITDA. Prévision 2026 (environ 600 M€) confirmée ; croissance organique à moyen terme relevée à plus de 20 % par an."
   }
  ],
  "pub": "2026-11-09",
@@ -37,118 +37,6 @@
  "yahoo": "THEON.AS",
  "compte": "PEA",
  "histo": [
-  [
-   "31/10",
-   30.55
-  ],
-  [
-   "03/11",
-   30.55
-  ],
-  [
-   "04/11",
-   29.25
-  ],
-  [
-   "05/11",
-   30.8
-  ],
-  [
-   "06/11",
-   28.25
-  ],
-  [
-   "07/11",
-   27.15
-  ],
-  [
-   "10/11",
-   28.7
-  ],
-  [
-   "11/11",
-   27.45
-  ],
-  [
-   "12/11",
-   27.35
-  ],
-  [
-   "13/11",
-   27.95
-  ],
-  [
-   "14/11",
-   28.25
-  ],
-  [
-   "17/11",
-   27.85
-  ],
-  [
-   "18/11",
-   27.7
-  ],
-  [
-   "19/11",
-   26.5
-  ],
-  [
-   "20/11",
-   27.0
-  ],
-  [
-   "21/11",
-   26.5
-  ],
-  [
-   "24/11",
-   25.24
-  ],
-  [
-   "25/11",
-   24.76
-  ],
-  [
-   "26/11",
-   23.8
-  ],
-  [
-   "27/11",
-   24.76
-  ],
-  [
-   "28/11",
-   25.09
-  ],
-  [
-   "01/12",
-   25.62
-  ],
-  [
-   "02/12",
-   27.2
-  ],
-  [
-   "03/12",
-   27.4
-  ],
-  [
-   "04/12",
-   28.2
-  ],
-  [
-   "05/12",
-   29.75
-  ],
-  [
-   "08/12",
-   32.0
-  ],
-  [
-   "09/12",
-   31.25
-  ],
   [
    "10/12",
    30.05
@@ -1076,15 +964,127 @@
   [
    "06/11",
    26.74
+  ],
+  [
+   "09/11",
+   28.06
+  ],
+  [
+   "10/11",
+   28.62
+  ],
+  [
+   "11/11",
+   27.36
+  ],
+  [
+   "12/11",
+   26.96
+  ],
+  [
+   "13/11",
+   26.86
+  ],
+  [
+   "16/11",
+   27.2
+  ],
+  [
+   "17/11",
+   26.88
+  ],
+  [
+   "18/11",
+   28.04
+  ],
+  [
+   "19/11",
+   28.36
+  ],
+  [
+   "20/11",
+   26.56
+  ],
+  [
+   "23/11",
+   26.7
+  ],
+  [
+   "24/11",
+   26.84
+  ],
+  [
+   "25/11",
+   24.9
+  ],
+  [
+   "26/11",
+   27.38
+  ],
+  [
+   "27/11",
+   28.6
+  ],
+  [
+   "30/11",
+   29.26
+  ],
+  [
+   "01/12",
+   29.18
+  ],
+  [
+   "02/12",
+   41.92
+  ],
+  [
+   "03/12",
+   44.08
+  ],
+  [
+   "04/12",
+   44.1
+  ],
+  [
+   "07/12",
+   44.04
+  ],
+  [
+   "08/12",
+   44.3
+  ],
+  [
+   "09/12",
+   44.36
+  ],
+  [
+   "10/12",
+   44.3
+  ],
+  [
+   "11/12",
+   44.24
+  ],
+  [
+   "14/12",
+   44.3
+  ],
+  [
+   "15/12",
+   44.42
+  ],
+  [
+   "16/12",
+   44.28
   ]
  ],
  "perf": {
-  "m1": -1.8,
-  "m3": -28.4,
-  "m12": -2.2
+  "m1": 64.7,
+  "m3": 39.6,
+  "m12": 58.7
  },
  "analyse": {
-  "majLe": "2026-11-05",
+  "majLe": "2026-12-17",
   "verdict": "Theon est une valeur de défense de grande qualité opérationnelle : croissance de plus de 30 %, marge EBIT ajustée de 26 % et carnet de commandes couvrant plus de deux ans de ventes. Le profil a pourtant changé en 2026 : la société est passée d'une trésorerie nette de 127 M€ à une dette nette de 238 M€ en six mois, et le rachat de HGH portera le levier vers 3 fois l'Ebitda. Le titre a reculé de 38 € à moins de 29 € depuis la mi-août, ce qui ramène la valorisation vers 17 fois les bénéfices 2027 attendus. La thèse tient tant que les commandes suivent et que la dette redescend comme promis.",
   "conviction": "moyenne",
   "revisions": "Sens non confirmé. Consensus MarketScreener : BPA 2026 de 1,476 €, 2027 de 1,721 €, 2028 de 2,048 € ; CA 2026 de 601 M€, en ligne avec l'objectif relevé à environ 600 M€. Objectif moyen des analystes d'environ 39,4 € (9 analystes, stockanalysis), non recoupé.",
@@ -1100,48 +1100,48 @@
    "greenblatt": "Rendement bénéficiaire (EBIT 2026 attendu / valeur d'entreprise) d'environ 6,2 % et rendement du capital élevé hors participations (peu d'investissements industriels) : profil correct mais pas exceptionnel sur la formule magique, car la valeur d'entreprise intègre désormais une dette et des participations financières."
   },
   "tech": {
-   "cours": 26.74,
-   "coursLe": "2026-11-06",
-   "mm50": 29.92,
-   "mm200": 31.64,
-   "rsi14": 37.0,
-   "haut52": 38.32,
-   "bas52": 23.8,
+   "cours": 44.28,
+   "coursLe": "2026-12-16",
+   "mm50": 31.64,
+   "mm200": 32.14,
+   "rsi14": 80.3,
+   "haut52": 44.42,
+   "bas52": 24.9,
    "support": 27.25,
    "resistance": 31.8,
-   "tendance": "baissiere",
-   "stade": 4,
-   "lecture": "Cours de 26,74 en dessous de sa moyenne 50 jours (29,92) et en dessous de sa moyenne 200 jours (31,64). RSI 37,0 : élan neutre. Il se situe à 20 % de sa fourchette sur un an (de 23,80 à 38,32), performance sur 12 mois de -2,2 %. Clôture du 06/11/2026.",
+   "tendance": "neutre",
+   "stade": 1,
+   "lecture": "Cours de 44,28 au-dessus de sa moyenne 50 jours (31,64) et au-dessus de sa moyenne 200 jours (32,14). RSI 80,3 : élan fort. Il se situe à 99 % de sa fourchette sur un an (de 24,90 à 44,42), performance sur 12 mois de 58,7 %. Clôture du 16/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "03/12",
+    "fait": "Safran propose de racheter Theon à 47 € par action en numéraire : achat du bloc de 70,1 % du fondateur, puis offre obligatoire au même prix pour tous les actionnaires, avec retrait de la cote si plus de 90 %. Valeur des titres 3,65 Md€. Conditions : consultation des salariés, autorisations de concurrence et d'investissement étranger. Clôture du bloc attendue au S2 2027 ; le prix augmente de 3,35 % par an à partir du 10e mois si la clôture tarde.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "La thèse de long terme sur Theon coté s'arrête : la valeur est désormais fixée par l'offre (47 €), le cours s'en rapproche et le seul risque restant est un refus des autorités, avec une longue attente d'ici fin 2027."
+   },
+   {
+    "d": "02/12",
+    "fait": "HGH est racheté et intégré, financé par la dette.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "La diversification avance, mais la dette monte ; ce point compte moins depuis l'offre de Safran."
+   },
+   {
+    "d": "09/11",
+    "fait": "Activité à fin septembre très forte (+37 %, marge 26 %), mais les commandes restent sous les ventes (0,74) et le carnet baisse un peu ; objectif 2026 confirmé et ambition de croissance relevée.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "La rentabilité tient, mais la reprise des commandes n'était pas encore visible au 30/09 ; elle arrive au T4 avec les 160 M€ du 16/11."
+   },
    {
     "d": "05/11",
     "fait": "Rheinmetall réduit pour la deuxième fois sa prévision de ventes et de marge 2026 : une grosse commande allemande de véhicules Boxer est repoussée à 2027. Toute la défense européenne recule.",
     "impact": "negatif",
     "horizon": "court",
     "lecture": "Ce n'est pas une nouvelle sur Theon, mais les retards de commandes publiques allemandes sont le risque principal pour la reprise des commandes attendue par la thèse. Le point d'activité du 09/11 dira si les commandes de Theon tiennent."
-   },
-   {
-    "d": "29/10",
-    "fait": "Feu vert des autorités pour le rachat de 80 % de MERIO, nacelles optiques pour drones et véhicules terrestres. Commande d'environ 5 M€ déjà reçue, soit environ un tiers du CA 2026 prévu pour MERIO. La coentreprise avec Safran sur les nacelles est en cours de finalisation ; le rachat de HGH n'est pas encore bouclé.",
-    "impact": "positif",
-    "horizon": "moyen",
-    "lecture": "Ce rachat aide Theon à vendre autre chose que des lunettes de vision nocturne. Il est petit à l'échelle du groupe, mais la commande déjà reçue montre une demande réelle. Le prix payé n'est pas connu, alors que la dette a déjà beaucoup monté."
-   },
-   {
-    "d": "20/10",
-    "fait": "Communiqué officiel : contrats de vision nocturne d'environ 45 M€ avec deux pays européens membres de l'OTAN, livraisons dès 2026, sous réserve des accords finaux habituels. La direction attend toujours une hausse des commandes en fin d'année et au T1 2027.",
-    "impact": "positif",
-    "horizon": "moyen",
-    "lecture": "Avec environ 50 M€ le 30/09, cela fait environ 95 M€ de commandes annoncées en trois semaines : un début de confirmation de la reprise attendue des commandes, encore loin des 600 M€ de ventes visées sur l'année."
-   },
-   {
-    "d": "20/10",
-    "fait": "Deux nouveaux contrats de vision nocturne en Europe, livraisons à partir de 2026.",
-    "impact": "positif",
-    "horizon": "moyen",
-    "lecture": "Confirme les commandes européennes attendues, pour un montant qui semble modeste face au chiffre d'affaires visé."
    }
   ],
   "scenarios": [
@@ -1189,6 +1189,13 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://www.ideal-investisseur.fr/en/stock-news/theon-internat/CY0200751713?page=1",
+   "https://business-news-today.com/theon-raises-growth-ambitions-to-20-as-e1-38bn-defence-backlog-faces-scrutiny/",
+   "https://www.ariva.de/news/theon-completes-hgh-acquisition-12228189",
+   "https://asdnews.com/news/defense/2026/11/16/theon-signs-new-orders-night-vision-devices-with-value-c-eur370m",
+   "https://www.ariva.de/news/theon-announces-q3-2026-9m-2026-trading-update-reconfirms-12200539",
+   "https://www.safran-group.com/fr/espace-presse/information-safran-2026-12-02.md",
+   "https://www.safran-group.com/fr/espace-presse/safran-annonce-son-projet-acquisition-701-du-capital-theon-objectif-detenir-terme-totalite-2026-12-03",
    "https://www.euronews.com/2026/11/05/rheinmetall-shares-plunge-more-than-17-after-profit-warning-over-order-delays",
    "https://www.boursorama.com/bourse/actualites/defense-theon-autorise-a-prendre-le-controle-du-francais-merio-le-titre-gagne-4-e8fe05432e417f2b629ac117dcd0605b",
    "https://www.finanznachrichten.de/nachrichten-2026-10/69970730-theon-international-plc-theon-moves-to-completes-merio-acquisition-following-receipt-of-required-approvals-new-orders-already-awarded-399.htm",
@@ -1221,7 +1228,7 @@
     "point": "russie-ukraine"
    }
   ],
-  "veilleLe": "2026-11-06"
+  "veilleLe": "2026-12-17"
  },
  "societe": {
   "resume": "Theon International conçoit et fabrique des lunettes de vision nocturne et des systèmes d'imagerie thermique pour les soldats, les véhicules et les forces de sécurité. Concrètement, quand une armée européenne équipe ses fantassins de lunettes pour voir et tirer de nuit, Theon fait partie des fournisseurs de référence (lunettes NYX, ORION). Le groupe, d'origine grecque et immatriculé à Chypre, élargit son offre aux nacelles optiques pour drones et à la détection de drones.",
@@ -1353,39 +1360,39 @@
    "Les retards de décisions d'achat au Moyen-Orient et en Asie sont-ils passagers, ou la demande hors Europe ralentit-elle durablement ?"
   ],
   "suivi": {
-   "le": "2026-10-29",
+   "le": "2026-12-17",
    "bilan": "L'activité tient toutes ses promesses (croissance, marge), mais deux points sont à surveiller : les commandes du S1 ont seulement égalé les ventes et la dette monte vite avec les rachats.",
    "croire": [
     {
      "c": "Que les armées européennes continuent de commander assez d'équipements terrestres (commandes au moins égales aux ventes) pour tenir la trajectoire vers 1 Md€ de chiffre d'affaires en 2029.",
      "etat": "watch",
-     "reponse": "Les commandes reprennent en Europe (environ 95 M€ annoncés depuis le 30/09), mais il faudra les chiffres du T3 et du T4 pour savoir si elles dépassent les ventes.",
-     "preuve": "Communiqué du 20/10/2026 : environ 45 M€ de contrats avec deux pays européens de l'OTAN ; communiqué du 30/09/2026 : environ 50 M€.",
-     "source": "https://www.trivano.com/persbericht/theon-awarded-night-vision-contracts-worth-ceur45-million-from-two-european-nato-member-states-768516.html",
+     "reponse": "Sur 9 mois, les commandes n'égalent pas les ventes (0,74), mais 160 M€ de commandes fermes arrivent en novembre et la société vise environ 1,0 sur l'année.",
+     "preuve": "9 mois 2026 : commandes 285,2 M€ pour 382,8 M€ de CA ; 16/11 : environ 160 M€ fermes et 210 M€ d'options.",
+     "source": "https://asdnews.com/news/defense/2026/11/16/theon-signs-new-orders-night-vision-devices-with-value-c-eur370m",
      "prochain": "Point d'activité du T3 (début novembre 2026)"
     },
     {
      "c": "Que la marge EBIT ajustée reste autour de 26 % malgré l'intégration des sociétés rachetées (Kappa, MERIO, HGH).",
      "etat": "ok",
-     "reponse": "Oui : la marge EBIT ajustée progresse encore et la direction a relevé son objectif à moyen terme à au moins 26 %.",
-     "preuve": "Marge EBIT ajustée 26,2 % au S1 2026 (25,8 % un an plus tôt), 27,3 % au T2 ; objectif relevé à au moins 26 %.",
-     "source": "https://www.globenewswire.com/news-release/2026/09/07/3357256/0/en/publication-of-h1-2026-report.html",
+     "reponse": "Oui : 26,2 % au T3, au-dessus de l'objectif annuel.",
+     "preuve": "Point d'activité du 09/11/2026.",
+     "source": "https://www.ariva.de/news/theon-announces-q3-2026-9m-2026-trading-update-reconfirms-12200539",
      "prochain": "Résultats annuels 2026 (début 2027)"
     },
     {
      "c": "Que la dette, qui va monter vers 3 fois l'Ebitda après le rachat de HGH, redescende sous 2,5 fois d'ici fin 2027 sans nouvelle augmentation de capital.",
      "etat": "watch",
-     "reponse": "Trop tôt : le levier est de 1,7 fois fin juin, il montera vers 3 fois à la clôture de HGH début 2027, et la direction vise moins de 2,5 fois dans le courant de 2027.",
-     "preuve": "Dette nette 237,9 M€ au 30/06/2026 contre une trésorerie nette de 126,9 M€ fin 2025 ; HGH (environ 300 M€) entièrement financé par dette ; prêt de 325 M€ et ligne de crédit de 400 M€.",
-     "source": "https://www.investegate.co.uk/announcement/gnw/theon-international-plc--theon/theon-announces-q2-2026-h1-2026-trading-upd-/9689775",
+     "reponse": "Levier de 1,6 fois au 30/09 avant HGH ; HGH est clos le 02/12 et payé par dette, sans chiffre de levier publié depuis. Si l'offre de Safran aboutit, la question disparaît.",
+     "preuve": "Dette nette 251,1 M€ au 30/09 ; HGH financé par le prêt syndiqué.",
+     "source": "https://www.ariva.de/news/theon-completes-hgh-acquisition-12228189",
      "prochain": "Clôture de HGH début 2027 et résultats annuels 2026"
     },
     {
      "c": "Que Theon réussit à se diversifier au-delà des lunettes de vision nocturne (environ 85 % des ventes aujourd'hui) vers l'imagerie thermique, les nacelles optiques de drones et la lutte anti-drones.",
      "etat": "ok",
-     "reponse": "Nouveau pas : le rachat de MERIO (nacelles de drones) est autorisé et une commande d'environ 5 M€ est déjà gagnée.",
-     "preuve": "Communiqué du 29/10/2026 : 80 % de MERIO, commande d'environ 5 M€.",
-     "source": "https://www.finanznachrichten.de/nachrichten-2026-10/69970730-theon-international-plc-theon-moves-to-completes-merio-acquisition-following-receipt-of-required-approvals-new-orders-already-awarded-399.htm",
+     "reponse": "Oui : MERIO et HGH sont maintenant rachetés, ce qui ajoute nacelles optiques et imagerie infrarouge.",
+     "preuve": "Rachat de 80 % de MERIO bouclé ; HGH finalisé le 02/12/2026.",
+     "source": "https://www.ariva.de/news/theon-completes-hgh-acquisition-12228189",
      "prochain": "Résultats annuels 2026 (part des nouveaux produits)"
     }
    ],
