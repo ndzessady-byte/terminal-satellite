@@ -109,15 +109,15 @@
    "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/viscofan-espera-alcanzar-1800-millones-de-euros-n-894213"
   ],
   "tech": {
-   "bas52": 52.5,
-   "cours": 52.5,
-   "coursLe": "2026-12-16",
+   "bas52": 52.1,
+   "cours": 52.4,
+   "coursLe": "2026-12-17",
    "haut52": 62.1,
-   "lecture": "Cours de 52,50 en dessous de sa moyenne 50 jours (54,24) et en dessous de sa moyenne 200 jours (56,70). RSI 36,2 : élan neutre. Il se situe à 0 % de sa fourchette sur un an (de 52,50 à 62,10), performance sur 12 mois de -1,9 %. Clôture du 16/12/2026.",
-   "mm200": 56.7,
-   "mm50": 54.24,
+   "lecture": "Cours de 52,40 en dessous de sa moyenne 50 jours (54,19) et en dessous de sa moyenne 200 jours (56,66). RSI 37,3 : élan neutre. Il se situe à 3 % de sa fourchette sur un an (de 52,10 à 62,10), performance sur 12 mois de -1,5 %. Clôture du 17/12/2026.",
+   "mm200": 56.66,
+   "mm50": 54.19,
    "resistance": 57.8,
-   "rsi14": 36.2,
+   "rsi14": 37.3,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 4,
    "support": 53.11,
@@ -161,8 +161,8 @@
   "veilleLe": "2026-12-17"
  },
  "capi": "2,5 Md€",
- "cours": 52.5,
- "coursLe": "2026-12-16",
+ "cours": 52.4,
+ "coursLe": "2026-12-17",
  "devise": "€",
  "faits": [
   {
@@ -183,10 +183,6 @@
   }
  ],
  "histo": [
-  [
-   "10/12",
-   52.2
-  ],
   [
    "11/12",
    52.4
@@ -1221,7 +1217,11 @@
   ],
   [
    "16/12",
-   52.5
+   52.1
+  ],
+  [
+   "17/12",
+   52.4
   ]
  ],
  "nom": "Viscofan",
@@ -1230,9 +1230,9 @@
  "per26": 15.6,
  "per27": 14.2,
  "perf": {
-  "m1": -6.2,
-  "m3": -3.1,
-  "m12": -1.9
+  "m1": -5.6,
+  "m3": -4.2,
+  "m12": -1.5
  },
  "pub": "2026-10-22",
  "pubLabel": "Résultats du T3 2026 (après la clôture)",

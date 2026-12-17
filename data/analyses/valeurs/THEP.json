@@ -114,14 +114,14 @@
   ],
   "tech": {
    "bas52": 60.3,
-   "cours": 64.5,
-   "coursLe": "2026-12-16",
+   "cours": 64.9,
+   "coursLe": "2026-12-17",
    "haut52": 81.8,
-   "lecture": "Cours de 64,50 au-dessus de sa moyenne 50 jours (63,67) et en dessous de sa moyenne 200 jours (70,34). RSI 50,7 : élan neutre. Il se situe à 20 % de sa fourchette sur un an (de 60,30 à 81,80), performance sur 12 mois de -14,0 %. Clôture du 16/12/2026.",
-   "mm200": 70.34,
-   "mm50": 63.67,
+   "lecture": "Cours de 64,90 au-dessus de sa moyenne 50 jours (63,66) et en dessous de sa moyenne 200 jours (70,29). RSI 52,3 : élan neutre. Il se situe à 21 % de sa fourchette sur un an (de 60,30 à 81,80), performance sur 12 mois de -15,1 %. Clôture du 17/12/2026.",
+   "mm200": 70.29,
+   "mm50": 63.66,
    "resistance": 71.7,
-   "rsi14": 50.7,
+   "rsi14": 52.3,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 66.76,
@@ -165,8 +165,8 @@
   "veilleLe": "2026-12-17"
  },
  "capi": "642 M€",
- "cours": 64.5,
- "coursLe": "2026-12-16",
+ "cours": 64.9,
+ "coursLe": "2026-12-17",
  "devise": "€",
  "faits": [
   {
@@ -187,10 +187,6 @@
   }
  ],
  "histo": [
-  [
-   "10/12",
-   74.7
-  ],
   [
    "11/12",
    74.5
@@ -1225,7 +1221,11 @@
   ],
   [
    "16/12",
-   64.5
+   64.0
+  ],
+  [
+   "17/12",
+   64.9
   ]
  ],
  "nom": "Thermador Groupe",
@@ -1234,9 +1234,9 @@
  "per26": 13,
  "per27": 12.3,
  "perf": {
-  "m1": -2.1,
-  "m3": -8.1,
-  "m12": -14.0
+  "m1": 0.0,
+  "m3": -10.1,
+  "m12": -15.1
  },
  "pub": "2027-01-15",
  "pubLabel": "CA annuel 2026 (date donnée par un agrégateur, non encore confirmée par la société)",

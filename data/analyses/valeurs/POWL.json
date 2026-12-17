@@ -3,8 +3,8 @@
  "nom": "Powell Industries",
  "pays": "US",
  "secteur": "Équipements électriques (data centers, énergie)",
- "cours": 158.31,
- "coursLe": "2026-12-16",
+ "cours": 164.44,
+ "coursLe": "2026-12-17",
  "devise": "USD",
  "capi": "environ 6,7 Md$ (environ 5,9 Md€)",
  "per26": null,
@@ -37,10 +37,6 @@
  "yahoo": "POWL",
  "compte": "CTO",
  "histo": [
-  [
-   "04/12",
-   112.31
-  ],
   [
    "05/12",
    114.04
@@ -1076,12 +1072,16 @@
   [
    "16/12",
    158.31
+  ],
+  [
+   "17/12",
+   164.44
   ]
  ],
  "perf": {
-  "m1": 4.7,
-  "m3": -10.4,
-  "m12": 42.8
+  "m1": 9.0,
+  "m3": -10.6,
+  "m12": 55.5
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 de 217,9 M$ / valeur d'entreprise d'environ 6,1 Md$) d'environ 3,6 % : profil défavorable sur la formule magique malgré un rendement du capital élevé. Piotroski non calculé (bilan complet non vérifié)."
   },
   "tech": {
-   "cours": 158.31,
-   "coursLe": "2026-12-16",
-   "mm50": 160.17,
-   "mm200": 211.2,
-   "rsi14": 49.8,
+   "cours": 164.44,
+   "coursLe": "2026-12-17",
+   "mm50": 159.51,
+   "mm200": 211.17,
+   "rsi14": 53.0,
    "haut52": 322.05,
    "bas52": 105.77,
    "support": 170.5,
    "resistance": 195.0,
-   "tendance": "baissiere",
-   "stade": 4,
-   "lecture": "Cours de 158,31 en dessous de sa moyenne 50 jours (160,17) et en dessous de sa moyenne 200 jours (211,20). RSI 49,8 : élan neutre. Il se situe à 24 % de sa fourchette sur un an (de 105,77 à 322,05), performance sur 12 mois de 42,8 %. Clôture du 16/12/2026.",
+   "tendance": "neutre",
+   "stade": 1,
+   "lecture": "Cours de 164,44 au-dessus de sa moyenne 50 jours (159,51) et en dessous de sa moyenne 200 jours (211,17). RSI 53,0 : élan neutre. Il se situe à 27 % de sa fourchette sur un an (de 105,77 à 322,05), performance sur 12 mois de 55,5 %. Clôture du 17/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

@@ -102,15 +102,15 @@
    "https://www.zonebourse.com/cours/action/LVMH-124598502/agenda/"
   ],
   "tech": {
-   "bas52": 364.7,
-   "cours": 364.7,
-   "coursLe": "2026-12-16",
+   "bas52": 357.7,
+   "cours": 362.95,
+   "coursLe": "2026-12-17",
    "haut52": 652.1,
-   "lecture": "Cours de 364,70 en dessous de sa moyenne 50 jours (392,68) et en dessous de sa moyenne 200 jours (445,62). RSI 29,4 : élan faible. Il se situe à 0 % de sa fourchette sur un an (de 364,70 à 652,10), performance sur 12 mois de -41,9 %. Clôture du 16/12/2026.",
-   "mm200": 445.62,
-   "mm50": 392.68,
+   "lecture": "Cours de 362,95 en dessous de sa moyenne 50 jours (392,18) et en dessous de sa moyenne 200 jours (444,91). RSI 31,8 : élan neutre. Il se situe à 2 % de sa fourchette sur un an (de 357,70 à 652,10), performance sur 12 mois de -42,1 %. Clôture du 17/12/2026.",
+   "mm200": 444.91,
+   "mm50": 392.18,
    "resistance": 390,
-   "rsi14": 29.4,
+   "rsi14": 31.8,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 4,
    "support": 375.65,
@@ -157,8 +157,8 @@
  },
  "capi": "188,8 Md€",
  "compte": "PEA",
- "cours": 364.7,
- "coursLe": "2026-12-16",
+ "cours": 362.95,
+ "coursLe": "2026-12-17",
  "devise": "€",
  "faits": [
   {
@@ -179,10 +179,6 @@
   }
  ],
  "histo": [
-  [
-   "10/12",
-   618.8
-  ],
   [
    "11/12",
    625.2
@@ -1217,7 +1213,11 @@
   ],
   [
    "16/12",
-   364.7
+   357.7
+  ],
+  [
+   "17/12",
+   362.95
   ]
  ],
  "nom": "LVMH Moët Hennessy Louis Vuitton",
@@ -1226,9 +1226,9 @@
  "per26": null,
  "per27": null,
  "perf": {
-  "m1": -7.2,
-  "m3": -9.5,
-  "m12": -41.9
+  "m1": -6.5,
+  "m3": -10.5,
+  "m12": -42.1
  },
  "pub": null,
  "pubLabel": "Résultats annuels 2026 (fin janvier 2027, date non encore publiée) ; détachement de l'acompte de 5,50 € le 01/12/2026",

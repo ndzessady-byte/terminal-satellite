@@ -114,14 +114,14 @@
   ],
   "tech": {
    "bas52": 28.95,
-   "cours": 40.65,
-   "coursLe": "2026-12-16",
+   "cours": 44.4,
+   "coursLe": "2026-12-17",
    "haut52": 61.8,
-   "lecture": "Cours de 40,65 au-dessus de sa moyenne 50 jours (34,02) et au-dessus de sa moyenne 200 jours (38,43). RSI 78,3 : élan fort. Il se situe à 36 % de sa fourchette sur un an (de 28,95 à 61,80), performance sur 12 mois de -26,6 %. Clôture du 16/12/2026.",
-   "mm200": 38.43,
-   "mm50": 34.02,
+   "lecture": "Cours de 44,40 au-dessus de sa moyenne 50 jours (34,36) et au-dessus de sa moyenne 200 jours (38,41). RSI 88,8 : élan fort. Il se situe à 47 % de sa fourchette sur un an (de 28,95 à 61,80), performance sur 12 mois de -18,8 %. Clôture du 17/12/2026.",
+   "mm200": 38.41,
+   "mm50": 34.36,
    "resistance": 31.65,
-   "rsi14": 78.3,
+   "rsi14": 88.8,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 28.65,
@@ -153,8 +153,8 @@
   "veilleLe": "2026-12-17"
  },
  "capi": "730 M€",
- "cours": 40.65,
- "coursLe": "2026-12-16",
+ "cours": 44.4,
+ "coursLe": "2026-12-17",
  "devise": "€",
  "faits": [
   {
@@ -175,10 +175,6 @@
   }
  ],
  "histo": [
-  [
-   "10/12",
-   56.8
-  ],
   [
    "11/12",
    57.3
@@ -1213,7 +1209,11 @@
   ],
   [
    "16/12",
-   40.65
+   42.0
+  ],
+  [
+   "17/12",
+   44.4
   ]
  ],
  "nom": "Wavestone",
@@ -1222,9 +1222,9 @@
  "per26": 9.38,
  "per27": 8.09,
  "perf": {
-  "m1": 18.0,
-  "m3": 40.4,
-  "m12": -26.6
+  "m1": 31.0,
+  "m3": 50.0,
+  "m12": -18.8
  },
  "pub": "2027-02-01",
  "pubLabel": "CA du T3 2026/27, après la clôture",

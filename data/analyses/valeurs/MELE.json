@@ -112,14 +112,14 @@
   ],
   "tech": {
    "bas52": 50.5,
-   "cours": 54.9,
-   "coursLe": "2026-12-16",
+   "cours": 56.05,
+   "coursLe": "2026-12-17",
    "haut52": 85.8,
-   "lecture": "Cours de 54,90 en dessous de sa moyenne 50 jours (56,43) et en dessous de sa moyenne 200 jours (66,17). RSI 46,6 : élan neutre. Il se situe à 12 % de sa fourchette sur un an (de 50,50 à 85,80), performance sur 12 mois de -2,7 %. Clôture du 16/12/2026.",
-   "mm200": 66.17,
-   "mm50": 56.43,
+   "lecture": "Cours de 56,05 en dessous de sa moyenne 50 jours (56,22) et en dessous de sa moyenne 200 jours (66,19). RSI 51,4 : élan neutre. Il se situe à 16 % de sa fourchette sur un an (de 50,50 à 85,80), performance sur 12 mois de -1,1 %. Clôture du 17/12/2026.",
+   "mm200": 66.19,
+   "mm50": 56.22,
    "resistance": 70.8,
-   "rsi14": 46.6,
+   "rsi14": 51.4,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 4,
    "support": 62.8,
@@ -158,8 +158,8 @@
   "veilleLe": "2026-12-17"
  },
  "capi": "2,7 Md€",
- "cours": 54.9,
- "coursLe": "2026-12-16",
+ "cours": 56.05,
+ "coursLe": "2026-12-17",
  "devise": "€",
  "faits": [
   {
@@ -180,10 +180,6 @@
   }
  ],
  "histo": [
-  [
-   "10/12",
-   58.55
-  ],
   [
    "11/12",
    58.25
@@ -1218,7 +1214,11 @@
   ],
   [
    "16/12",
-   54.9
+   54.65
+  ],
+  [
+   "17/12",
+   56.05
   ]
  ],
  "nom": "Melexis",
@@ -1227,9 +1227,9 @@
  "per26": 22,
  "per27": 16.9,
  "perf": {
-  "m1": -0.3,
-  "m3": -17.3,
-  "m12": -2.7
+  "m1": 1.4,
+  "m3": -17.6,
+  "m12": -1.1
  },
  "pub": "2027-02-03",
  "pubLabel": "Résultats annuels 2026 (7 h)",

@@ -3,8 +3,8 @@
  "nom": "Medistim",
  "pays": "NO",
  "secteur": "Santé : contrôle du flux sanguin en chirurgie cardiaque",
- "cours": 340.0,
- "coursLe": "2026-12-16",
+ "cours": 341.0,
+ "coursLe": "2026-12-17",
  "devise": "NOK",
  "capi": "environ 4,6 Md NOK (18,3 millions d'actions)",
  "per26": null,
@@ -37,10 +37,6 @@
  "yahoo": "MEDI.OL",
  "compte": "PEA",
  "histo": [
-  [
-   "03/12",
-   251.0
-  ],
   [
    "04/12",
    255.0
@@ -1075,13 +1071,17 @@
   ],
   [
    "16/12",
-   340.0
+   342.0
+  ],
+  [
+   "17/12",
+   341.0
   ]
  ],
  "perf": {
-  "m1": 7.9,
-  "m3": 37.1,
-  "m12": 34.9
+  "m1": 6.9,
+  "m3": 36.9,
+  "m12": 38.6
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 de 196,2 M NOK sur une valeur d'entreprise d'environ 4,4 Md NOK) proche de 4,5 % : faible, l'action est chère sur ce critère ; le rendement du capital est en revanche très élevé (non calculé précisément)."
   },
   "tech": {
-   "cours": 340.0,
-   "coursLe": "2026-12-16",
-   "mm50": 316.3,
-   "mm200": 252.87,
-   "rsi14": 54.1,
+   "cours": 341.0,
+   "coursLe": "2026-12-17",
+   "mm50": 317.74,
+   "mm200": 253.49,
+   "rsi14": 54.8,
    "haut52": 361.0,
    "bas52": 188.0,
    "support": 240,
    "resistance": 263,
    "tendance": "haussiere",
    "stade": 2,
-   "lecture": "Cours de 340,00 au-dessus de sa moyenne 50 jours (316,30) et au-dessus de sa moyenne 200 jours (252,87). RSI 54,1 : élan neutre. Il se situe à 88 % de sa fourchette sur un an (de 188,00 à 361,00), performance sur 12 mois de 34,9 %. Clôture du 16/12/2026.",
+   "lecture": "Cours de 341,00 au-dessus de sa moyenne 50 jours (317,74) et au-dessus de sa moyenne 200 jours (253,49). RSI 54,8 : élan neutre. Il se situe à 88 % de sa fourchette sur un an (de 188,00 à 361,00), performance sur 12 mois de 38,6 %. Clôture du 17/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

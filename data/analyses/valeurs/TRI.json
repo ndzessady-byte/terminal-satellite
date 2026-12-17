@@ -111,18 +111,18 @@
   ],
   "tech": {
    "bas52": 122.6,
-   "cours": 129.6,
-   "coursLe": "2026-12-16",
+   "cours": 126.7,
+   "coursLe": "2026-12-17",
    "haut52": 178.2,
-   "lecture": "Cours de 129,60 au-dessus de sa moyenne 50 jours (128,41) et en dessous de sa moyenne 200 jours (143,43). RSI 53,4 : élan neutre. Il se situe à 13 % de sa fourchette sur un an (de 122,60 à 178,20), performance sur 12 mois de -25,3 %. Clôture du 16/12/2026.",
-   "mm200": 143.43,
-   "mm50": 128.41,
+   "lecture": "Cours de 126,70 en dessous de sa moyenne 50 jours (128,35) et en dessous de sa moyenne 200 jours (143,29). RSI 45,9 : élan neutre. Il se situe à 7 % de sa fourchette sur un an (de 122,60 à 178,20), performance sur 12 mois de -27,1 %. Clôture du 17/12/2026.",
+   "mm200": 143.29,
+   "mm50": 128.35,
    "resistance": 139.2,
-   "rsi14": 53.4,
+   "rsi14": 45.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 1,
+   "stade": 4,
    "support": 126,
-   "tendance": "neutre"
+   "tendance": "baissiere"
   },
   "verdict": "Trigano est le leader européen du camping-car, avec une trésorerie nette d'environ 500 M€, une marge proche de 10 % et un prix bas (environ 9 fois les bénéfices de l'exercice clos), mais le marché s'inquiète d'un plateau des ventes en 2027 et de la hausse des taux qui pèse sur les achats de loisirs. Les fondamentaux sont solides et la valorisation déjà prudente, mais la tendance boursière reste baissière à court terme.",
   "zones": {
@@ -162,8 +162,8 @@
   "veilleLe": "2026-12-17"
  },
  "capi": "2,53 Md€",
- "cours": 129.6,
- "coursLe": "2026-12-16",
+ "cours": 126.7,
+ "coursLe": "2026-12-17",
  "devise": "€",
  "faits": [
   {
@@ -184,10 +184,6 @@
   }
  ],
  "histo": [
-  [
-   "10/12",
-   168.7
-  ],
   [
    "11/12",
    170.0
@@ -1222,7 +1218,11 @@
   ],
   [
    "16/12",
-   129.6
+   126.5
+  ],
+  [
+   "17/12",
+   126.7
   ]
  ],
  "nom": "Trigano",
@@ -1231,9 +1231,9 @@
  "per26": 9.09,
  "per27": 8.3,
  "perf": {
-  "m1": -1.8,
-  "m3": -5.9,
-  "m12": -25.3
+  "m1": -3.3,
+  "m3": -7.1,
+  "m12": -27.1
  },
  "pub": "2027-01-06",
  "pubLabel": "CA du T1 2026/27 et assemblée générale",
