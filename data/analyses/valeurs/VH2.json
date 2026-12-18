@@ -113,14 +113,14 @@
   ],
   "tech": {
    "bas52": 56.75,
-   "cours": 85.9,
-   "coursLe": "2026-12-17",
+   "cours": 86.75,
+   "coursLe": "2026-12-18",
    "haut52": 95.3,
-   "lecture": "Cours de 85,90 au-dessus de sa moyenne 50 jours (74,91) et au-dessus de sa moyenne 200 jours (70,81). RSI 61,6 : élan neutre. Il se situe à 76 % de sa fourchette sur un an (de 56,75 à 95,30), performance sur 12 mois de 3,5 %. Clôture du 17/12/2026.",
-   "mm200": 70.81,
-   "mm50": 74.91,
+   "lecture": "Cours de 86,75 au-dessus de sa moyenne 50 jours (75,36) et au-dessus de sa moyenne 200 jours (70,83). RSI 62,9 : élan neutre. Il se situe à 78 % de sa fourchette sur un an (de 56,75 à 95,30), performance sur 12 mois de 6,7 %. Clôture du 18/12/2026.",
+   "mm200": 70.83,
+   "mm50": 75.36,
    "resistance": 68.4,
-   "rsi14": 61.6,
+   "rsi14": 62.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 61,
@@ -162,8 +162,8 @@
   "aReviserDepuis": "2026-12-17"
  },
  "capi": "1,3 Md€",
- "cours": 85.9,
- "coursLe": "2026-12-17",
+ "cours": 86.75,
+ "coursLe": "2026-12-18",
  "devise": "€",
  "faits": [
   {
@@ -184,10 +184,6 @@
   }
  ],
  "histo": [
-  [
-   "09/12",
-   86.8
-  ],
   [
    "10/12",
    85.7
@@ -1223,6 +1219,10 @@
   [
    "17/12",
    85.9
+  ],
+  [
+   "18/12",
+   86.75
   ]
  ],
  "nom": "Friedrich Vorwerk",
@@ -1231,9 +1231,9 @@
  "per26": 12.5,
  "per27": 12.2,
  "perf": {
-  "m1": 13.9,
-  "m3": 32.6,
-  "m12": 3.5
+  "m1": 18.6,
+  "m3": 29.3,
+  "m12": 6.7
  },
  "pub": "2026-11-12",
  "pubLabel": "Résultats définitifs du T3",

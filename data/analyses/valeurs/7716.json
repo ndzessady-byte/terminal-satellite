@@ -3,8 +3,8 @@
  "nom": "Nakanishi (NSK)",
  "pays": "JP",
  "secteur": "Santé : instruments dentaires et chirurgicaux",
- "cours": 1618.0,
- "coursLe": "2026-12-17",
+ "cours": 1625.0,
+ "coursLe": "2026-12-18",
  "devise": "JPY",
  "capi": "environ 246 Md¥ (environ 166 millions d'actions après la division par deux)",
  "per26": 18.2,
@@ -37,10 +37,6 @@
  "yahoo": "7716.T",
  "compte": "CTO",
  "histo": [
-  [
-   "21/11",
-   1021.5
-  ],
   [
    "25/11",
    957.5
@@ -1075,13 +1071,17 @@
   ],
   [
    "17/12",
-   1618.0
+   1637.0
+  ],
+  [
+   "18/12",
+   1625.0
   ]
  ],
  "perf": {
-  "m1": 2.5,
-  "m3": 9.5,
-  "m12": 62.3
+  "m1": 1.5,
+  "m3": 8.4,
+  "m12": 62.1
  },
  "analyse": {
   "majLe": "2026-10-28",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2026 visé de 18,6 Md¥ sur une valeur d'entreprise d'environ 220 Md¥) proche de 8,5 % : bon niveau. Rendement du capital non calculé."
   },
   "tech": {
-   "cours": 1618.0,
-   "coursLe": "2026-12-17",
-   "mm50": 1515.92,
-   "mm200": 1485.02,
-   "rsi14": 53.0,
+   "cours": 1625.0,
+   "coursLe": "2026-12-18",
+   "mm50": 1518.04,
+   "mm200": 1486.59,
+   "rsi14": 53.5,
    "haut52": 1759.0,
    "bas52": 973.5,
    "support": 1450,
    "resistance": 1550,
    "tendance": "haussiere",
    "stade": 2,
-   "lecture": "Cours de 1 618,00 au-dessus de sa moyenne 50 jours (1 515,92) et au-dessus de sa moyenne 200 jours (1 485,02). RSI 53,0 : élan neutre. Il se situe à 82 % de sa fourchette sur un an (de 973,50 à 1 759,00), performance sur 12 mois de 62,3 %. Clôture du 17/12/2026.",
+   "lecture": "Cours de 1 625,00 au-dessus de sa moyenne 50 jours (1 518,04) et au-dessus de sa moyenne 200 jours (1 486,59). RSI 53,5 : élan neutre. Il se situe à 83 % de sa fourchette sur un an (de 973,50 à 1 759,00), performance sur 12 mois de 62,1 %. Clôture du 18/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

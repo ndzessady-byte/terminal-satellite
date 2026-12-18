@@ -108,14 +108,14 @@
   ],
   "tech": {
    "bas52": 51.6,
-   "cours": 95.55,
-   "coursLe": "2026-12-17",
-   "haut52": 95.55,
-   "lecture": "Cours de 95,55 au-dessus de sa moyenne 50 jours (86,67) et au-dessus de sa moyenne 200 jours (69,53). RSI 70,9 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 51,60 à 95,55), performance sur 12 mois de 32,8 %. Clôture du 17/12/2026.",
-   "mm200": 69.53,
-   "mm50": 86.67,
+   "cours": 96.6,
+   "coursLe": "2026-12-18",
+   "haut52": 96.6,
+   "lecture": "Cours de 96,60 au-dessus de sa moyenne 50 jours (86,99) et au-dessus de sa moyenne 200 jours (69,72). RSI 72,6 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 51,60 à 96,60), performance sur 12 mois de 35,5 %. Clôture du 18/12/2026.",
+   "mm200": 69.72,
+   "mm50": 86.99,
    "resistance": 83.2,
-   "rsi14": 70.9,
+   "rsi14": 72.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 75.3,
@@ -154,8 +154,8 @@
   "revueLe": "2026-10-28"
  },
  "capi": "2,65 Md€",
- "cours": 95.55,
- "coursLe": "2026-12-17",
+ "cours": 96.6,
+ "coursLe": "2026-12-18",
  "devise": "€",
  "faits": [
   {
@@ -176,10 +176,6 @@
   }
  ],
  "histo": [
-  [
-   "11/12",
-   70.95
-  ],
   [
    "12/12",
    72.55
@@ -1215,6 +1211,10 @@
   [
    "17/12",
    95.55
+  ],
+  [
+   "18/12",
+   96.6
   ]
  ],
  "nom": "Alten",
@@ -1223,9 +1223,9 @@
  "per26": 11.3,
  "per27": 10.1,
  "perf": {
-  "m1": 14.6,
-  "m3": 34.7,
-  "m12": 32.8
+  "m1": 18.2,
+  "m3": 36.0,
+  "m12": 35.5
  },
  "pub": "2027-02-23",
  "pubLabel": "Résultats annuels 2026",

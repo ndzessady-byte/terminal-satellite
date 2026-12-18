@@ -7,8 +7,8 @@
  ],
  "etf": {
   "nom": "Amundi PEA Monde MSCI World (DCAM)",
-  "cours": 6.19,
-  "coursLe": "2026-12-17",
+  "cours": 6.21,
+  "coursLe": "2026-12-18",
   "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
  },
  "exclues": "Exail exclue : offre de Thales à 134 € par action, le cours suit le prix de l'offre. Theon : accord de Safran du 03/12 à 47 € par action, offre obligatoire à suivre, le cours suit le prix de l'offre. Aubay : offre amicale de CGI du 17/12 à 80 € par action, le cours suit le prix de l'offre.",

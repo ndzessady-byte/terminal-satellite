@@ -3,8 +3,8 @@
  "nom": "USS",
  "pays": "JP",
  "secteur": "Enchères de voitures d'occasion",
- "cours": 1777.0,
- "coursLe": "2026-12-17",
+ "cours": 1800.0,
+ "coursLe": "2026-12-18",
  "devise": "JPY",
  "capi": "environ 815 Md¥ (environ 4,6 Md€)",
  "per26": 18.4,
@@ -37,10 +37,6 @@
  "yahoo": "4732.T",
  "compte": "CTO",
  "histo": [
-  [
-   "21/11",
-   1715.0
-  ],
   [
    "25/11",
    1732.0
@@ -1075,13 +1071,17 @@
   ],
   [
    "17/12",
-   1777.0
+   1784.0
+  ],
+  [
+   "18/12",
+   1800.0
   ]
  ],
  "perf": {
-  "m1": -2.7,
-  "m3": -7.3,
-  "m12": 3.5
+  "m1": -1.2,
+  "m3": -6.5,
+  "m12": 5.7
  },
  "analyse": {
   "majLe": "2026-10-28",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 61 Md¥ / valeur d'entreprise de 718 Md¥) d'environ 8,5 % et rendement du capital d'environ 31 % (Stockopedia) : profil favorable sur la formule magique."
   },
   "tech": {
-   "cours": 1777.0,
-   "coursLe": "2026-12-17",
-   "mm50": 1808.25,
-   "mm200": 1841.44,
-   "rsi14": 43.9,
+   "cours": 1800.0,
+   "coursLe": "2026-12-18",
+   "mm50": 1808.31,
+   "mm200": 1841.17,
+   "rsi14": 49.4,
    "haut52": 2064.0,
    "bas52": 1643.5,
    "support": 1795,
    "resistance": 1910,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 1 777,00 en dessous de sa moyenne 50 jours (1 808,25) et en dessous de sa moyenne 200 jours (1 841,44). RSI 43,9 : élan neutre. Il se situe à 32 % de sa fourchette sur un an (de 1 643,50 à 2 064,00), performance sur 12 mois de 3,5 %. Clôture du 17/12/2026.",
+   "lecture": "Cours de 1 800,00 en dessous de sa moyenne 50 jours (1 808,31) et en dessous de sa moyenne 200 jours (1 841,17). RSI 49,4 : élan neutre. Il se situe à 37 % de sa fourchette sur un an (de 1 643,50 à 2 064,00), performance sur 12 mois de 5,7 %. Clôture du 18/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

@@ -3,7 +3,7 @@
  "nom": "Simpson Manufacturing",
  "pays": "US",
  "secteur": "Industrie (produits de construction)",
- "cours": 180.88,
+ "cours": 181.65,
  "coursLe": "2026-12-17",
  "devise": "USD",
  "capi": "7,0 Md USD (environ 6,2 Md EUR)",
@@ -1075,13 +1075,13 @@
   ],
   [
    "17/12",
-   180.88
+   181.65
   ]
  ],
  "perf": {
-  "m1": -7.4,
-  "m3": 5.6,
-  "m12": 8.6
+  "m1": -7.0,
+  "m3": 6.1,
+  "m12": 9.1
  },
  "analyse": {
   "majLe": "2026-10-01",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 de 458,1 M$ / valeur d'entreprise d'environ 6,9 Md$) proche de 6,6 % et rendement du capital élevé : profil correct mais pas exceptionnel sur la formule magique. Piotroski non calculé (bilan 2024 complet non vérifié)."
   },
   "tech": {
-   "cours": 180.88,
+   "cours": 181.65,
    "coursLe": "2026-12-17",
-   "mm50": 190.21,
+   "mm50": 190.22,
    "mm200": 186.05,
-   "rsi14": 36.0,
+   "rsi14": 36.7,
    "haut52": 210.06,
    "bas52": 161.47,
    "support": 158.0,
    "resistance": 184.0,
    "tendance": "neutre",
    "stade": 3,
-   "lecture": "Cours de 180,88 en dessous de sa moyenne 50 jours (190,21) et en dessous de sa moyenne 200 jours (186,05). RSI 36,0 : élan neutre. Il se situe à 40 % de sa fourchette sur un an (de 161,47 à 210,06), performance sur 12 mois de 8,6 %. Clôture du 17/12/2026.",
+   "lecture": "Cours de 181,65 en dessous de sa moyenne 50 jours (190,22) et en dessous de sa moyenne 200 jours (186,05). RSI 36,7 : élan neutre. Il se situe à 42 % de sa fourchette sur un an (de 161,47 à 210,06), performance sur 12 mois de 9,1 %. Clôture du 17/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

@@ -93,14 +93,14 @@
   ],
   "tech": {
    "bas52": 727.0,
-   "cours": 829.0,
-   "coursLe": "2026-12-17",
+   "cours": 836.0,
+   "coursLe": "2026-12-18",
    "haut52": 905.0,
-   "lecture": "Cours de 829,00 au-dessus de sa moyenne 50 jours (813,00) et au-dessus de sa moyenne 200 jours (803,51). RSI 50,1 : élan neutre. Il se situe à 57 % de sa fourchette sur un an (de 727,00 à 905,00), performance sur 12 mois de -5,4 %. Clôture du 17/12/2026.",
-   "mm200": 803.51,
-   "mm50": 813.0,
+   "lecture": "Cours de 836,00 au-dessus de sa moyenne 50 jours (814,24) et au-dessus de sa moyenne 200 jours (803,60). RSI 53,6 : élan neutre. Il se situe à 61 % de sa fourchette sur un an (de 727,00 à 905,00), performance sur 12 mois de -4,1 %. Clôture du 18/12/2026.",
+   "mm200": 803.6,
+   "mm50": 814.24,
    "resistance": 775,
-   "rsi14": 50.1,
+   "rsi14": 53.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 710,
@@ -139,8 +139,8 @@
   "revueLe": "2026-09-28"
  },
  "capi": "1,64 Md€",
- "cours": 829.0,
- "coursLe": "2026-12-17",
+ "cours": 836.0,
+ "coursLe": "2026-12-18",
  "devise": "€",
  "faits": [
   {
@@ -157,10 +157,6 @@
   }
  ],
  "histo": [
-  [
-   "11/12",
-   910.0
-  ],
   [
    "12/12",
    905.0
@@ -1196,6 +1192,10 @@
   [
    "17/12",
    829.0
+  ],
+  [
+   "18/12",
+   836.0
   ]
  ],
  "nom": "Robertet",
@@ -1204,9 +1204,9 @@
  "per26": 16.6,
  "per27": 14.9,
  "perf": {
-  "m1": 1.1,
-  "m3": 9.7,
-  "m12": -5.4
+  "m1": 2.6,
+  "m3": 9.4,
+  "m12": -4.1
  },
  "pub": "2027-02-11",
  "pubLabel": "Résultats annuels",

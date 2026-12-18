@@ -112,14 +112,14 @@
   ],
   "tech": {
    "bas52": 27.72,
-   "cours": 40.0,
-   "coursLe": "2026-12-17",
+   "cours": 40.22,
+   "coursLe": "2026-12-18",
    "haut52": 45.08,
-   "lecture": "Cours de 40,00 en dessous de sa moyenne 50 jours (40,79) et au-dessus de sa moyenne 200 jours (39,01). RSI 47,8 : élan neutre. Il se situe à 71 % de sa fourchette sur un an (de 27,72 à 45,08), performance sur 12 mois de 43,8 %. Clôture du 17/12/2026.",
-   "mm200": 39.01,
-   "mm50": 40.79,
+   "lecture": "Cours de 40,22 en dessous de sa moyenne 50 jours (40,75) et au-dessus de sa moyenne 200 jours (39,05). RSI 49,2 : élan neutre. Il se situe à 72 % de sa fourchette sur un an (de 27,72 à 45,08), performance sur 12 mois de 45,1 %. Clôture du 18/12/2026.",
+   "mm200": 39.05,
+   "mm50": 40.75,
    "resistance": 45.5,
-   "rsi14": 47.8,
+   "rsi14": 49.2,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 3,
    "support": 38.78,
@@ -165,8 +165,8 @@
   "revueLe": "2026-10-28"
  },
  "capi": "4,5 Md€",
- "cours": 40.0,
- "coursLe": "2026-12-17",
+ "cours": 40.22,
+ "coursLe": "2026-12-18",
  "devise": "€",
  "faits": [
   {
@@ -187,10 +187,6 @@
   }
  ],
  "histo": [
-  [
-   "11/12",
-   28.64
-  ],
   [
    "12/12",
    28.66
@@ -1226,6 +1222,10 @@
   [
    "17/12",
    40.0
+  ],
+  [
+   "18/12",
+   40.22
   ]
  ],
  "nom": "Aalberts",
@@ -1234,9 +1234,9 @@
  "per26": 18.7,
  "per27": 15.8,
  "perf": {
-  "m1": -0.0,
-  "m3": -3.6,
-  "m12": 43.8
+  "m1": -0.4,
+  "m3": -5.1,
+  "m12": 45.1
  },
  "pub": "2027-02-23",
  "pubLabel": "Résultats annuels 2026",

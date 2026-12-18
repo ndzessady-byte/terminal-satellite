@@ -3,8 +3,8 @@
  "nom": "Theon International",
  "pays": "CY",
  "secteur": "Défense (vision nocturne et optronique)",
- "cours": 44.34,
- "coursLe": "2026-12-17",
+ "cours": 44.26,
+ "coursLe": "2026-12-18",
  "devise": "€",
  "capi": "environ 2,3 Md€",
  "per26": 19.5,
@@ -37,10 +37,6 @@
  "yahoo": "THEON.AS",
  "compte": "PEA",
  "histo": [
-  [
-   "11/12",
-   30.2
-  ],
   [
    "12/12",
    29.15
@@ -1076,12 +1072,16 @@
   [
    "17/12",
    44.34
+  ],
+  [
+   "18/12",
+   44.26
   ]
  ],
  "perf": {
-  "m1": 58.1,
-  "m3": 41.4,
-  "m12": 61.2
+  "m1": 56.1,
+  "m3": 43.1,
+  "m12": 62.4
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT 2026 attendu / valeur d'entreprise) d'environ 6,2 % et rendement du capital élevé hors participations (peu d'investissements industriels) : profil correct mais pas exceptionnel sur la formule magique, car la valeur d'entreprise intègre désormais une dette et des participations financières."
   },
   "tech": {
-   "cours": 44.34,
-   "coursLe": "2026-12-17",
-   "mm50": 31.99,
-   "mm200": 32.2,
-   "rsi14": 80.7,
+   "cours": 44.26,
+   "coursLe": "2026-12-18",
+   "mm50": 32.32,
+   "mm200": 32.27,
+   "rsi14": 80.1,
    "haut52": 44.42,
    "bas52": 24.9,
    "support": 27.25,
    "resistance": 31.8,
-   "tendance": "neutre",
-   "stade": 1,
-   "lecture": "Cours de 44,34 au-dessus de sa moyenne 50 jours (31,99) et au-dessus de sa moyenne 200 jours (32,20). RSI 80,7 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 24,90 à 44,42), performance sur 12 mois de 61,2 %. Clôture du 17/12/2026.",
+   "tendance": "haussiere",
+   "stade": 2,
+   "lecture": "Cours de 44,26 au-dessus de sa moyenne 50 jours (32,32) et au-dessus de sa moyenne 200 jours (32,27). RSI 80,1 : élan fort. Il se situe à 99 % de sa fourchette sur un an (de 24,90 à 44,42), performance sur 12 mois de 62,4 %. Clôture du 18/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

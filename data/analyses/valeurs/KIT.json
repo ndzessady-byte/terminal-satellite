@@ -111,15 +111,15 @@
    "https://www.zonebourse.com/actualite-bourse/kitron-rehausse-ses-ambitions-de-croissance-apres-un-essor-accelere-du-secteur-de-la-defense-ce7d51d3dd81f024"
   ],
   "tech": {
-   "bas52": 66.7,
-   "cours": 93.3,
-   "coursLe": "2026-12-17",
+   "bas52": 67.35,
+   "cours": 93.5,
+   "coursLe": "2026-12-18",
    "haut52": 114.3,
-   "lecture": "Cours de 93,30 au-dessus de sa moyenne 50 jours (91,51) et en dessous de sa moyenne 200 jours (97,07). RSI 54,6 : élan neutre. Il se situe à 56 % de sa fourchette sur un an (de 66,70 à 114,30), performance sur 12 mois de 39,9 %. Clôture du 17/12/2026.",
-   "mm200": 97.07,
-   "mm50": 91.51,
+   "lecture": "Cours de 93,50 au-dessus de sa moyenne 50 jours (91,30) et en dessous de sa moyenne 200 jours (97,00). RSI 55,0 : élan neutre. Il se situe à 56 % de sa fourchette sur un an (de 67,35 à 114,30), performance sur 12 mois de 38,8 %. Clôture du 18/12/2026.",
+   "mm200": 97.0,
+   "mm50": 91.3,
    "resistance": 101.2,
-   "rsi14": 54.6,
+   "rsi14": 55.0,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 89.3,
@@ -167,8 +167,8 @@
   "aReviserDepuis": "2026-12-17"
  },
  "capi": "1,98 Md€",
- "cours": 93.3,
- "coursLe": "2026-12-17",
+ "cours": 93.5,
+ "coursLe": "2026-12-18",
  "devise": "NOK",
  "faits": [
   {
@@ -189,10 +189,6 @@
   }
  ],
  "histo": [
-  [
-   "04/12",
-   62.0
-  ],
   [
    "05/12",
    62.0
@@ -1228,6 +1224,10 @@
   [
    "17/12",
    93.3
+  ],
+  [
+   "18/12",
+   93.5
   ]
  ],
  "nom": "Kitron",
@@ -1236,9 +1236,9 @@
  "per26": 23.8,
  "per27": 19.7,
  "perf": {
-  "m1": 5.9,
-  "m3": -5.1,
-  "m12": 39.9
+  "m1": 4.5,
+  "m3": -5.0,
+  "m12": 38.8
  },
  "pub": "2027-02-11",
  "pubLabel": "Résultats du T4 2026",

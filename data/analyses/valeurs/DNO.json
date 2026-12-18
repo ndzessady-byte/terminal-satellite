@@ -4,7 +4,7 @@
  "pays": "NO",
  "secteur": "Pétrole et gaz",
  "cours": 20.26,
- "coursLe": "2026-12-17",
+ "coursLe": "2026-12-18",
  "devise": "NOK",
  "capi": "environ 18,6 Md NOK (environ 1,95 Md$)",
  "per26": 6.0,
@@ -37,10 +37,6 @@
  "yahoo": "DNO.OL",
  "compte": "PEA",
  "histo": [
-  [
-   "04/12",
-   14.9
-  ],
   [
    "05/12",
    15.2
@@ -1076,12 +1072,16 @@
   [
    "17/12",
    20.26
+  ],
+  [
+   "18/12",
+   20.26
   ]
  ],
  "perf": {
-  "m1": -4.0,
-  "m3": 6.6,
-  "m12": 37.4
+  "m1": -4.4,
+  "m3": 7.2,
+  "m12": 35.3
  },
  "analyse": {
   "majLe": "2026-11-04",
@@ -1101,17 +1101,17 @@
   },
   "tech": {
    "cours": 20.26,
-   "coursLe": "2026-12-17",
-   "mm50": 21.31,
-   "mm200": 19.06,
+   "coursLe": "2026-12-18",
+   "mm50": 21.32,
+   "mm200": 19.08,
    "rsi14": 46.6,
    "haut52": 24.44,
-   "bas52": 14.74,
+   "bas52": 14.97,
    "support": 18.1,
    "resistance": 19.75,
    "tendance": "neutre",
    "stade": 3,
-   "lecture": "Cours de 20,26 en dessous de sa moyenne 50 jours (21,31) et au-dessus de sa moyenne 200 jours (19,06). RSI 46,6 : élan neutre. Il se situe à 57 % de sa fourchette sur un an (de 14,74 à 24,44), performance sur 12 mois de 37,4 %. Clôture du 17/12/2026.",
+   "lecture": "Cours de 20,26 en dessous de sa moyenne 50 jours (21,32) et au-dessus de sa moyenne 200 jours (19,08). RSI 46,6 : élan neutre. Il se situe à 56 % de sa fourchette sur un an (de 14,97 à 24,44), performance sur 12 mois de 35,3 %. Clôture du 18/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

@@ -95,17 +95,17 @@
   "tech": {
    "bas52": 40.5,
    "cours": 78.3,
-   "coursLe": "2026-12-17",
+   "coursLe": "2026-12-18",
    "haut52": 78.3,
-   "lecture": "Cours de 78,30 au-dessus de sa moyenne 50 jours (51,64) et au-dessus de sa moyenne 200 jours (51,80). RSI 88,9 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 40,50 à 78,30), performance sur 12 mois de 41,8 %. Clôture du 17/12/2026.",
-   "mm200": 51.8,
-   "mm50": 51.64,
+   "lecture": "Cours de 78,30 au-dessus de sa moyenne 50 jours (52,21) et au-dessus de sa moyenne 200 jours (51,97). RSI 88,9 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 40,50 à 78,30), performance sur 12 mois de 40,3 %. Clôture du 18/12/2026.",
+   "mm200": 51.97,
+   "mm50": 52.21,
    "resistance": 52.3,
    "rsi14": 88.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 1,
+   "stade": 2,
    "support": 46.47,
-   "tendance": "neutre"
+   "tendance": "haussiere"
   },
   "verdict": "Aubay est désormais un dossier d'OPA : CGI propose 80 € par action en numéraire (prime de 42,6 % sur la clôture du 16/12), les fondateurs et dirigeants s'engagent à apporter 44,3 % du capital et le conseil accueille l'offre favorablement. À 78,30 €, le titre cote environ 2 % sous le prix de l'offre : ce petit écart rémunère l'attente jusqu'au T2 2027 et le risque, faible, que l'opération échoue. La thèse de long terme ne compte plus : si l'offre aboutit, le titre sera retiré de la cote au prix de l'offre.",
   "zones": {
@@ -143,7 +143,7 @@
  },
  "capi": "647 M€",
  "cours": 78.3,
- "coursLe": "2026-12-17",
+ "coursLe": "2026-12-18",
  "devise": "€",
  "faits": [
   {
@@ -164,10 +164,6 @@
   }
  ],
  "histo": [
-  [
-   "11/12",
-   54.0
-  ],
   [
    "12/12",
    54.5
@@ -1203,6 +1199,10 @@
   [
    "17/12",
    78.3
+  ],
+  [
+   "18/12",
+   78.3
   ]
  ],
  "nom": "Aubay",
@@ -1211,9 +1211,9 @@
  "per26": 13.6,
  "per27": 12.4,
  "perf": {
-  "m1": 58.5,
-  "m3": 49.1,
-  "m12": 41.8
+  "m1": 59.1,
+  "m3": 50.9,
+  "m12": 40.3
  },
  "pub": "2027-01-27",
  "pubLabel": "CA annuel 2026 (après bourse)",

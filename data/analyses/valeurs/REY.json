@@ -108,14 +108,14 @@
   ],
   "tech": {
    "bas52": 77.15,
-   "cours": 139.5,
-   "coursLe": "2026-12-17",
-   "haut52": 139.5,
-   "lecture": "Cours de 139,50 au-dessus de sa moyenne 50 jours (131,59) et au-dessus de sa moyenne 200 jours (109,79). RSI 62,3 : élan neutre. Il se situe à 100 % de sa fourchette sur un an (de 77,15 à 139,50), performance sur 12 mois de 21,8 %. Clôture du 17/12/2026.",
-   "mm200": 109.79,
-   "mm50": 131.59,
+   "cours": 139.9,
+   "coursLe": "2026-12-18",
+   "haut52": 139.9,
+   "lecture": "Cours de 139,90 au-dessus de sa moyenne 50 jours (131,88) et au-dessus de sa moyenne 200 jours (110,02). RSI 62,9 : élan neutre. Il se situe à 100 % de sa fourchette sur un an (de 77,15 à 139,90), performance sur 12 mois de 20,8 %. Clôture du 18/12/2026.",
+   "mm200": 110.02,
+   "mm50": 131.88,
    "resistance": 118.6,
-   "rsi14": 62.3,
+   "rsi14": 62.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 114.4,
@@ -157,8 +157,8 @@
   "aReviserDepuis": "2026-12-17"
  },
  "capi": "4,4 Md€",
- "cours": 139.5,
- "coursLe": "2026-12-17",
+ "cours": 139.9,
+ "coursLe": "2026-12-18",
  "devise": "€",
  "faits": [
   {
@@ -179,10 +179,6 @@
   }
  ],
  "histo": [
-  [
-   "09/12",
-   119.1
-  ],
   [
    "10/12",
    117.4
@@ -1218,6 +1214,10 @@
   [
    "17/12",
    139.5
+  ],
+  [
+   "18/12",
+   139.9
   ]
  ],
  "nom": "Reply",
@@ -1226,9 +1226,9 @@
  "per26": 16.2,
  "per27": 14.8,
  "perf": {
-  "m1": 7.4,
-  "m3": 17.1,
-  "m12": 21.8
+  "m1": 8.3,
+  "m3": 17.9,
+  "m12": 20.8
  },
  "pub": "2026-11-12",
  "pubLabel": "Résultats du T3 2026",

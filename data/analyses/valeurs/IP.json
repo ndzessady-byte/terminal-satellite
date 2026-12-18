@@ -111,14 +111,14 @@
   ],
   "tech": {
    "bas52": 30.98,
-   "cours": 40.56,
-   "coursLe": "2026-12-17",
+   "cours": 40.04,
+   "coursLe": "2026-12-18",
    "haut52": 51.0,
-   "lecture": "Cours de 40,56 au-dessus de sa moyenne 50 jours (37,97) et au-dessus de sa moyenne 200 jours (35,99). RSI 61,8 : élan neutre. Il se situe à 48 % de sa fourchette sur un an (de 30,98 à 51,00), performance sur 12 mois de -13,0 %. Clôture du 17/12/2026.",
-   "mm200": 35.99,
-   "mm50": 37.97,
+   "lecture": "Cours de 40,04 au-dessus de sa moyenne 50 jours (38,05) et au-dessus de sa moyenne 200 jours (36,01). RSI 57,8 : élan neutre. Il se situe à 45 % de sa fourchette sur un an (de 30,98 à 51,00), performance sur 12 mois de -13,7 %. Clôture du 18/12/2026.",
+   "mm200": 36.01,
+   "mm50": 38.05,
    "resistance": 36.7,
-   "rsi14": 61.8,
+   "rsi14": 57.8,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 33.7,
@@ -160,8 +160,8 @@
   "aReviserDepuis": "2026-12-17"
  },
  "capi": "3,7 Md€",
- "cours": 40.56,
- "coursLe": "2026-12-17",
+ "cours": 40.04,
+ "coursLe": "2026-12-18",
  "devise": "€",
  "faits": [
   {
@@ -182,10 +182,6 @@
   }
  ],
  "histo": [
-  [
-   "09/12",
-   45.0
-  ],
   [
    "10/12",
    44.3
@@ -1221,6 +1217,10 @@
   [
    "17/12",
    40.56
+  ],
+  [
+   "18/12",
+   40.04
   ]
  ],
  "nom": "Interpump Group",
@@ -1229,9 +1229,9 @@
  "per26": 16.5,
  "per27": 14.8,
  "perf": {
-  "m1": 8.1,
-  "m3": 13.5,
-  "m12": -13.0
+  "m1": 7.1,
+  "m3": 11.2,
+  "m12": -13.7
  },
  "pub": "2026-11-13",
  "pubLabel": "Résultats du T3",
