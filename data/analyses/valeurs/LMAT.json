@@ -1,0 +1,403 @@
+{
+ "ticker": "LMAT",
+ "nom": "LeMaitre Vascular",
+ "pays": "US",
+ "secteur": "Santé, dispositifs de chirurgie vasculaire",
+ "cours": 78.37,
+ "coursLe": "2026-12-17",
+ "devise": "USD",
+ "capi": "environ 1,8 Md$",
+ "per26": 28.0,
+ "per27": 24.9,
+ "statut": "surveiller",
+ "these": "Spécialiste de niche des implants pour chirurgiens vasculaires (greffons biologiques, patchs, shunts) : croissance organique de 12 % au T3 2026 portée par les prix, marge opérationnelle élevée et environ 390 M$ de trésorerie. La thèse tient sur l'activité, mais la prévision de bénéfice 2026 a été abaissée deux fois.",
+ "risque": "Les dépenses commerciales et de structure montent plus vite que les ventes : la marge opérationnelle recule (26 % au T3 contre 29 % au T2) et le BPA 2026 attendu est passé de 2,91 $ à 2,80 $.",
+ "faits": [
+  {
+   "d": "05/11",
+   "t": "Cinq analystes baissent leur objectif (Stifel 105 $, Citizens JMP 110 $, Barrington 91 $, Wells Fargo 86 $ à conserver) ; objectif moyen 98 $ (TipRanks)."
+  },
+  {
+   "d": "04/11",
+   "t": "T3 2026 : ventes 68,0 M$ (+11 %, +12 % en organique dont 7 points de prix), marge brute 71,7 %, marge opérationnelle 26 %, BPA 0,65 $ (consensus 0,69 $)."
+  },
+  {
+   "d": "04/11",
+   "t": "Prévision 2026 abaissée : BPA 2,77 à 2,82 $ (contre 2,84 à 2,94 $ en août), ventes 274,8 à 276,8 M$ ; le président Dave Roberts quitte ses fonctions à la fin de l'année."
+  },
+  {
+   "d": "27/10",
+   "t": "Dividende trimestriel de 0,25 $ maintenu (versé le 03/12) ; rachat d'actifs vasculaires de B. Braun bouclé en octobre pour 19,2 M$ (9,4 M$ de ventes 2025 hors Amérique du Nord)."
+  }
+ ],
+ "pub": null,
+ "pubLabel": "Résultats du T4 2026 (fin février 2027, date non confirmée)",
+ "src": "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
+ "notes": "Cours de clôture du 17/12/2026 à 78,37 $ (debelegger.nl et méta-description Stockopedia, à confirmer par le flux). PER 2026 calculé sur le milieu de la prévision de BPA (2,80 $), PER 2027 sur le consensus Yahoo (3,15 $). Fourchette 52 semaines 70,36 à 116,98 $ d'une seule source.",
+ "yahoo": "LMAT",
+ "compte": "CTO",
+ "histo": [],
+ "perf": {},
+ "analyse": {
+  "majLe": "2026-12-17",
+  "revueLe": "2026-12-17",
+  "veilleLe": "2026-12-17",
+  "verdict": "LeMaitre reste une très belle entreprise de niche : croissance organique de 12 %, marge brute de 72 %, pas de dette nette et un pouvoir de fixer les prix rare. Mais la direction a abaissé deux fois sa prévision de bénéfice 2026 car elle investit lourdement (commerciaux, filiales, contrôle qualité) et la marge recule. À environ 28 fois les bénéfices 2026, le titre a déjà perdu près d'un tiers depuis son sommet, mais il faut voir la marge se redresser avant de renforcer la conviction.",
+  "conviction": "moyenne",
+  "revisions": "En baisse : le BPA 2026 attendu est passé de 2,88 $ à 2,81 $ et le BPA 2027 de 3,20 $ à 3,15 $ en 90 jours, avec 4 révisions à la baisse et aucune à la hausse sur 30 jours (Yahoo, mi-novembre). Objectifs abaissés le 05/11 par cinq analystes ; objectif moyen 98 $ (3 achat, 2 conserver, TipRanks).",
+  "fonda": {
+   "score": 6.5,
+   "justif": "Qualité élevée (marge brute de 72 %, pouvoir de prix, trésorerie abondante) et croissance solide, mais rentabilité opérationnelle en recul et prévisions de bénéfice revues en baisse ; valorisation encore exigeante.",
+   "qualite": "Marge brute de 71,5 % en 2025 et 71,7 % au T3 2026 ; marge opérationnelle de 19,0 % (2023), 23,8 % (2024), 27,2 % (2025), puis 26 % au T3 2026 et environ 27 % visés sur 2026. Le pouvoir de prix est réel (7 points de hausse de prix dans la croissance du T3). L'avantage tient à des produits de niche que les grands groupes délaissent et à des greffons biologiques difficiles à copier (Artegraft, RestoreFlow).",
+   "croissance": "Ventes : 193,5 M$ (2023), 219,9 M$ (2024), 249,6 M$ (2025), 274,8 à 276,8 M$ prévus en 2026 (+11 %) et environ 303 M$ attendus en 2027 (consensus Yahoo). BPA dilué : 1,34 $ (2023), 1,93 $ (2024), 2,52 $ (2025, dont 0,14 $ de crédit d'impôt non récurrent), 2,77 à 2,82 $ prévus en 2026 et environ 3,15 $ attendus en 2027.",
+   "bilan": "Très solide au sens de Graham : environ 389,7 M$ de trésorerie et placements au 30/09/2026 pour 169,3 M$ d'obligations convertibles, soit environ 220 M$ de trésorerie nette. Programme de rachat d'actions de 100 M$ jusqu'au 18/02/2027, très peu utilisé selon la presse.",
+   "valo": "Environ 28 fois le BPA 2026 prévu (2,80 $) et 24,9 fois le BPA 2027 attendu (3,15 $). C'est moins cher que l'été 2026 (le titre dépassait 100 $), mais cela reste une valorisation de croissance qui suppose un retour de la marge.",
+   "peg": 2.2,
+   "piotroski": null,
+   "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2026 prévu de 75,4 M$ sur une valeur d'entreprise d'environ 1,56 Md$) proche de 4,8 %, faible ; rendement du capital élevé grâce à une activité peu gourmande en usines. Profil moyen sur la formule magique."
+  },
+  "tech": {
+   "cours": 78.37,
+   "coursLe": "2026-12-17",
+   "mm50": null,
+   "mm200": null,
+   "rsi14": null,
+   "haut52": null,
+   "bas52": null,
+   "support": 73,
+   "resistance": 86,
+   "tendance": "baissiere",
+   "stade": 4,
+   "lecture": "Le titre a chuté d'environ 105 $ à 79 $ le 05/08 après le T2, a oscillé entre 78 et 86 $ jusqu'à fin octobre, puis a reculé après le T3 (73,32 $ le 04/12) avant de remonter à 78,37 $ le 17/12. Support autour de 70 à 73 $ (plus bas de novembre et décembre), résistance vers 85 à 86 $ (sommets d'octobre). Tendance de fond baissière tant que ce plafond n'est pas franchi. Moyennes et RSI laissés au flux de cours.",
+   "source": "https://www.debelegger.nl/en/stock/LMAT.US"
+  },
+  "actu": [
+   {
+    "d": "05/11",
+    "fait": "Cinq analystes abaissent leur objectif de cours (entre 86 et 110 $), trois restent à l'achat.",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "Le consensus se tasse mais ne lâche pas la valeur ; l'objectif moyen de 98 $ reste au-dessus du cours."
+   },
+   {
+    "d": "04/11",
+    "fait": "T3 2026 : ventes +11 % (+12 % en organique), marge opérationnelle 26 % contre 27,7 % un an plus tôt, BPA 0,65 $ sous le consensus ; prévision de BPA 2026 abaissée à 2,77 à 2,82 $.",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "L'activité accélère, mais les dépenses (commerciaux +22 %, recherche +49 %) mangent la marge : c'est le point qui inquiète le marché."
+   },
+   {
+    "d": "04/11",
+    "fait": "Départ du président Dave Roberts à la fin de 2026 ; le PDG George LeMaitre reprend les acquisitions par intérim.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "Roberts pilotait les acquisitions : le rythme des rachats de gammes est à surveiller en 2027."
+   },
+   {
+    "d": "04/11",
+    "fait": "Annoncé avec le T3 : achat d'actifs vasculaires de B. Braun (19,2 M$, 9,4 M$ de ventes 2025 hors Amérique du Nord), transfert sur 18 à 24 mois.",
+    "impact": "positif",
+    "horizon": "long",
+    "lecture": "Acquisition typique du modèle LeMaitre (gamme délaissée par un grand groupe), qui renforce l'Europe ; marge brute plus faible au début et perte possible de clients pendant le transfert."
+   }
+  ],
+  "scenarios": [
+   {
+    "horizon": "2 mois",
+    "unite": "USD",
+    "bas": 70,
+    "central": 80,
+    "haut": 88,
+    "hypotheses": "Catalyseur : résultats du T4 et prévision 2027 fin février (date non confirmée). Central : le titre reste dans sa zone de 73 à 86 $. Bas : nouvelle baisse de prévision et retour vers le plus bas de novembre (70 $). Haut : prévision 2027 rassurante sur la marge et sortie par le haut vers 88 $."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "USD",
+    "bas": 63,
+    "central": 88,
+    "haut": 105,
+    "hypotheses": "Base : BPA 2027 attendu de 3,15 $. Central : 28 fois ce BPA, soit 88 $. Bas : la marge continue de baisser et le PER tombe vers 20 (63 $). Haut : marge revenue vers 28 % et PER de 33, proche des objectifs hauts des analystes (105 à 110 $)."
+   },
+   {
+    "horizon": "5 ans",
+    "unite": "%/an",
+    "bas": -1,
+    "central": 10,
+    "haut": 16,
+    "hypotheses": "Central : BPA +12 %/an (ventes +10 % et légère remontée de marge), PER qui revient de 28 vers 24 (environ -3 %/an), dividende 1,3 % = environ 10 %/an. Bas : BPA +6 %/an et PER vers 18 (environ -8 %/an) = environ -1 %/an. Haut : BPA +15 %/an et PER stable = environ 16 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 3,
+    "central": 9,
+    "haut": 13,
+    "hypotheses": "Le vieillissement et la chirurgie vasculaire soutiennent la demande sur longue période. Central : BPA +10 %/an, dividende 1,3 %, PER qui se normalise vers 20 = environ 9 %/an. Bas : niche saturée et prix sous pression, BPA +5 %. Haut : LeMaitre devient le consolidateur mondial des produits vasculaires de niche, BPA +13 %."
+   }
+  ],
+  "zones": {
+   "interet": "70 à 75 USD : bas de la zone de cotation depuis août et plus bas de novembre-décembre, soit environ 22 à 24 fois le BPA 2027 attendu, sous la valorisation habituelle de la société.",
+   "invalidation": "Croissance organique sous 8 % sur deux trimestres, ou marge opérationnelle annuelle sous 25 % en 2027 ; clôture durable sous 70 $ sans explication liée au marché.",
+   "sortie": [
+    "Nouvel avertissement de la FDA ou arrêt de production sur un site de tissus biologiques.",
+    "Acquisition importante payée cher qui consomme l'essentiel de la trésorerie.",
+    "PER au-dessus de 40 sans accélération des bénéfices."
+   ],
+   "catalyseurs": [
+    "Fin février 2027 (date non confirmée) : résultats du T4 2026 et prévision 2027.",
+    "Intégration des produits B. Braun en Europe sur 18 à 24 mois.",
+    "Utilisation du programme de rachat de 100 M$ avant son échéance du 18/02/2027.",
+    "Nouvelles autorisations Artegraft (tailles plus longues, nouveaux pays)."
+   ]
+  },
+  "cadres": [
+   "Buffett (qualité, avantage concurrentiel)",
+   "Fisher (direction, innovation)",
+   "Lynch (croissance rapide, PEG)",
+   "Graham (solidité du bilan)",
+   "Greenblatt (formule magique)",
+   "Théorie de Dow",
+   "Weinstein (stades)"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526332982/d320964dex991.htm",
+   "https://www.sec.gov/Archives/edgar/data/1158895/000119312526071954/d23187dex991.htm",
+   "https://www.sec.gov/Archives/edgar/data/1158895/000143774924005732/ex_631464.htm",
+   "https://finviz.com/news/416481/lemaitre-vascular-misses-on-eps-and-cuts-profit-guidance-again-even-as-organic-growth-accelerates-to-12",
+   "https://stockstory.org/us/stocks/nasdaq/lmat/news/earnings/lemaitres-nasdaqlmat-q3-2026-sales-beat-estimates-but-stock-drops-119percent",
+   "https://stockstory.org/us/stocks/nasdaq/lmat/news/earnings-call/lmat-q3-2026-deep-dive-organic-growth-and-recent-acquisition-offset-cautious-outlook",
+   "https://www.tipranks.com/stocks/LMAT/forecast",
+   "https://finance.yahoo.com/quote/LMAT/analysis",
+   "https://www.debelegger.nl/en/stock/LMAT.US",
+   "https://www.stockopedia.com/share-prices/lemaitre-vascular-inc-NMQ:LMAT",
+   "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lemaitre-vascular-inc-713502-08112025"
+  ],
+  "aVerifier": "Cours du 17/12 (78,37 $) vu sur debelegger.nl et la description Stockopedia, à confirmer par le flux. Fourchette 52 semaines (70,36 à 116,98 $) d'une seule source, laissée à null. PER 2027 et révisions tirés de Yahoo (mi-novembre). Date des résultats du T4 non publiée. Piotroski non calculé. PEG calculé (PER 2026 de 28 sur une croissance du BPA d'environ 12 %/an attendue).",
+  "expoGeo": [
+   {
+    "facteur": "Dollar",
+    "sens": "mixte",
+    "effet": "Un dollar fort réduit les ventes européennes une fois converties, mais valorise la ligne pour un investisseur en euros.",
+    "point": null
+   },
+   {
+    "facteur": "Taux",
+    "sens": "mixte",
+    "effet": "Des taux plus hauts rapportent davantage sur la trésorerie mais pèsent sur la valorisation d'une valeur de croissance chère.",
+    "point": "taux"
+   }
+  ]
+ },
+ "societe": {
+  "resume": "LeMaitre Vascular fabrique des dispositifs pour les chirurgiens vasculaires : greffons pour remplacer une artère abîmée, patchs pour refermer une artère opérée, petits tuyaux (shunts) qui maintiennent le sang vers le cerveau pendant une opération de la carotide. Par exemple, quand un patient sous dialyse a besoin d'un accès vasculaire, le chirurgien peut utiliser un greffon Artegraft, fait à partir d'une artère bovine traitée. La société vise des marchés trop petits pour les géants du secteur et y augmente ses prix chaque année.",
+  "fondee": 1983,
+  "siege": "Burlington, Massachusetts, États-Unis",
+  "effectifs": 646,
+  "site": "https://www.lemaitre.com",
+  "histoire": [
+   {
+    "annee": 1983,
+    "fait": "Création de la société (alors Vascutech), autour du chirurgien vasculaire George D. LeMaitre ; son fils George W. LeMaitre la dirige aujourd'hui."
+   },
+   {
+    "annee": 2001,
+    "fait": "Vascutech prend le nom de LeMaitre Vascular."
+   },
+   {
+    "annee": 2006,
+    "fait": "Entrée en Bourse sur le Nasdaq."
+   },
+   {
+    "annee": 2020,
+    "fait": "Rachat d'Artegraft, greffon biologique d'origine bovine devenu un moteur de croissance."
+   },
+   {
+    "annee": 2025,
+    "fait": "Ventes de 249,6 M$ (+14 % en organique) et lettre d'avertissement de la FDA sur des pratiques de stérilité d'un site de production."
+   },
+   {
+    "annee": 2026,
+    "fait": "Rachat d'actifs vasculaires de B. Braun en Europe ; prévision de bénéfice 2026 abaissée en août puis en novembre."
+   }
+  ],
+  "modele": "LeMaitre vend des produits à usage unique aux hôpitaux, directement par ses 171 commerciaux et par des distributeurs. Chaque opération consomme un produit, ce qui rend les ventes récurrentes. La société rachète des gammes délaissées par de grands groupes, les intègre dans son réseau et relève les prix (environ 7 points de hausse dans la croissance du T3 2026).",
+  "segments": [
+   {
+    "nom": "Produits biologiques et greffons",
+    "part": null,
+    "detail": "Artegraft, RestoreFlow, XenoSure, greffons synthétiques : le cœur de la croissance (greffons +20 %, Artegraft +18 % au T3 2026). Part exacte non publiée dans le communiqué."
+   },
+   {
+    "nom": "Shunts, valvulotomes, cathéters et autres",
+    "part": null,
+    "detail": "Instruments chirurgicaux de niche ; shunts +14 % au T3 2026, arrêt de la gamme FasTip."
+   }
+  ],
+  "geo": [
+   {
+    "zone": "Amériques",
+    "part": 64
+   },
+   {
+    "zone": "Europe, Moyen-Orient et Afrique",
+    "part": 29
+   },
+   {
+    "zone": "Asie-Pacifique",
+    "part": 7
+   }
+  ],
+  "clients": "Hôpitaux et chirurgiens vasculaires, surtout aux États-Unis et en Europe ; aucun client ne pèse de façon écrasante.",
+  "concurrents": [
+   "W. L. Gore",
+   "Getinge",
+   "Artivion",
+   "Becton Dickinson",
+   "Terumo"
+  ],
+  "avantage": "Une position de leader sur des niches trop petites pour les géants, des produits biologiques difficiles à reproduire et un pouvoir de prix démontré chaque année. Ce qui pourrait l'éroder : un problème réglementaire sur un site de tissus, ou des acquisitions payées trop cher.",
+  "dirigeants": [
+   {
+    "nom": "George W. LeMaitre",
+    "role": "Président du conseil et directeur général",
+    "depuis": null
+   },
+   {
+    "nom": "Dorian P. LeBlanc",
+    "role": "Directeur financier",
+    "depuis": null
+   },
+   {
+    "nom": "David B. Roberts",
+    "role": "Président (départ fin 2026)",
+    "depuis": null
+   }
+  ],
+  "actionnariat": "La famille LeMaitre reste un actionnaire de référence ; le reste est détenu surtout par des fonds. Pourcentages non vérifiés.",
+  "devise": "USD",
+  "chiffres": [
+   {
+    "annee": "2023",
+    "ca": 193.5,
+    "rn": 30.1,
+    "margeOp": 19.0,
+    "detteNette": -105.1,
+    "dividende": 0.56
+   },
+   {
+    "annee": "2024",
+    "ca": 219.9,
+    "rn": 44.0,
+    "margeOp": 23.8,
+    "detteNette": -131.9,
+    "dividende": 0.64
+   },
+   {
+    "annee": "2025",
+    "ca": 249.6,
+    "rn": 57.7,
+    "margeOp": 27.2,
+    "detteNette": -190.5,
+    "dividende": 0.8
+   },
+   {
+    "annee": "2026e",
+    "ca": 275.8,
+    "rn": 64.7,
+    "margeOp": 27.3,
+    "detteNette": null,
+    "dividende": 1.0
+   }
+  ],
+  "croire": [
+   "Que la croissance organique reste autour de 10 % par an grâce aux hausses de prix et aux produits biologiques (Artegraft, RestoreFlow, XenoSure).",
+   "Que la marge opérationnelle remonte vers 28 à 30 % une fois absorbés les investissements commerciaux et les nouvelles filiales à l'étranger.",
+   "Que la trésorerie (environ 390 M$) sert à des acquisitions petites et rentables ou à des rachats d'actions, sans aventure coûteuse.",
+   "Que les sites de production de tissus biologiques restent en règle avec la FDA."
+  ],
+  "questions": [
+   "Les dépenses de 2026 (commerciaux, filiales, qualité) sont-elles un palier ponctuel ou un coût durable qui plafonne la marge ?",
+   "Qui reprend le pilotage des acquisitions après le départ de Dave Roberts, et à quel rythme ?",
+   "Le rachat d'actions de 100 M$ sera-t-il utilisé ou renouvelé alors que le titre a nettement baissé ?"
+  ],
+  "suivi": {
+   "le": "2026-12-17",
+   "bilan": "La croissance tient (condition 1), le bilan est intact (condition 3), mais la marge recule (condition 2) et le sujet FDA reste ouvert.",
+   "croire": [
+    {
+     "c": "Que la croissance organique reste autour de 10 % par an grâce aux hausses de prix et aux produits biologiques (Artegraft, RestoreFlow, XenoSure).",
+     "etat": "ok",
+     "reponse": "Oui : +12 % en organique au T3 2026, dont 7 points de prix et 5 de volumes ; Artegraft +18 %.",
+     "preuve": "T3 2026 : ventes 68,0 M$, croissance organique 12 %.",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
+     "prochain": "Résultats du T4 2026 (fin février 2027)"
+    },
+    {
+     "c": "Que la marge opérationnelle remonte vers 28 à 30 % une fois absorbés les investissements commerciaux et les nouvelles filiales à l'étranger.",
+     "etat": "watch",
+     "reponse": "Pas encore : marge opérationnelle de 26 % au T3 et prévision 2026 abaissée à 27 %, contre 28 % en début d'année.",
+     "preuve": "Dépenses d'exploitation +21 % au T3 ; BPA 2026 prévu de 2,77 à 2,82 $ contre 2,81 à 3,01 $ en février.",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
+     "prochain": "Prévision 2027 fin février 2027"
+    },
+    {
+     "c": "Que la trésorerie (environ 390 M$) sert à des acquisitions petites et rentables ou à des rachats d'actions, sans aventure coûteuse.",
+     "etat": "ok",
+     "reponse": "Oui : trésorerie et placements d'environ 390 M$, acquisition B. Braun modeste (19,2 M$).",
+     "preuve": "Trésorerie 27,5 M$ et placements 362,2 M$ au 30/09/2026 ; convertibles 169,3 M$.",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
+     "prochain": "Résultats du T4 2026"
+    },
+    {
+     "c": "Que les sites de production de tissus biologiques restent en règle avec la FDA.",
+     "etat": "watch",
+     "reponse": "Une lettre d'avertissement de la FDA d'août 2025 vise des pratiques de stérilité ; la direction juge encourageante la réunion d'octobre 2026 avec la FDA sur le site Artegraft du New Jersey.",
+     "preuve": "Lettre d'avertissement FDA du 11/08/2025 ; commentaire de la direction au T3 2026.",
+     "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lemaitre-vascular-inc-713502-08112025",
+     "prochain": "Levée éventuelle de la lettre d'avertissement"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Les dépenses de 2026 (commerciaux, filiales, qualité) sont-elles un palier ponctuel ou un coût durable qui plafonne la marge ?",
+     "etat": "nc",
+     "reponse": "Pas de réponse claire : 19 commerciaux de plus sur un an et sept bureaux ou entrepôts internationaux ouverts ou prévus.",
+     "preuve": "171 commerciaux à fin septembre 2026.",
+     "source": "https://stockstory.org/us/stocks/nasdaq/lmat/news/earnings-call/lmat-q3-2026-deep-dive-organic-growth-and-recent-acquisition-offset-cautious-outlook",
+     "prochain": "Prévision 2027 fin février 2027"
+    },
+    {
+     "q": "Qui reprend le pilotage des acquisitions après le départ de Dave Roberts, et à quel rythme ?",
+     "etat": "watch",
+     "reponse": "Le PDG reprend le développement par intérim.",
+     "preuve": "Annonce au T3 2026.",
+     "source": "https://finviz.com/news/416481/lemaitre-vascular-misses-on-eps-and-cuts-profit-guidance-again-even-as-organic-growth-accelerates-to-12",
+     "prochain": "Résultats du T4 2026"
+    },
+    {
+     "q": "Le rachat d'actions de 100 M$ sera-t-il utilisé ou renouvelé alors que le titre a nettement baissé ?",
+     "etat": "nc",
+     "reponse": "Programme autorisé le 19/02/2026 jusqu'au 18/02/2027, peu utilisé selon la presse.",
+     "preuve": "Communiqué du T3 2026.",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
+     "prochain": "Février 2027"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1158895/000119312526071954/d23187dex991.htm",
+   "https://www.sec.gov/Archives/edgar/data/1158895/000143774924005732/ex_631464.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
+   "https://finance.yahoo.com/quote/LMAT/profile/",
+   "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lemaitre-vascular-inc-713502-08112025",
+   "https://stockstory.org/us/stocks/nasdaq/lmat/news/earnings-call/lmat-q3-2026-deep-dive-organic-growth-and-recent-acquisition-offset-cautious-outlook"
+  ],
+  "aVerifier": "Chiffres 2023 à 2025 issus des communiqués annuels (SEC). margeOp = résultat opérationnel / ventes, calculée. detteNette = trésorerie et placements moins obligations convertibles (hors loyers), calculée. 2026e : milieu de la prévision de la société (résultat net calculé à partir de 47,8 M$ sur 9 mois et du BPA du T4 prévu). Historique avant 2025 (introduction en Bourse 2006, rachat d'Artegraft 2020) et concurrents non vérifiés sur source primaire. Répartition par produit non publiée en pourcentage. Actionnariat de la famille non chiffré.",
+  "verifieLe": "2026-12-17",
+  "corrections": [
+   "Prévision de BPA 2026 mise à jour : 2,77 à 2,82 $ (contre 2,84 à 2,94 $ dans la proposition).",
+   "Trésorerie mise à jour : environ 390 M$ au 30/09 (376 M$ au 30/06)."
+  ]
+ }
+}

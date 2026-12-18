@@ -177,6 +177,11 @@
      "effet": "Une partie des commandes de Powell vient du pétrole, du gaz et de la pétrochimie : un baril cher soutient l'investissement, une récession le freine.",
      "sens": "mixte",
      "ticker": "POWL"
+    },
+    {
+     "ticker": "SFR",
+     "sens": "negatif",
+     "effet": "Motheo fonctionne au diesel : la direction suppose un retour aux prix d'avant le conflit, sinon les coûts dépassent l'objectif."
     }
    ]
   },
@@ -273,6 +278,31 @@
      "effet": "Des taux hauts pèsent sur la valorisation des valeurs de qualité chères comme LVMH.",
      "sens": "mixte",
      "ticker": "MC"
+    },
+    {
+     "ticker": "LMAT",
+     "sens": "mixte",
+     "effet": "Des taux plus hauts rapportent davantage sur ses 390 M$ de trésorerie mais pèsent sur la valorisation d'une valeur de croissance chère."
+    },
+    {
+     "ticker": "7747",
+     "sens": "mixte",
+     "effet": "Des taux américains plus hauts soutiennent le dollar face au yen, ce qui aide ses ventes converties, mais pèsent sur sa valorisation élevée."
+    },
+    {
+     "ticker": "NKT",
+     "sens": "mixte",
+     "effet": "La trésorerie nette rapporte plus, mais des taux plus hauts renchérissent le financement des grands projets de réseau des clients."
+    },
+    {
+     "ticker": "BOL",
+     "sens": "negatif",
+     "effet": "Les hausses de taux de la Fed pèsent sur le cuivre et sur la valorisation des valeurs cycliques."
+    },
+    {
+     "ticker": "SFR",
+     "sens": "negatif",
+     "effet": "Les hausses de taux de la Fed pèsent sur le cuivre et sur les valeurs minières."
     }
    ]
   },
@@ -425,14 +455,14 @@
      "ticker": "VIS"
     },
     {
-     "effet": "58 % du CA en Allemagne et autres pays d'Europe : ses clients industriels souffrent de l'énergie chère.",
-     "sens": "negatif",
-     "ticker": "JCQ"
-    },
-    {
      "effet": "Le retard de stockage et la recherche de nouvelles routes gazières en Allemagne soutiennent la demande en infrastructures.",
      "sens": "positif",
      "ticker": "VH2"
+    },
+    {
+     "ticker": "BOL",
+     "sens": "negatif",
+     "effet": "Les fonderies nordiques consomment beaucoup d'électricité et de gaz, un hiver tendu renchérit leurs coûts."
     }
    ],
    "majLe": "2026-10-28"
@@ -500,11 +530,6 @@
      "effet": "Sous-traitant électronique nordique et d'Europe centrale : la hausse des budgets de défense européens entretient la demande (lecture générale, à vérifier dans ses publications).",
      "sens": "positif",
      "ticker": "KIT"
-    },
-    {
-     "effet": "Un accord de paix relancerait l'industrie européenne et la reconstruction, favorable aux aciers ; la guerre qui dure pèse sur l'énergie.",
-     "sens": "mixte",
-     "ticker": "JCQ"
     },
     {
      "effet": "Un accord pourrait détendre le gaz, mais la sécurisation des réseaux allemands reste un besoin de fond.",
@@ -636,6 +661,36 @@
      "effet": "Les câbles pour data centers dépendent du cycle d'investissement dans l'IA, très lié à la rivalité technologique.",
      "sens": "mixte",
      "ticker": "5805"
+    },
+    {
+     "ticker": "7747",
+     "sens": "mixte",
+     "effet": "La Chine est son premier marché (environ 26 % des ventes) et les droits de douane américains renchérissent ses coûts, d'où une forte sensibilité aux tensions commerciales."
+    },
+    {
+     "ticker": "6622",
+     "sens": "mixte",
+     "effet": "Les alimentations pour puces portées par l'IA et les robots dépendent des investissements asiatiques et du sentiment sur les semi-conducteurs, exposés aux droits et restrictions."
+    },
+    {
+     "ticker": "MYCR",
+     "sens": "negatif",
+     "effet": "Près des trois quarts des ventes en Asie ; la demande chinoise de la division High Volume faiblit et des restrictions américaines pourraient viser les équipements."
+    },
+    {
+     "ticker": "VLX",
+     "sens": "mixte",
+     "effet": "Plus de la moitié des ventes en Amérique du Nord et des usines en Asie : les hausses ont été répercutées, mais un durcissement peut freiner les volumes."
+    },
+    {
+     "ticker": "BOL",
+     "sens": "mixte",
+     "effet": "La demande chinoise fixe les prix des métaux et les conditions de traitement des fonderies."
+    },
+    {
+     "ticker": "SFR",
+     "sens": "mixte",
+     "effet": "La demande chinoise fixe le prix du cuivre et du concentré vendu aux fonderies."
     }
    ],
    "majLe": "2026-10-28"
@@ -710,11 +765,6 @@
      "ticker": "THEP"
     },
     {
-     "effet": "Distributeur d'aciers spéciaux : les prix des métaux élevés soutiennent le chiffre d'affaires, mais les droits américains limitent ses 8 % en Amérique du Nord.",
-     "sens": "mixte",
-     "ticker": "JCQ"
-    },
-    {
      "effet": "25 % du CA en Amérique du Nord et forte consommation d'acier : touchée par les droits américains et le coût des métaux.",
      "sens": "negatif",
      "ticker": "IP"
@@ -743,6 +793,31 @@
      "effet": "L'acier est la matière première principale de Simpson : un acier cher rogne la marge si les prix de vente ne suivent pas.",
      "sens": "negatif",
      "ticker": "SSD"
+    },
+    {
+     "ticker": "NKT",
+     "sens": "mixte",
+     "effet": "Le cuivre est largement répercuté aux clients mais gonfle ou dégonfle le chiffre d'affaires publié et le besoin en fonds de roulement."
+    },
+    {
+     "ticker": "6622",
+     "sens": "mixte",
+     "effet": "Des métaux plus chers renchérissent la fabrication des transformateurs, en partie répercutés dans les prix."
+    },
+    {
+     "ticker": "VLX",
+     "sens": "mixte",
+     "effet": "Principale matière première : une baisse allège les coûts mais réduit aussi les prix facturés, souvent indexés."
+    },
+    {
+     "ticker": "BOL",
+     "sens": "positif",
+     "effet": "Les bénéfices suivent directement les cours du cuivre et du zinc : la chute du cuivre depuis son record réduit les marges des mines."
+    },
+    {
+     "ticker": "SFR",
+     "sens": "positif",
+     "effet": "Le bénéfice suit directement le cuivre, et le zinc et l'argent réduisent le coût net : la chute du cuivre depuis son record pèse fortement sur l'action."
     }
    ],
    "majLe": "2026-10-28"

@@ -1,0 +1,416 @@
+{
+ "ticker": "BOL",
+ "nom": "Boliden",
+ "pays": "SE",
+ "secteur": "Mines et fonderies (cuivre, zinc, métaux précieux)",
+ "cours": 442.3,
+ "coursLe": "2026-12-17",
+ "devise": "SEK",
+ "capi": "environ 126 Md SEK (283,96 M d'actions à 442,30 SEK), environ 11 Md€ ; environ 305,6 M d'actions après l'émission pour Nexa",
+ "per26": 9.8,
+ "per27": 8.9,
+ "statut": "surveiller",
+ "these": "Mineur et fondeur nordique qui produit du cuivre à bas coût à Aitik et Kevitsa, du zinc et de l'argent à Garpenberg et, depuis 2025, au Portugal et en Suède (Somincor, Zinkgruvan). Les résultats 2026 profitent des prix des métaux (EBIT du T3 en hausse de 67 %), et l'action, en baisse d'environ 39 % depuis son plus haut de 727,80 SEK, se paie moins de 10 fois les bénéfices 2026 attendus. Le prix payé est un PER de haut de cycle sur des bénéfices dopés par le cuivre, avec Garpenberg affaibli jusqu'en 2031 et le rachat de Nexa à intégrer.",
+ "risque": "Cuivre et zinc en repli (cuivre au plus bas d'un an mi-décembre) ; Garpenberg, la mine la plus rentable, limitée à 2,3 Mt en 2027 après le séisme de mars ; rachat de Nexa payé en actions (dilution de 7 %) avec une dette nette d'environ 1,3 Md$ et des actifs au Pérou et au Brésil ; investissements de 15,5 Md SEK par an ; couronne suédoise.",
+ "faits": [
+  {
+   "d": "17/12",
+   "t": "Rebond à 442,30 SEK (+3,3 %) avec le cuivre, après un plus bas de l'année à 425,60 SEK ; l'action reste environ 39 % sous son plus haut de 727,80 SEK."
+  },
+  {
+   "d": "08/12",
+   "t": "Prévisions 2027 : investissements de 15,5 Md SEK, Garpenberg à 2,3 Mt broyées (3,6 Mt en 2025) avant une remontée vers 3,5 Mt d'ici 2031 et 4,5 Mt dès 2032, Aitik à 43 Mt à 0,16 % de cuivre, provision de 350 M SEK au T4 liée au complément de prix de Somincor et Zinkgruvan."
+  },
+  {
+   "d": "23/11",
+   "t": "L'assemblée extraordinaire autorise l'émission de 21,4 M d'actions pour payer la part de 64,68 % de Votorantim dans Nexa ; clôture attendue au T1 2027, sous réserve des autorisations réglementaires."
+  },
+  {
+   "d": "29/10",
+   "t": "T3 2026 : CA 30 442 M SEK (+39 %), EBIT 5 416 M SEK (+67 %, environ 20 % au-dessus du consensus), BPA 13,69 SEK, dette nette 18 335 M SEK (21 % des fonds propres)."
+  }
+ ],
+ "pub": "2027-02-03",
+ "pubLabel": "Résultats du T4 et de l'année 2026",
+ "src": "https://www.securities.io/boliden-q3-revenue-rises-to-sek-30-442-million-as-metal-prices-climb/",
+ "notes": "Cours du 17/12 (MarketScreener, valeur « Last » à 12h00 ; une seule source, la clôture officielle peut différer). Clôture du 16/12 : 428,10 SEK. PER calculés sur le consensus MarketScreener (BPA 2026e 45,01 SEK, 2027e 49,79 SEK), probablement pas encore ajusté à la baisse récente du cuivre. Date du 03/02/2027 confirmée par le calendrier financier de Boliden.",
+ "yahoo": "BOL.ST",
+ "compte": "PEA",
+ "histo": [],
+ "perf": {},
+ "analyse": {
+  "majLe": "2026-12-17",
+  "revueLe": "2026-12-17",
+  "veilleLe": "2026-12-17",
+  "verdict": "Boliden est un producteur européen bien placé sur les coûts (Aitik à 153 cents la livre de cuivre en 2025, Garpenberg à 45 cents la livre de zinc), dans des pays sûrs (Suède, Finlande, Irlande, Portugal), et l'action a déjà perdu près de 40 % depuis son sommet. Mais le PER de moins de 10 reflète des prix des métaux élevés : sur un cuivre de milieu de cycle, le bénéfice serait nettement plus bas, et 2027 cumule Garpenberg réduit, un gros programme d'investissements et l'intégration de Nexa au Pérou et au Brésil. La thèse est à surveiller plutôt que cassée : la qualité des actifs nordiques reste intacte, mais le profil de risque monte.",
+  "conviction": "moyenne",
+  "revisions": "Consensus MarketScreener au 17/12 : 14 analystes, recommandation moyenne « surperformance », objectif moyen 557,67 SEK (480 à 675). En octobre, StockAnalysis donnait 565,80 SEK et une recommandation « conserver » (15 analystes) : l'objectif moyen baisse légèrement. Le T3 a battu le consensus d'environ 20 % sur l'EBIT, mais les prévisions 2027 (Garpenberg à 2,3 Mt, Aitik sans hausse de teneur avant 2028) et la chute du cuivre pèsent probablement sur les estimations 2027 ; sens exact des révisions non confirmé.",
+  "fonda": {
+   "score": 6,
+   "justif": "Actifs de qualité dans des juridictions sûres et coûts compétitifs, mais bénéfices de haut de cycle, flux de trésorerie libre faible à cause des investissements, mine vedette affaiblie et acquisition dans des pays plus risqués.",
+   "qualite": "Aitik est l'une des plus grandes mines de cuivre d'Europe : très basse teneur (0,15 % en 2025) mais énormes volumes (39 Mt broyées) et coût C1 de 153 cents la livre en 2025 (246 en 2024), donc bien sous le cuivre actuel (environ 5,40 $ la livre). Garpenberg est une des mines de zinc et d'argent les moins chères au monde (45 cents la livre de zinc) et a dégagé 4,4 Md SEK d'EBIT en 2025, soit le tiers du groupe. Kevitsa (Finlande) est plus chère (224 cents la livre). Les fonderies ajoutent une activité moins cyclique mais gourmande en énergie. Marge EBIT hors réévaluation des stocks : 9,9 % (2023), 13,5 % (2024), 11,4 % (2025), 14,5 % sur 9 mois 2026.",
+   "croissance": "CA : 78 554 M SEK (2023), 89 207 (2024), 93 509 (2025), 83 997 sur 9 mois 2026 (+28 %). BPA : 22,21 SEK (2023), 36,65 (2024), 33,39 (2025), environ 35 sur 9 mois 2026 et 45,01 attendus pour l'année (consensus). La croissance vient des prix et des rachats (Somincor et Zinkgruvan en 2025, Nexa en 2027), pas des volumes des mines historiques : Aitik attend sa hausse de teneur pour 2028 et Garpenberg retombe à 2,3 Mt en 2027.",
+   "bilan": "Dette nette de 18 335 M SEK au 30/09/2026, 21 % des fonds propres (25 % un an plus tôt). Avec Nexa (dette nette publiée de 1 336 M$ au 30/06), Boliden donne un ratio pro forma d'environ 33 %, financé par un crédit relais de 2 Md$. Flux de trésorerie libre négatif en 2025 (-9 250 M SEK, rachats compris) et modeste au T3 2026 (1 121 M SEK) car les investissements restent à 15,5 Md SEK par an. Bilan solide pour un mineur, mais moins de marge de manœuvre si le cuivre baisse durablement.",
+   "valo": "PER d'environ 9,8 sur 2026 et 8,9 sur 2027 au cours de 442,30 SEK (consensus MarketScreener), rendement attendu d'environ 3,5 %. Pour une minière, ces PER bas sont normaux au sommet du cycle : le bon repère est le PER de milieu de cycle. En 2023, avec des prix des métaux moyens, Boliden a gagné 22,21 SEK par action ; 442 SEK représentent environ 20 fois ce bénéfice, ou environ 13 fois un bénéfice normalisé d'environ 34 SEK (moyenne 2023 à 2025). L'action n'est donc bon marché que si les prix des métaux restent proches des niveaux de 2026.",
+   "peg": null,
+   "piotroski": null,
+   "greenblatt": "Rendement bénéficiaire (EBIT 2026e de 17,8 Md SEK sur une valeur d'entreprise d'environ 142 Md SEK) proche de 12 %, élevé, mais calculé sur un EBIT de haut de cycle ; rendement du capital moyen, car l'activité minière demande beaucoup de capital."
+  },
+  "tech": {
+   "cours": 442.3,
+   "coursLe": "2026-12-17",
+   "mm50": null,
+   "mm200": null,
+   "rsi14": null,
+   "haut52": 727.8,
+   "bas52": null,
+   "support": 426,
+   "resistance": 480,
+   "tendance": "baissiere",
+   "stade": 4,
+   "lecture": "L'action est passée de 727,80 SEK (plus haut sur un an) à 442,30 SEK, avec un plus bas récent à 425,60 SEK (une seule source). Elle était encore à 533,60 SEK le 16/10 puis 511,40 SEK le 04/11 : la baisse suit celle du cuivre. Le support est le plus bas de décembre vers 426 SEK, la résistance la zone de 480 SEK (niveau du décrochage de mars après le séisme de Garpenberg). Tendance baissière, stade 4 tant que 480 SEK n'est pas repris.",
+   "source": "https://www.marketscreener.com/quote/stock/BOLIDEN-58808448/quotes/"
+  },
+  "actu": [
+   {
+    "d": "08/12",
+    "fait": "Prévisions 2027 : investissements de 15,5 Md SEK dont 7,5 Md de maintien, Garpenberg à 2,3 Mt broyées (zinc 2,5 %), Aitik à 43 Mt à 0,16 % de cuivre, arrêts de fonderies coûtant 800 M SEK d'EBIT, provision de 350 M SEK au T4.",
+    "impact": "negatif",
+    "horizon": "moyen",
+    "lecture": "2027 sera une année de transition : la mine la plus rentable tourne à environ 60 % de son niveau de 2025, et la hausse de teneur d'Aitik est repoussée à 2028."
+   },
+   {
+    "d": "23/11",
+    "fait": "Feu vert de l'assemblée à l'émission de 21,4 M d'actions pour Nexa (64,68 % du capital), clôture attendue au T1 2027.",
+    "impact": "neutre",
+    "horizon": "long",
+    "lecture": "Boliden devient un grand du zinc mondial, mais ajoute de la dette et des pays plus risqués (Pérou, Brésil) ; la valeur créée dépendra du prix payé pour le reste du capital."
+   },
+   {
+    "d": "29/10",
+    "fait": "T3 2026 nettement au-dessus des attentes : EBIT 5 416 M SEK contre 4 498 M SEK attendus, BPA 13,69 SEK, Kevitsa en record de volume.",
+    "impact": "positif",
+    "horizon": "court",
+    "lecture": "Les actifs tournent bien hors Garpenberg ; la hausse vient surtout des prix et des conditions de vente, donc de la conjoncture."
+   },
+   {
+    "d": "25/03",
+    "fait": "Activité sismique anormale à Garpenberg : production ramenée à environ 30 % du rythme prévu, dépréciation de 700 M SEK, action en baisse de 18 % le lendemain.",
+    "impact": "negatif",
+    "horizon": "long",
+    "lecture": "Rappel que le risque géologique existe même en Suède ; les prévisions 2027 montrent que la reprise sera lente jusqu'en 2031."
+   }
+  ],
+  "scenarios": [
+   {
+    "horizon": "2 mois",
+    "unite": "SEK",
+    "bas": 400,
+    "central": 450,
+    "haut": 500,
+    "hypotheses": "Catalyseur : résultats annuels le 03/02/2027 et proposition de dividende. Central : l'action reste entre 425 et 480 SEK au rythme du cuivre. Bas : cuivre qui casse son plus bas d'un an, retour vers 400 SEK. Haut : bon T4 et dividende généreux, retour vers 500 SEK."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "SEK",
+    "bas": 340,
+    "central": 500,
+    "haut": 620,
+    "hypotheses": "Objectif moyen des 14 analystes : 557,67 SEK (480 à 675). Central : BPA 2027 d'environ 45 SEK (sous les 49,79 attendus, à cause du cuivre) valorisé 11 fois. Bas : cuivre de milieu de cycle et bénéfice normalisé d'environ 34 SEK valorisé 10 fois. Haut : cuivre qui repart vers ses records, consensus tenu et PER de 12."
+   },
+   {
+    "horizon": "5 ans",
+    "unite": "%/an",
+    "bas": -4,
+    "central": 7,
+    "haut": 14,
+    "hypotheses": "Central : bénéfice normalisé qui progresse d'environ 4 %/an (hausse de teneur d'Aitik dès 2028, Garpenberg qui remonte, Nexa), dividende d'environ 3,5 %, PER stable = environ 7 %/an. Bas : cuivre durablement bas, Nexa décevant, PER de milieu de cycle sur des bénéfices plus faibles. Haut : pénurie de cuivre liée à l'électrification et Garpenberg à 4,5 Mt dès 2032."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 0,
+    "central": 7,
+    "haut": 11,
+    "hypotheses": "Boliden existe depuis 1931 et a traversé tous les cycles. Central : production stable à légèrement croissante, dividende moyen de 4 % et prix des métaux qui suivent l'inflation. Bas : épuisement de mines sans remplacement rentable. Haut : le cuivre devient structurellement rare et les mines européennes valent une prime."
+   }
+  ],
+  "zones": {
+   "interet": "380 à 420 SEK : environ 11 à 12 fois un bénéfice normalisé de 34 SEK (moyenne 2023 à 2025), soit un PER de milieu de cycle, avec une marge de sécurité si le cuivre baisse encore.",
+   "invalidation": "Nouvel épisode sismique à Garpenberg ou report de la remontée des volumes au-delà de 2031 ; ou ratio dette nette sur fonds propres durablement au-dessus de 40 % après Nexa.",
+   "sortie": [
+    "Endettement net supérieur à 40 % des fonds propres deux trimestres de suite",
+    "Coût C1 d'Aitik au-dessus de 250 cents la livre hors effet ponctuel",
+    "Offre sur le reste de Nexa à un prix qui dilue encore les actionnaires"
+   ],
+   "catalyseurs": [
+    "03/02/2027 : résultats du T4 et de l'année 2026, dividende",
+    "T1 2027 : clôture du rachat de Nexa puis offre en numéraire sur le reste du capital",
+    "Mise en service de la nouvelle salle d'électrolyse de Rönnskär en 2027",
+    "2028 : hausse de la teneur en cuivre d'Aitik"
+   ]
+  },
+  "cadres": [
+   "Buffett (qualité, avantage concurrentiel)",
+   "Graham (solidité du bilan)",
+   "Lynch (valeur cyclique : un PER bas au sommet du cycle peut être un piège)",
+   "Greenblatt (formule magique)",
+   "Théorie de Dow",
+   "Weinstein (stades)"
+  ],
+  "sources": [
+   "https://www.securities.io/boliden-q3-revenue-rises-to-sek-30-442-million-as-metal-prices-climb/",
+   "https://www.inderes.se/releases/boliden-q3-2026-solid-performance-across-mines-and-smelters",
+   "https://placera.se/nyheter/boliden-okade-rorelseresultatet-mer-an-vantat-2026-10-29",
+   "https://www.finanznachrichten.de/nachrichten-2026-12/70328519-boliden-ab-boliden-guidance-2027-399.htm",
+   "https://www.morningstar.com/news/pr-newswire/20261208hs14615/boliden-guidance-2027",
+   "https://investors.boliden.com/sv/node/6047",
+   "https://www.securities.io/boliden-shareholders-authorize-share-issue-for-nexa-acquisition/",
+   "https://investors.boliden.com/sites/boliden-ir/files/pr/202602025006-1.pdf",
+   "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2024/02/08/610157_Rapport.pdf",
+   "https://investors.boliden.com/en/press/consequences-abnormal-seismic-activity-garpenberg-mine-2437669",
+   "https://www.hl.co.uk/shares/stock-market-news/company--news/shares-in-boliden-plunge-as-swedish-mine-hit-by-seismic-activity",
+   "https://investors.boliden.com/en/press/boliden-q2-2026-continued-favorable-metal-prices",
+   "https://www.marketscreener.com/quote/stock/BOLIDEN-58808448/quotes/",
+   "https://www.marketscreener.com/quote/stock/BOLIDEN-58808448/finances/",
+   "https://www.marketscreener.com/quote/stock/BOLIDEN-58808448/consensus/",
+   "https://stockanalysis.com/quote/sto/BOL/",
+   "https://investors.boliden.com/en/reports-and-presentations/financial-calendar"
+  ],
+  "aVerifier": "Cours du 17/12 (une seule source, valeur intrajournalière possible). Plus bas sur un an à 425,60 SEK (une seule source, laissé à null). Consensus 2026e et 2027e (MarketScreener seul, probablement pas à jour de la baisse du cuivre). Piotroski et PEG non calculés (données trimestrielles complètes non vérifiées). Production et coûts de Nexa non vérifiés. Prix et calendrier de l'offre sur le reste de Nexa inconnus.",
+  "expoGeo": [
+   {
+    "facteur": "Métaux (cuivre, zinc)",
+    "sens": "positif",
+    "effet": "Les bénéfices suivent directement les cours du cuivre et du zinc : la chute du cuivre depuis son record réduit les marges des mines.",
+    "point": "metaux"
+   },
+   {
+    "facteur": "Taux",
+    "sens": "negatif",
+    "effet": "Les hausses de taux de la Fed pèsent sur le cuivre et sur la valorisation des valeurs cycliques.",
+    "point": "taux"
+   },
+   {
+    "facteur": "Chine",
+    "sens": "mixte",
+    "effet": "La demande chinoise fixe les prix des métaux et les conditions de traitement des fonderies.",
+    "point": "chine-usa"
+   },
+   {
+    "facteur": "Énergie",
+    "sens": "negatif",
+    "effet": "Les fonderies nordiques consomment beaucoup d'électricité et de gaz, un hiver tendu renchérit leurs coûts.",
+    "point": "gaz-hiver"
+   },
+   {
+    "facteur": "Dollar",
+    "sens": "mixte",
+    "effet": "Ventes en dollars, coûts et cotation en couronnes, puis change couronne/euro sur ton rendement.",
+    "point": null
+   }
+  ]
+ },
+ "societe": {
+  "resume": "Boliden est un groupe suédois qui extrait du minerai dans ses propres mines (cuivre, zinc, plomb, nickel, or, argent) puis le transforme en métal pur dans ses fonderies. Concrètement, le cuivre d'Aitik, près du cercle polaire, finit en cathodes à la fonderie de Rönnskär, puis dans des câbles électriques, des voitures ou des réseaux. Le groupe possède aussi des mines en Finlande, en Irlande et au Portugal, et s'apprête à prendre le contrôle de Nexa au Brésil et au Pérou.",
+  "fondee": 1931,
+  "siege": "Stockholm, Suède",
+  "effectifs": 7690,
+  "site": "https://www.boliden.com",
+  "histoire": [
+   {
+    "annee": 1924,
+    "fait": "Découverte d'un gisement d'or à Boliden, dans le nord de la Suède, qui donne son nom au groupe."
+   },
+   {
+    "annee": 1968,
+    "fait": "Ouverture de la mine de cuivre à ciel ouvert d'Aitik, près de Gällivare."
+   },
+   {
+    "annee": 2025,
+    "fait": "Rachat à Lundin Mining des mines de Neves-Corvo (Somincor, Portugal) et de Zinkgruvan (Suède), finalisé le 16 avril pour 14 391 M SEK."
+   },
+   {
+    "annee": 2026,
+    "fait": "Séisme anormal à Garpenberg en mars (dépréciation de 700 M SEK), puis accord d'août pour racheter 64,68 % de Nexa Resources à Votorantim contre des actions Boliden."
+   }
+  ],
+  "modele": "Deux métiers. Les mines vendent du concentré dont le prix suit les cours mondiaux, avec des coûts largement fixes : quand le cuivre monte, la marge grimpe très vite, et inversement. Les fonderies achètent du concentré (aux mines du groupe et à des tiers), touchent des frais de traitement et revendent du métal raffiné : la marge y dépend moins des cours et plus des conditions de traitement et de l'énergie. Aucun pouvoir de prix sur les métaux : l'avantage vient uniquement de coûts bas et de volumes.",
+  "segments": [
+   {
+    "nom": "Mines",
+    "part": 66,
+    "detail": "Aitik, Garpenberg, Boliden Area, Kevitsa, Tara, Somincor, Zinkgruvan. Part de l'EBIT des divisions au T3 2026 (3 938 M SEK sur 5 943 M SEK), hors frais centraux."
+   },
+   {
+    "nom": "Fonderies",
+    "part": 34,
+    "detail": "Rönnskär et Kokkola (Finlande, zinc), Odda (Norvège, zinc), Harjavalta (Finlande, cuivre et nickel). Part de l'EBIT des divisions au T3 2026 (2 005 M SEK)."
+   }
+  ],
+  "geo": [
+   {
+    "zone": "Suède (Aitik, Garpenberg, Boliden Area, Zinkgruvan, Rönnskär)",
+    "part": null
+   },
+   {
+    "zone": "Finlande et Norvège (Kevitsa, Kokkola, Harjavalta, Odda)",
+    "part": null
+   },
+   {
+    "zone": "Irlande et Portugal (Tara, Somincor)",
+    "part": null
+   },
+   {
+    "zone": "Brésil et Pérou (Nexa, à partir de 2027)",
+    "part": null
+   }
+  ],
+  "clients": "Industriels européens qui transforment le métal : fabricants de câbles, de fils et de laiton, sidérurgistes (zinc pour la galvanisation), et négociants en métaux pour le concentré. Clientèle diversifiée, sans client dominant connu.",
+  "concurrents": [
+   "Antofagasta",
+   "Lundin Mining",
+   "Glencore",
+   "Teck Resources",
+   "Aurubis (fonderie)",
+   "Nyrstar (Trafigura)"
+  ],
+  "avantage": "Des mines à coûts bas et de longue durée dans des pays stables, avec une électricité nordique largement décarbonée qui permet de vendre du métal à faible empreinte carbone, et une intégration mines plus fonderies rare en Europe. Ce qui peut l'éroder : la teneur très faible d'Aitik (chaque baisse de teneur coûte cher), la géologie de Garpenberg et l'entrée au Pérou et au Brésil.",
+  "dirigeants": [
+   {
+    "nom": "Mikael Staffas",
+    "role": "Président et directeur général",
+    "depuis": null
+   }
+  ],
+  "actionnariat": "Capital dispersé entre institutions suédoises et internationales, sans actionnaire de contrôle connu. Après la clôture du rachat de Nexa, Votorantim détiendra environ 7,0 % du capital et aura un siège au conseil (Flavio Mendes Aidar).",
+  "devise": "SEK",
+  "chiffres": [
+   {
+    "annee": "2023",
+    "ca": 78554,
+    "rn": 6074,
+    "margeOp": 9.9,
+    "detteNette": 10728,
+    "dividende": 7.5
+   },
+   {
+    "annee": "2024",
+    "ca": 89207,
+    "rn": 10022,
+    "margeOp": 13.5,
+    "detteNette": 10662,
+    "dividende": 0
+   },
+   {
+    "annee": "2025",
+    "ca": 93509,
+    "rn": 9404,
+    "margeOp": 11.4,
+    "detteNette": 15205,
+    "dividende": 11.0
+   },
+   {
+    "annee": "2026e",
+    "ca": 118228,
+    "rn": 12714,
+    "margeOp": null,
+    "detteNette": 16530,
+    "dividende": 15.42
+   }
+  ],
+  "croire": [
+   "Qu'Aitik et Kevitsa restent dans la moitié basse de la courbe mondiale des coûts du cuivre, pour que Boliden gagne encore de l'argent avec un cuivre de milieu de cycle.",
+   "Que Garpenberg retrouve progressivement ses volumes (environ 3,5 Mt broyées d'ici 2031 puis 4,5 Mt à partir de 2032) sans nouvel épisode sismique majeur.",
+   "Que l'intégration de Nexa (Brésil, Pérou) se fasse sans dérapage du bilan : endettement net autour d'un tiers des fonds propres au maximum et dilution limitée aux 7 % annoncés.",
+   "Que les fonderies (Rönnskär, Odda, Kokkola, Harjavalta) dégagent des marges stables malgré l'énergie chère et les arrêts de maintenance."
+  ],
+  "questions": [
+   "Quel prix du cuivre et du zinc faut-il à Boliden pour financer seul 15,5 Md SEK d'investissements par an tout en versant un dividende ?",
+   "Nexa, cotée à New York et active au Pérou et au Brésil, apporte-t-elle surtout du zinc à bas coût ou surtout de la dette et du risque juridictionnel ?",
+   "La montée en charge d'Odda et de la nouvelle salle d'électrolyse de Rönnskär tiendra-t-elle le calendrier 2027 ?"
+  ],
+  "suivi": {
+   "le": "2026-12-17",
+   "bilan": "Le cuivre bas coût et le bilan tiennent, Garpenberg reste le point faible jusqu'en 2031, et Nexa ajoute un risque nouveau à surveiller.",
+   "croire": [
+    {
+     "c": "Qu'Aitik et Kevitsa restent dans la moitié basse de la courbe mondiale des coûts du cuivre, pour que Boliden gagne encore de l'argent avec un cuivre de milieu de cycle.",
+     "etat": "ok",
+     "reponse": "Oui : Aitik a ramené son coût C1 à 153 cents la livre en 2025, très loin sous le cuivre actuel ; Kevitsa est plus chère (224 cents) mais bat des records de volume.",
+     "preuve": "Rapport annuel 2025 : C1 Aitik 153 USc/lb (246 en 2024), Kevitsa 224 USc/lb ; T3 2026 : record de volume broyé à Kevitsa.",
+     "source": "https://investors.boliden.com/sites/boliden-ir/files/pr/202602025006-1.pdf",
+     "prochain": "Coûts 2026 dans les résultats du 03/02/2027"
+    },
+    {
+     "c": "Que Garpenberg retrouve progressivement ses volumes (environ 3,5 Mt broyées d'ici 2031 puis 4,5 Mt à partir de 2032) sans nouvel épisode sismique majeur.",
+     "etat": "watch",
+     "reponse": "La reprise suit le plan annoncé, mais le plan lui-même est lent : 2,3 Mt seulement en 2027, puis une remontée progressive jusqu'en 2031.",
+     "preuve": "Prévisions 2027 : Garpenberg 2,3 Mt (3 585 kt en 2025), vers 3,5 Mt sur 2027 à 2031 et 4,5 Mt dès 2032 avec un nouveau puits.",
+     "source": "https://www.finanznachrichten.de/nachrichten-2026-12/70328519-boliden-ab-boliden-guidance-2027-399.htm",
+     "prochain": "Point Garpenberg aux résultats du 03/02/2027"
+    },
+    {
+     "c": "Que l'intégration de Nexa (Brésil, Pérou) se fasse sans dérapage du bilan : endettement net autour d'un tiers des fonds propres au maximum et dilution limitée aux 7 % annoncés.",
+     "etat": "watch",
+     "reponse": "Pas encore testé : l'opération n'est pas close. Boliden annonce un ratio pro forma d'environ 33 % et une dilution de 7 %, mais une offre en numéraire sur le reste du capital suivra.",
+     "preuve": "Ratio dette nette sur fonds propres 21 % au 30/09/2026 ; pro forma Nexa environ 33 % ; 21,4 M d'actions nouvelles.",
+     "source": "https://investors.boliden.com/sv/node/6047",
+     "prochain": "Clôture au T1 2027 et prix de l'offre sur les minoritaires"
+    },
+    {
+     "c": "Que les fonderies (Rönnskär, Odda, Kokkola, Harjavalta) dégagent des marges stables malgré l'énergie chère et les arrêts de maintenance.",
+     "etat": "ok",
+     "reponse": "Oui pour l'instant : l'EBIT des fonderies hors réévaluation des stocks a plus que doublé au T3, même si Odda monte en charge plus lentement que prévu.",
+     "preuve": "T3 2026 : EBIT fonderies hors réévaluation 1 482 M SEK (689 M SEK un an plus tôt) ; disponibilité du nouveau four d'Odda à 50 %.",
+     "source": "https://www.securities.io/boliden-q3-revenue-rises-to-sek-30-442-million-as-metal-prices-climb/",
+     "prochain": "Arrêts de maintenance 2027 : -800 M SEK prévus au T2 et T3"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Quel prix du cuivre et du zinc faut-il à Boliden pour financer seul 15,5 Md SEK d'investissements par an tout en versant un dividende ?",
+     "etat": "nc",
+     "reponse": "Pas de seuil publié par Boliden. Les investissements restent à 15,5 Md SEK en 2026 et en 2027, alors que le flux de trésorerie libre de 2025 était négatif.",
+     "preuve": "Investissements 2025 : 15 496 M SEK ; flux libre 2025 : -9 250 M SEK (rachats compris) ; prévision 2027 : 15,5 Md SEK.",
+     "source": "https://www.finanznachrichten.de/nachrichten-2026-12/70328519-boliden-ab-boliden-guidance-2027-399.htm",
+     "prochain": "Flux de trésorerie 2026 le 03/02/2027"
+    },
+    {
+     "q": "Nexa, cotée à New York et active au Pérou et au Brésil, apporte-t-elle surtout du zinc à bas coût ou surtout de la dette et du risque juridictionnel ?",
+     "etat": "nc",
+     "reponse": "Boliden présente Nexa comme un producteur de zinc et d'argent au Brésil et au Pérou ; sa dette nette publiée est de 1 336 M$ pour une valeur des fonds propres d'environ 2 025 M$.",
+     "preuve": "Communiqué du 27/08/2026 : valeur d'entreprise de Nexa environ 3 666 M$ à 100 %.",
+     "source": "https://investors.boliden.com/sv/node/6047",
+     "prochain": "Premiers comptes consolidés après la clôture (2027)"
+    },
+    {
+     "q": "La montée en charge d'Odda et de la nouvelle salle d'électrolyse de Rönnskär tiendra-t-elle le calendrier 2027 ?",
+     "etat": "watch",
+     "reponse": "Rönnskär est proche de la mise en route ; Odda progresse (disponibilité de 17 % à 50 %) mais reste en retard sur le plan initial.",
+     "preuve": "T3 2026 : salle d'électrolyse de Rönnskär proche de la montée en charge ; Odda 50 % de disponibilité.",
+     "source": "https://www.inderes.se/releases/boliden-q3-2026-solid-performance-across-mines-and-smelters",
+     "prochain": "Résultats du 03/02/2027"
+    }
+   ]
+  },
+  "sources": [
+   "https://investors.boliden.com/sites/boliden-ir/files/pr/202602025006-1.pdf",
+   "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2024/02/08/610157_Rapport.pdf",
+   "https://www.securities.io/boliden-q3-revenue-rises-to-sek-30-442-million-as-metal-prices-climb/",
+   "https://www.inderes.se/releases/boliden-q3-2026-solid-performance-across-mines-and-smelters",
+   "https://www.finanznachrichten.de/nachrichten-2026-12/70328519-boliden-ab-boliden-guidance-2027-399.htm",
+   "https://investors.boliden.com/sv/node/6047",
+   "https://www.securities.io/boliden-shareholders-authorize-share-issue-for-nexa-acquisition/",
+   "https://investors.boliden.com/en/press/consequences-abnormal-seismic-activity-garpenberg-mine-2437669",
+   "https://www.marketscreener.com/quote/stock/BOLIDEN-58808448/finances/",
+   "https://www.boliden.com"
+  ],
+  "aVerifier": "Dates de 1924, 1931 et 1968 issues de l'histoire connue du groupe, non revérifiées sur un document primaire. Effectif 7 690 = moyenne 2025 en équivalents temps plein (rapport 2025), hors Nexa. Date d'arrivée de Mikael Staffas non vérifiée. Dividende 2024 : aucun dividende versé selon le rapport 2025 (à reconfirmer). Ligne 2026e : consensus MarketScreener, marge non estimée. Répartition géographique des ventes non publiée dans les sources lues. Liste des concurrents non sourcée.",
+  "verifieLe": "2026-12-17",
+  "corrections": [
+   "Proposition d'octobre : Garpenberg n'est pas « perturbée par des éboulements jusqu'en 2032 » ; la mine redémarre à volume réduit (2,3 Mt en 2027) et doit remonter vers 3,5 Mt d'ici 2031, puis 4,5 Mt dès 2032 avec un nouveau puits.",
+   "Cours mis à jour : 521 SEK (25/09) remplacé par 442,30 SEK (17/12) ; capitalisation ramenée d'environ 145 à environ 126 Md SEK."
+  ]
+ }
+}

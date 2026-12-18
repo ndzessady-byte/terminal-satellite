@@ -1,0 +1,402 @@
+{
+ "ticker": "7747",
+ "nom": "Asahi Intecc",
+ "pays": "JP",
+ "secteur": "Santé, dispositifs médicaux (fils guides et cathéters)",
+ "cours": 4125,
+ "coursLe": "2026-12-16",
+ "devise": "JPY",
+ "capi": "environ 1 090 Md¥",
+ "per26": 28.9,
+ "per27": 25.9,
+ "statut": "intacte",
+ "these": "Leader mondial des fils guides pour la cardiologie interventionnelle, avec une marge opérationnelle supérieure à 30 % et une trésorerie nette. Le premier trimestre de l'exercice 2026-2027 confirme l'élan : ventes +21 % et résultat opérationnel +35 %.",
+ "risque": "Valorisation exigeante (environ 29 fois les bénéfices de l'exercice en cours), dépendance à la Chine (environ 26 % des ventes, dont un distributeur qui pèse à lui seul environ 12 %) et sensibilité à un yen plus fort.",
+ "faits": [
+  {
+   "d": "25/11",
+   "t": "Plus haut sur un an à 4 550 ¥ en séance, après une hausse d'environ 19 % depuis la publication du premier trimestre."
+  },
+  {
+   "d": "16/11",
+   "t": "Le titre bondit de 9,7 % à 4 179 ¥ au lendemain des résultats du premier trimestre."
+  },
+  {
+   "d": "13/11",
+   "t": "T1 2026-2027 (juillet à septembre) : ventes 43,7 Md¥ (+21,3 %), résultat opérationnel 17,6 Md¥ (+34,8 %, marge 40,2 %), bénéfice net 12,7 Md¥ (+38,0 %) ; prévision annuelle inchangée."
+  },
+  {
+   "d": "14/08",
+   "t": "Exercice clos fin juin 2026 : ventes 145,4 Md¥ (+21,2 %), résultat opérationnel 45,2 Md¥ (+50,3 %), ROE 19,8 % ; dividende de 48,24 ¥ dont 6,03 ¥ de dividende exceptionnel."
+  }
+ ],
+ "pub": null,
+ "pubLabel": "Résultats du premier semestre 2026-2027 (mi-février 2027, date non confirmée)",
+ "src": "https://quartr.com/events/asahi-intecc-co-ltd-7747-q1-2027_F3RxYRvx",
+ "notes": "Exercice clos le 30 juin : per26 = PER sur l'exercice clos en juin 2027 (BPA prévu 142,59 ¥), per27 = exercice clos en juin 2028 (consensus déduit de MarketScreener). Cours de clôture du 16/12/2026 (Kabutan), celui du 17/12 non trouvé. Capitalisation calculée sur 265,3 M d'actions.",
+ "yahoo": "7747.T",
+ "compte": "CTO",
+ "histo": [],
+ "perf": {},
+ "analyse": {
+  "majLe": "2026-12-17",
+  "revueLe": "2026-12-17",
+  "veilleLe": "2026-12-17",
+  "verdict": "Asahi Intecc est une entreprise de très grande qualité : leader mondial des fils guides cardiaques, marge opérationnelle au-dessus de 30 % et trésorerie nette d'environ 58 Md¥. Le premier trimestre de l'exercice a dépassé le rythme prévu (+35 % de résultat opérationnel contre +15 % visés sur l'année), ce qui laisse de la marge pour relever la prévision. La limite est le prix : après une hausse d'environ 65 % depuis le plus bas de février, le titre vaut environ 29 fois les bénéfices attendus, et la Chine reste un point de fragilité.",
+  "conviction": "moyenne",
+  "revisions": "Prévision de la société inchangée au T1 malgré un départ plus rapide que prévu, ce qui laisse penser qu'elle est prudente. Consensus d'achat de 14 analystes, objectif moyen d'environ 4 464 ¥ à mi-novembre (MarketScreener, une seule source) ; sens des révisions depuis le T1 non confirmé.",
+  "fonda": {
+   "score": 7.5,
+   "justif": "Qualité et croissance de premier ordre (marge opérationnelle de 31 % sur l'exercice, 40 % au T1, ROE proche de 20 %, trésorerie nette), freinées par une valorisation déjà élevée et une forte exposition à la Chine.",
+   "qualite": "Marge opérationnelle de 20,6 % (exercice clos en juin 2024), 25,1 % (2025), 31,1 % (2026) et 40,2 % au T1 2026-2027 ; marge brute de 73,9 % au T1. ROE de 19,8 % sur l'exercice 2026. L'avantage concurrentiel repose sur la maîtrise du tréfilage et du toronnage de fils métalliques très fins, faite en interne de la matière à la pièce finie, qui donne aux fils guides une précision recherchée pour les cas difficiles.",
+   "croissance": "Ventes : 107,5 Md¥ (exercice clos en juin 2024), 120,0 Md¥ (2025), 145,4 Md¥ (2026), 161,8 Md¥ prévus pour l'exercice en cours (+11,3 %). BPA : 58,20 ¥, 46,92 ¥ (dépréciations), 120,59 ¥, puis 142,59 ¥ prévus. T1 2026-2027 : ventes +21,3 %, BPA 47,89 ¥ contre 34,37 ¥.",
+   "bilan": "Très solide au sens de Graham : 64,3 Md¥ de trésorerie pour 6,6 Md¥ d'emprunts à fin juin 2026, soit environ 57,6 Md¥ de trésorerie nette ; ratio de fonds propres de 79,4 %.",
+   "valo": "Environ 28,9 fois le BPA prévu pour l'exercice clos en juin 2027 et environ 26 fois celui de l'exercice suivant (consensus). Pour une croissance des bénéfices de l'ordre de 15 % par an, c'est une valorisation pleine, qui ne laisse pas de place à une déception.",
+   "peg": 1.9,
+   "piotroski": null,
+   "greenblatt": "Rendement bénéficiaire (résultat opérationnel prévu de 52,1 Md¥ sur une valeur d'entreprise d'environ 1 035 Md¥) proche de 5 %, modeste ; rendement du capital très élevé. Profil moyen sur la formule magique à cause du prix."
+  },
+  "tech": {
+   "cours": 4125,
+   "coursLe": "2026-12-16",
+   "mm50": null,
+   "mm200": null,
+   "rsi14": null,
+   "haut52": 4550,
+   "bas52": 2489,
+   "support": 3850,
+   "resistance": 4550,
+   "tendance": "haussiere",
+   "stade": 2,
+   "lecture": "Forte tendance haussière depuis le plus bas de février (2 489 ¥) ; le titre a sauté de 3 811 à 4 179 ¥ après le T1, touché 4 550 ¥ le 25/11 puis consolide entre 4 100 et 4 350 ¥. Support vers 3 800 à 3 900 ¥ (zone de départ du saut de novembre), résistance au plus haut de 4 550 ¥. Moyennes et RSI laissés au flux de cours.",
+   "source": "https://s.kabutan.jp/stocks/7747/historical_prices/daily/"
+  },
+  "actu": [
+   {
+    "d": "16/11",
+    "fait": "Le titre gagne 9,7 % en une séance puis atteint un plus haut annuel de 4 550 ¥ le 25/11.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Une bonne partie de la bonne nouvelle est déjà dans le cours."
+   },
+   {
+    "d": "13/11",
+    "fait": "T1 2026-2027 : ventes +21,3 % à 43,7 Md¥, résultat opérationnel +34,8 % à 17,6 Md¥, marge brute 73,9 % ; prévision annuelle maintenue (résultat opérationnel 52,1 Md¥).",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Le trimestre représente déjà 34 % du résultat opérationnel annuel visé : la prévision paraît prudente, sauf retournement du yen."
+   },
+   {
+    "d": "14/08",
+    "fait": "Exercice 2025-2026 record : résultat opérationnel +50 %, objectifs du plan « Building the Future 2030 » relevés.",
+    "impact": "positif",
+    "horizon": "long",
+    "lecture": "Le rebond après les dépréciations de 2025 se confirme ; la direction se fixe des ambitions plus hautes."
+   },
+   {
+    "d": "14/08",
+    "fait": "La prévision de l'exercice en cours suppose 155 ¥ pour un dollar et 179 ¥ pour un euro, avec des coûts de démarrage de l'usine de Nanning et une recherche portée à 9,4 % des ventes.",
+    "impact": "neutre",
+    "horizon": "moyen",
+    "lecture": "Un yen plus fort que ces hypothèses rognerait les bénéfices ; c'est le principal risque à court terme."
+   }
+  ],
+  "scenarios": [
+   {
+    "horizon": "2 mois",
+    "unite": "JPY",
+    "bas": 3700,
+    "central": 4150,
+    "haut": 4550,
+    "hypotheses": "Catalyseur : résultats du premier semestre mi-février 2027 (date non confirmée). Central : consolidation entre 4 000 et 4 350 ¥. Bas : prise de bénéfices ou yen plus fort, retour vers 3 700 ¥. Haut : relèvement de la prévision annuelle et retour au plus haut de 4 550 ¥."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "JPY",
+    "bas": 3200,
+    "central": 4450,
+    "haut": 5100,
+    "hypotheses": "Base : BPA de l'exercice clos en juin 2028 d'environ 160 ¥ (consensus). Central : 28 fois ce BPA, soit environ 4 450 ¥, proche de l'objectif moyen des analystes. Bas : pression sur les prix en Chine et PER vers 20 (3 200 ¥). Haut : prévision relevée et PER de 32 (5 100 ¥)."
+   },
+   {
+    "horizon": "5 ans",
+    "unite": "%/an",
+    "bas": -1,
+    "central": 10,
+    "haut": 17,
+    "hypotheses": "Central : BPA +12 %/an, PER qui revient de 29 vers 25 (environ -3 %/an), dividende 1,2 % = environ 10 %/an. Bas : BPA +6 %/an (Chine et prix), PER vers 18 (environ -8 %/an) = environ -1 %/an. Haut : BPA +16 %/an et PER stable = environ 17 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 3,
+    "central": 9,
+    "haut": 13,
+    "hypotheses": "Le vieillissement de la population et la diffusion des interventions par cathéter soutiennent la demande. Central : BPA +10 %/an, dividende 1,3 %, PER qui se normalise vers 22 = environ 9 %/an. Bas : banalisation des fils guides et prix en baisse, BPA +5 %. Haut : extension réussie aux cathéters et à la neurologie, BPA +13 %."
+   }
+  ],
+  "zones": {
+   "interet": "3 600 à 3 900 JPY : zone de départ du saut de novembre et sommets de l'automne, soit environ 25 à 27 fois le BPA prévu pour l'exercice en cours.",
+   "invalidation": "Prévision annuelle abaissée, ou croissance des ventes sous 8 % sur deux trimestres ; clôture durable sous 3 500 ¥.",
+   "sortie": [
+    "Marge opérationnelle annuelle sous 28 %.",
+    "Baisse marquée des ventes en Chine liée aux achats groupés ou aux tensions entre la Chine et le Japon.",
+    "Grosse acquisition hors du cœur de métier, dans la lignée de celles dépréciées en 2025."
+   ],
+   "catalyseurs": [
+    "Mi-février 2027 (date non confirmée) : résultats du premier semestre et éventuel relèvement de la prévision.",
+    "Montée en charge de l'usine de Nanning (Chine).",
+    "Évolution du yen face au dollar et à l'euro.",
+    "Lancements de nouveaux fils guides et cathéters aux États-Unis."
+   ]
+  },
+  "cadres": [
+   "Buffett (qualité, avantage concurrentiel)",
+   "Fisher (direction, innovation)",
+   "Lynch (croissance rapide, PEG)",
+   "Graham (solidité du bilan)",
+   "Greenblatt (formule magique)",
+   "Théorie de Dow",
+   "Weinstein (stades)"
+  ],
+  "sources": [
+   "https://quartr.com/events/asahi-intecc-co-ltd-7747-q1-2027_F3RxYRvx",
+   "https://www2.jpx.co.jp/disc/77470/140120260813519986.pdf",
+   "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260814/20260814520933.pdf",
+   "https://www.gyokaidigest.com/en/companies/asahi-intecc/report/2026-FY",
+   "https://s.kabutan.jp/stocks/7747/",
+   "https://s.kabutan.jp/stocks/7747/historical_prices/daily/",
+   "https://uk.marketscreener.com/quote/stock/ASAHI-INTECC-CO-LTD-6497158/",
+   "https://the-shashi.com/tse/7747/financials/region/",
+   "https://stockanalysis.com/quote/tyo/7747/financials"
+  ],
+  "aVerifier": "T1 2026-2027 lu sur Quartr (résumé du communiqué), le communiqué TDnet lui-même non ouvert ; répartition par région et commentaire sur la Chine du T1 non trouvés. Cours du 17/12 non trouvé, cours du 16/12 (Kabutan) retenu. Plus haut annuel de 4 550 ¥ d'une seule source (Kabutan), plus bas de 2 489 ¥ confirmé par Kabutan et MarketScreener. PER de l'exercice clos en juin 2028 et objectif moyen d'une seule source (MarketScreener). Nouveaux objectifs du plan 2030 (212,5 Md¥ de ventes, 68,0 Md¥ de résultat opérationnel) vus seulement dans un titre d'article. Piotroski non calculé.",
+  "expoGeo": [
+   {
+    "facteur": "Chine",
+    "sens": "mixte",
+    "effet": "Premier marché du groupe et nouvelle usine à Nanning : la croissance y est forte, mais les achats groupés à prix réduits et les tensions entre la Chine et le Japon pèsent sur la visibilité.",
+    "point": "chine-usa"
+   },
+   {
+    "facteur": "Droits de douane",
+    "sens": "negatif",
+    "effet": "Les droits américains renchérissent les coûts cités par la société pour ses ventes aux États-Unis.",
+    "point": "chine-usa"
+   },
+   {
+    "facteur": "Taux",
+    "sens": "mixte",
+    "effet": "Des taux plus hauts aux États-Unis soutiennent le dollar face au yen, favorable aux ventes converties, mais pèsent sur la valorisation d'une valeur chère.",
+    "point": "taux"
+   },
+   {
+    "facteur": "Yen",
+    "sens": "mixte",
+    "effet": "Plus de 85 % des ventes à l'étranger : un yen faible gonfle les bénéfices, un yen fort les réduit et pèse aussi sur la valeur en euros de la ligne.",
+    "point": null
+   }
+  ]
+ },
+ "societe": {
+  "resume": "Asahi Intecc fabrique des fils guides et des cathéters, ces fils métalliques très fins que le cardiologue fait remonter dans une artère du cœur pour franchir un rétrécissement et y poser un stent. Par exemple, quand une artère coronaire est totalement bouchée depuis des mois, les fils guides Asahi sont souvent ceux que choisissent les spécialistes pour passer. Le groupe vend aussi ses composants métalliques à d'autres fabricants de dispositifs médicaux.",
+  "fondee": 1976,
+  "siege": "Seto, préfecture d'Aichi, Japon",
+  "effectifs": 9473,
+  "site": "https://www.asahi-intecc.co.jp",
+  "histoire": [
+   {
+    "annee": 1976,
+    "fait": "Création au Japon, d'abord comme fabricant de fils et câbles métalliques fins pour l'industrie."
+   },
+   {
+    "annee": 2004,
+    "fait": "Entrée en Bourse au Japon."
+   },
+   {
+    "annee": 2025,
+    "fait": "Dépréciation d'environ 9,2 Md¥ sur quatre filiales rachetées en 2018 et 2021 (dont Pathways Medical, AMT, Asahi Surgical Robotics et REV1 Engineering), qui fait chuter le bénéfice net."
+   },
+   {
+    "annee": 2026,
+    "fait": "Exercice record : ventes 145,4 Md¥ (+21,2 %) et résultat opérationnel 45,2 Md¥ (+50,3 %) ; dividende exceptionnel et objectifs du plan 2030 relevés."
+   }
+  ],
+  "modele": "Deux activités : la branche Médical (87 % des ventes) vend sous sa marque des fils guides, cathéters et microcathéters aux hôpitaux via des distributeurs, dont un grand distributeur chinois ; la branche Composants (13 %) fabrique des pièces en fils métalliques pour d'autres fabricants de dispositifs. Chaque intervention consomme des fils jetables, ce qui rend les ventes récurrentes. Le savoir-faire est maîtrisé en interne, de l'étirage du métal au produit fini.",
+  "segments": [
+   {
+    "nom": "Médical",
+    "part": 87.2,
+    "detail": "Fils guides, cathéters de pénétration et microcathéters pour le cœur, les vaisseaux périphériques et le cerveau ; ventes 126,8 Md¥ (+17,6 %) et marge de segment 36,4 % sur l'exercice clos en juin 2026."
+   },
+   {
+    "nom": "Composants (Device)",
+    "part": 12.8,
+    "detail": "Pièces en fils métalliques pour d'autres fabricants, y compris en sous-traitance de cathéters ; ventes 18,6 Md¥ (+52,1 %, avec l'intégration de Nitta Moulds)."
+   }
+  ],
+  "geo": [
+   {
+    "zone": "Chine",
+    "part": 26.1
+   },
+   {
+    "zone": "États-Unis",
+    "part": 22.1
+   },
+   {
+    "zone": "Europe",
+    "part": 19.6
+   },
+   {
+    "zone": "Autres pays",
+    "part": 17.9
+   },
+   {
+    "zone": "Japon",
+    "part": 14.3
+   }
+  ],
+  "clients": "Hôpitaux et cardiologues via des distributeurs ; le distributeur chinois Beijing Jiashi Weizhong a représenté environ 17,8 Md¥ de ventes sur l'exercice clos en juin 2026, soit environ 12 % du total. Fabricants de dispositifs médicaux pour la branche Composants.",
+  "concurrents": [
+   "Abbott",
+   "Boston Scientific",
+   "Terumo",
+   "Medtronic"
+  ],
+  "avantage": "Une technologie de fils métalliques ultrafins difficile à copier et une réputation forte auprès des cardiologues pour les cas difficiles. Ce qui pourrait l'éroder : les achats groupés à prix réduits en Chine, l'arrivée de fabricants chinois locaux et des acquisitions mal choisies.",
+  "dirigeants": [
+   {
+    "nom": "Masahiko Miyata",
+    "role": "Président et directeur général",
+    "depuis": null
+   }
+  ],
+  "actionnariat": "Non vérifié : capital flottant large, avec la famille fondatrice Miyata parmi les actionnaires. 265,3 M d'actions en circulation à fin juin 2026.",
+  "devise": "JPY",
+  "chiffres": [
+   {
+    "annee": "2024",
+    "ca": 107547,
+    "rn": 15808,
+    "margeOp": 20.6,
+    "detteNette": -28956,
+    "dividende": 20.37
+   },
+   {
+    "annee": "2025",
+    "ca": 120025,
+    "rn": 12737,
+    "margeOp": 25.1,
+    "detteNette": -44180,
+    "dividende": 24.23
+   },
+   {
+    "annee": "2026",
+    "ca": 145419,
+    "rn": 32075,
+    "margeOp": 31.1,
+    "detteNette": -57632,
+    "dividende": 48.24
+   },
+   {
+    "annee": "2027e",
+    "ca": 161794,
+    "rn": 37832,
+    "margeOp": 32.2,
+    "detteNette": null,
+    "dividende": 49.91
+   }
+  ],
+  "croire": [
+   "Que les fils guides Asahi restent la référence des cardiologues pour les cas difficiles (artères bouchées depuis longtemps), ce qui protège les prix et la part de marché.",
+   "Que la croissance hors Japon (Chine, États-Unis, Europe) se poursuit à plus de 10 % par an malgré les achats groupés à prix réduits en Chine.",
+   "Que la marge opérationnelle se maintient au-dessus de 30 % malgré la hausse de la recherche, la nouvelle usine de Nanning et les droits de douane américains.",
+   "Que la direction a tiré les leçons des acquisitions ratées dépréciées en 2025 et alloue désormais le capital avec discipline."
+  ],
+  "questions": [
+   "La part de la Chine peut-elle continuer de monter sans dépendre trop d'un seul distributeur ?",
+   "Les nouveaux relais (cathéters, neurologie, sous-traitance pour les fabricants américains) peuvent-ils prendre le relais des fils guides coronaires ?",
+   "Que fera le groupe de sa trésorerie nette : dividendes et rachats, ou nouvelles acquisitions ?"
+  ],
+  "suivi": {
+   "le": "2026-12-17",
+   "bilan": "Les conditions de croissance et de marge tiennent largement au T1 ; la Chine et la discipline d'allocation du capital restent à suivre.",
+   "croire": [
+    {
+     "c": "Que les fils guides Asahi restent la référence des cardiologues pour les cas difficiles (artères bouchées depuis longtemps), ce qui protège les prix et la part de marché.",
+     "etat": "ok",
+     "reponse": "Oui : la branche Médical progresse de 17,6 % sur l'exercice, portée par les fils guides coronaires et les cathéters de pénétration.",
+     "preuve": "Ventes Médical 126,8 Md¥ contre 107,8 Md¥.",
+     "source": "https://www2.jpx.co.jp/disc/77470/140120260813519986.pdf",
+     "prochain": "Résultats du premier semestre (mi-février 2027)"
+    },
+    {
+     "c": "Que la croissance hors Japon (Chine, États-Unis, Europe) se poursuit à plus de 10 % par an malgré les achats groupés à prix réduits en Chine.",
+     "etat": "ok",
+     "reponse": "Oui jusqu'ici : ventes à l'étranger en hausse dans toutes les régions et ventes totales +21,3 % au T1 ; pas de détail régional trouvé pour le T1.",
+     "preuve": "Ventes T1 43,7 Md¥ contre 36,1 Md¥.",
+     "source": "https://quartr.com/events/asahi-intecc-co-ltd-7747-q1-2027_F3RxYRvx",
+     "prochain": "Résultats du premier semestre (mi-février 2027)"
+    },
+    {
+     "c": "Que la marge opérationnelle se maintient au-dessus de 30 % malgré la hausse de la recherche, la nouvelle usine de Nanning et les droits de douane américains.",
+     "etat": "ok",
+     "reponse": "Oui : marge opérationnelle de 31,1 % sur l'exercice et 40,2 % au T1.",
+     "preuve": "Résultat opérationnel T1 17,6 Md¥ pour 43,7 Md¥ de ventes.",
+     "source": "https://quartr.com/events/asahi-intecc-co-ltd-7747-q1-2027_F3RxYRvx",
+     "prochain": "Résultats du premier semestre (mi-février 2027)"
+    },
+    {
+     "c": "Que la direction a tiré les leçons des acquisitions ratées dépréciées en 2025 et alloue désormais le capital avec discipline.",
+     "etat": "watch",
+     "reponse": "Pas de nouvelle grosse acquisition depuis les dépréciations de 2025 ; la direction a privilégié un dividende exceptionnel. Il faudra du temps pour juger.",
+     "preuve": "Dépréciations d'environ 9,2 Md¥ en 2025 ; dividende 48,24 ¥ en 2026.",
+     "source": "https://the-shashi.com/tse/7747/financials/loss/2025-06/",
+     "prochain": "Résultats du premier semestre (mi-février 2027)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "La part de la Chine peut-elle continuer de monter sans dépendre trop d'un seul distributeur ?",
+     "etat": "watch",
+     "reponse": "La Chine est le premier marché (environ 26 % des ventes) et un distributeur y pèse environ 12 % du total.",
+     "preuve": "Chine 38,0 Md¥, distributeur Beijing Jiashi Weizhong 17,8 Md¥ sur l'exercice clos en juin 2026.",
+     "source": "https://www.gyokaidigest.com/en/companies/asahi-intecc/report/2026-FY",
+     "prochain": "Résultats du premier semestre (mi-février 2027)"
+    },
+    {
+     "q": "Les nouveaux relais (cathéters, neurologie, sous-traitance pour les fabricants américains) peuvent-ils prendre le relais des fils guides coronaires ?",
+     "etat": "nc",
+     "reponse": "Signes positifs : branche Composants +52 % (en partie grâce à une acquisition) et cathéters d'athérectomie en sous-traitance cités comme moteurs.",
+     "preuve": "Ventes Composants 18,6 Md¥ contre 12,2 Md¥.",
+     "source": "https://www2.jpx.co.jp/disc/77470/140120260813519986.pdf",
+     "prochain": "Résultats du premier semestre (mi-février 2027)"
+    },
+    {
+     "q": "Que fera le groupe de sa trésorerie nette : dividendes et rachats, ou nouvelles acquisitions ?",
+     "etat": "nc",
+     "reponse": "Dividende prévu de 49,91 ¥ pour l'exercice en cours ; nombre d'actions réduit de 271,6 M à 265,3 M (annulation d'actions autodétenues).",
+     "preuve": "Rapport annuel du 13/08/2026.",
+     "source": "https://www2.jpx.co.jp/disc/77470/140120260813519986.pdf",
+     "prochain": "Résultats du premier semestre (mi-février 2027)"
+    }
+   ]
+  },
+  "sources": [
+   "https://www2.jpx.co.jp/disc/77470/140120260813519986.pdf",
+   "https://www2.jpx.co.jp/disc/77470/140120240813570629.pdf",
+   "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260814/20260814520933.pdf",
+   "https://www.gyokaidigest.com/en/companies/asahi-intecc/report/2026-FY",
+   "https://the-shashi.com/tse/7747/financials/region/",
+   "https://the-shashi.com/tse/7747/financials/loss/2025-06/",
+   "https://stockanalysis.com/quote/tyo/7747/financials"
+  ],
+  "aVerifier": "Exercices clos le 30 juin (2024 = juillet 2023 à juin 2024) ; montants en millions de yens. Chiffres 2024 et 2026 confirmés sur les rapports TDnet, 2025 sur le rapport 2026 (comparatif). margeOp calculée (résultat opérationnel / ventes). detteNette calculée (emprunts à court et long terme moins trésorerie, hors loyers). 2027e = prévision de la société. Date de création 1976 et entrée en Bourse 2004 non vérifiées sur source primaire ; nom et date de prise de fonction du président à confirmer ; effectif (9 473) d'un agrégateur ; actionnariat non vérifié ; concurrents non sourcés.",
+  "verifieLe": "2026-12-17",
+  "corrections": [
+   "Cours mis à jour : 4 125 ¥ au 16/12 contre 3 668 ¥ au 30/10 dans la proposition.",
+   "Capitalisation mise à jour : environ 1 090 Md¥ (973 Md¥ dans la proposition)."
+  ]
+ }
+}

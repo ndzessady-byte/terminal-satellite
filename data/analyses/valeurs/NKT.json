@@ -1,0 +1,416 @@
+{
+ "ticker": "NKT",
+ "nom": "NKT",
+ "pays": "DK",
+ "secteur": "Câbles haute tension",
+ "cours": 780.0,
+ "coursLe": "2026-12-17",
+ "devise": "DKK",
+ "capi": "environ 42 Md DKK (environ 5,6 Md€)",
+ "per26": null,
+ "per27": null,
+ "statut": "intacte",
+ "these": "Un des trois grands fabricants européens de câbles haute tension (avec Prysmian et Nexans), au coeur des interconnexions, de l'éolien en mer et du renforcement des réseaux. Carnet haute tension de 12,4 Md€ fin septembre 2026, soit plus de quatre ans de chiffre d'affaires, marge d'EBITDA opérationnel de 16,1 % sur 9 mois et 471 M€ de trésorerie nette. L'action a perdu environ 30 % depuis son sommet de 1 135 DKK alors que la prévision 2026 a été relevée.",
+ "risque": "Grands projets sous-marins risqués (retards, navire câbleur en maintenance), chiffre d'affaires 2026 en recul organique de 7 %, flux de trésorerie libre négatif pendant la phase d'investissement, et valorisation encore exigeante sur les bénéfices 2026.",
+ "faits": [
+  {
+   "d": "08/12",
+   "t": "BlackRock Investment Management (UK) passe sous 5 % des droits de vote (4,93 %) ; le groupe BlackRock détient 8,99 % au total."
+  },
+  {
+   "d": "19/11",
+   "t": "T3 2026 : CA 673 M€ aux prix standard des métaux (-7 % en organique, attendu 721 M€), EBITDA opérationnel 111 M€ (marge 16,6 %), flux de trésorerie libre -127 M€."
+  },
+  {
+   "d": "19/11",
+   "t": "Prévision 2026 maintenue (CA 2,65 à 2,75 Md€, EBITDA opérationnel 400 à 430 M€), NKT visant désormais le haut de la fourchette ; carnet haute tension 12,4 Md€ hors cinq accords-cadres TenneT de plus de 2,5 Md€."
+  },
+  {
+   "d": "21/10",
+   "t": "Inauguration de l'usine agrandie au Portugal (moyenne tension), petite contribution attendue au T4."
+  }
+ ],
+ "pub": null,
+ "pubLabel": "Résultats annuels 2026 (fin février 2027, date non confirmée)",
+ "src": "https://www.inderes.dk/releases/nkt-as-interim-report-q1-q3-2026-continued-solid-financial-and-operational-execution",
+ "notes": "Clôture du 17/12 à 780,00 DKK (+2,77 %, Nordnet), après 759,00 DKK le 16/12 (De Belegger). Capitalisation calculée sur 53,72 millions d'actions. PER 2026 et 2027 laissés vides : une seule source (MarketScreener, octobre). Couronne arrimée à l'euro ; NKT publie en euros. Éligible PEA (société danoise).",
+ "yahoo": "NKT.CO",
+ "compte": "PEA",
+ "histo": [],
+ "perf": {},
+ "analyse": {
+  "majLe": "2026-12-17",
+  "revueLe": "2026-12-17",
+  "veilleLe": "2026-12-17",
+  "verdict": "NKT est un acteur clé d'un marché en pénurie de capacités : le carnet haute tension de 12,4 Md€ assure plusieurs années d'activité et la rentabilité progresse (marge d'EBITDA de 16,6 % au T3 contre 16,4 %). Le T3 a pourtant déçu sur le chiffre d'affaires et la trésorerie à cause du calendrier des projets, et le carnet a légèrement reculé faute de grosse commande au trimestre. Après une baisse d'environ 30 % depuis le sommet, la valorisation est redevenue plus raisonnable (environ 12 fois l'EBITDA 2026 attendu, en valeur d'entreprise), mais reste dépendante de la bonne exécution de 2027.",
+  "conviction": "moyenne",
+  "revisions": "La société a relevé sa prévision d'EBITDA en août (de 360 à 410 M€ à 400 à 430 M€) puis vise le haut de la fourchette depuis le 19/11, en ligne avec le consensus (environ 424 M€ selon HC Andersen Capital). Le chiffre d'affaires du T3 est ressorti nettement sous le consensus (673 contre 721 M€). En octobre, avis partagés : Bank of America (achat, 1 100 DKK), Danske Bank (achat, 1 100 DKK), Barclays (neutre, 955 DKK), Kepler Cheuvreux (conserver, 895 DKK) ; objectifs non mis à jour depuis le T3.",
+  "fonda": {
+   "score": 6.5,
+   "justif": "Position de premier plan sur un marché structurellement porteur, rentabilité en hausse et bilan en trésorerie nette ; en face, un cycle d'investissement lourd, un flux de trésorerie libre négatif, une croissance 2026 en recul et une valorisation qui suppose la réussite du plan 2030.",
+   "qualite": "Marge d'EBITDA opérationnel (prix standard des métaux) : 13,2 % en 2023, 13,8 % en 2024, 14,3 % en 2025, 16,1 % sur 9 mois 2026. Marge Transmission de 19,5 % au T3. Ambition 2030 : rendement du capital employé supérieur à 22 %. L'avantage concurrentiel (Buffett) tient au savoir-faire rare des câbles HVDC 525 kV, aux usines et navires câbliers que peu d'acteurs possèdent, et aux relations de long terme avec les gestionnaires de réseau (TenneT, National Grid, Amprion). Le pouvoir de prix est fort tant que les capacités restent saturées.",
+   "croissance": "CA aux prix standard des métaux : 1 927 M€ (2023), 2 489 M€ (2024), 2 722 M€ (2025), puis 2 650 à 2 750 M€ prévus en 2026 (recul organique de 7 % sur 9 mois, effet de calendrier des projets). EBITDA opérationnel : 255, 344, 390 M€, puis 400 à 430 M€ en 2026 (haut de fourchette visé). Ambition 2030 : croissance organique supérieure à 7 %/an de 2024 à 2030 et EBITDA supérieur à 900 M€. Au sens de Lynch : croissance rapide mais cyclique, liée aux grands projets.",
+   "bilan": "Solide au sens de Graham : trésorerie nette de 963 M€ fin 2025, ramenée à 471 M€ fin septembre 2026 par les investissements (145 M€ au T3) et le besoin en fonds de roulement (paiements d'étapes décalés). Politique : dette nette sur EBITDA inférieure à 0. Émission d'obligations hybrides vertes en mai 2026.",
+   "valo": "Valeur d'entreprise calculée d'environ 5,15 Md€ (capitalisation d'environ 5,6 Md€ moins 0,47 Md€ de trésorerie nette), soit environ 12 fois l'EBITDA 2026 prévu en haut de fourchette. PER sur les 12 derniers mois d'environ 20 (Nordnet et De Belegger). Le consensus d'octobre (une seule source, MarketScreener) donnait un bénéfice net de 213 M€ en 2026 et 299 M€ en 2027, soit un PER d'environ 26 puis 19 au cours actuel : non retenu faute de recoupement.",
+   "peg": null,
+   "piotroski": null,
+   "greenblatt": "Rendement bénéficiaire faible : EBIT 2025 de 257 M€ pour une valeur d'entreprise d'environ 5,15 Md€, soit environ 5 %. Le rendement du capital est appelé à monter (cible 2030 supérieure à 22 %) mais il est encore dilué par les usines en construction. Profil peu favorable sur la formule magique aujourd'hui."
+  },
+  "tech": {
+   "cours": 780.0,
+   "coursLe": "2026-12-17",
+   "mm50": null,
+   "mm200": null,
+   "rsi14": null,
+   "haut52": 1135.0,
+   "bas52": null,
+   "support": 710,
+   "resistance": 870,
+   "tendance": "baissiere",
+   "stade": 4,
+   "lecture": "Cours de 780 DKK, environ 31 % sous le plus haut sur un an (1 135 DKK, confirmé par deux sources). Le titre a perdu environ 13 % sur les trois mois précédant le 19/11 et oscille depuis entre 710 et 800 DKK ; le rebond de +2,8 % du 17/12 ne suffit pas à inverser la tendance. Support vers 710 DKK (plus bas annuel selon une source), résistance vers 870 DKK (niveau de mi-octobre). Moyennes mobiles non disponibles.",
+   "source": "https://www.nordnet.dk/aktier/kurser/nkt-xcse"
+  },
+  "actu": [
+   {
+    "d": "19/11",
+    "fait": "Résultats du T3 sous le consensus (CA 673 contre 721 M€, EBITDA 111 contre 116 M€), mais marge Transmission record à 19,5 % et prévision annuelle visée en haut de fourchette.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Le retard vient du calendrier des projets et de la maintenance du navire NKT Victoria, pas d'une perte de rentabilité ; il faudra un T4 d'au moins 710 M€ pour tenir l'année."
+   },
+   {
+    "d": "19/11",
+    "fait": "Carnet haute tension en baisse à 12,4 Md€ contre 13,0 Md€ fin juin, hors cinq accords-cadres TenneT de plus de 2,5 Md€.",
+    "impact": "negatif",
+    "horizon": "moyen",
+    "lecture": "Le carnet se consomme plus vite qu'il ne se remplit ; la conversion des accords TenneT en commandes fermes est le point clé de 2027."
+   },
+   {
+    "d": "29/09",
+    "fait": "Journée investisseurs à Karlskrona : stratégie confirmée, Karlskrona agrandie opérationnelle au T2 2027 (un peu en avance), priorités de capital annoncées dont un dividende minimum de 20 % du bénéfice net ajusté.",
+    "impact": "positif",
+    "horizon": "long",
+    "lecture": "Retour prévu d'un dividende et discipline de bilan : NKT passe d'une phase de construction à une phase de récolte à partir de 2027."
+   },
+   {
+    "d": "08/12",
+    "fait": "BlackRock Investment Management (UK) repasse sous 5 % des droits de vote, le groupe BlackRock gardant 8,99 % au total.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Simple ajustement de position d'un grand fonds, sans signal sur l'activité."
+   }
+  ],
+  "scenarios": [
+   {
+    "horizon": "2 mois",
+    "unite": "DKK",
+    "bas": 700,
+    "central": 790,
+    "haut": 880,
+    "hypotheses": "Pas de publication prévue avant les résultats annuels de fin février 2027 (date non confirmée). Central : consolidation entre 740 et 830 DKK. Bas : nouveau test du plus bas annuel vers 700 DKK avec la hausse des taux et la faiblesse des valeurs liées à l'IA. Haut : annonce de commandes fermes TenneT ou grand projet, retour vers 870 à 880 DKK."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "DKK",
+    "bas": 620,
+    "central": 880,
+    "haut": 1100,
+    "hypotheses": "Objectifs des analystes d'octobre entre 895 et 1 100 DKK. Central : bénéfice 2027 d'environ 300 M€ (environ 41 DKK par action) valorisé environ 21 fois. Bas : retards de projets ou prévision 2027 décevante, PER vers 15. Haut : rebond de croissance en 2027, conversion des accords TenneT et retour vers les objectifs les plus élevés."
+   },
+   {
+    "horizon": "5 ans",
+    "unite": "%/an",
+    "bas": -8,
+    "central": 6,
+    "haut": 14,
+    "hypotheses": "Central : bénéfice par action +13 %/an (l'EBITDA va de 0,42 à environ 0,8 Md€) mais PER ramené de 26 à 18 (environ -7 %/an) et petit dividende (0,5 %) = environ 6 %/an. Bas : surcapacités avec l'arrivée de fabricants asiatiques, marges en baisse, BPA +4 %/an et PER 14 = environ -8 %/an. Haut : ambition 2030 atteinte (EBITDA plus de 900 M€), BPA +18 %/an et PER 22 = environ 14 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 0,
+    "central": 7,
+    "haut": 12,
+    "hypotheses": "Le besoin de réseaux électriques en Europe s'étale sur plusieurs décennies (électrification, éolien en mer, interconnexions). Central : BPA +8 %/an après 2030, PER vers 16, dividende 1 %. Bas : le marché devient une industrie banalisée et cyclique, rendement nul. Haut : NKT garde une position d'oligopole sur le HVDC, BPA +11 %/an."
+   }
+  ],
+  "zones": {
+   "interet": "700 à 760 DKK : zone du plus bas annuel et des clôtures de mi-décembre ; la valeur d'entreprise y ressortirait à environ 11 à 12 fois l'EBITDA 2026 prévu.",
+   "invalidation": "Prévision 2026 ou 2027 abaissée, carnet haute tension sous 10 Md€ sans conversion des accords TenneT, ou clôture durable sous 690 DKK.",
+   "sortie": [
+    "Marge d'EBITDA opérationnel qui repasse sous 13 % sur un an",
+    "Perte ou dépréciation importante sur un grand projet sous-marin",
+    "Retour à une dette nette positive avant la fin du programme d'investissement"
+   ],
+   "catalyseurs": [
+    "Fin février 2027 (date non confirmée) : résultats annuels 2026 et prévision 2027",
+    "Conversion des accords-cadres TenneT (plus de 2,5 Md€) en commandes fermes",
+    "T2 2027 : démarrage commercial de l'usine agrandie de Karlskrona",
+    "2027 : capacité supplémentaire à Cologne et second navire câbleur"
+   ]
+  },
+  "cadres": [
+   "Buffett (qualité, avantage concurrentiel)",
+   "Fisher (direction, capacités)",
+   "Lynch (croissance cyclique)",
+   "Graham (solidité du bilan)",
+   "Greenblatt (formule magique)",
+   "Théorie de Dow",
+   "Weinstein (stades)"
+  ],
+  "sources": [
+   "https://www.inderes.dk/releases/nkt-as-interim-report-q1-q3-2026-continued-solid-financial-and-operational-execution",
+   "https://www.securities.io/nkt-expects-upper-end-ebitda-despite-7-organic-revenue-decline/",
+   "https://www.inderes.dk/analyst-comments/hca-red-flag-nkt-skuffer-i-kvartalet-men-venter-nu-den-ovre-ende-af-prognosen-ai",
+   "https://tools.prnewswire.com/en-us/live/20813/release/20260225EN95390",
+   "https://investors.nkt.com/files/Main/23044/4312549/nkt-annual-report-2025.pdf",
+   "https://www.inderes.dk/releases/nkt-reaffirms-strategic-direction-and-presents-capital-allocation-priorities-at-investor-day-2026",
+   "https://investors.nkt.com/company-announcements/2025/nkt-launches-new-strategy-medium-term-financial-ambitions-for-2030-and-updates-to-the-organisation/",
+   "https://investors.nkt.com/company-announcements/2026/annual-general-meeting-2026-of-nkt-as/",
+   "https://www.inderes.dk/releases/nkt-notification-of-major-shareholding-8",
+   "https://mfn.se/all/a/nkt/nkt-udnaevner-michael-yong-som-cfo-5fbafff6",
+   "https://www.nkt.com/news-press-releases/nkt-signs-record-order-for-power-cable-project-eastern-green-link-3-reinforcing-the-uk-power-grid",
+   "https://mfn.se/all/a/nkt",
+   "https://www.nordnet.dk/aktier/kurser/nkt-xcse",
+   "https://www.debelegger.nl/en/stock/NKT.CO",
+   "https://www.marketscreener.com/quote/stock/NKT-A-S-1412976/"
+  ],
+  "aVerifier": "PER 2026 et 2027, consensus de bénéfice net et objectifs d'analystes : une seule source (MarketScreener, octobre 2026), non recoupés et antérieurs au T3. Plus bas sur 52 semaines : 710,50 DKK selon De Belegger, 697 DKK selon MarketScreener (fenêtres différentes), laissé vide. Date des résultats annuels 2026 non publiée. Moyennes mobiles et RSI non disponibles. Prises de commandes du T3 non publiées dans les sources consultées. Effet du cuivre (arrêté à des prix standard) non chiffré.",
+  "expoGeo": [
+   {
+    "facteur": "Métaux (cuivre, aluminium)",
+    "sens": "mixte",
+    "effet": "Les variations du cuivre sont largement répercutées aux clients, mais elles gonflent ou dégonflent le chiffre d'affaires publié et le besoin en fonds de roulement.",
+    "point": "metaux"
+   },
+   {
+    "facteur": "Taux",
+    "sens": "mixte",
+    "effet": "La trésorerie nette rapporte plus, mais des taux plus hauts renchérissent le financement des grands projets de réseau des clients.",
+    "point": "taux"
+   },
+   {
+    "facteur": "Sécurité énergétique européenne",
+    "sens": "positif",
+    "effet": "Interconnexions et éolien en mer sont des priorités politiques qui soutiennent la demande de câbles.",
+    "point": null
+   },
+   {
+    "facteur": "Concurrence asiatique",
+    "sens": "negatif",
+    "effet": "L'arrivée de fabricants chinois et coréens sur les appels d'offres européens pourrait peser sur les prix.",
+    "point": null
+   }
+  ]
+ },
+ "societe": {
+  "resume": "NKT est un fabricant danois de câbles électriques, surtout de câbles à haute tension, terrestres et sous-marins, qui transportent l'électricité sur de longues distances. Concrètement, quand un parc éolien en mer du Nord doit envoyer son courant vers la côte, ou quand l'Écosse et l'Angleterre veulent relier leurs réseaux (projet Eastern Green Link 3), NKT fabrique et pose le câble. Le groupe vend aussi des câbles moyenne et basse tension et des accessoires (jonctions, terminaisons).",
+  "fondee": 1891,
+  "siege": "Brøndby, Danemark",
+  "effectifs": 6154,
+  "site": "https://www.nkt.com",
+  "histoire": [
+   {
+    "annee": 1891,
+    "fait": "Création au Danemark sous le nom de Nordiske Kabel- og Traadfabriker."
+   },
+   {
+    "annee": 2017,
+    "fait": "Rachat de l'activité câbles haute tension d'ABB (usine de Karlskrona en Suède), qui fait de NKT un leader européen du HVDC."
+   },
+   {
+    "annee": 2025,
+    "fait": "Record d'EBITDA opérationnel (390 M€) et lancement d'une stratégie à horizon 2030 (EBITDA de plus de 900 M€)."
+   },
+   {
+    "annee": 2026,
+    "fait": "Plus grosse commande de son histoire (Eastern Green Link 3 au Royaume-Uni, mars), nouveau directeur financier (Michael Yong, avril) et journée investisseurs à Karlskrona (septembre)."
+   }
+  ],
+  "modele": "NKT gagne de grands contrats pluriannuels clés en main (fabrication, transport et pose du câble) auprès des gestionnaires de réseau, payés par étapes ; l'activité Distribution vend des volumes récurrents de câbles moyenne et basse tension. Le prix du métal est en grande partie répercuté au client, c'est pourquoi la société publie son chiffre d'affaires aux prix standard des métaux. Le pouvoir de prix vient de la rareté des capacités (usines, navires câbliers) face à la demande.",
+  "segments": [
+   {
+    "nom": "Transmission (haute tension)",
+    "part": 53,
+    "detail": "Câbles haute tension terrestres et sous-marins, HVDC ; 357 M€ au T3 2026, marge d'EBITDA 19,5 %. Part calculée sur le T3 2026."
+   },
+   {
+    "nom": "Distribution",
+    "part": 34,
+    "detail": "Câbles moyenne et basse tension pour les réseaux et le bâtiment ; 226 M€ au T3 2026 (+9 % en organique), marge 10,6 %."
+   },
+   {
+    "nom": "Grid Solutions & Accessories",
+    "part": 13,
+    "detail": "Accessoires et services ; part déduite par différence (environ 90 M€ au T3), EBITDA de 21 M€."
+   }
+  ],
+  "geo": [
+   {
+    "zone": "Europe (Allemagne, Royaume-Uni, pays nordiques, Pays-Bas)",
+    "part": null
+   },
+   {
+    "zone": "Amérique du Nord",
+    "part": null
+   }
+  ],
+  "clients": "Gestionnaires de réseau de transport d'électricité (TenneT, National Grid et SSEN Transmission, Amprion, Hamburger Energienetze), développeurs d'éolien en mer et de data centers, distributeurs d'électricité et grossistes en matériel électrique.",
+  "concurrents": [
+   "Prysmian",
+   "Nexans",
+   "LS Cable",
+   "Sumitomo Electric",
+   "Fabricants chinois (Orient Cable, ZTT)"
+  ],
+  "avantage": "Un oligopole de fait sur les câbles HVDC : seuls quelques groupes savent fabriquer et poser ces câbles, avec des usines et des navires spécialisés qui demandent des années et des milliards d'investissement. Ce qui pourrait l'éroder : l'arrivée de concurrents asiatiques, des surcapacités après la vague d'investissements du secteur, ou un incident grave sur un projet.",
+  "dirigeants": [
+   {
+    "nom": "Claes Westerlind",
+    "role": "Président et directeur général",
+    "depuis": null
+   },
+   {
+    "nom": "Michael Yong",
+    "role": "Directeur financier",
+    "depuis": 2026
+   },
+   {
+    "nom": "Jens Due Olsen",
+    "role": "Président du conseil d'administration",
+    "depuis": null
+   }
+  ],
+  "actionnariat": "Capital dispersé, détenu surtout par des fonds ; le groupe BlackRock déclare 8,99 % au total (décembre 2026). Pas d'actionnaire de contrôle connu.",
+  "devise": "EUR",
+  "devDividende": "DKK",
+  "chiffres": [
+   {
+    "annee": "2023",
+    "ca": 1927,
+    "rn": 124,
+    "margeOp": 8.6,
+    "detteNette": -671,
+    "dividende": null
+   },
+   {
+    "annee": "2024",
+    "ca": 2489,
+    "rn": 337,
+    "margeOp": 9.6,
+    "detteNette": -1280,
+    "dividende": null
+   },
+   {
+    "annee": "2025",
+    "ca": 2722,
+    "rn": 275,
+    "margeOp": 9.4,
+    "detteNette": -963,
+    "dividende": 0
+   },
+   {
+    "annee": "2026e",
+    "ca": 2700,
+    "rn": null,
+    "margeOp": null,
+    "detteNette": null,
+    "dividende": null
+   }
+  ],
+  "croire": [
+   "Que la demande européenne de câbles haute tension (interconnexions, éolien en mer, renforcement des réseaux) reste assez forte pour remplir les nouvelles capacités de Karlskrona et Cologne à des prix rentables.",
+   "Que NKT exécute son carnet de grands projets sans dérapage majeur de coûts ou de délais (usines, navires câbliers, pose en mer).",
+   "Que la marge d'EBITDA opérationnel continue de progresser vers l'ambition 2030 (plus de 900 M€ d'EBITDA, rendement du capital employé supérieur à 22 %).",
+   "Que le bilan reste en trésorerie nette malgré le programme d'investissement d'environ 2 Md€."
+  ],
+  "questions": [
+   "Les cinq accords-cadres TenneT (plus de 2,5 Md€) se transforment-ils en commandes fermes, et à quel rythme le carnet se reconstitue-t-il ?",
+   "Le recul du chiffre d'affaires de 2026 (-7 % en organique) n'est-il qu'un effet de calendrier des projets, avec un rebond en 2027 ?",
+   "La concurrence (Prysmian, Nexans, nouveaux entrants asiatiques) pèse-t-elle sur les prix des prochains appels d'offres ?"
+  ],
+  "suivi": {
+   "le": "2026-12-17",
+   "bilan": "3 conditions sur 4 tiennent (demande, marge, bilan) ; l'exécution est à surveiller après un T3 freiné par le calendrier des projets et la maintenance d'un navire.",
+   "croire": [
+    {
+     "c": "Que la demande européenne de câbles haute tension (interconnexions, éolien en mer, renforcement des réseaux) reste assez forte pour remplir les nouvelles capacités de Karlskrona et Cologne à des prix rentables.",
+     "etat": "ok",
+     "reponse": "Oui : carnet de 12,4 Md€ plus des accords-cadres TenneT de plus de 2,5 Md€, nouvelles commandes allemandes en octobre.",
+     "preuve": "Carnet haute tension 12,4 Md€ au 30/09/2026 ; trois projets Hamburger Energienetze le 08/10.",
+     "source": "https://www.inderes.dk/releases/nkt-as-interim-report-q1-q3-2026-continued-solid-financial-and-operational-execution",
+     "prochain": "Résultats annuels fin février 2027"
+    },
+    {
+     "c": "Que NKT exécute son carnet de grands projets sans dérapage majeur de coûts ou de délais (usines, navires câbliers, pose en mer).",
+     "etat": "watch",
+     "reponse": "Partiellement : chiffre d'affaires Transmission en baisse de 17 % au T3 (calendrier des projets, maintenance du navire NKT Victoria) et paiements d'étapes décalés.",
+     "preuve": "Transmission 357 M€ contre 430 M€ ; flux de trésorerie libre -127 M€ au T3.",
+     "source": "https://www.securities.io/nkt-expects-upper-end-ebitda-despite-7-organic-revenue-decline/",
+     "prochain": "Résultats annuels fin février 2027"
+    },
+    {
+     "c": "Que la marge d'EBITDA opérationnel continue de progresser vers l'ambition 2030 (plus de 900 M€ d'EBITDA, rendement du capital employé supérieur à 22 %).",
+     "etat": "ok",
+     "reponse": "Oui : marge d'EBITDA opérationnel de 16,6 % au T3 et 16,1 % sur 9 mois, contre 14,3 % sur 2025.",
+     "preuve": "EBITDA opérationnel 111 M€ au T3, 312 M€ sur 9 mois.",
+     "source": "https://www.inderes.dk/releases/nkt-as-interim-report-q1-q3-2026-continued-solid-financial-and-operational-execution",
+     "prochain": "Résultats annuels fin février 2027"
+    },
+    {
+     "c": "Que le bilan reste en trésorerie nette malgré le programme d'investissement d'environ 2 Md€.",
+     "etat": "ok",
+     "reponse": "Oui, mais la marge se réduit : trésorerie nette de 471 M€ fin septembre contre 963 M€ fin 2025.",
+     "preuve": "Dette nette portant intérêt -471 M€ au 30/09/2026.",
+     "source": "https://www.inderes.dk/releases/nkt-as-interim-report-q1-q3-2026-continued-solid-financial-and-operational-execution",
+     "prochain": "Résultats annuels fin février 2027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Les cinq accords-cadres TenneT (plus de 2,5 Md€) se transforment-ils en commandes fermes, et à quel rythme le carnet se reconstitue-t-il ?",
+     "etat": "nc",
+     "reponse": "Pas encore : les accords TenneT restent hors carnet et le carnet a reculé de 0,6 Md€ au T3.",
+     "preuve": "Carnet 12,4 Md€ contre 13,0 Md€ fin juin.",
+     "source": "https://www.inderes.dk/releases/nkt-as-interim-report-q1-q3-2026-continued-solid-financial-and-operational-execution",
+     "prochain": "Résultats annuels fin février 2027"
+    },
+    {
+     "q": "Le recul du chiffre d'affaires de 2026 (-7 % en organique) n'est-il qu'un effet de calendrier des projets, avec un rebond en 2027 ?",
+     "etat": "watch",
+     "reponse": "La société parle d'effets de calendrier et maintient sa prévision ; un T4 d'au moins 710 M€ est nécessaire.",
+     "preuve": "CA 9 mois 1 940 M€ (-7 % organique), prévision annuelle 2,65 à 2,75 Md€.",
+     "source": "https://www.inderes.dk/analyst-comments/hca-red-flag-nkt-skuffer-i-kvartalet-men-venter-nu-den-ovre-ende-af-prognosen-ai",
+     "prochain": "Résultats annuels fin février 2027"
+    },
+    {
+     "q": "La concurrence (Prysmian, Nexans, nouveaux entrants asiatiques) pèse-t-elle sur les prix des prochains appels d'offres ?",
+     "etat": "nc",
+     "reponse": "Pas d'élément chiffré dans les publications : la marge Transmission record (19,5 %) ne montre pas encore de pression sur les prix.",
+     "preuve": "Marge Transmission 19,5 % au T3 contre 16,5 %.",
+     "source": "https://www.securities.io/nkt-expects-upper-end-ebitda-despite-7-organic-revenue-decline/",
+     "prochain": "Prochains appels d'offres TenneT et britanniques"
+    }
+   ]
+  },
+  "sources": [
+   "https://tools.prnewswire.com/en-us/live/20813/release/20260225EN95390",
+   "https://investors.nkt.com/files/Main/23044/4312549/nkt-annual-report-2025.pdf",
+   "https://www.inderes.dk/releases/nkt-as-interim-report-q1-q3-2026-continued-solid-financial-and-operational-execution",
+   "https://www.inderes.dk/releases/nkt-reaffirms-strategic-direction-and-presents-capital-allocation-priorities-at-investor-day-2026",
+   "https://investors.nkt.com/company-announcements/2025/nkt-launches-new-strategy-medium-term-financial-ambitions-for-2030-and-updates-to-the-organisation/",
+   "https://investors.nkt.com/company-announcements/2026/annual-general-meeting-2026-of-nkt-as/",
+   "https://mfn.se/all/a/nkt/nkt-udnaevner-michael-yong-som-cfo-5fbafff6",
+   "https://www.nkt.com/news-press-releases/nkt-signs-record-order-for-power-cable-project-eastern-green-link-3-reinforcing-the-uk-power-grid",
+   "https://mfn.se/all/a/nkt/nkt-indgar-toneangivende-kobberaftale-pa-seks-mia-euro-med-kghm-98da6c4c",
+   "https://www.inderes.dk/releases/nkt-notification-of-major-shareholding-8"
+  ],
+  "aVerifier": "Chiffre d'affaires aux prix standard des métaux (le CA aux prix de marché est plus élevé : 3 565 M€ en 2025). Résultat net = résultat total du groupe (part attribuable aux actionnaires hors porteurs d'hybrides non trouvée). Marge opérationnelle = EBIT / CA aux prix standard (calcul). Dividendes 2023 et 2024 non vérifiés (aucun dividende pour 2025, voté le 25/03/2026). Effectif = moyenne 2025 (activités poursuivies). Répartition géographique non trouvée. Date d'arrivée de Claes Westerlind et de Jens Due Olsen non vérifiée. Concurrents non sourcés.",
+  "verifieLe": "2026-12-17",
+  "corrections": [
+   "Proposition d'octobre : trésorerie nette 591 M€ (fin juin) mise à jour à 471 M€ (fin septembre) ; carnet 13 Md€ mis à jour à 12,4 Md€.",
+   "Cours 880,50 DKK (30/09) mis à jour à 780,00 DKK (17/12)."
+  ]
+ }
+}

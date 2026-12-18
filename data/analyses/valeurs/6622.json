@@ -1,0 +1,425 @@
+{
+ "ticker": "6622",
+ "nom": "Daihen",
+ "pays": "JP",
+ "secteur": "Transformateurs, stockage d'énergie, robots de soudage, alimentation pour semi-conducteurs",
+ "cours": 2325.0,
+ "coursLe": "2026-12-17",
+ "devise": "JPY",
+ "capi": "environ 289,5 Md¥",
+ "per26": 13.7,
+ "per27": null,
+ "statut": "intacte",
+ "these": "Trois thèmes en un : transformateurs et batteries de stockage pour les réseaux électriques japonais, alimentations haute fréquence pour les équipements de fabrication de puces (portées par l'IA) et robots de soudage et de manutention. Premier semestre record (ventes +19,8 %, résultat opérationnel +60 %, commandes +43,2 %) et prévision annuelle relevée le 29/10 à 300 Md¥ de ventes et 30 Md¥ de résultat opérationnel, soit 10 % de marge. Environ 13,7 fois le bénéfice prévu par la société, après une forte baisse du cours depuis le sommet de mai.",
+ "risque": "Cyclicité des investissements dans les semi-conducteurs (environ un tiers des ventes via Material Processing), cours très volatil (de 3 958 ¥ en mai à environ 1 634 ¥ en novembre), dette nette d'environ 48 Md¥, et dépendance au marché japonais des réseaux.",
+ "faits": [
+  {
+   "d": "27/11",
+   "t": "Réunion de présentation de la stratégie de croissance de l'activité robots industriels."
+  },
+  {
+   "d": "19/11",
+   "t": "Réunion de résultats : le stockage d'énergie pour les réseaux passerait de 9,3 Md¥ de ventes en 2025 à 35 Md¥ sur l'exercice, capacité de batteries multipliée par environ 4 ; capacité de transformateurs ultra haute tension doublée d'ici 2029."
+  },
+  {
+   "d": "05/11",
+   "t": "Premier semestre record : ventes 126,1 Md¥ (+19,8 %), résultat opérationnel 11,1 Md¥ (+60 %), commandes 181,3 Md¥ (+43,2 %), trésorerie d'exploitation 11,2 Md¥ contre 4,2 Md¥."
+  },
+  {
+   "d": "29/10",
+   "t": "Prévision annuelle relevée : ventes 280 à 300 Md¥, résultat opérationnel 25 à 30 Md¥, bénéfice net 16,5 à 20 Md¥ ; dividende de fin d'exercice relevé à 30 ¥ (après division par 5)."
+  }
+ ],
+ "pub": null,
+ "pubLabel": "Résultats sur 9 mois (début février 2027, date non confirmée)",
+ "src": "https://www.daihen.co.jp/ir/summary_pdf/2026_1105_kessan.pdf",
+ "notes": "Clôture du 17/12 à 2 325 ¥ (+3,66 %, Kabutan et Yahoo Finance Japon). Cours après division des actions par 5 au 01/10/2026. PER calculé sur le BPA prévu par la société (169,42 ¥), recoupé par Kabutan (13,7). Exercice clos fin mars : « 2026e » dans les chiffres = exercice clos en mars 2027. Dette nette calculée (emprunts moins trésorerie, hors locations).",
+ "yahoo": "6622.T",
+ "compte": "CTO",
+ "histo": [],
+ "perf": {},
+ "analyse": {
+  "majLe": "2026-12-17",
+  "revueLe": "2026-12-17",
+  "veilleLe": "2026-12-17",
+  "verdict": "Daihen vit son meilleur exercice : prévision relevée de 20 % sur le résultat opérationnel, commandes en hausse de 43 % et objectifs du plan moyen terme dépassés un an en avance. Le marché ne lui accorde pourtant qu'environ 13,7 fois les bénéfices prévus, parce qu'une bonne part de la croissance vient des semi-conducteurs, dont il craint le retournement après la vente des valeurs liées à l'IA de novembre. La trésorerie d'exploitation s'est redressée, ce qui lève le principal doute de l'été ; le risque reste la volatilité et le cycle.",
+  "conviction": "moyenne",
+  "revisions": "Hausse nette des estimations de la société : le 29/10, ventes relevées de 280 à 300 Md¥, résultat opérationnel de 25 à 30 Md¥ et bénéfice net de 16,5 à 20 Md¥ (BPA de 139,79 à 169,42 ¥), confirmées le 05/11. Par division, le résultat opérationnel prévu passe de 14,1 à 18,5 Md¥ (Energy Management), de 2,0 à 4,5 Md¥ (Factory Automation) et de 7,4 à 12,5 Md¥ (Material Processing), comparé à l'exercice précédent. Consensus des analystes non trouvé.",
+  "fonda": {
+   "score": 7,
+   "justif": "Croissance forte et diversifiée, marge en nette amélioration, valorisation modérée et rendement aux actionnaires en hausse ; en face, cyclicité des semi-conducteurs, bilan modestement endetté et historique de rentabilité moyenne.",
+   "qualite": "Marge opérationnelle : 8,0 % (exercice clos en mars 2024), 7,1 % (2025), 7,9 % (2026), 10,0 % prévus pour l'exercice en cours et 8,8 % au premier semestre. ROE : 13,3 %, 8,8 %, 9,7 %, puis 12,4 % prévus (objectif du plan : 12 % ou plus). Avantage (Buffett, Fisher) : plus d'un siècle de savoir-faire dans les transformateurs, filiales communes historiques avec les compagnies d'électricité régionales (Shikoku, Kyushu), position reconnue dans les alimentations haute fréquence pour la gravure et le dépôt des puces, et robots de soudage.",
+   "croissance": "Ventes : 188,6 Md¥ (mars 2024), 226,4 Md¥ (2025), 237,7 Md¥ (2026), 300 Md¥ prévus (+26,2 %). Résultat opérationnel : 15,1, 16,2, 18,8 puis 30 Md¥ prévus (+59,8 %). Commandes du semestre +43,2 % (Energy Management 97,3 Md¥, Material Processing 60,0 Md¥, Factory Automation 23,9 Md¥). Au sens de Lynch : cyclique en phase de croissance.",
+   "bilan": "Correct au sens de Graham : ratio de fonds propres de 49,1 % au 30/09/2026. Dette nette calculée d'environ 47,8 Md¥ (emprunts de 78,5 Md¥ moins 30,7 Md¥ de trésorerie), en légère baisse sur six mois, soit environ 1,6 fois le résultat opérationnel prévu. Trésorerie d'exploitation du semestre de 11,2 Md¥ contre 4,2 Md¥, après un exercice 2026 plombé par les stocks (4,9 Md¥ contre 24,0 Md¥).",
+   "valo": "PER de 13,7 sur le bénéfice prévu par la société (Kabutan ; 13,5 selon Traders Web), PBR de 1,7, rendement du dividende d'environ 2,2 % (51 ¥ par action prévus après division). Pas de consensus d'analystes recoupé ni de comparaison chiffrée avec les pairs (Hitachi Energy, Meidensha, Fuji Electric, MKS, Advanced Energy).",
+   "peg": null,
+   "piotroski": null,
+   "greenblatt": "Rendement bénéficiaire calculé d'environ 8,5 % (résultat opérationnel prévu de 30 Md¥ pour une valeur d'entreprise d'environ 350 Md¥, capitalisation plus dette nette et intérêts minoritaires estimés). Rendement du capital non calculé. Profil plutôt favorable sur la formule magique."
+  },
+  "tech": {
+   "cours": 2325.0,
+   "coursLe": "2026-12-17",
+   "mm50": null,
+   "mm200": null,
+   "rsi14": null,
+   "haut52": 3958.0,
+   "bas52": null,
+   "support": 1980,
+   "resistance": 2650,
+   "tendance": "neutre",
+   "stade": 4,
+   "lecture": "Cours de 2 325 ¥, environ 41 % sous le sommet du 12/05/2026 (3 958 ¥, confirmé par Kabutan et Yahoo Finance Japon). Après une baisse continue de juin à novembre (creux vers 1 634 ¥ la semaine du 06/11 selon Kabutan, en pleine vente des valeurs liées à l'IA), le titre a rebondi d'environ 40 %. La tendance de fond reste baissière tant que le cours ne repasse pas au-dessus de 2 650 ¥ (niveau de la mi-octobre) ; support vers 1 980 ¥ (clôtures de fin novembre). Moyennes mobiles non disponibles.",
+   "source": "https://s.kabutan.jp/stocks/6622/historical_prices/weekly/"
+  },
+  "actu": [
+   {
+    "d": "29/10",
+    "fait": "Prévision annuelle relevée : résultat opérationnel de 25 à 30 Md¥, bénéfice net de 16,5 à 20 Md¥, dividende de fin d'exercice relevé (30 ¥ après division).",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Les investissements des fabricants de puces, l'automatisation et les batteries de réseau dépassent les attentes de la société elle-même."
+   },
+   {
+    "d": "05/11",
+    "fait": "Premier semestre record, commandes +43,2 % et trésorerie d'exploitation redressée (11,2 Md¥ contre 4,2 Md¥).",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Les commandes donnent de la visibilité sur 2027 et la trésorerie lève le doute de l'été sur la qualité des bénéfices."
+   },
+   {
+    "d": "06/11",
+    "fait": "Le cours chute vers 1 634 ¥ dans la semaine qui suit les résultats, en pleine vente mondiale des valeurs liées à l'IA (Nasdaq -5,5 %).",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "Baisse liée au sentiment sur les semi-conducteurs plus qu'à la société, mais elle rappelle la forte volatilité du titre."
+   },
+   {
+    "d": "19/11",
+    "fait": "Réunion de résultats : stockage d'énergie à 35 Md¥ de ventes prévues (9,3 Md¥ l'an dernier), capacités de transformateurs multipliées par 1,4 à 2 d'ici 2029, rachat d'actions de 7,5 Md¥ prévu sur trois ans.",
+    "impact": "positif",
+    "horizon": "long",
+    "lecture": "La partie réseau électrique devient un second moteur solide, moins cyclique que les semi-conducteurs."
+   }
+  ],
+  "scenarios": [
+   {
+    "horizon": "2 mois",
+    "unite": "JPY",
+    "bas": 1900,
+    "central": 2350,
+    "haut": 2750,
+    "hypotheses": "Catalyseur : résultats sur 9 mois début février 2027 (date non confirmée). Central : consolidation entre 2 100 et 2 500 ¥. Bas : nouvelle vague de ventes sur les semi-conducteurs, retour vers le support de fin novembre. Haut : commandes du T3 toujours fortes et retour vers la résistance de 2 650 à 2 750 ¥."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "JPY",
+    "bas": 1700,
+    "central": 2600,
+    "haut": 3300,
+    "hypotheses": "Central : BPA de l'exercice suivant d'environ 186 ¥ (+10 %) valorisé 14 fois. Bas : retournement du cycle des puces, BPA vers 170 ¥ et PER 10. Haut : nouvelle hausse de prévision, BPA d'environ 195 ¥ et PER 17, sans retrouver le sommet de mai."
+   },
+   {
+    "horizon": "5 ans",
+    "unite": "%/an",
+    "bas": -2,
+    "central": 10,
+    "haut": 18,
+    "hypotheses": "Central : BPA +8 %/an, PER stable vers 13,7, dividende 2,2 % = environ 10 %/an. Bas : cycle des semi-conducteurs et normalisation des transformateurs, BPA stable et PER vers 11 (environ -4 %/an), dividende 2 % = environ -2 %/an. Haut : BPA +13 %/an grâce au stockage d'énergie et aux puces, PER vers 16 (+3 %/an), dividende 2,2 % = environ 18 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 2,
+    "central": 8,
+    "haut": 12,
+    "hypotheses": "Daihen traverse les cycles depuis 1919. Central : BPA +6 %/an, dividende 2,5 %, PER stable. Bas : marges retombées vers 7 % et croissance faible du Japon, environ 2 %/an. Haut : leader mondial des alimentations pour puces et du stockage au Japon, BPA +9 %/an."
+   }
+  ],
+  "zones": {
+   "interet": "2 000 à 2 250 ¥ : entre le support de fin novembre et la zone de mi-décembre ; le PER sur la prévision de la société y serait d'environ 11,8 à 13,3.",
+   "invalidation": "Prévision annuelle abaissée, commandes de Material Processing en baisse sur un an, ou clôture durable sous 1 634 ¥ (creux de novembre).",
+   "sortie": [
+    "Marge opérationnelle annuelle qui repasse sous 8 %",
+    "Trésorerie d'exploitation de nouveau très inférieure au bénéfice net sur un exercice",
+    "Dette nette au-dessus de 2 fois le résultat opérationnel"
+   ],
+   "catalyseurs": [
+    "Début février 2027 (date non confirmée) : résultats sur 9 mois",
+    "Mai 2027 : résultats annuels, prévision de l'exercice suivant et nouveau plan moyen terme probable",
+    "Démarrage des nouvelles capacités de transformateurs et de batteries",
+    "Rachat d'actions de 7,5 Md¥ prévu dans le plan triennal"
+   ]
+  },
+  "cadres": [
+   "Buffett (qualité, avantage concurrentiel)",
+   "Fisher (direction, innovation)",
+   "Lynch (cyclique)",
+   "Graham (bilan)",
+   "Greenblatt (formule magique)",
+   "Théorie de Dow",
+   "Weinstein (stades)"
+  ],
+  "sources": [
+   "https://www.daihen.co.jp/ir/summary_pdf/2026_1105_kessan.pdf",
+   "https://www.daihen.co.jp/ir/summary_pdf/2026_1029_gyosekiyosou.pdf",
+   "https://www.daihen.co.jp/ir/ir_pdf/setsumeikai_2026_1119.pdf",
+   "https://www.daihen.co.jp/ir/ir_pdf/setsumeikai_2026_1127.pdf",
+   "https://www.daihen.co.jp/ir/",
+   "https://www2.jpx.co.jp/disc/66220/081220260508520535_tse-acedjpsm-66220-20260511366220-ixbrl.htm",
+   "https://www2.jpx.co.jp/disc/66220/140120250507531990.pdf",
+   "https://quartr.com/events/daihen-corporation-6622-q1-2027_F5tXMyPs",
+   "https://www.gyokaidigest.com/companies/daihen/report/2027-Q1",
+   "https://www.daihen.co.jp/ir/ir_pdf/Medium-Term-Management-Plan_2026.pdf",
+   "https://s.kabutan.jp/stocks/6622/",
+   "https://s.kabutan.jp/stocks/6622/historical_prices/weekly/",
+   "https://s.kabutan.jp/stocks/6622/historical_prices/monthly/",
+   "https://finance.yahoo.co.jp/quote/6622.T",
+   "https://finance.yahoo.co.jp/quote/6622.T/financials",
+   "https://www.traders.co.jp/stocks/51_6622/"
+  ],
+  "aVerifier": "Plus bas sur 52 semaines (environ 1 634 ¥, semaine du 06/11) d'une seule source (Kabutan), laissé vide. Cause précise de la chute de novembre non confirmée par une source sur la société. Consensus d'analystes et PER de l'exercice suivant non trouvés. Date des résultats sur 9 mois non publiée. Moyennes mobiles et RSI non disponibles. Valeur d'entreprise approximative (intérêts minoritaires estimés). Rachat de 7,5 Md¥ : montant du plan triennal, calendrier non vérifié.",
+  "expoGeo": [
+   {
+    "facteur": "Chine et contrôles à l'exportation",
+    "sens": "mixte",
+    "effet": "Les alimentations pour puces et les robots dépendent des investissements asiatiques ; de nouveaux droits ou restrictions sur les semi-conducteurs pèseraient sur les commandes.",
+    "point": "chine-usa"
+   },
+   {
+    "facteur": "IA et data centers",
+    "sens": "mixte",
+    "effet": "Moteur des commandes d'alimentations haute fréquence, mais source de forte volatilité du cours quand le sentiment se retourne.",
+    "point": "chine-usa"
+   },
+   {
+    "facteur": "Métaux (cuivre, acier électrique)",
+    "sens": "mixte",
+    "effet": "Des métaux plus chers renchérissent la fabrication des transformateurs, en partie répercutés dans les prix.",
+    "point": "metaux"
+   },
+   {
+    "facteur": "Yen",
+    "sens": "mixte",
+    "effet": "Un yen faible aide les ventes à l'export mais réduit ton rendement converti en euros.",
+    "point": null
+   }
+  ]
+ },
+ "societe": {
+  "resume": "Daihen est un industriel japonais d'Osaka qui fabrique des transformateurs et des batteries de stockage pour les réseaux électriques, des alimentations électriques pour les machines qui fabriquent les puces, ainsi que des postes et robots de soudage. Concrètement, le transformateur posé sur un poteau électrique au Japon, le générateur haute fréquence qui crée le plasma dans une machine de gravure de puces ou le robot qui soude une coque de navire peuvent sortir de ses usines.",
+  "fondee": 1919,
+  "siege": "Osaka, Japon",
+  "effectifs": 4542,
+  "site": "https://www.daihen.co.jp",
+  "histoire": [
+   {
+    "annee": 1919,
+    "fait": "Création d'Osaka Transformer (大阪変圧器), qui lance la production en série de transformateurs pour poteaux électriques."
+   },
+   {
+    "annee": 1934,
+    "fait": "Début de la fabrication de postes de soudage électrique."
+   },
+   {
+    "annee": 1980,
+    "fait": "Lancement des robots de soudage à l'arc."
+   },
+   {
+    "annee": 1986,
+    "fait": "Début de la production d'alimentations haute fréquence pour les équipements de fabrication de semi-conducteurs."
+   },
+   {
+    "annee": 2023,
+    "fait": "Prise de contrôle de Shikoku Transformer (Yondai Tech), jusque-là société associée."
+   },
+   {
+    "annee": 2026,
+    "fait": "Division des actions par 5 au 01/10, prévision relevée et premier semestre record."
+   }
+  ],
+  "modele": "Daihen vend des équipements industriels sur commande : transformateurs et systèmes de stockage aux compagnies d'électricité et aux industriels, générateurs haute fréquence aux fabricants de machines pour semi-conducteurs, robots et postes de soudage aux constructeurs auto, navals et d'engins. Une partie des revenus vient des pièces et services. Le pouvoir de prix est fort aujourd'hui dans les transformateurs (pénurie mondiale) et les alimentations pour puces, plus faible dans le soudage standard.",
+  "segments": [
+   {
+    "nom": "Energy Management",
+    "part": 49,
+    "detail": "Transformateurs, stockage d'énergie pour réseaux, recharge de véhicules ; prévision 147 Md¥ de ventes et 18,5 Md¥ de résultat opérationnel."
+   },
+   {
+    "nom": "Material Processing",
+    "part": 37,
+    "detail": "Alimentations haute fréquence pour semi-conducteurs et soudage ; prévision 110 Md¥ et 12,5 Md¥."
+   },
+   {
+    "nom": "Factory Automation",
+    "part": 14,
+    "detail": "Robots industriels et robots de transfert de plaquettes ; prévision 43 Md¥ et 4,5 Md¥."
+   }
+  ],
+  "geo": [
+   {
+    "zone": "Japon",
+    "part": null
+   },
+   {
+    "zone": "Asie (Chine, Taïwan, Corée)",
+    "part": null
+   },
+   {
+    "zone": "Amériques et Europe",
+    "part": null
+   }
+  ],
+  "clients": "Compagnies d'électricité régionales japonaises (dont Shikoku et Kyushu, partenaires historiques), industriels, fabricants d'équipements pour semi-conducteurs, constructeurs automobiles, chantiers navals et fabricants d'engins de chantier.",
+  "concurrents": [
+   "Hitachi Energy",
+   "Meidensha",
+   "Fuji Electric",
+   "MKS Instruments",
+   "Advanced Energy",
+   "Fanuc",
+   "Yaskawa",
+   "Panasonic (soudage)"
+  ],
+  "avantage": "Plus d'un siècle de relations avec les compagnies d'électricité japonaises, via des filiales communes, et une position technique forte dans les alimentations haute fréquence pour puces. Ce qui pourrait l'éroder : un retournement du cycle des semi-conducteurs, la concurrence américaine dans les alimentations pour puces et la concurrence chinoise dans le soudage et les robots.",
+  "dirigeants": [
+   {
+    "nom": "Shoichiro Minomo (蓑毛 正一郎)",
+    "role": "Président et directeur général",
+    "depuis": null
+   },
+   {
+    "nom": "Tetsuya Tajiri (田尻 哲也)",
+    "role": "Président du conseil (代表取締役会長)",
+    "depuis": null
+   }
+  ],
+  "actionnariat": "Capital dispersé, sans actionnaire de contrôle connu ; environ 6,5 millions d'actions autodétenues sur 124,5 millions. La société vend ses participations croisées pour financer en partie un rachat d'actions.",
+  "devise": "JPY",
+  "chiffres": [
+   {
+    "annee": "2024",
+    "ca": 188571,
+    "rn": 16494,
+    "margeOp": 8.0,
+    "detteNette": 42836,
+    "dividende": 33
+   },
+   {
+    "annee": "2025",
+    "ca": 226375,
+    "rn": 11961,
+    "margeOp": 7.1,
+    "detteNette": 38236,
+    "dividende": 33
+   },
+   {
+    "annee": "2026",
+    "ca": 237735,
+    "rn": 14108,
+    "margeOp": 7.9,
+    "detteNette": 50488,
+    "dividende": 36
+   },
+   {
+    "annee": "2026e",
+    "ca": 300000,
+    "rn": 20000,
+    "margeOp": 10.0,
+    "detteNette": null,
+    "dividende": 51
+   }
+  ],
+  "croire": [
+   "Que les trois moteurs (transformateurs et stockage d'énergie pour les réseaux, alimentations pour équipements de semi-conducteurs, robots et soudage) continuent de croître ensemble, pour lisser le cycle des semi-conducteurs.",
+   "Que la marge opérationnelle reste durablement autour de 10 % ou plus, comme le vise le plan moyen terme, au lieu de retomber vers 7 à 8 %.",
+   "Que la trésorerie d'exploitation suive les bénéfices malgré la montée des stocks et des commandes en cours.",
+   "Que la direction tienne ses engagements de rendement aux actionnaires (taux de distribution d'au moins 30 %, rachats d'actions, vente des participations croisées)."
+  ],
+  "questions": [
+   "Le bond des commandes de semi-conducteurs (+61,6 % dans la division Material Processing) est-il durable ou s'agit-il d'un pic de cycle lié à l'IA ?",
+   "Les capacités de transformateurs doublées d'ici 2029 trouveront-elles preneur sans baisse des prix au Japon ?",
+   "Quelle sera la prochaine cible du plan moyen terme, alors que les objectifs de l'exercice en cours (250 Md¥ de ventes, 10 % de marge) sont déjà dépassés ?"
+  ],
+  "suivi": {
+   "le": "2026-12-17",
+   "bilan": "Les 4 conditions tiennent après le semestre record et la prévision relevée ; le point à surveiller reste la dépendance au cycle des semi-conducteurs.",
+   "croire": [
+    {
+     "c": "Que les trois moteurs (transformateurs et stockage d'énergie pour les réseaux, alimentations pour équipements de semi-conducteurs, robots et soudage) continuent de croître ensemble, pour lisser le cycle des semi-conducteurs.",
+     "etat": "ok",
+     "reponse": "Oui : les trois divisions progressent, commandes en hausse de 33 % (Energy Management) à 62 % (Material Processing).",
+     "preuve": "Ventes semestrielles : Energy Management +8,8 %, Factory Automation +29,7 %, Material Processing +32,1 %.",
+     "source": "https://www.daihen.co.jp/ir/summary_pdf/2026_1105_kessan.pdf",
+     "prochain": "Résultats sur 9 mois début février 2027"
+    },
+    {
+     "c": "Que la marge opérationnelle reste durablement autour de 10 % ou plus, comme le vise le plan moyen terme, au lieu de retomber vers 7 à 8 %.",
+     "etat": "ok",
+     "reponse": "Oui pour l'exercice : 10 % de marge prévue après la hausse du 29/10, 8,8 % au premier semestre.",
+     "preuve": "Résultat opérationnel prévu 30 Md¥ pour 300 Md¥ de ventes.",
+     "source": "https://www.daihen.co.jp/ir/summary_pdf/2026_1029_gyosekiyosou.pdf",
+     "prochain": "Résultats sur 9 mois début février 2027"
+    },
+    {
+     "c": "Que la trésorerie d'exploitation suive les bénéfices malgré la montée des stocks et des commandes en cours.",
+     "etat": "ok",
+     "reponse": "Oui, redressement net : 11,2 Md¥ de trésorerie d'exploitation au semestre contre 4,2 Md¥ un an plus tôt.",
+     "preuve": "Flux d'exploitation semestriel 11 212 M¥ contre 4 218 M¥.",
+     "source": "https://www.daihen.co.jp/ir/summary_pdf/2026_1105_kessan.pdf",
+     "prochain": "Résultats annuels mai 2027"
+    },
+    {
+     "c": "Que la direction tienne ses engagements de rendement aux actionnaires (taux de distribution d'au moins 30 %, rachats d'actions, vente des participations croisées).",
+     "etat": "ok",
+     "reponse": "Oui : dividende relevé (255 ¥ avant division contre 210 ¥ prévus), plan triennal avec environ 13 Md¥ de dividendes et 7,5 Md¥ de rachats.",
+     "preuve": "Dividende de fin d'exercice relevé de 21 à 30 ¥ après division le 29/10.",
+     "source": "https://www.daihen.co.jp/ir/ir_pdf/setsumeikai_2026_1119.pdf",
+     "prochain": "Résultats annuels mai 2027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Le bond des commandes de semi-conducteurs (+61,6 % dans la division Material Processing) est-il durable ou s'agit-il d'un pic de cycle lié à l'IA ?",
+     "etat": "watch",
+     "reponse": "La société voit une demande forte au-delà de l'exercice 2027 grâce aux puces pour l'IA, mais le marché en doute (chute du cours en novembre).",
+     "preuve": "Commandes Material Processing 60,0 Md¥ contre 37,1 Md¥ au semestre.",
+     "source": "https://www.daihen.co.jp/ir/ir_pdf/setsumeikai_2026_1119.pdf",
+     "prochain": "Résultats sur 9 mois début février 2027"
+    },
+    {
+     "q": "Les capacités de transformateurs doublées d'ici 2029 trouveront-elles preneur sans baisse des prix au Japon ?",
+     "etat": "nc",
+     "reponse": "Trop tôt : les capacités arrivent progressivement jusqu'en 2029 ; marge Energy Management en hausse pour l'instant (6,6 Md¥, +27,5 %).",
+     "preuve": "Usine Yondai Tech ouverte en octobre 2026 (capacité x1,7).",
+     "source": "https://www.daihen.co.jp/ir/ir_pdf/setsumeikai_2026_1119.pdf",
+     "prochain": "Résultats annuels mai 2027"
+    },
+    {
+     "q": "Quelle sera la prochaine cible du plan moyen terme, alors que les objectifs de l'exercice en cours (250 Md¥ de ventes, 10 % de marge) sont déjà dépassés ?",
+     "etat": "nc",
+     "reponse": "Pas encore annoncé : le plan actuel visait 250 Md¥ de ventes, 10 % de marge et 12 % de ROE, déjà atteints sur la prévision.",
+     "preuve": "Plan moyen terme publié le 09/05/2024.",
+     "source": "https://www.daihen.co.jp/ir/ir_pdf/Medium-Term-Management-Plan_2026.pdf",
+     "prochain": "Résultats annuels mai 2027"
+    }
+   ]
+  },
+  "sources": [
+   "https://www2.jpx.co.jp/disc/66220/081220260508520535_tse-acedjpsm-66220-20260511366220-ixbrl.htm",
+   "https://www2.jpx.co.jp/disc/66220/140120250507531990.pdf",
+   "https://www.daihen.co.jp/ir/summary_pdf/2026_1105_kessan.pdf",
+   "https://www.daihen.co.jp/ir/summary_pdf/2026_1029_gyosekiyosou.pdf",
+   "https://www.daihen.co.jp/ir/ir_pdf/setsumeikai_2026_1119.pdf",
+   "https://www.daihen.co.jp/ir/ir_pdf/Medium-Term-Management-Plan_2026.pdf",
+   "https://www.daihen.co.jp/company/about/",
+   "https://www.daihen.co.jp/company/history/",
+   "https://www.daihen.co.jp/ir/"
+  ],
+  "aVerifier": "Exercices clos fin mars (« 2024 » = exercice clos en mars 2024 ; « 2026e » = exercice clos en mars 2027, prévision de la société). Dividendes ramenés à la base après division par 5 (165 ¥, 165 ¥ et 180 ¥ publiés avant division ; 255 ¥ prévus). Dette nette calculée (emprunts à court et long terme moins trésorerie, hors locations). Répartition géographique des ventes non trouvée. Parts des divisions calculées sur la prévision de l'exercice. Dates d'arrivée des dirigeants non vérifiées. Concurrents non sourcés.",
+  "verifieLe": "2026-12-17",
+  "corrections": [
+   "Proposition du 04/11 : prévision de 280 Md¥ de ventes et 25 Md¥ de résultat opérationnel remplacée par la prévision relevée le 29/10 (300 et 30 Md¥) ; PER ramené de 16,9 à 13,7.",
+   "Cours 2 366 ¥ (02/11) mis à jour à 2 325 ¥ (17/12)."
+  ]
+ }
+}

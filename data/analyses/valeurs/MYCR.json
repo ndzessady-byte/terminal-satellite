@@ -1,0 +1,405 @@
+{
+ "ticker": "MYCR",
+ "nom": "Mycronic",
+ "pays": "SE",
+ "secteur": "Équipements pour l'électronique (graveurs de masques, assemblage de cartes)",
+ "cours": 316.4,
+ "coursLe": "2026-12-17",
+ "devise": "SEK",
+ "capi": "environ 61,8 Md SEK (195,3 millions d'actions)",
+ "per26": 29.5,
+ "per27": 27.9,
+ "statut": "intacte",
+ "these": "Quasi seul fabricant mondial de graveurs de masques pour écrans et acteur montant des masques pour semi-conducteurs, avec une division Global Technologies tirée par l'IA ; très rentable et sans dette.",
+ "risque": "Valorisation élevée (près de 28 fois les bénéfices 2027) pour une activité à commandes irrégulières, exposée à l'Asie et à la Chine.",
+ "faits": [
+  {
+   "d": "17/12",
+   "t": "Deuxième commande d'un graveur Prexision 8000 Evo (écrans) par un client asiatique existant, pour 48 à 52 M$, livraison prévue au T2 2028. Le titre gagne 6,96 % à 316,40 SEK."
+  },
+  {
+   "d": "16/12",
+   "t": "Danske Bank commence à suivre la valeur avec une recommandation positive et un objectif de 335 SEK."
+  },
+  {
+   "d": "11/12",
+   "t": "Nouvelle commande d'un graveur de masques SLX, la quatrième depuis le 29/10 (après celles des 29/10, 06/11 et 25/11)."
+  },
+  {
+   "d": "18/11",
+   "t": "Nordea relève sa recommandation à l'achat avec un objectif de 340 SEK (contre 314), avec des prévisions supérieures au consensus."
+  }
+ ],
+ "pub": "2027-02-04",
+ "pubLabel": "Résultats annuels 2026 (bokslutskommuniké), 08h00",
+ "src": "https://mfn.se/a/mycronic/interim-report-january-september-2026",
+ "notes": "Clôture du 17/12/2026 à 316,40 SEK (Google Finance et MarketScreener). Date du 04/02/2027 confirmée par le calendrier MFN de la société. PER calculés sur les BPA consensus 2026 (10,71 SEK) et 2027 (11,33 SEK) de MarketScreener. Éligibilité au PEA (société suédoise, Union européenne) à confirmer auprès du courtier.",
+ "yahoo": "MYCR.ST",
+ "compte": "PEA",
+ "histo": [],
+ "perf": {},
+ "analyse": {
+  "majLe": "2026-12-17",
+  "revueLe": "2026-12-17",
+  "veilleLe": "2026-12-17",
+  "verdict": "Mycronic est une société d'équipements très rentable (marge opérationnelle de 31 % sur 9 mois 2026, 2,9 Md SEK de trésorerie nette) qui domine les graveurs de masques pour écrans et progresse dans les semi-conducteurs. Le carnet de commandes est record (5,6 Md SEK) et les commandes de graveurs s'enchaînent depuis octobre. Le point faible est le prix : environ 28 fois les bénéfices 2027 attendus, pour une croissance des bénéfices prévue autour de 6 à 12 % par an après 2026. La thèse tient, mais la marge de sécurité est faible.",
+  "conviction": "moyenne",
+  "revisions": "Hausse : après le T3, plusieurs analystes ont relevé leurs prévisions de bénéfices (MarketScreener, 06/11) ; Nordea passe à l'achat le 18/11 et Danske Bank initie à l'achat le 16/12. Le consensus 2026 de chiffre d'affaires (9 747 M SEK) est désormais aligné sur l'objectif de la société (9,75 Md SEK), contre 9 346 M SEK début octobre. Objectif moyen 325,50 SEK (4 analystes, de 242 à 385 SEK).",
+  "fonda": {
+   "score": 7,
+   "justif": "Qualité et bilan excellents, croissance forte mais cyclique ; la valorisation, déjà élevée, limite le potentiel.",
+   "qualite": "Marge opérationnelle (EBIT) de 21,6 % en 2023, 28,6 % en 2024, 24,4 % en 2025 et 31 % sur 9 mois 2026 ; marge brute de 56,6 % sur 9 mois 2026. Rentabilité des fonds propres d'environ 22 % en 2025 (1 560 M SEK de bénéfice pour 7,1 Md SEK de fonds propres, calcul). L'avantage concurrentiel (Buffett, Fisher) vient d'une technologie de gravure laser de masques que presque personne d'autre ne maîtrise pour les grands écrans, et d'un parc installé qui génère du service.",
+   "croissance": "Chiffre d'affaires : 5 706 M SEK (2023), 7 057 M SEK (2024), 7 938 M SEK (2025), objectif de 9,75 Md SEK en 2026 (+23 %). Commandes sur 9 mois 2026 : 8 113 M SEK (+39 %). Consensus BPA : 10,71 SEK (2026), 11,33 SEK (2027), 12,73 SEK (2028). Objectif de la société : 20 Md SEK de ventes entre 2032 et 2035 avec une marge d'environ 25 %. Au sens de Lynch, une valeur cyclique de croissance.",
+   "bilan": "Très solide au sens de Graham : trésorerie de 3 271 M SEK pour 415 M SEK de dettes portant intérêt au 30/09/2026, soit 2 856 M SEK de trésorerie nette. Fonds propres de 8 502 M SEK.",
+   "valo": "PER d'environ 29,5 sur 2026 et 27,9 sur 2027 (consensus MarketScreener) au cours de 316,40 SEK. Dividende 2025 de 3,25 SEK, rendement d'environ 1 %. Plus cher que la plupart des équipementiers européens de taille moyenne ; comparaison chiffrée avec les pairs non vérifiée.",
+   "peg": 3.1,
+   "piotroski": null,
+   "greenblatt": "Rendement bénéficiaire (EBIT 2026 attendu de 2 726 M SEK sur une valeur d'entreprise d'environ 59 Md SEK) proche de 4,6 %, calcul ; rendement du capital élevé (fonds propres rémunérés à plus de 20 %). Bon sur la qualité, moyen sur le prix."
+  },
+  "tech": {
+   "cours": 316.4,
+   "coursLe": "2026-12-17",
+   "mm50": null,
+   "mm200": null,
+   "rsi14": null,
+   "haut52": 364.4,
+   "bas52": 183.32,
+   "support": 277,
+   "resistance": 346,
+   "tendance": "neutre",
+   "stade": 3,
+   "lecture": "Après une forte hausse sur un an (+41,7 % depuis le 1er janvier), le titre oscille entre 277 et 320 SEK depuis fin octobre, sous son plus haut de 364,40 SEK. Le bond du 17/12 (+6,96 %) le ramène en haut de cette zone. Une clôture au-dessus de 346 SEK relancerait la tendance ; sous 277 SEK, la consolidation tournerait à la baisse.",
+   "source": "https://www.google.com/finance/quote/MYCR:STO"
+  },
+  "actu": [
+   {
+    "d": "17/12",
+    "fait": "Deuxième commande d'un Prexision 8000 Evo (graveur de masques pour écrans) pour 48 à 52 M$, livrable au T2 2028.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Grosse commande qui allonge la visibilité jusqu'en 2028 et confirme que le nouveau modèle haut de gamme se vend."
+   },
+   {
+    "d": "11/12",
+    "fait": "Série de commandes depuis fin octobre : graveurs SLX (29/10, 06/11, 25/11, 11/12), Prexision 8 Evo (11/11), systèmes de réparation de masques (18 et 19/11).",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Le flux de commandes de la division Pattern Generators reste soutenu après un T3 plus faible sur ses commandes (616 M SEK contre 789)."
+   },
+   {
+    "d": "22/10",
+    "fait": "T3 2026 : ventes 2 356 M SEK (+38 %), EBIT 610 M SEK (marge 26 % contre 15 %), objectif annuel relevé de 9,25 à 9,75 Md SEK, carnet record de 5 566 M SEK.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Très bon trimestre, mais la direction prévient que Global Technologies ne doit pas être extrapolé et que la Chine faiblit."
+   },
+   {
+    "d": "29/10",
+    "fait": "JPMorgan apparaît comme vendeur à découvert déclaré sur le titre.",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "Signe que certains investisseurs jugent la valorisation trop élevée ; à suivre mais sans effet sur l'activité."
+   }
+  ],
+  "scenarios": [
+   {
+    "horizon": "2 mois",
+    "unite": "SEK",
+    "bas": 270,
+    "central": 315,
+    "haut": 350,
+    "hypotheses": "Catalyseur : résultats annuels le 04/02/2027 et proposition de dividende. Central : maintien dans la zone 290 à 330 SEK. Bas : marge du T4 en net recul (normalisation de Global Technologies) et retour vers le support de 277 SEK. Haut : bonnes commandes au T4 et cassure de la résistance de 346 SEK."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "SEK",
+    "bas": 230,
+    "central": 330,
+    "haut": 390,
+    "hypotheses": "Objectif moyen de 4 analystes : 325,50 SEK (de 242 à 385). Central : BPA 2027 de 11,33 SEK valorisé environ 29 fois. Bas : ralentissement des commandes et PER vers 20. Haut : commandes de masques semi-conducteurs plus fortes que prévu, BPA 2028 de 12,73 SEK valorisé 30 fois."
+   },
+   {
+    "horizon": "5 ans",
+    "unite": "%/an",
+    "bas": -6,
+    "central": 6,
+    "haut": 15,
+    "hypotheses": "Central : BPA +9 %/an (trajectoire vers 20 Md SEK de ventes), dividende 1,2 %, PER qui revient de 28 vers 22 (environ -4,7 %/an) = environ 6 %/an. Bas : BPA +3 %/an (cycle de l'électronique défavorable), PER vers 16 (environ -10 %/an), dividende 1 % = environ -6 %/an. Haut : BPA +14 %/an et PER stable = environ 15 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 2,
+    "central": 8,
+    "haut": 13,
+    "hypotheses": "Central : la société atteint son objectif de 20 Md SEK de ventes vers 2033 puis croît avec l'électronique, BPA +9 %/an, dividende 1,5 %, PER qui se normalise vers 20. Bas : une technologie concurrente (gravure multifaisceaux) érode le monopole des masques, BPA +4 %/an. Haut : les masques semi-conducteurs deviennent un second pilier, BPA +12 %/an."
+   }
+  ],
+  "zones": {
+   "interet": "260 à 285 SEK : zone des plus bas de novembre (277 SEK), soit environ 23 à 25 fois le BPA 2027 attendu, plus proche d'un prix raisonnable pour une société de cette qualité.",
+   "invalidation": "Commandes trimestrielles sous 2 Md SEK deux trimestres de suite, ou clôture durable sous 250 SEK : ce serait le signe d'un retournement du cycle.",
+   "sortie": [
+    "Marge opérationnelle annuelle sous 20 %",
+    "Commande majeure de masques perdue au profit d'un concurrent",
+    "PER au-dessus de 35 sans hausse des prévisions"
+   ],
+   "catalyseurs": [
+    "04/02/2027 : résultats annuels 2026 et dividende",
+    "23/04/2027 : résultats du T1 2027",
+    "Nouvelles commandes de graveurs SLX et Prexision"
+   ]
+  },
+  "cadres": [
+   "Buffett (qualité, avantage concurrentiel)",
+   "Fisher (innovation, recherche)",
+   "Lynch (cyclique de croissance, PEG)",
+   "Graham (solidité du bilan)",
+   "Greenblatt (formule magique)",
+   "Piotroski (non calculé)",
+   "Théorie de Dow",
+   "Minervini (trend template)",
+   "Weinstein (stades)"
+  ],
+  "sources": [
+   "https://mfn.se/a/mycronic/interim-report-january-september-2026",
+   "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
+   "https://mfn.se/a/mycronic/mycronic-receives-second-order-for-a-prexision-8000-evo",
+   "https://mfn.se/a/mycronic",
+   "https://www.finanznachrichten.de/nachrichten-2026-02/67621652-mycronic-ab-year-end-report-january-december-2025-399.htm",
+   "https://www.inderes.dk/releases/year-end-report-january-december-2024-2",
+   "https://inderes.dk/releases/year-end-report-january-december-2023-3",
+   "https://www.marketscreener.com/quote/stock/MYCRONIC-AB-6491366/finances/",
+   "https://www.marketscreener.com/quote/stock/MYCRONIC-AB-6491366/consensus/",
+   "https://www.google.com/finance/quote/MYCR:STO",
+   "https://stockanalysis.com/quote/sto/MYCR/financials/"
+  ],
+  "aVerifier": "Piotroski non calculé (bilans complets non lus). Trésorerie nette fin 2023, 2024 et 2025 (1 912, 2 795 et 1 974 M SEK) issue de MarketScreener et StockAnalysis, non lue dans les rapports annuels. Bénéfice net 2023 à 2025 recoupé par deux agrégateurs et par le BPA officiel. Montant des commandes SLX de novembre et décembre non lu. Charges de restructuration du T4 non confirmées (seulement 45 M SEK sur 9 mois dans PCB Assembly Solutions). Plus haut et plus bas sur un an d'une seule source (Google Finance). Éligibilité PEA à confirmer.",
+  "expoGeo": [
+   {
+    "facteur": "Chine et restrictions d'exportation",
+    "sens": "negatif",
+    "effet": "Près des trois quarts des ventes en Asie ; la demande chinoise de la division High Volume faiblit et des restrictions américaines pourraient viser les équipements.",
+    "point": "chine-usa"
+   },
+   {
+    "facteur": "Dollar et couronne",
+    "sens": "mixte",
+    "effet": "Grosses commandes libellées en dollars, comptes en couronnes.",
+    "point": null
+   }
+  ]
+ },
+ "societe": {
+  "resume": "Mycronic est une société suédoise qui fabrique des machines de haute précision pour l'industrie électronique. Son produit phare est le graveur de masques : un masque est le « pochoir » qui sert à dessiner les circuits des écrans de téléphones, de télévisions et de puces. Concrètement, la plupart des grands écrans du monde sont fabriqués avec des masques gravés par une machine Mycronic. Le groupe vend aussi des machines d'assemblage de cartes électroniques et des équipements de test et de dosage.",
+  "fondee": null,
+  "siege": "Täby (région de Stockholm), Suède",
+  "effectifs": 2875,
+  "site": "https://www.mycronic.com",
+  "histoire": [
+   {
+    "annee": 2000,
+    "fait": "Entrée en Bourse à Stockholm (sous le nom Micronic Laser Systems)."
+   },
+   {
+    "annee": 2009,
+    "fait": "Rapprochement avec MYDATA, spécialiste des machines d'assemblage de cartes électroniques."
+   },
+   {
+    "annee": 2013,
+    "fait": "Le groupe prend le nom de Mycronic."
+   },
+   {
+    "annee": 2025,
+    "fait": "Division du nominal (une action devient deux) ; chiffre d'affaires record de 7 938 M SEK."
+   },
+   {
+    "annee": 2026,
+    "fait": "Rachats d'ETZ (Allemagne) et de Cowin DST (Corée), nouveaux objectifs : 20 Md SEK de ventes entre 2032 et 2035 avec une marge d'environ 25 %."
+   }
+  ],
+  "modele": "Mycronic vend des machines chères (plusieurs dizaines de millions de dollars pour un graveur de masques) puis gagne de l'argent sur le service, les pièces et les mises à niveau du parc installé. Les commandes sont irrégulières d'un trimestre à l'autre, mais le carnet (5,6 Md SEK fin septembre 2026) donne de la visibilité. Le pouvoir de prix est fort sur les masques, où il y a très peu de concurrents, et plus faible sur l'assemblage de cartes.",
+  "segments": [
+   {
+    "nom": "Pattern Generators",
+    "part": 38.2,
+    "detail": "Graveurs de masques pour écrans et semi-conducteurs, mesure et réparation de masques. Ventes 9 mois 2026 : 2 777 M SEK, EBIT 1 500 M SEK."
+   },
+   {
+    "nom": "Global Technologies",
+    "part": 28.1,
+    "detail": "Équipements de test, de dosage et de production pour l'électronique avancée (IA, emballage des puces, défense). Ventes 9 mois 2026 : 2 047 M SEK, EBIT 728 M SEK."
+   },
+   {
+    "nom": "High Volume",
+    "part": 20.5,
+    "detail": "Machines de dosage et d'assemblage pour la production de masse, surtout en Chine. Ventes 9 mois 2026 : 1 491 M SEK, EBIT 181 M SEK."
+   },
+   {
+    "nom": "PCB Assembly Solutions",
+    "part": 13.5,
+    "detail": "Machines de pose de composants sur cartes électroniques, en concurrence avec les japonais. Ventes 9 mois 2026 : 979 M SEK, EBIT 6 M SEK."
+   }
+  ],
+  "geo": [
+   {
+    "zone": "Asie",
+    "part": 73.4
+   },
+   {
+    "zone": "Amériques",
+    "part": 17.8
+   },
+   {
+    "zone": "Europe, Moyen-Orient et Afrique",
+    "part": 8.8
+   }
+  ],
+  "clients": "Fabricants de masques et d'écrans en Asie (Corée, Chine, Taïwan, Japon), fabricants de semi-conducteurs, sous-traitants électroniques et industriels de la défense et de l'automobile. Quelques clients asiatiques passent des commandes de plusieurs dizaines de millions de dollars.",
+  "concurrents": [
+   "NuFlare Technology",
+   "IMS Nanofabrication",
+   "Fuji Corporation",
+   "Yamaha Motor (robotique)",
+   "ASMPT",
+   "Nordson"
+  ],
+  "avantage": "Une technologie de gravure laser de masques pour grands écrans que presque personne d'autre ne propose, un parc installé mondial qui génère du service, et un bilan sans dette qui permet d'acheter des niches. Ce qui pourrait l'éroder : une technologie concurrente pour les masques semi-conducteurs, une baisse durable des investissements dans les écrans, ou des restrictions commerciales en Asie.",
+  "dirigeants": [
+   {
+    "nom": "Anders Lindqvist",
+    "role": "Directeur général",
+    "depuis": null
+   },
+   {
+    "nom": "Mikael Wahlsten",
+    "role": "Directeur de la division Pattern Generators",
+    "depuis": 2026
+   }
+  ],
+  "actionnariat": "Le premier actionnaire est la société d'investissement suédoise Bure Equity (environ 30 % du capital, chiffre non confirmé) ; le reste est coté et détenu surtout par des fonds.",
+  "devise": "SEK",
+  "chiffres": [
+   {
+    "annee": "2023",
+    "ca": 5706,
+    "rn": 998,
+    "margeOp": 21.6,
+    "detteNette": -1912,
+    "dividende": 2.25
+   },
+   {
+    "annee": "2024",
+    "ca": 7057,
+    "rn": 1683,
+    "margeOp": 28.6,
+    "detteNette": -2795,
+    "dividende": 3.75
+   },
+   {
+    "annee": "2025",
+    "ca": 7938,
+    "rn": 1560,
+    "margeOp": 24.4,
+    "detteNette": -1974,
+    "dividende": 3.25
+   },
+   {
+    "annee": "2026e",
+    "ca": 9747,
+    "rn": 2098,
+    "margeOp": 28.0,
+    "detteNette": -3105,
+    "dividende": 3.87
+   }
+  ],
+  "croire": [
+   "Que Mycronic garde sa position quasi exclusive sur les graveurs de masques pour écrans et continue de gagner des commandes de graveurs pour les semi-conducteurs (gamme SLX).",
+   "Que la division Global Technologies, portée par l'IA, l'emballage avancé des puces et la défense, continue de croître après un T3 2026 exceptionnel.",
+   "Que la marge opérationnelle du groupe reste autour de 25 % (objectif de long terme) malgré la faiblesse de l'assemblage de cartes électroniques et du marché chinois.",
+   "Que la trésorerie nette continue de financer dividendes et petites acquisitions sans dette ni dilution."
+  ],
+  "questions": [
+   "La demande chinoise de la division High Volume repart-elle en 2027 après le creux de 2026 ?",
+   "La division PCB Assembly Solutions retrouve-t-elle une marge supérieure à 10 % comme le vise la direction ?",
+   "Les restrictions américaines d'exportation vers la Chine peuvent-elles toucher les graveurs de masques ?"
+  ],
+  "suivi": {
+   "le": "2026-12-17",
+   "bilan": "3 conditions sur 4 tiennent (masques, rentabilité, bilan) ; Global Technologies reste à confirmer après un T3 que la direction qualifie elle-même d'exceptionnel.",
+   "croire": [
+    {
+     "c": "Que Mycronic garde sa position quasi exclusive sur les graveurs de masques pour écrans et continue de gagner des commandes de graveurs pour les semi-conducteurs (gamme SLX).",
+     "etat": "ok",
+     "reponse": "Oui : commandes de graveurs SLX et Prexision presque chaque semaine depuis fin octobre, dont une de 48 à 52 M$ le 17/12.",
+     "preuve": "Commande Prexision 8000 Evo de 48 à 52 M$ le 17/12/2026, livraison T2 2028.",
+     "source": "https://mfn.se/a/mycronic/mycronic-receives-second-order-for-a-prexision-8000-evo",
+     "prochain": "Résultats annuels le 04/02/2027"
+    },
+    {
+     "c": "Que la division Global Technologies, portée par l'IA, l'emballage avancé des puces et la défense, continue de croître après un T3 2026 exceptionnel.",
+     "etat": "watch",
+     "reponse": "Très forte croissance, mais la direction prévient que le T3 ne doit pas être extrapolé.",
+     "preuve": "Global Technologies T3 2026 : ventes 852 M SEK (416), EBIT 359 M SEK (42) ; commandes 9 mois 3 085 M SEK (1 454).",
+     "source": "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
+     "prochain": "Résultats annuels le 04/02/2027"
+    },
+    {
+     "c": "Que la marge opérationnelle du groupe reste autour de 25 % (objectif de long terme) malgré la faiblesse de l'assemblage de cartes électroniques et du marché chinois.",
+     "etat": "ok",
+     "reponse": "Oui pour le groupe (31 % sur 9 mois), mais PCB Assembly Solutions est quasiment à l'équilibre.",
+     "preuve": "EBIT 9 mois 2026 : 2 245 M SEK pour 7 276 M SEK de ventes ; PCB Assembly Solutions : EBIT 6 M SEK sur 979 M SEK.",
+     "source": "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
+     "prochain": "Résultats annuels le 04/02/2027"
+    },
+    {
+     "c": "Que la trésorerie nette continue de financer dividendes et petites acquisitions sans dette ni dilution.",
+     "etat": "ok",
+     "reponse": "Oui : la trésorerie nette progresse malgré le dividende et deux acquisitions en 2026.",
+     "preuve": "Trésorerie nette 2 856 M SEK au 30/09/2026 (1 641 un an plus tôt) ; ETZ 38 M SEK et Cowin DST 185 M SEK payés en numéraire.",
+     "source": "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
+     "prochain": "Résultats annuels le 04/02/2027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "La demande chinoise de la division High Volume repart-elle en 2027 après le creux de 2026 ?",
+     "etat": "watch",
+     "reponse": "Pas encore : la direction parle d'un creux cyclique de l'électronique grand public en Chine, sans date de reprise.",
+     "preuve": "T3 2026 : commandes High Volume 629 M SEK (444) grâce à l'extérieur de la Chine, EBIT 74 M SEK (79).",
+     "source": "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
+     "prochain": "Résultats annuels le 04/02/2027"
+    },
+    {
+     "q": "La division PCB Assembly Solutions retrouve-t-elle une marge supérieure à 10 % comme le vise la direction ?",
+     "etat": "watch",
+     "reponse": "Non pour l'instant : demande molle et pression sur les prix des concurrents japonais, malgré des économies de coûts.",
+     "preuve": "PCB Assembly Solutions 9 mois 2026 : EBIT 6 M SEK (20), restructuration de 45 M SEK.",
+     "source": "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
+     "prochain": "Résultats annuels le 04/02/2027"
+    },
+    {
+     "q": "Les restrictions américaines d'exportation vers la Chine peuvent-elles toucher les graveurs de masques ?",
+     "etat": "nc",
+     "reponse": "Le rapport cite seulement les droits de douane et barrières commerciales parmi les risques, sans chiffrer l'exposition.",
+     "preuve": "Note 3 du rapport du T3 2026 (risques politiques).",
+     "source": "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
+     "prochain": "Rapport annuel 2026 (printemps 2027)"
+    }
+   ]
+  },
+  "sources": [
+   "https://mfn.se/a/mycronic/interim-report-january-september-2026",
+   "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
+   "https://www.finanznachrichten.de/nachrichten-2026-02/67621652-mycronic-ab-year-end-report-january-december-2025-399.htm",
+   "https://www.inderes.dk/releases/year-end-report-january-december-2024-2",
+   "https://inderes.dk/releases/year-end-report-january-december-2023-3",
+   "https://mfn.se/a/mycronic",
+   "https://www.marketscreener.com/quote/stock/MYCRONIC-AB-6491366/finances/",
+   "https://stockanalysis.com/quote/sto/MYCR/financials/",
+   "https://www.google.com/finance/quote/MYCR:STO"
+  ],
+  "aVerifier": "Date de création non tranchée (1980 selon MFN, 1989 selon Google Finance), laissée vide. Dates 2000, 2009 et 2013 de l'histoire non revérifiées dans une source primaire. Part de Bure Equity non confirmée. Dividende 2024 = 2,75 SEK ordinaire + 1,00 SEK extraordinaire (après division du nominal). Dividende 2023 ramené après division (4,50 SEK avant division). Trésorerie nette 2023 à 2025 et chiffres 2026e issus d'agrégateurs. Date d'arrivée d'Anders Lindqvist non vérifiée. Liste des concurrents non sourcée.",
+  "verifieLe": "2026-12-17",
+  "corrections": []
+ }
+}

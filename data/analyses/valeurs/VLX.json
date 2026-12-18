@@ -1,0 +1,414 @@
+{
+ "ticker": "VLX",
+ "nom": "Volex",
+ "pays": "GB",
+ "secteur": "Câbles, faisceaux et connectique (data centers, électrification)",
+ "cours": 532,
+ "coursLe": "2026-12-17",
+ "devise": "GBp",
+ "capi": "environ 0,97 Md£ (181,9 millions d'actions)",
+ "per26": 12.7,
+ "per27": 12.4,
+ "statut": "intacte",
+ "these": "Fabricant intégré de câbles et faisceaux à bas coûts, porté par les data centers et l'électrification, qui gagne des parts de marché avec une marge en hausse et se paie environ 12 à 13 fois ses bénéfices.",
+ "risque": "Ralentissement des data centers (dépendance à un grand client), conversion de trésorerie faible et dette en hausse ; droits de douane.",
+ "faits": [
+  {
+   "d": "17/12",
+   "t": "Le titre gagne 3,91 % à 532 pence, au sein d'un rebond général des valeurs technologiques, loin de son plus haut annuel de 710 pence."
+  },
+  {
+   "d": "26/11",
+   "t": "Détachement de l'acompte sur dividende de 1,7 penny (+6,3 %)."
+  },
+  {
+   "d": "12/11",
+   "t": "S1 de l'exercice 2027 (6 mois au 30/09) : chiffre d'affaires 723,6 M$ (+23,9 %, +23,6 % en organique), résultat opérationnel sous-jacent 80,6 M$ (+40,9 %, marge 11,1 %), BPA sous-jacent 27,7 cents (+40,6 %)."
+  },
+  {
+   "d": "12/11",
+   "t": "Prévisions annuelles inchangées (relevées en octobre) ; ventes aux data centers du S2 attendues sous le S2 précédent. Le titre recule de près de 7 % à 528 pence."
+  }
+ ],
+ "pub": null,
+ "pubLabel": "Point d'activité annuel (avril 2027, date non confirmée)",
+ "src": "https://www.investegate.co.uk/announcement/rns/volex--vlx/half-year-report/9871183",
+ "notes": "Cours en pence (GBp). Clôture du 17/12/2026 à 532 pence (Google Finance et MarketScreener). Comptes publiés en dollars. Exercice clos fin mars : per26 = exercice avril 2026 à mars 2027 (BPA sous-jacent consensus 51,5 cents), per27 = exercice suivant ; PER calculés à partir des ratios MarketScreener, change livre/dollar non vérifié. Compte CTO (société britannique, non éligible au PEA).",
+ "yahoo": "VLX.L",
+ "compte": "CTO",
+ "histo": [],
+ "perf": {},
+ "analyse": {
+  "majLe": "2026-12-17",
+  "revueLe": "2026-12-17",
+  "veilleLe": "2026-12-17",
+  "verdict": "Volex a publié un premier semestre record (chiffre d'affaires +24 %, résultat sous-jacent +41 %, marge de 11,1 %) grâce aux data centers et aux véhicules électriques, et se paie environ 12 à 13 fois ses bénéfices attendus, peu pour cette croissance. Le marché doute toutefois de la suite : prévisions annuelles inchangées, ventes aux data centers qui se normalisent, conversion de trésorerie de 56,5 % et dette nette en hausse. La thèse tient ; la valeur reste sensible à toute déception sur les data centers.",
+  "conviction": "moyenne",
+  "revisions": "Hausse en octobre (point d'activité : résultat annuel visé dans le haut des attentes), puis stabilité après les semestriels du 12/11 (prévisions inchangées). Consensus après octobre : chiffre d'affaires d'environ 1 407 M$ et BPA sous-jacent de 51,5 cents pour l'exercice 2026-27 (Stockopedia) ; MarketScreener affiche 1 432 M$. Objectifs de cours moyens au-dessus de 700 pence selon les agrégateurs, chiffre exact non confirmé.",
+  "fonda": {
+   "score": 7,
+   "justif": "Croissance rapide et rentable, valorisation modeste ; bilan correct mais trésorerie dégagée faible et dépendance aux data centers.",
+   "qualite": "Marge opérationnelle sous-jacente : 9,8 % (exercice 2024), 9,8 % (2025), 10,2 % (2026), 11,1 % au S1 de l'exercice 2027. Rendement des capitaux employés (ROCE) de 19,7 %, 21,0 % puis 23,3 %. L'avantage (Buffett) tient à une production très intégrée (cuivre, câbles, assemblage) dans des pays à bas coûts et à la proximité des clients ; le pouvoir de prix reste celui d'un sous-traitant, mais les hausses de coûts et de droits de douane ont été répercutées.",
+   "croissance": "Chiffre d'affaires : 912,8 M$ (exercice clos en mars 2024), 1 086,5 M$ (2025), 1 242,6 M$ (2026), puis environ 1 407 à 1 432 M$ attendus en 2026-27. BPA sous-jacent : 33,7 cents (2024), 36,3 cents (2025), 43,5 cents (2026). Objectif de moyen terme : 2 Md$ de ventes et 12 % de marge. Au sens de Lynch, une valeur de croissance rapide (fast grower).",
+   "bilan": "Dette nette hors loyers de 203,7 M$ au 30/09/2026 (121,5 M$ fin mars), 241,3 M$ avec les loyers ; levier de 1,1 fois l'EBITDA selon les banques. Hausse liée aux rachats d'actions (22,7 M$), au besoin en fonds de roulement et à l'achat du solde de Kepler SignalTek. Acceptable au sens de Graham, mais à surveiller.",
+   "valo": "PER d'environ 12,7 sur l'exercice 2026-27 (BPA sous-jacent) et 12,4 sur le suivant ; VE/EBITDA d'environ 7 (MarketScreener). Nettement moins cher que les grands de l'électrification (Amphenol, Schneider, Eaton à plus de 20 fois). Rendement du dividende d'environ 1 %, complété par un rachat d'actions jusqu'à 40 M£.",
+   "peg": 1.1,
+   "piotroski": null,
+   "greenblatt": "Rendement bénéficiaire (EBIT attendu sur valeur d'entreprise) proche de 11 % (VE/EBIT d'environ 9 selon MarketScreener) et ROCE de 23,3 % : profil favorable sur la formule magique."
+  },
+  "tech": {
+   "cours": 532,
+   "coursLe": "2026-12-17",
+   "mm50": null,
+   "mm200": null,
+   "rsi14": null,
+   "haut52": 710,
+   "bas52": 395.79,
+   "support": 510,
+   "resistance": 570,
+   "tendance": "neutre",
+   "stade": 3,
+   "lecture": "Le titre a reculé de son plus haut de 710 pence vers une zone de 500 à 540 pence après les semestriels, avec une séance à près de -8 % le 20/11. Il se stabilise autour de 510 pence et rebondit le 17/12 à 532 pence. Au-dessus de 570 pence (niveau d'avant résultats), la tendance redeviendrait positive ; sous 500 pence, la baisse se prolongerait.",
+   "source": "https://www.google.com/finance/quote/VLX:LON"
+  },
+  "actu": [
+   {
+    "d": "12/11",
+    "fait": "S1 2026-27 record : chiffre d'affaires 723,6 M$ (+23,9 %), résultat sous-jacent 80,6 M$ (+40,9 %), data centers +47 % à environ 125 M$, véhicules électriques +46,8 %.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "La croissance est forte et large ; la marge progresse de 1,3 point, signe que la production intégrée paie."
+   },
+   {
+    "d": "12/11",
+    "fait": "Prévisions annuelles inchangées, S2 data centers sous le S2 précédent, conversion de trésorerie de 56,5 % et dette nette hors loyers en hausse de 82,2 M$ sur six mois.",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "Le marché a sanctionné un second semestre plus calme ; la trésorerie dégagée doit remonter pour rassurer."
+   },
+   {
+    "d": "12/11",
+    "fait": "Gain comptable non monétaire de 26,8 M$ lié à l'achat du solde (64,3 %) de Kepler SignalTek, qui gonfle le bénéfice publié (BPA 38,6 cents).",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Le bénéfice publié surestime la performance ; il faut regarder le BPA sous-jacent (27,7 cents)."
+   },
+   {
+    "d": "07/04",
+    "fait": "Lancement d'un rachat d'actions jusqu'à 40 M£, à réaliser avant le 31/03/2027 (22,7 M$ déjà rachetés au S1).",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Soutien au bénéfice par action, mais qui pèse sur la dette en attendant que la trésorerie remonte."
+   }
+  ],
+  "scenarios": [
+   {
+    "horizon": "2 mois",
+    "unite": "GBp",
+    "bas": 470,
+    "central": 540,
+    "haut": 600,
+    "hypotheses": "Pas de publication prévue avant le point d'activité d'avril (date non confirmée). Central : maintien entre 500 et 570 pence, porté par le rachat d'actions. Bas : nouvelle vague de doutes sur les dépenses des data centers. Haut : retour au-dessus de 570 pence avec le rebond des valeurs liées à l'IA."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "GBp",
+    "bas": 420,
+    "central": 600,
+    "haut": 720,
+    "hypotheses": "Objectifs des analystes au-dessus de 700 pence (moyenne exacte non confirmée). Central : BPA de l'exercice 2027-28 (environ 43 pence au change actuel, calcul) valorisé 14 fois. Bas : data centers en recul et PER vers 10. Haut : nouveaux contrats data centers et PER vers 16."
+   },
+   {
+    "horizon": "5 ans",
+    "unite": "%/an",
+    "bas": -2,
+    "central": 12,
+    "haut": 20,
+    "hypotheses": "Central : BPA +11 %/an (trajectoire vers 2 Md$ de ventes et 12 % de marge), dividende et rachats environ 2 %, léger gain de PER (12,5 vers 13) = environ 12 %/an. Bas : cycle data centers retourné, BPA +3 %/an et PER vers 9 (environ -6 %/an), rendement 1 % = environ -2 %/an. Haut : BPA +15 %/an et PER vers 16 = environ 20 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 1,
+    "central": 9,
+    "haut": 14,
+    "hypotheses": "Central : Volex continue de consolider un secteur éclaté par acquisitions, BPA +8 %/an, rendement 1,5 %, PER stable. Bas : les câbles cuivre des data centers sont remplacés par l'optique et la marge retombe vers 8 %. Haut : Volex devient un grand du câblage pour l'électrification, BPA +12 %/an."
+   }
+  ],
+  "zones": {
+   "interet": "470 à 510 pence : bas de la zone de stabilisation après les résultats, soit environ 11 à 12 fois le BPA de l'exercice 2027-28 attendu.",
+   "invalidation": "Avertissement sur le résultat annuel, levier au-dessus de 1,5 fois l'EBITDA, ou clôture durable sous 450 pence.",
+   "sortie": [
+    "Marge opérationnelle sous-jacente sous 9 %",
+    "Croissance organique négative deux semestres de suite",
+    "Conversion de trésorerie sous 50 % sur un exercice complet"
+   ],
+   "catalyseurs": [
+    "Avril 2027 (date non confirmée) : point d'activité de fin d'exercice",
+    "Juin 2027 (date non confirmée) : résultats annuels 2026-27 et dividende",
+    "Rachat d'actions jusqu'à 40 M£ en cours jusqu'au 31/03/2027"
+   ]
+  },
+  "cadres": [
+   "Buffett (qualité, avantage de coûts)",
+   "Fisher (direction, stratégie d'acquisitions)",
+   "Lynch (fast grower, PEG)",
+   "Graham (solidité du bilan)",
+   "Greenblatt (formule magique)",
+   "Piotroski (non calculé)",
+   "Théorie de Dow",
+   "Minervini (trend template)",
+   "Weinstein (stades)"
+  ],
+  "sources": [
+   "https://www.investegate.co.uk/announcement/rns/volex--vlx/half-year-report/9871183",
+   "https://www.stockopedia.com/content/volex-share-price-slips-on-weaker-h2-outlook-after-41-profit-surge-1060586/",
+   "https://www.ajbell.co.uk/news/articles/volex-shares-slide-despite-record-first-half-performance",
+   "https://www.investegate.co.uk/announcement/rns/volex--vlx/half-year-trading-update/9828243",
+   "https://www.volex.com/media/snualdyz/volex_ar_2026_financial_review.pdf",
+   "https://www.volex.com/media/bnrpfxsg/volex_ar_2026_ceo_statement.pdf",
+   "https://www.investegate.co.uk/announcement/rns/volex--vlx/preliminary-group-results-fy2026/9635420",
+   "https://www.volex.com/media/ohapzjiw/volex-plc-fy2024-preliminary-announcement-26-june-2024.pdf",
+   "https://www.google.com/finance/quote/VLX:LON",
+   "https://www.marketscreener.com/quote/stock/VOLEX-PLC-4002433/finances/",
+   "https://www.marketscreener.com/quote/stock/VOLEX-PLC-4002433/valuation/",
+   "https://stockanalysis.com/quote/lon/VLX/"
+  ],
+  "aVerifier": "Texte intégral du rapport semestriel non lu (chiffres issus d'un résumé et de deux articles concordants : Stockopedia, AJ Bell). Point d'activité d'octobre lu seulement dans un résumé, date exacte non confirmée. Objectif de cours moyen exact non confirmé. Change livre/dollar non vérifié pour le PER. Plus haut et plus bas sur un an d'une seule source (Google Finance). Cause de la baisse du 20/11 non identifiée. Piotroski non calculé.",
+  "expoGeo": [
+   {
+    "facteur": "Droits de douane",
+    "sens": "mixte",
+    "effet": "Plus de la moitié des ventes en Amérique du Nord et des usines en Asie : les hausses ont été répercutées, mais un durcissement peut freiner les volumes.",
+    "point": "chine-usa"
+   },
+   {
+    "facteur": "Cuivre",
+    "sens": "mixte",
+    "effet": "Principale matière première : une baisse allège les coûts mais réduit aussi les prix facturés, souvent indexés.",
+    "point": "metaux"
+   },
+   {
+    "facteur": "Dollar et livre",
+    "sens": "mixte",
+    "effet": "Comptes en dollars, cotation en pence, investisseur en euros.",
+    "point": null
+   }
+  ]
+ },
+ "societe": {
+  "resume": "Volex est un groupe britannique qui fabrique des câbles, des cordons d'alimentation et des faisceaux électriques sur mesure. Concrètement, il fournit les câbles cuivre haut débit qui relient les serveurs dans les data centers, les câbles de recharge des voitures électriques, les cordons de l'électroménager et les faisceaux d'engins agricoles ou de chantier. Il produit lui-même une grande partie de ses composants dans 23 usines, ce qui lui donne un avantage de coûts.",
+  "fondee": null,
+  "siege": "Londres, Royaume-Uni",
+  "effectifs": 12500,
+  "site": "https://www.volex.com",
+  "histoire": [
+   {
+    "annee": 2022,
+    "fait": "Lancement d'un plan sur cinq ans pour doubler la taille du groupe, avec des acquisitions ciblées."
+   },
+   {
+    "annee": 2024,
+    "fait": "Exercice clos en mars : chiffre d'affaires de 912,8 M$ (+26,3 %)."
+   },
+   {
+    "annee": 2026,
+    "fait": "Plan quinquennal atteint avec un an d'avance (1 242,6 M$ de ventes) ; nouvel objectif de 2 Md$ de ventes et 12 % de marge présenté en avril, rachat d'actions jusqu'à 40 M£."
+   },
+   {
+    "annee": 2026,
+    "fait": "Achat du solde de Kepler SignalTek (64,3 %) et premier semestre record de l'exercice 2026-27."
+   }
+  ],
+  "modele": "Volex fabrique sur mesure pour de grands industriels, en contrats pluriannuels liés à des plateformes (un modèle de serveur, de voiture ou d'engin). Les revenus sont récurrents tant que la plateforme vit, mais il faut regagner les nouvelles générations. Le cuivre est largement répercuté dans les prix. La marge vient de l'intégration (fabrication des câbles en interne) et de l'implantation dans des pays à bas coûts, proches des clients.",
+  "segments": [
+   {
+    "nom": "Complex Industrial Technology",
+    "part": 30.2,
+    "detail": "Câbles et assemblages complexes, dont les data centers (environ 125 M$, 57,6 % du segment). S1 2026-27 : 218,3 M$ (+41,2 %)."
+   },
+   {
+    "nom": "Engins hors route (Off-Highway)",
+    "part": 19.9,
+    "detail": "Faisceaux pour engins agricoles, de chantier et camions. S1 2026-27 : 144,3 M$ (+12,6 % en organique)."
+   },
+   {
+    "nom": "Électroménager et électronique (Consumer Electricals)",
+    "part": 19.1,
+    "detail": "Cordons d'alimentation et câbles. S1 2026-27 : 138,3 M$ (+9,5 % en organique)."
+   },
+   {
+    "nom": "Véhicules électriques et électrification",
+    "part": 18.5,
+    "detail": "Câbles de recharge et produits d'électrification. S1 2026-27 : 133,6 M$ (+46,8 %)."
+   },
+   {
+    "nom": "Médical",
+    "part": 12.3,
+    "detail": "Câbles et assemblages pour appareils médicaux. S1 2026-27 : 89,1 M$ (+1,8 % en organique, plus 11,3 M$ apportés par Kepler SignalTek)."
+   }
+  ],
+  "geo": [
+   {
+    "zone": "Amérique du Nord",
+    "part": 51.9
+   },
+   {
+    "zone": "Europe",
+    "part": 35.3
+   },
+   {
+    "zone": "Asie",
+    "part": 12.7
+   }
+  ],
+  "clients": "Grands opérateurs et fabricants de serveurs pour les data centers (dont un grand client hyperscale), constructeurs de véhicules électriques et de bornes, fabricants d'engins et d'électroménager, groupes de matériel médical. 14 des 20 premiers clients sont leaders de leur catégorie ; la concentration exacte n'est pas publiée.",
+  "concurrents": [
+   "Amphenol",
+   "TE Connectivity",
+   "Molex",
+   "Luxshare",
+   "Foxconn Interconnect"
+  ],
+  "avantage": "Une production intégrée verticalement (du fil de cuivre au faisceau fini) dans des pays à bas coûts, rapide et proche des clients, et une direction qui achète des concurrents à bon prix. Ce qui pourrait l'éroder : le remplacement du cuivre par l'optique dans les data centers, la perte d'un grand client, ou une guerre des prix avec les géants asiatiques.",
+  "dirigeants": [
+   {
+    "nom": "Nat Rothschild (Lord Rothschild)",
+    "role": "Président exécutif, signataire du message du dirigeant du rapport annuel",
+    "depuis": null
+   },
+   {
+    "nom": "Jon Boaden",
+    "role": "Directeur financier",
+    "depuis": null
+   }
+  ],
+  "actionnariat": "Nat Rothschild est le premier actionnaire (part exacte non confirmée, de l'ordre d'un quart du capital selon la presse) ; le reste est coté, détenu surtout par des fonds.",
+  "devise": "USD",
+  "devDividende": "pence (GBp)",
+  "chiffres": [
+   {
+    "annee": "2024",
+    "ca": 912.8,
+    "rn": 40.2,
+    "margeOp": 9.8,
+    "detteNette": 121.1,
+    "dividende": 4.2
+   },
+   {
+    "annee": "2025",
+    "ca": 1086.5,
+    "rn": 49.0,
+    "margeOp": 9.8,
+    "detteNette": 127.4,
+    "dividende": 4.5
+   },
+   {
+    "annee": "2026",
+    "ca": 1242.6,
+    "rn": 67.3,
+    "margeOp": 10.2,
+    "detteNette": 121.5,
+    "dividende": 4.8
+   },
+   {
+    "annee": "2027e",
+    "ca": 1407,
+    "rn": null,
+    "margeOp": null,
+    "detteNette": null,
+    "dividende": null
+   }
+  ],
+  "croire": [
+   "Que la demande des data centers en câbles cuivre haut débit reste porteuse après la normalisation actuelle, sans dépendre d'un seul grand client.",
+   "Que la marge opérationnelle sous-jacente continue de monter vers l'objectif de 12 % grâce à la production intégrée à bas coûts.",
+   "Que l'endettement reste maîtrisé (levier sous 1,5 fois) malgré les acquisitions et les rachats d'actions, avec une conversion de trésorerie qui remonte.",
+   "Que la diversification (véhicules électriques, engins hors route, électroménager, médical) amortit un éventuel ralentissement des data centers."
+  ],
+  "questions": [
+   "Quelle part du chiffre d'affaires dépend du principal client hyperscale (grand opérateur de cloud) ?",
+   "Le passage progressif du cuivre à la fibre optique dans les data centers menace-t-il les câbles de Volex à moyen terme ?",
+   "Les droits de douane américains, alors que l'Amérique du Nord pèse plus de la moitié des ventes, finissent-ils par toucher les volumes ou les marges ?"
+  ],
+  "suivi": {
+   "le": "2026-12-17",
+   "bilan": "2 conditions sur 4 tiennent nettement (marge, diversification) ; les data centers et la trésorerie dégagée sont à surveiller.",
+   "croire": [
+    {
+     "c": "Que la demande des data centers en câbles cuivre haut débit reste porteuse après la normalisation actuelle, sans dépendre d'un seul grand client.",
+     "etat": "watch",
+     "reponse": "Croissance forte au S1, mais la direction parle de demande normalisée et attend un S2 data centers sous le S2 précédent.",
+     "preuve": "Data centers S1 2026-27 : environ 125 M$ (+47 %) ; prévisions annuelles inchangées.",
+     "source": "https://www.stockopedia.com/content/volex-share-price-slips-on-weaker-h2-outlook-after-41-profit-surge-1060586/",
+     "prochain": "Point d'activité d'avril 2027 (date non confirmée)"
+    },
+    {
+     "c": "Que la marge opérationnelle sous-jacente continue de monter vers l'objectif de 12 % grâce à la production intégrée à bas coûts.",
+     "etat": "ok",
+     "reponse": "Oui : marge sous-jacente de 11,1 % au S1, en hausse de 1,3 point.",
+     "preuve": "Résultat opérationnel sous-jacent S1 : 80,6 M$ pour 723,6 M$ de ventes.",
+     "source": "https://www.investegate.co.uk/announcement/rns/volex--vlx/half-year-report/9871183",
+     "prochain": "Résultats annuels de juin 2027 (date non confirmée)"
+    },
+    {
+     "c": "Que l'endettement reste maîtrisé (levier sous 1,5 fois) malgré les acquisitions et les rachats d'actions, avec une conversion de trésorerie qui remonte.",
+     "etat": "watch",
+     "reponse": "Levier encore bas (1,1 fois), mais dette en hausse et conversion de trésorerie faible.",
+     "preuve": "Dette nette hors loyers 203,7 M$ au 30/09 (121,5 M$ fin mars), conversion 56,5 %, rachats 22,7 M$.",
+     "source": "https://www.investegate.co.uk/announcement/rns/volex--vlx/half-year-report/9871183",
+     "prochain": "Résultats annuels de juin 2027 (date non confirmée)"
+    },
+    {
+     "c": "Que la diversification (véhicules électriques, engins hors route, électroménager, médical) amortit un éventuel ralentissement des data centers.",
+     "etat": "ok",
+     "reponse": "Oui : tous les marchés progressent, et les véhicules électriques croissent aussi vite que les data centers.",
+     "preuve": "S1 2026-27 : véhicules électriques +46,8 %, engins hors route +12,6 %, électroménager +9,5 %, médical +1,8 % en organique.",
+     "source": "https://www.stockopedia.com/content/volex-share-price-slips-on-weaker-h2-outlook-after-41-profit-surge-1060586/",
+     "prochain": "Point d'activité d'avril 2027 (date non confirmée)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Quelle part du chiffre d'affaires dépend du principal client hyperscale (grand opérateur de cloud) ?",
+     "etat": "nc",
+     "reponse": "Non publié : la société parle seulement d'un grand client hyperscale de premier plan.",
+     "preuve": "Commentaires de la direction au S1 2026-27.",
+     "source": "https://www.stockopedia.com/content/volex-share-price-slips-on-weaker-h2-outlook-after-41-profit-surge-1060586/",
+     "prochain": "Rapport annuel 2027"
+    },
+    {
+     "q": "Le passage progressif du cuivre à la fibre optique dans les data centers menace-t-il les câbles de Volex à moyen terme ?",
+     "etat": "nc",
+     "reponse": "Pas de réponse chiffrée ; la demande actuelle porte sur des câbles cuivre à haute vitesse pour les courtes distances.",
+     "preuve": "Description de l'activité data centers dans la presse financière.",
+     "source": "https://www.stockopedia.com/content/volex-share-price-slips-on-weaker-h2-outlook-after-41-profit-surge-1060586/",
+     "prochain": "Résultats annuels de juin 2027 (date non confirmée)"
+    },
+    {
+     "q": "Les droits de douane américains, alors que l'Amérique du Nord pèse plus de la moitié des ventes, finissent-ils par toucher les volumes ou les marges ?",
+     "etat": "ok",
+     "reponse": "Jusqu'ici non : les hausses de coûts ont été répercutées aux clients, et les usines multiples permettent de déplacer la production.",
+     "preuve": "Message du dirigeant du rapport annuel 2026 ; Amérique du Nord 645,5 M$ sur 1 242,6 M$ de ventes.",
+     "source": "https://www.volex.com/media/bnrpfxsg/volex_ar_2026_ceo_statement.pdf",
+     "prochain": "Résultats annuels de juin 2027 (date non confirmée)"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.volex.com/media/snualdyz/volex_ar_2026_financial_review.pdf",
+   "https://www.volex.com/media/bnrpfxsg/volex_ar_2026_ceo_statement.pdf",
+   "https://www.investegate.co.uk/announcement/rns/volex--vlx/preliminary-group-results-fy2026/9635420",
+   "https://www.volex.com/media/ohapzjiw/volex-plc-fy2024-preliminary-announcement-26-june-2024.pdf",
+   "https://www.investegate.co.uk/announcement/rns/volex--vlx/half-year-report/9871183",
+   "https://www.stockopedia.com/content/volex-share-price-slips-on-weaker-h2-outlook-after-41-profit-surge-1060586/",
+   "https://www.ajbell.co.uk/news/articles/volex-shares-slide-despite-record-first-half-performance",
+   "https://www.marketscreener.com/quote/stock/VOLEX-PLC-4002433/finances/",
+   "https://www.marketscreener.com/quote/stock/VOLEX-PLC-4002433/valuation/",
+   "https://www.google.com/finance/quote/VLX:LON"
+  ],
+  "aVerifier": "Exercice clos fin mars : « 2024 » = exercice clos le 31/03/2024, etc. Résultat net = bénéfice après impôt publié (part du groupe non distinguée). Marge = marge opérationnelle sous-jacente publiée (statutaire : 9,7 % en 2026, 7,6 % en 2025). Dette nette hors loyers ; avec loyers : 154,0 (2024), 174,8 (2025), 152,3 M$ (2026). 2027e : chiffre d'affaires consensus Stockopedia (1 407 M$), autres champs non confirmés. Date de création (1892 selon Google Finance), date d'arrivée des dirigeants, part de Nat Rothschild, passage au marché principal de Londres en juillet 2026 (vu seulement dans un résumé) et liste des concurrents non vérifiés.",
+  "verifieLe": "2026-12-17",
+  "corrections": []
+ }
+}

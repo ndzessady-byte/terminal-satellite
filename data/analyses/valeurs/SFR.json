@@ -1,0 +1,403 @@
+{
+ "ticker": "SFR",
+ "nom": "Sandfire Resources",
+ "pays": "AU",
+ "secteur": "Mines de cuivre (et zinc, argent)",
+ "cours": 17.81,
+ "coursLe": "2026-12-15",
+ "devise": "AUD",
+ "capi": "environ 8,3 Md A$ (environ 467 M d'actions à 17,81 A$)",
+ "per26": 16.6,
+ "per27": 11.0,
+ "statut": "intacte",
+ "these": "Producteur de cuivre australien dont les deux mines sont en Espagne (MATSA) et au Botswana (Motheo), avec des coûts nets très bas grâce au zinc et à l'argent vendus en plus (C1 de 1,18 $ et 0,65 $ la livre au trimestre de septembre). Exercice clos en juin 2026 : bénéfice multiplié par quatre (356 M$ US), trésorerie nette et premier dividende depuis quatre ans. L'action a perdu environ 29 % depuis son plus haut avec le cuivre, mais reste chère si l'on raisonne sur un cuivre de milieu de cycle.",
+ "risque": "Deux mines seulement, donc peu de diversification ; bénéfice très sensible au cuivre (au plus bas d'un an mi-décembre) ; investissements en hausse de 30 % ; coût du diesel au Botswana ; production stable plutôt qu'en croissance ; change dollar, dollar australien et euro.",
+ "faits": [
+  {
+   "d": "15/12",
+   "t": "Clôture à 17,81 A$, environ 29 % sous le plus haut sur un an de 25,00 A$ ; l'action avait touché 16,58 A$ le 25/11."
+  },
+  {
+   "d": "11/12",
+   "t": "Repli de 5,3 % à 18,02 A$, plus fort que celui du cuivre, le jour où la Fed relève ses taux à 4,00 à 4,25 %."
+  },
+  {
+   "d": "23/11",
+   "t": "Plusieurs courtiers relèvent leur recommandation sur Sandfire pendant la baisse du marché (courtiers non précisés dans la source)."
+  },
+  {
+   "d": "27/10",
+   "t": "Trimestre de septembre : 38,9 kt d'équivalent cuivre, C1 de 1,18 $ la livre à MATSA et 0,65 $ à Motheo, EBITDA sous-jacent 272 M$ US (marge 57 %), trésorerie nette 342 M$ US, objectifs annuels maintenus."
+  }
+ ],
+ "pub": null,
+ "pubLabel": "Rapport du trimestre de décembre (fin janvier 2027) puis résultats semestriels (février 2027), dates non confirmées",
+ "src": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdv9t1q1jlt.pdf",
+ "notes": "Cours du 15/12 (tableau de cours de fool.com.au, une seule source) ; montants financiers en dollars US, cours et dividende en dollars australiens. PER 2026 sur le BPA de l'exercice clos en juin 2026 (environ 1,07 A$ selon MarketScreener et StockAnalysis) ; PER 2027 sur un consensus d'octobre (1,56 à 1,65 A$), antérieur à la chute du cuivre.",
+ "yahoo": "SFR.AX",
+ "compte": "CTO",
+ "histo": [],
+ "perf": {},
+ "analyse": {
+  "majLe": "2026-12-17",
+  "revueLe": "2026-12-17",
+  "veilleLe": "2026-12-17",
+  "verdict": "Sandfire est devenu une bonne machine à cash : coûts nets parmi les plus bas du secteur, trésorerie nette de 342 M$ US et objectifs tenus trimestre après trimestre. Mais son bénéfice dépend presque entièrement du cuivre : avec un cuivre de milieu de cycle, le bénéfice par action retomberait loin des niveaux de 2026, et l'action, même après 29 % de baisse, se paie encore plus de 16 fois les bénéfices d'un exercice record. La thèse opérationnelle est intacte ; le point d'entrée dépend du cuivre plus que de la société.",
+  "conviction": "moyenne",
+  "revisions": "Consensus d'octobre : 15 analystes, objectif moyen 22,57 A$ (19,20 à 26,00) chez MarketScreener et 23,05 A$ (recommandation « conserver ») chez StockAnalysis. Plusieurs relèvements de recommandation fin novembre (fool.com.au). Les estimations de l'exercice 2027 (BPA 1,56 à 1,65 A$) datent d'un cuivre vers 6,40 $ la livre ; avec un cuivre vers 5,40 $, une baisse des prévisions est probable mais non confirmée.",
+  "fonda": {
+   "score": 6,
+   "justif": "Actifs à coûts très bas, bilan devenu sain et dividende rétabli, mais seulement deux mines, production stable et valorisation exigeante dès que l'on raisonne en milieu de cycle.",
+   "qualite": "MATSA (trois mines souterraines en Andalousie) et Motheo (mine à ciel ouvert dans le désert du Kalahari) ont produit 154,2 kt d'équivalent cuivre sur l'exercice 2026. Coût d'exploitation de 89 $ la tonne à MATSA et 46 $ à Motheo ; au trimestre de septembre, coût C1 de 1,18 $ la livre à MATSA (1,73 $ un an plus tôt) et 0,65 $ à Motheo (1,47 $), aidé par les prix élevés du zinc et de l'argent. Marge EBIT sous-jacente : 6,3 % (exercice 2024), 18,1 % (2025), 33,2 % (2026). La qualité est réelle mais très cyclique : en 2024, avec un cuivre plus bas et Motheo en montée en charge, le groupe perdait de l'argent.",
+   "croissance": "CA : 935 M$ US (exercice 2024), 1 176 M$ (2025), 1 654 M$ (2026). Résultat net : -19 M$, 93 M$, 356 M$. BPA de base : 20,3 cents US (2025) puis 76,9 cents (2026). Toute la hausse vient des prix et des coûts unitaires : les volumes sont stables (152 à 154 kt d'équivalent cuivre) et l'objectif 2027 est de 150 à 166 kt. La croissance future dépend de l'exploration (A4, La Juliana) et de projets lointains (Kalkaroo, préfaisabilité au second semestre de l'exercice 2028).",
+   "bilan": "Dette nette de 396 M$ US en juin 2024, 123 M$ en juin 2025, puis trésorerie nette de 353 M$ en juin 2026 et 342 M$ fin septembre après 117 M$ rendus aux actionnaires. Crédit renouvelable de 650 M$ non tiré jusqu'en mars 2029. Au sens de Graham, bilan solide pour une minière ; les investissements prévus (299 M$ US, +30 %) restent couverts par la trésorerie tant que le cuivre reste au-dessus du milieu de cycle.",
+   "valo": "PER d'environ 16,6 sur l'exercice clos en juin 2026 (record) et environ 11 sur l'exercice 2027 selon un consensus d'octobre, probablement trop optimiste. Raisonnement de milieu de cycle : sur l'exercice 2025, avec un cuivre plus modéré, le BPA était d'environ 0,31 A$ ; même en tenant compte des coûts plus bas d'aujourd'hui, un bénéfice normalisé vers 0,8 à 1 A$ (estimation interne, non sourcée) donnerait un PER de 18 à 22 au cours actuel. Simply Wall St donne un PER de 15 contre 9,6 pour le secteur. L'action n'est pas chère seulement si le cuivre reste au-dessus de 5 $ la livre.",
+   "peg": null,
+   "piotroski": null,
+   "greenblatt": "Rendement bénéficiaire (EBIT sous-jacent 2026 de 549 M$ US sur une valeur d'entreprise d'environ 5 Md$ US, conversion approximative) proche de 10 %, mais sur un EBIT record ; rendement du capital correct (actif net tangible de 4,30 $ US par action)."
+  },
+  "tech": {
+   "cours": 17.81,
+   "coursLe": "2026-12-15",
+   "mm50": null,
+   "mm200": null,
+   "rsi14": null,
+   "haut52": 25.0,
+   "bas52": null,
+   "support": 16.6,
+   "resistance": 19.0,
+   "tendance": "baissiere",
+   "stade": 4,
+   "lecture": "L'action est passée d'un plus haut de 25,00 A$ à 17,81 A$ (-29 %). Elle était encore vers 20 à 22 A$ en octobre, a touché 16,58 A$ le 25/11, rebondi à 19,02 A$ le 03/12 puis rechuté à 18,02 A$ le 11/12. Support vers 16,6 A$ (plus bas de novembre), résistance vers 19 A$ (sommet du 03/12). Tendance baissière, stade 4 tant que 19 A$ n'est pas repris.",
+   "source": "https://www.fool.com.au/tickers/asx-sfr/"
+  },
+  "actu": [
+   {
+    "d": "11/12",
+    "fait": "Le titre recule de 5,3 %, plus que le cuivre, après la hausse de taux de la Fed.",
+    "impact": "negatif",
+    "horizon": "court",
+    "lecture": "L'action amplifie les mouvements du cuivre : c'est un levier sur le métal plus qu'une valeur défensive."
+   },
+   {
+    "d": "27/10",
+    "fait": "Trimestre de septembre : production conforme (24 % et 25 % des objectifs annuels), coûts C1 en forte baisse, EBITDA 272 M$ US, trésorerie nette 342 M$ US ; objectifs maintenus.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Exécution sans accroc ; le risque signalé est le diesel au Botswana, dont la direction suppose un retour aux prix d'avant le conflit au second semestre."
+   },
+   {
+    "d": "26/08",
+    "fait": "Exercice 2026 : CA 1 654 M$ US (+41 %), EBITDA sous-jacent 867 M$ (+64 %), résultat net 356 M$, dividende final de 35 cents A$ entièrement franké, premier depuis quatre ans.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Le désendettement est terminé ; la question devient l'usage du cash entre dividende, exploration et Kalkaroo."
+   },
+   {
+    "d": "09/02",
+    "fait": "Accord avec Havilah pour gagner 80 % du projet cuivre-or de Kalkaroo (Australie-Méridionale) : 117,6 M A$ d'entrée (31,5 M A$ en cash et 4,64 M d'actions).",
+    "impact": "neutre",
+    "horizon": "long",
+    "lecture": "Option de croissance dans un pays sûr, mais coûteuse et lointaine ; la valeur dépendra de l'étude de préfaisabilité."
+   }
+  ],
+  "scenarios": [
+   {
+    "horizon": "2 mois",
+    "unite": "AUD",
+    "bas": 15.5,
+    "central": 18,
+    "haut": 20.5,
+    "hypotheses": "Catalyseurs : rapport du trimestre de décembre fin janvier et résultats semestriels en février (dates non confirmées). Central : l'action suit le cuivre entre 16,6 et 19 A$. Bas : le cuivre casse son plus bas d'un an. Haut : rebond du cuivre et bon trimestre, retour vers 20 A$."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "AUD",
+    "bas": 12.5,
+    "central": 19,
+    "haut": 24,
+    "hypotheses": "Objectif moyen d'octobre : 22,57 A$ (19,20 à 26,00). Central : BPA de l'exercice 2027 ramené vers 1,3 A$ par la baisse du cuivre, valorisé environ 14 fois. Bas : cuivre de milieu de cycle, BPA vers 0,8 A$ valorisé 15 fois. Haut : cuivre de retour vers 6 $ la livre, consensus de 1,65 A$ tenu et PER de 14,5."
+   },
+   {
+    "horizon": "5 ans",
+    "unite": "%/an",
+    "bas": -5,
+    "central": 6,
+    "haut": 14,
+    "hypotheses": "Central : production stable, cuivre légèrement au-dessus du milieu de cycle, dividende d'environ 3 % et petite hausse des volumes avec A4 et La Juliana = environ 6 %/an. Bas : cuivre vers 4 $ la livre, PER de milieu de cycle sur un bénéfice divisé par deux. Haut : déficit structurel de cuivre et Kalkaroo lancé."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": -3,
+    "central": 6,
+    "haut": 11,
+    "hypotheses": "Sur dix ans, il faut remplacer les réserves : le résultat dépend de la capacité à découvrir ou acheter de nouvelles mines à bon prix. Central : durée de vie prolongée à 15 ans aux deux sites, dividendes réguliers. Bas : réserves non remplacées et projets coûteux. Haut : Sandfire devient un producteur moyen diversifié avec Kalkaroo et Black Butte."
+   }
+  ],
+  "zones": {
+   "interet": "14 à 16 A$ : proche du plus bas sur un an relevé en octobre (14,41 A$) et environ 15 à 18 fois un bénéfice normalisé de milieu de cycle (estimation interne), avec un bilan en trésorerie nette.",
+   "invalidation": "Retour à une dette nette hors acquisition, ou coût C1 de MATSA durablement au-dessus de 1,75 $ la livre (niveau de l'exercice 2026).",
+   "sortie": [
+    "Production annuelle sous 150 kt d'équivalent cuivre sans explication ponctuelle",
+    "Acquisition payée en actions qui dilue de plus de 10 %",
+    "PER au-dessus de 20 sur un bénéfice de milieu de cycle"
+   ],
+   "catalyseurs": [
+    "Fin janvier 2027 (non confirmé) : rapport du trimestre de décembre",
+    "Février 2027 (non confirmé) : résultats semestriels et dividende intérimaire",
+    "Mise en service du nouveau parc à résidus de MATSA (T2 de l'exercice 2027) et des centrales solaires",
+    "Second semestre de l'exercice 2028 : étude de préfaisabilité de Kalkaroo"
+   ]
+  },
+  "cadres": [
+   "Buffett (qualité, avantage concurrentiel)",
+   "Graham (solidité du bilan)",
+   "Lynch (valeur cyclique : un PER bas au sommet du cycle peut être un piège)",
+   "Greenblatt (formule magique)",
+   "Théorie de Dow",
+   "Weinstein (stades)"
+  ],
+  "sources": [
+   "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdv9t1q1jlt.pdf",
+   "https://announcements.asx.com.au/asxpdf/20260826/pdf/0736v54zb73kvx.pdf",
+   "https://announcements.asx.com.au/asxpdf/20250828/pdf/06nghwr84rx30s.pdf",
+   "https://sandfire.com.au/wp-content/uploads/2024/08/FY24-Financial-Results-Overview.pdf",
+   "https://www.fool.com.au/tickers/asx-sfr/",
+   "https://kalkine.com.au/news/commodities/sandfire-resources-asxsfr-how-did-the-copper-slide-weigh-on-the-spain-and-botswana-producer",
+   "https://www.webull.com/news/15993111940326400",
+   "https://www.miningweekly.com/article/sandfire-to-earn-80-in-kalkaroo-forms-alliance-with-havilah-2026-02-09",
+   "https://www.marketscreener.com/quote/stock/SANDFIRE-RESOURCES-LIMITE-6500675/finances/",
+   "https://www.marketscreener.com/quote/stock/SANDFIRE-RESOURCES-LIMITE-6500675/consensus/",
+   "https://stockanalysis.com/quote/asx/SFR/",
+   "https://www.google.com/finance/quote/SFR:ASX?hl=en",
+   "https://www.marketindex.com.au/asx/sfr"
+  ],
+  "aVerifier": "Cours du 15/12 (une seule source, pas de cours du 16 ou du 17/12 trouvé). Plus bas sur un an (14,41 A$ dans les sources d'octobre, peut être sorti de la fenêtre) laissé à null. Consensus de l'exercice 2027 daté d'octobre, avant la baisse du cuivre. Nombre d'actions (466,96 M) en octobre, une seule source. Courtiers des relèvements de novembre non identifiés. Date des prochaines publications non confirmée.",
+  "expoGeo": [
+   {
+    "facteur": "Métaux (cuivre, zinc, argent)",
+    "sens": "positif",
+    "effet": "Le bénéfice suit directement le cuivre, et le zinc et l'argent réduisent le coût net : la chute du cuivre depuis son record pèse fortement sur l'action.",
+    "point": "metaux"
+   },
+   {
+    "facteur": "Pétrole",
+    "sens": "negatif",
+    "effet": "Motheo fonctionne au diesel : la direction suppose un retour aux prix d'avant le conflit, sinon les coûts dépassent l'objectif.",
+    "point": "ormuz"
+   },
+   {
+    "facteur": "Taux",
+    "sens": "negatif",
+    "effet": "Les hausses de taux de la Fed pèsent sur le cuivre et sur les valeurs minières.",
+    "point": "taux"
+   },
+   {
+    "facteur": "Chine",
+    "sens": "mixte",
+    "effet": "La demande chinoise fixe le prix du cuivre et du concentré vendu aux fonderies.",
+    "point": "chine-usa"
+   },
+   {
+    "facteur": "Dollar",
+    "sens": "mixte",
+    "effet": "Ventes en dollars US, cotation en dollars australiens, coûts en euros à MATSA, puis change vers l'euro sur ton rendement.",
+    "point": null
+   }
+  ]
+ },
+ "societe": {
+  "resume": "Sandfire est une société minière australienne qui extrait du cuivre, du zinc, du plomb et de l'argent dans deux mines : MATSA, en Andalousie (Espagne), et Motheo, dans le désert du Kalahari au Botswana. Concrètement, elle vend du concentré, une poudre riche en métal, à des fonderies qui le transforment en cuivre pur pour les câbles et les réseaux électriques. Le groupe emploie près de 5 000 salariés et sous-traitants.",
+  "fondee": null,
+  "siege": "Perth, Australie",
+  "effectifs": null,
+  "site": "https://www.sandfire.com.au",
+  "histoire": [
+   {
+    "annee": 2009,
+    "fait": "Découverte de la mine de cuivre de DeGrussa en Australie-Occidentale, qui fera de Sandfire un producteur."
+   },
+   {
+    "annee": 2022,
+    "fait": "Rachat de MATSA en Espagne, qui devient le principal actif du groupe."
+   },
+   {
+    "annee": 2023,
+    "fait": "Fin de l'exploitation de DeGrussa ; Motheo au Botswana prend le relais."
+   },
+   {
+    "annee": 2026,
+    "fait": "Accord pour gagner 80 % de Kalkaroo (février), retour à la trésorerie nette et premier dividende depuis quatre ans (septembre)."
+   }
+  ],
+  "modele": "Sandfire vend du concentré de cuivre, de zinc et de plomb à des fonderies et des négociants, au prix mondial des métaux moins des frais de traitement. Ses coûts sont largement fixes, donc la marge varie fortement avec le cuivre. Les ventes de zinc et d'argent sont déduites du coût du cuivre, ce qui donne un coût net (C1) très bas. Aucun pouvoir de prix : l'avantage vient uniquement des coûts et de la durée de vie des gisements.",
+  "segments": [
+   {
+    "nom": "MATSA (Espagne)",
+    "part": 61,
+    "detail": "Trois mines souterraines en Andalousie (cuivre, zinc, plomb, argent) ; 94,5 kt d'équivalent cuivre sur l'exercice 2026, part de la production du groupe."
+   },
+   {
+    "nom": "Motheo (Botswana)",
+    "part": 39,
+    "detail": "Mine à ciel ouvert dans la ceinture cuprifère du Kalahari (cuivre, argent) ; 59,7 kt d'équivalent cuivre sur l'exercice 2026."
+   }
+  ],
+  "geo": [
+   {
+    "zone": "Espagne (production)",
+    "part": 61
+   },
+   {
+    "zone": "Botswana (production)",
+    "part": 39
+   }
+  ],
+  "clients": "Fonderies et négociants en métaux, qui achètent le concentré ; liste, pays et poids des clients non publiés dans les sources lues.",
+  "concurrents": [
+   "Capstone Copper",
+   "Lundin Mining",
+   "Hudbay Minerals",
+   "Boliden",
+   "Atalaya Mining",
+   "MMG"
+  ],
+  "avantage": "Des coûts nets parmi les plus bas du secteur grâce aux métaux associés, deux mines déjà construites et une équipe qui tient ses objectifs. Ce qui peut l'éroder : l'épuisement des réserves si l'exploration ne les remplace pas, la baisse des prix du zinc et de l'argent qui ferait remonter le coût net, et le coût de l'énergie au Botswana.",
+  "dirigeants": [
+   {
+    "nom": "Brendan Harris",
+    "role": "Directeur général (Managing Director et CEO)",
+    "depuis": null
+   }
+  ],
+  "actionnariat": "Capital dispersé entre institutions. HSBC Custody Nominees détient environ 33 % en tant que dépositaire pour d'autres investisseurs ; parmi les actionnaires déclarés figurent BlackRock (environ 7,65 %) et AustralianSuper (environ 7,23 % après des ventes), selon des avis de franchissement de seuil relayés par la presse.",
+  "devise": "US$",
+  "devDividende": "A$",
+  "chiffres": [
+   {
+    "annee": "2024",
+    "ca": 935.2,
+    "rn": -19.1,
+    "margeOp": 6.3,
+    "detteNette": 396.1,
+    "dividende": 0
+   },
+   {
+    "annee": "2025",
+    "ca": 1176.0,
+    "rn": 93.3,
+    "margeOp": 18.1,
+    "detteNette": 123,
+    "dividende": 0
+   },
+   {
+    "annee": "2026",
+    "ca": 1653.7,
+    "rn": 355.8,
+    "margeOp": 33.2,
+    "detteNette": -353,
+    "dividende": 0.35
+   },
+   {
+    "annee": "2027e",
+    "ca": null,
+    "rn": null,
+    "margeOp": null,
+    "detteNette": null,
+    "dividende": 0.73
+   }
+  ],
+  "croire": [
+   "Que MATSA (Espagne) et Motheo (Botswana) restent dans le bas de la courbe mondiale des coûts du cuivre, grâce aux revenus du zinc et de l'argent qui réduisent le coût net.",
+   "Que la trésorerie nette et le dividende résistent à un cuivre de milieu de cycle, malgré des investissements en hausse (299 M$ US prévus sur l'exercice 2027).",
+   "Que Sandfire allonge la durée de vie de ses deux mines (au moins 15 ans de réserves visés) et ajoute un relais de croissance (Kalkaroo, A4, Black Butte) sans détruire de valeur.",
+   "Que l'Espagne et le Botswana restent des pays stables pour l'exploitation (permis, fiscalité, approvisionnement en énergie)."
+  ],
+  "questions": [
+   "À quel prix du cuivre Sandfire cesse-t-il de produire de la trésorerie une fois comptés les coûts complets et les investissements de maintien ?",
+   "Kalkaroo vaut-il le prix payé (117,6 M A$ d'entrée puis le rachat des 80 %) face à un simple dividende plus élevé ?",
+   "La production, stable autour de 150 à 166 kt d'équivalent cuivre, peut-elle progresser avant la fin de la décennie ?"
+  ],
+  "suivi": {
+   "le": "2026-12-17",
+   "bilan": "Les conditions opérationnelles tiennent toutes ; ce qui fragilise la thèse vient du cuivre, pas de la société.",
+   "croire": [
+    {
+     "c": "Que MATSA (Espagne) et Motheo (Botswana) restent dans le bas de la courbe mondiale des coûts du cuivre, grâce aux revenus du zinc et de l'argent qui réduisent le coût net.",
+     "etat": "ok",
+     "reponse": "Oui : les coûts C1 ont fortement baissé sur un an aux deux mines.",
+     "preuve": "Trimestre de septembre 2026 : C1 MATSA 1,18 $/lb (1,73 un an plus tôt), Motheo 0,65 $/lb (1,47).",
+     "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdv9t1q1jlt.pdf",
+     "prochain": "Rapport du trimestre de décembre (fin janvier 2027)"
+    },
+    {
+     "c": "Que la trésorerie nette et le dividende résistent à un cuivre de milieu de cycle, malgré des investissements en hausse (299 M$ US prévus sur l'exercice 2027).",
+     "etat": "watch",
+     "reponse": "Oui pour l'instant, mais le test d'un cuivre bas n'a pas encore eu lieu : la trésorerie nette baisse légèrement après le dividende et les investissements augmentent.",
+     "preuve": "Trésorerie nette 342 M$ US au 30/09 (353 M$ au 30/06) ; investissements prévus 299 M$ US sur l'exercice 2027.",
+     "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdv9t1q1jlt.pdf",
+     "prochain": "Résultats semestriels (février 2027) et dividende intérimaire"
+    },
+    {
+     "c": "Que Sandfire allonge la durée de vie de ses deux mines (au moins 15 ans de réserves visés) et ajoute un relais de croissance (Kalkaroo, A4, Black Butte) sans détruire de valeur.",
+     "etat": "watch",
+     "reponse": "En cours : objectif d'au moins 15 ans de réserves aux deux sites, réserve initiale de 5,6 Mt à A1 (Motheo), exploration accélérée à La Juliana et A4, préfaisabilité de Kalkaroo prévue au second semestre de l'exercice 2028.",
+     "preuve": "Rapport annuel 2026 et rapport du trimestre de septembre.",
+     "source": "https://announcements.asx.com.au/asxpdf/20260826/pdf/0736v54zb73kvx.pdf",
+     "prochain": "Mise à jour des réserves (date non confirmée)"
+    },
+    {
+     "c": "Que l'Espagne et le Botswana restent des pays stables pour l'exploitation (permis, fiscalité, approvisionnement en énergie).",
+     "etat": "watch",
+     "reponse": "Aucun problème de permis ou de fiscalité signalé ; le risque identifié est le diesel au Botswana, dont dépend l'objectif de coûts de Motheo.",
+     "preuve": "Rapport du trimestre de septembre : l'objectif de coûts suppose un retour du diesel aux prix d'avant le conflit au second semestre.",
+     "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdv9t1q1jlt.pdf",
+     "prochain": "Rapport du trimestre de décembre"
+    }
+   ],
+   "questions": [
+    {
+     "q": "À quel prix du cuivre Sandfire cesse-t-il de produire de la trésorerie une fois comptés les coûts complets et les investissements de maintien ?",
+     "etat": "nc",
+     "reponse": "Sandfire ne publie pas de coût complet par livre (avec investissements de maintien) dans les sources lues ; en 2024, avec un cuivre plus bas et Motheo en montée en charge, le groupe était en perte.",
+     "preuve": "Exercice 2024 : perte nette de 19,1 M$ US.",
+     "source": "https://sandfire.com.au/wp-content/uploads/2024/08/FY24-Financial-Results-Overview.pdf",
+     "prochain": "Résultats semestriels (février 2027)"
+    },
+    {
+     "q": "Kalkaroo vaut-il le prix payé (117,6 M A$ d'entrée puis le rachat des 80 %) face à un simple dividende plus élevé ?",
+     "etat": "nc",
+     "reponse": "Trop tôt : l'étude de préfaisabilité est prévue au second semestre de l'exercice 2028 ; 51 M$ US y sont consacrés sur l'exercice 2027.",
+     "preuve": "Rapport du trimestre de septembre 2026 : 51 M$ pour la préfaisabilité de Kalkaroo.",
+     "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdv9t1q1jlt.pdf",
+     "prochain": "Étude de préfaisabilité (exercice 2028)"
+    },
+    {
+     "q": "La production, stable autour de 150 à 166 kt d'équivalent cuivre, peut-elle progresser avant la fin de la décennie ?",
+     "etat": "watch",
+     "reponse": "Pas à court terme : l'objectif 2027 (150 à 166 kt) encadre la production de 2026 (154,2 kt).",
+     "preuve": "Objectifs de l'exercice 2027 maintenus le 27/10/2026.",
+     "source": "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdv9t1q1jlt.pdf",
+     "prochain": "Rapport du trimestre de décembre"
+    }
+   ]
+  },
+  "sources": [
+   "https://announcements.asx.com.au/asxpdf/20260826/pdf/0736v54zb73kvx.pdf",
+   "https://announcements.asx.com.au/asxpdf/20250828/pdf/06nghwr84rx30s.pdf",
+   "https://sandfire.com.au/wp-content/uploads/2024/08/FY24-Financial-Results-Overview.pdf",
+   "https://announcements.asx.com.au/asxpdf/20261027/pdf/075tdv9t1q1jlt.pdf",
+   "https://www.miningweekly.com/article/sandfire-to-earn-80-in-kalkaroo-forms-alliance-with-havilah-2026-02-09",
+   "https://www.marketindex.com.au/asx/sfr",
+   "https://www.marketscreener.com/quote/stock/SANDFIRE-RESOURCES-LIMITE-6500675/finances/",
+   "https://www.sandfire.com.au"
+  ],
+  "aVerifier": "Année de création non vérifiée (null). Effectif : seulement « près de 5 000 salariés et sous-traitants » (rapport 2026), laissé à null. Dates de 2009, 2022 et 2023 issues de l'histoire connue du groupe, non revérifiées sur un document primaire. Date d'arrivée de Brendan Harris non vérifiée. Participations de BlackRock et AustralianSuper relayées par la presse (Kalkine), dates non vérifiées. Résultat net 2025 : 93,3 M$ attribuables (annexe 4E) contre 89,9 M$ dans le tableau de synthèse. Ligne 2027e : seul le dividende (0,73 A$, consensus MarketScreener d'octobre) est renseigné. Liste des concurrents non sourcée.",
+  "verifieLe": "2026-12-17",
+  "corrections": [
+   "Proposition de novembre : cours mis à jour de 20,14 A$ (30/10) à 17,81 A$ (15/12) ; capitalisation ramenée d'environ 9,3 à environ 8,3 Md A$.",
+   "Résultat net de l'exercice 2026 retenu à 355,8 M$ US (attribuable, annexe 4E) au lieu du seul bénéfice sous-jacent de 350 M$."
+  ]
+ }
+}
