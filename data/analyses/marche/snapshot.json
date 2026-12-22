@@ -1,13 +1,14 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-21",
  "attention": [
-  "18 ou 19/12 : adoption définitive visée du budget 2027 par 49.3 ; 18/12 : Banque du Japon (hausse attendue, une seule source).",
-  "Fin d'année : trêves annoncées en Ukraine (24 au 26/12 proposée, 31/12 au 02/01, 06 au 08/01) ; 01/01/2027 : interdiction iranienne visant les navires liés aux ports israéliens.",
+  "Semaine écourtée : Bourse de Paris fermée jeudi 24/12 à 14h05, puis le 25/12 ; 23/12 : indice PCE américain, seul grand rendez-vous de la semaine, et entrée en vigueur du taux BCE à 2,75 %.",
+  "Budget 2027 adopté définitivement le 18/12 (motions rejetées), Conseil constitutionnel saisi, publication visée avant le 31/12 ; Vinci et Eiffage abaissent leurs objectifs 2026 à cause des contributions prévues.",
+  "Géopolitique : trêves en Ukraine (24 au 26/12, 31/12 au 02/01, 06 au 08/01) ; Golfe tendu (pétrolier touché au large d'Oman le 21/12, attaques visant l'Arabie saoudite) ; 22/12 : rencontre Trump et Eisenkot sur l'Iran ; 01/01/2027 : interdiction iranienne visant les navires liés aux ports israéliens.",
   "OPA : Aubay (CGI à 80 €, 17/12) et Theon (Safran à 47 €, 03/12). En zone d'intérêt : Powell (T4 très solide), USS, Vidrala."
  ],
  "etf": {
   "nom": "Amundi PEA Monde MSCI World (DCAM)",
-  "cours": 6.21,
+  "cours": 6.309,
   "coursLe": "2026-12-18",
   "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
  },
@@ -15,60 +16,60 @@
  "macro": [
   {
    "label": "CAC 40",
-   "valeur": "8 074",
-   "var": "+0,77 %",
+   "valeur": "8 222",
+   "var": "+0,82 %",
    "sens": 1,
-   "note": "clôture du 17/12 (deux sources), fin d'une série de cinq baisses ; 8 013 le 16/12, 8 397 le 09/12 ; 8 139 le 06/11"
+   "note": "clôture du 21/12 à 8 221,56 (deux sources), au-dessus de 8 200 ; 8 154 le 18/12 (+0,99 %), 8 074 le 17/12 ; 8 139 le 06/11"
   },
   {
    "label": "OAT 10 ans",
-   "valeur": "vers 4,54 %",
-   "var": "+0,08 pt",
+   "valeur": "vers 4,55 %",
+   "var": "+0,03 pt",
    "sens": -1,
-   "note": "17/12, une seule source ; 4,41 % à la clôture du 16/12, plus bas de trois mois ; plus de 5 % en octobre"
+   "note": "21/12 en séance, une seule source ; 4,52 % le 18/12, 4,41 % le 16/12 (plus bas de trois mois) ; plus de 5 % en octobre"
   },
   {
    "label": "Écart OAT / Bund",
-   "valeur": "vers 132 pb",
-   "var": "baisse",
-   "sens": 1,
-   "note": "131,8 pb à la clôture du 16/12, une seule source ; vers 136 pb le 17/12 par calcul (non confirmé) ; vers 154 pb fin octobre"
+   "valeur": "vers 135 pb",
+   "var": "stable",
+   "sens": 0,
+   "note": "21/12 par calcul (OAT 4,55 %, Bund 3,20 %, une seule source) ; 133,6 pb à la clôture du 18/12 ; vers 154 pb fin octobre"
   },
   {
    "label": "BCE taux de dépôt",
    "valeur": "2,75 %",
    "var": "+0,25 pt",
    "sens": -1,
-   "note": "décision du 17/12, effet au 23/12 (source BCE) ; troisième hausse de l'année"
+   "note": "décision du 17/12, effet au 23/12 (source BCE) ; troisième hausse de l'année ; Banque du Japon à 1,5 % le 18/12, plus haut depuis 1995"
   },
   {
    "label": "Brent",
-   "valeur": "vers 89 $",
-   "var": "environ +3,6 %",
+   "valeur": "vers 90,6 $",
+   "var": "+0,7 %",
    "sens": 1,
-   "note": "17/12 en séance, deux sources ; plus bas de quatre mois vers 83 $ le 15/12 ; 117,6 $ le 30/10"
+   "note": "clôture du 21/12 (contrat février), quatrième hausse de suite, deux sources ; plus bas vers 83 $ le 15/12 ; 117,6 $ le 30/10 ; excédent d'offre attendu en 2027 (AIE)"
   },
   {
    "label": "EUR/USD",
    "valeur": "vers 1,070",
-   "var": "+0,3 %",
+   "var": "+0,4 %",
    "sens": 1,
-   "note": "17/12, rebond après la BCE ; plus bas depuis février 2025 sous 1,07 le 16/12 ; 1,123 début novembre"
+   "note": "21/12, deux sources ; gain post BCE effacé le 18/12 ; plus bas depuis février 2025 sous 1,07 le 16/12 ; 1,123 début novembre"
   },
   {
    "label": "CAC Mid & Small",
    "valeur": "14 128",
    "var": "+1,03 %",
    "sens": 1,
-   "note": "clôture du 17/12, une seule source ; -2,05 % depuis le 01/01 ; STOXX Europe Small 200 à 409,1 (-0,81 %) à la clôture précédente"
+   "note": "clôture du 17/12, aucune source plus récente trouvée ; -2,05 % depuis le 01/01"
   }
  ],
- "majLe": "2026-12-17T22:30:00+01:00",
- "semaine": "semaine du 14 au 18 décembre",
+ "majLe": "2026-12-22T07:45:00+01:00",
+ "semaine": "semaine du 21 au 24 décembre",
  "semaineTexte": [
-  "Jeudi 17/12 : la BCE monte son taux de dépôt à 2,75 % et le CAC 40 rebondit à 8 074 points (+0,77 %) après cinq baisses de suite, porté par les valeurs liées à l'IA ; le Brent remonte vers 89 $ sur de nouvelles attaques dans le Golfe.",
-  "Plus tôt dans la semaine : censures de gauche rejetées et 49.3 en série sur le budget 2027, Brent à un plus bas de quatre mois le 15/12, euro sous 1,07 $ le 16/12 après des PMI décevants, cuivre au plus bas d'un an.",
-  "Bilan depuis le 06/11 : CAC 40 quasi stable (8 139 à 8 074) après un plus haut de trois mois vers 8 400 début décembre, Fed et BCE en hausse de taux, Brent en net recul (de 97,5 $ à environ 89 $), OAT détendue, euro en baisse de 1,12 à 1,07 $ et cuivre en chute d'environ 20 %."
+  "Lundi 21/12 : le CAC 40 gagne 0,82 % à 8 221,56 points, porté par l'automobile (Stellantis +5,4 %, Renault +4,5 %), ArcelorMittal (+5,1 %) et la défense (Airbus +3,9 %, Thales +3,5 %) ; Vinci (-3,75 %) et Eiffage (-2,2 %) reculent après des objectifs abaissés à cause du budget 2027. Brent au-dessus de 90 $ sur un pétrolier touché au large d'Oman.",
+  "Semaine du 14 au 18/12 : CAC 40 en repli d'environ 0,9 % malgré deux séances de hausse en fin de semaine (8 154 points vendredi, +0,99 %) ; BCE à 2,75 %, Banque du Japon à 1,5 %, budget 2027 adopté définitivement le 18/12 ; Société Générale +2,3 % vendredi, Nanobiotix -35 %.",
+  "Bilan depuis le 06/11 : CAC 40 en légère hausse (8 139 à 8 222) après un plus haut de trois mois vers 8 400 début décembre, Fed, BCE et Banque du Japon en hausse de taux, Brent en recul (de 97,5 $ à environ 90,6 $), OAT détendue par rapport à octobre, euro en baisse de 1,12 à 1,07 $."
  ],
  "watchlistValidee": false
 }

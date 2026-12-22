@@ -1,6 +1,6 @@
 {
- "lecture": "La BCE monte son taux de dépôt à 2,75 % et relève ses prévisions d'inflation, mais juge les risques plus équilibrés, ce qui permet au CAC 40 de rebondir de 0,77 % après cinq séances de baisse. Les grandes banques centrales ont encore monté leurs taux : la Fed le 09/12 (4 à 4,25 %) et la BCE ce 17/12 (dépôt à 2,75 %), car le choc énergétique lié à la guerre avec l'Iran dure. Le détroit d'Ormuz reste fermé et les attaques de navires se multiplient, mais le Brent a fortement reculé depuis fin octobre (autour de 89 $ le 17/12 contre 117,6 $ le 30/10) car le marché anticipe un surplus de pétrole en 2027. En France, le budget 2027 avance à coups de 49.3 sans censure, ce qui a détendu l'OAT (vers 4,4 à 4,5 % contre plus de 5 % en octobre), mais le pays est en récession technique et S&P a placé sa note sous perspective négative.",
- "majLe": "2026-12-17",
+ "lecture": "Le budget 2027 est définitivement adopté depuis le 18/12, ce qui lève une incertitude et aide le CAC 40 à repasser au-dessus de 8 200 points le 21/12 (+0,82 %), porté par l'automobile et la défense, même si Vinci et Eiffage abaissent leurs objectifs à cause des nouvelles contributions. Les grandes banques centrales ont toutes monté leurs taux en décembre : la Fed le 09/12, la BCE le 17/12 (dépôt à 2,75 %, effet au 23/12) et la Banque du Japon le 18/12 (1,5 %), car le choc énergétique lié à la guerre avec l'Iran dure. Le détroit d'Ormuz reste fermé et les attaques continuent (pétrolier touché au large d'Oman le 21/12), ce qui ramène le Brent au-dessus de 90 $, mais il reste loin des 117,6 $ du 30/10 car le marché anticipe un surplus en 2027. La semaine est courte (Paris ferme jeudi à 14h05) et le seul grand rendez-vous est l'inflation PCE américaine du 23/12.",
+ "majLe": "2026-12-21",
  "matieres": {
   "ALU": {
    "moteurs": "L'aluminium reste haut (environ 3 260 $/t, +22 % sur un an) car la production du Golfe s'est effondrée avec la guerre, mais le dollar fort et les exportations chinoises le plafonnent.",
@@ -69,6 +69,14 @@
   {
    "faits": [
     {
+     "d": "21/12",
+     "t": "Un pétrolier est touché par un projectile au large de Sohar (Oman), équipage sain et sauf ; le Brent (contrat février) clôture à 90,61 $ (+0,7 %), quatrième hausse de suite, freiné par l'excédent d'offre attendu en 2027 (AIE)."
+    },
+    {
+     "d": "20/12",
+     "t": "Un projectile touche le port saoudien de Jazan et tue un ouvrier ; les attaques houthies contre des installations saoudiennes et des pétroliers soutiennent le pétrole."
+    },
+    {
      "d": "17/12",
      "t": "Le Brent remonte vers 89 $ (environ +3,6 %) après de nouvelles attaques de navires dans le Golfe, deux séances après un plus bas de quatre mois (une seule source pour la cause)."
     },
@@ -127,9 +135,12 @@
     "https://www.timesofisrael.com/qatar-touts-efforts-to-revive-us-iran-talks-despite-months-long-deadlock/",
     "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
     "https://aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
-    "https://tradingeconomics.com/commodity/brent-crude-oil"
+    "https://tradingeconomics.com/commodity/brent-crude-oil",
+    "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/",
+    "https://www.boursorama.com/bourse/actualites/wall-street-vue-dans-le-vert-l-europe-avance-avant-noel-6ece90bc7809939c447590afc8687507"
    ],
    "surveiller": [
+    "22/12 : rencontre de Trump et du nouveau Premier ministre israélien Gadi Eisenkot, l'Iran en tête de l'ordre du jour",
     "01/01/2027 : entrée en vigueur de l'interdiction iranienne visant les navires liés aux ports israéliens",
     "Nombre de passages dans le détroit (118 la semaine au 06/12 selon MarineTraffic, contre 131 fin novembre) et nouvelles attaques signalées par l'UKMTO",
     "Reprise éventuelle des discussions États-Unis / Iran via le Qatar et ligne du nouveau gouvernement israélien",
@@ -188,6 +199,10 @@
   {
    "faits": [
     {
+     "d": "18/12",
+     "t": "La Banque du Japon monte son taux directeur à 1,5 % (vote à 7 contre 2), son plus haut niveau depuis 1995 ; l'euro efface le même jour son gain de la veille après la BCE."
+    },
+    {
      "d": "17/12",
      "t": "La BCE monte ses trois taux de 0,25 point : dépôt à 2,75 %, refinancement 2,90 %, effet au 23/12 ; inflation prévue à 3,1 % en 2026 et 2027 puis 2,3 % en 2028 et 2,0 % en 2029 ; croissance 1,1 % en 2026 puis 1,4 %."
     },
@@ -229,7 +244,7 @@
    ],
    "niveau": "eleve",
    "region": "Zone euro / États-Unis",
-   "resume": "La Fed a monté ses taux le 09/12 à 4 à 4,25 % et prévoit deux hausses de plus en 2027 ; la BCE a suivi le 17/12 avec un dépôt à 2,75 %, sa troisième hausse de l'année. La BCE relève ses prévisions d'inflation (3,1 % en 2026 et 2027) mais juge les risques plus équilibrés, ce qui a calmé les craintes d'un emballement en 2027 et fait remonter les marchés le jour même.",
+   "resume": "La Fed a monté ses taux le 09/12 à 4 à 4,25 % et prévoit deux hausses de plus en 2027 ; la BCE a suivi le 17/12 avec un dépôt à 2,75 %, sa troisième hausse de l'année. La BCE relève ses prévisions d'inflation (3,1 % en 2026 et 2027) mais juge les risques plus équilibrés, ce qui a calmé les craintes d'un emballement en 2027 et fait remonter les marchés le jour même. La Banque du Japon a suivi le 18/12 en passant à 1,5 %.",
    "sources": [
     "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
     "https://www.ecb.europa.eu/press/press_conference/html/index.en.html",
@@ -238,10 +253,12 @@
     "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
     "https://www.nationthailand.com/news/world/40074464",
     "https://tradingeconomics.com/euro-area/currency",
-    "https://www.ideal-investisseur.fr/en/stocks-cryptocurrencies/cac-40-just-points-away-from-its-record-the-paris-index-holds-its-breath-in-late-afternoon-ahead-of-the-fed-34193.html"
+    "https://www.ideal-investisseur.fr/en/stocks-cryptocurrencies/cac-40-just-points-away-from-its-record-the-paris-index-holds-its-breath-in-late-afternoon-ahead-of-the-fed-34193.html",
+    "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/",
+    "https://www.fxstreet.com/news/euro-keeps-its-gain-from-the-ecb-rate-rise-for-a-single-day-202612182219"
    ],
    "surveiller": [
-    "18/12 : décision de la Banque du Japon, une hausse est attendue selon AWP (une seule source)",
+    "23/12 : indice d'inflation PCE américain, seul grand rendez-vous de la semaine, et entrée en vigueur du taux BCE à 2,75 %",
     "Début janvier : inflation de décembre en zone euro, première donnée après la hausse de la BCE",
     "07/02/2027 : départ de Christine Lagarde, Pablo Hernández de Cos pressenti pour lui succéder (une seule source)",
     "Prochaine réunion BCE début 2027 : HSBC voit une hausse de plus en mars, Berenberg une pause"
@@ -309,6 +326,14 @@
   {
    "faits": [
     {
+     "d": "21/12",
+     "t": "Vinci (-3,75 %) et Eiffage (-2,2 %) abaissent leurs objectifs 2026 à cause des contributions prévues dans les textes budgétaires 2027 ; l'OAT 10 ans remonte vers 4,55 % en séance."
+    },
+    {
+     "d": "18/12",
+     "t": "Le budget de l'État et celui de la Sécurité sociale 2027 sont adoptés définitivement : les quatre dernières motions de censure recueillent entre 119 et 149 voix, loin des 288 nécessaires. Le Conseil constitutionnel va être saisi."
+    },
+    {
      "d": "17/12",
      "t": "L'OAT 10 ans remonte vers 4,54 % après la hausse de la BCE, au lendemain d'un plus bas de trois mois sous 4,4 % (une seule source)."
     },
@@ -342,7 +367,7 @@
    ],
    "niveau": "eleve",
    "region": "France",
-   "resume": "Le gouvernement Lecornu fait passer le budget 2027 par 49.3 successifs et toutes les motions de censure de gauche échouent car le RN refuse de censurer ; l'adoption finale est visée vers le 18 ou 19/12. La tension sur la dette s'est nettement détendue (OAT 10 ans vers 4,4 à 4,5 % contre plus de 5 % en octobre), mais la France est en récession et S&P a mis sa note A+ sous perspective négative.",
+   "resume": "Le budget 2027 est définitivement adopté depuis le 18/12 après une série de 49.3, toutes les motions de censure ayant échoué car le RN et la Droite républicaine ne les votent pas ; le Conseil constitutionnel doit encore se prononcer avant une publication visée d'ici le 31/12. La tension sur la dette s'est détendue par rapport à octobre (OAT 10 ans vers 4,5 % contre plus de 5 %), mais la France est en récession, S&P a mis sa note A+ sous perspective négative et les hausses de contributions commencent à peser sur certaines entreprises (Vinci, Eiffage).",
    "sources": [
     "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493",
     "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement",
@@ -351,15 +376,17 @@
     "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html",
     "https://tradingeconomics.com/france/stock-market",
     "https://fr.euronews.com/2026/11/05/budget-2027-lassemblee-nationale-rejette-le-texte-a-lunanimite",
-    "https://www.france24.com/fr/france/20261104-assemblee-nationale-rejette-unanimite-en-premiere-lecture-budget-etat-2027-pib-finances"
+    "https://www.france24.com/fr/france/20261104-assemblee-nationale-rejette-unanimite-en-premiere-lecture-budget-etat-2027-pib-finances",
+    "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html",
+    "https://www.ad-hoc-news.de/boerse/news/marktberichte/cac-40-closes-0-82-prozent-higher-at-8-221-56-on-monday/70693506"
    ],
    "surveiller": [
-    "18 ou 19/12 : adoption définitive du budget 2027 et de la Sécurité sociale, sous réserve d'aucune censure",
-    "Saisine probable du Conseil constitutionnel ensuite",
-    "Écart OAT/Bund : au-dessus de 110 pb, signal d'alerte toujours actif",
+    "Décision du Conseil constitutionnel puis publication de la loi de finances, visée avant le 31/12",
+    "Écart OAT/Bund : au-dessus de 110 pb, signal d'alerte toujours actif (vers 135 pb le 21/12)",
+    "Révisions d'objectifs d'autres entreprises françaises liées aux mesures fiscales 2027",
     "Prochaines revues des agences de notation et campagne présidentielle 2027"
    ],
-   "tendance": "baisse",
+   "tendance": "stable",
    "titre": "Budget 2027 et risque politique français",
    "valeurs": [
     {
@@ -470,6 +497,10 @@
   {
    "faits": [
     {
+     "d": "14/12",
+     "t": "La Russie annonce qu'elle respectera un cessez-le-feu en Ukraine les 24 et 25 décembre."
+    },
+    {
      "d": "11/12",
      "t": "Trump dit que Poutine accepte deux pauses dans les combats (31/12 au 02/01 et 06 au 08/01) et annonce un échange de 1 702 prisonniers de chaque côté ; une trêve du 24 au 26/12 est aussi proposée."
     },
@@ -516,7 +547,8 @@
     "https://www.themoscowtimes.com/2026/11/03/ukrainian-drones-hit-yaroslavl-oil-refinery-trigger-power-outages-in-crimea-a94162",
     "https://www.aljazeera.com/video/newsfeed/2026/10/30/russian-oil-refinery-struck-as-ukraine-renews-drone-attacks",
     "https://www.themoscowtimes.com/2026/10/30/3-killed-as-ukraine-renews-drone-strikes-against-oil-refineries-a94134",
-    "https://www.tribuneindia.com/news/world/ukraine-strikes-russian-oil-refinery-in-samara-ends-2-week-pause-reports"
+    "https://www.tribuneindia.com/news/world/ukraine-strikes-russian-oil-refinery-in-samara-ends-2-week-pause-reports",
+    "https://www.boursorama.com/actualite-economique/actualites/la-russie-respectera-un-cessez-le-feu-en-ukraine-les-24-et-25-decembre-0b10fd8c55e41bb28392f6081ae64a3b"
    ],
    "surveiller": [
     "Respect des trêves de fin d'année (24 au 26/12, 31/12 au 02/01, 06 au 08/01)",
@@ -545,6 +577,10 @@
   },
   {
    "faits": [
+    {
+     "d": "21/12",
+     "t": "Le Sénat américain a adopté une loi limitant l'accès de la Chine aux semi-conducteurs sensibles, la Chambre doit l'examiner ; les marchés européens relativisent et montent quand même."
+    },
     {
      "d": "15/12",
      "t": "Rencontres Trump et Xi en marge du G20 en Floride : accueil chaleureux mais aucun accord formel sur les surcapacités ou l'IA."
@@ -592,7 +628,8 @@
     "https://www.euronews.com/2026/11/06/global-stock-rout-deepens-as-ai-data-centre-fears-fuel-worst-us-chip-sell-off-since-2020",
     "https://rawmaterials.net/rare-earth-export-controls-china-confirms-extension-of-trade-arrangements-with-u-s/",
     "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-la-debacle-des-valeurs-liees-a-l-ia-fait-chuter-le-nasdaq-de-4-le-cac-40-resiste-au-dessus-des-8200-points-1173263.html",
-    "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-baisse-deroute-a-wall-street-ff8371051e8f6d836a9bf8c95e2fe826"
+    "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-baisse-deroute-a-wall-street-ff8371051e8f6d836a9bf8c95e2fe826",
+    "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-dans-une-journee-peu-fournie-en-actualites-le-cac-40-repasse-au-dessus-des-8200-points-1176075.html"
    ],
    "surveiller": [
     "Durée exacte et contenu de la prolongation de la trêve (échéance actuelle 10/01/2027)",
