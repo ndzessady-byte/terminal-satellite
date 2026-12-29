@@ -1,6 +1,6 @@
 {
  "analyse": {
-  "aVerifier": "Moyenne 200 jours non lue. Couverture des interets, F-score de Piotroski et multiples des concurrents non trouves. PER 2026 : 18,7 chez Zonebourse contre 15,2 chez Boursorama (definitions de BPA differentes). Date de fin du rachat d'actions (9/10) lue sur un site secondaire, a confirmer. Objectif moyen des analystes (45,36 €) date du 18/08.",
+  "aVerifier": "Moyenne 200 jours non lue. Couverture des intérêts, F-score de Piotroski et multiples des concurrents non trouvés. PER 2026 : 18,7 chez Zonebourse contre 15,2 chez Boursorama (définitions de BPA différentes). Date de fin du rachat d'actions (9/10) lue sur un site secondaire, à confirmer. Objectif moyen des analystes (45,36 €) daté du 18/08.",
   "actu": [
    {
     "d": "14/12",
@@ -32,25 +32,25 @@
    }
   ],
   "cadres": [
-   "Buffett / Fisher (qualite, rentabilite, marges)",
+   "Buffett / Fisher (qualité, rentabilité, marges)",
    "Lynch (croissance, PEG)",
-   "Graham (solidite du bilan)",
+   "Graham (solidité du bilan)",
    "Greenblatt (formule magique)",
-   "Theorie de Dow",
+   "Théorie de Dow",
    "Weinstein (stades)",
-   "Minervini (partiel, MM200 manquante ou datee)"
+   "Minervini (partiel, MM200 manquante ou datée)"
   ],
   "conviction": "moyenne",
   "fonda": {
-   "bilan": "Dette nette de 1 068 M€ fin juin 2026, ratio de levier de 1,9 fois (1,6 fois un an plus tot, hausse liee aux rachats de Paulo et GVT), sous le plafond de 2,5 fois que se fixe le groupe. Flux de tresorerie libre avant exceptionnels de 88,6 M€ au semestre (taux de conversion faible de 29 %). Couverture des interets non trouvee.",
-   "croissance": "Ventes quasi stables : 3 324 M€ en 2023, 3 091 M€ en 2025, 3 064 M€ attendus en 2026 (effet des cessions) puis 3 373 M€ en 2028. BPA publie : 2,85 € en 2023, 1,36 € en 2025, puis 2,26 € attendus en 2026, 2,67 € en 2027 et 2,96 € en 2028, soit environ +14,5 % par an de 2026 a 2028. Au premier semestre 2026 : croissance organique de +5 %, BPA avant exceptionnels de 1,47 € contre 1,38 €.",
-   "greenblatt": "Rendement beneficiaire d'environ 6,8 % (EBIT 2026 de 370 M€ sur une valeur d'entreprise d'environ 5,4 Md€) et ROCE de 12,5 % : profil correct mais pas exceptionnel.",
-   "justif": "Bonne franchise industrielle et bilan maitrise, mais rentabilite du capital encore moyenne (ROCE 12,5 %) et valorisation deja remontee apres le rebond boursier.",
+   "bilan": "Dette nette de 1 068 M€ fin juin 2026, ratio de levier de 1,9 fois (1,6 fois un an plus tôt, hausse liée aux rachats de Paulo et GVT), sous le plafond de 2,5 fois que se fixe le groupe. Flux de trésorerie libre avant exceptionnels de 88,6 M€ au semestre (taux de conversion faible de 29 %). Couverture des intérêts non trouvée.",
+   "croissance": "Ventes quasi stables : 3 324 M€ en 2023, 3 091 M€ en 2025, 3 064 M€ attendus en 2026 (effet des cessions) puis 3 373 M€ en 2028. BPA publié : 2,85 € en 2023, 1,36 € en 2025, puis 2,26 € attendus en 2026, 2,67 € en 2027 et 2,96 € en 2028, soit environ +14,5 % par an de 2026 à 2028. Au premier semestre 2026 : croissance organique de +5 %, BPA avant exceptionnels de 1,47 € contre 1,38 €.",
+   "greenblatt": "Rendement bénéficiaire d'environ 6,8 % (EBIT 2026 de 370 M€ sur une valeur d'entreprise d'environ 5,4 Md€) et ROCE de 12,5 % : profil correct mais pas exceptionnel.",
+   "justif": "Bonne franchise industrielle et bilan maîtrisé, mais rentabilité du capital encore moyenne (ROCE 12,5 %) et valorisation déjà remontée après le rebond boursier.",
    "peg": 1.29,
    "piotroski": null,
-   "qualite": "ROCE avant elements exceptionnels de 12,5 % au premier semestre 2026 (13,3 % un an plus tot), loin de l'objectif de plus de 18 % vise pour 2030. Marge EBITA de 14,4 % au premier semestre (Batiment 13,5 %, Industrie 18,6 %, Semicon 14,2 %). La marge operationnelle publiee a baisse de 13,9 % en 2023 a 8,4 % en 2025 (elements exceptionnels inclus) puis devrait remonter a 12,1 % en 2026. Positions fortes de niche et hausse de prix obtenue (\"pricing excellence\"), ce qui signale un vrai pouvoir de prix.",
+   "qualite": "ROCE avant éléments exceptionnels de 12,5 % au premier semestre 2026 (13,3 % un an plus tôt), loin de l'objectif de plus de 18 % visé pour 2030. Marge EBITA de 14,4 % au premier semestre (Bâtiment 13,5 %, Industrie 18,6 %, Semicon 14,2 %). La marge opérationnelle publiée a baissé de 13,9 % en 2023 à 8,4 % en 2025 (éléments exceptionnels inclus) puis devrait remonter à 12,1 % en 2026. Positions fortes de niche et hausse de prix obtenue (\"pricing excellence\"), ce qui signale un vrai pouvoir de prix.",
    "score": 6,
-   "valo": "PER 18,7 en 2026 et 15,8 en 2027 ; VE/EBITDA 8,9 puis 8,0 ; rendement du flux de tresorerie libre d'environ 4 % ; dividende 2,8 %. Moyenne 2021-2025 : PER d'environ 17 et VE/EBITDA d'environ 8,2. L'action est donc un peu au dessus de sa moyenne historique. Multiples des concurrents non verifies."
+   "valo": "PER 18,7 en 2026 et 15,8 en 2027 ; VE/EBITDA 8,9 puis 8,0 ; rendement du flux de trésorerie libre d'environ 4 % ; dividende 2,8 %. Moyenne 2021-2025 : PER d'environ 17 et VE/EBITDA d'environ 8,2. L'action est donc un peu au dessus de sa moyenne historique. Multiples des concurrents non vérifiés."
   },
   "majLe": "2026-10-28",
   "revisions": "Non trouvé. Objectif moyen des analystes 45,36 € (Boursorama).",
@@ -60,7 +60,7 @@
     "central": 42.5,
     "haut": 46.5,
     "horizon": "2 mois",
-    "hypotheses": "Le point d'activite du T3 le 22/10 decide de la sortie de la zone 38,78 a 45,50 €. Le central reste proche de l'objectif moyen des analystes (45,36 €), le haut suppose une cassure de la resistance.",
+    "hypotheses": "Le point d'activité du T3 le 22/10 décide de la sortie de la zone 38,78 à 45,50 €. Le central reste proche de l'objectif moyen des analystes (45,36 €), le haut suppose une cassure de la résistance.",
     "unite": "€"
    },
    {
@@ -68,7 +68,7 @@
     "central": 45,
     "haut": 51,
     "horizon": "12 mois",
-    "hypotheses": "BPA 2027 attendu de 2,67 € multiplie par un PER de 13 (bas, ralentissement industriel et semi-conducteurs), 16,5 (central, proche de la moyenne) ou 19 (haut, marges en route vers 18 %).",
+    "hypotheses": "BPA 2027 attendu de 2,67 € multiplié par un PER de 13 (bas, ralentissement industriel et semi-conducteurs), 16,5 (central, proche de la moyenne) ou 19 (haut, marges en route vers 18 %).",
     "unite": "€"
    },
    {
@@ -76,7 +76,7 @@
     "central": 9,
     "haut": 15,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +9 %/an grace a la remontee des marges, dividende 2,8 %, PER de 18,7 a 16 (-3 %/an), soit environ 9 %/an. Bas : BPA +3 %, dividende 2,5 %, PER vers 12 (-8,5 %/an). Haut : BPA +13 %, dividende 3 %, PER stable vers 18.",
+    "hypotheses": "Central : BPA +9 %/an grâce à la remontée des marges, dividende 2,8 %, PER de 18,7 à 16 (-3 %/an), soit environ 9 %/an. Bas : BPA +3 %, dividende 2,5 %, PER vers 12 (-8,5 %/an). Haut : BPA +13 %, dividende 3 %, PER stable vers 18.",
     "unite": "%/an"
    },
    {
@@ -84,7 +84,7 @@
     "central": 8.5,
     "haut": 12.5,
     "horizon": "10-15 ans",
-    "hypotheses": "Sur 12 ans : central BPA +7 %/an, dividende 2,8 %, PER de 18,7 a 16 (-1,3 %/an). Bas : BPA +2 %, dividende 2,5 %, PER vers 12 (-3,6 %/an). Haut : BPA +10 %, dividende 3 %, PER quasi stable.",
+    "hypotheses": "Sur 12 ans : central BPA +7 %/an, dividende 2,8 %, PER de 18,7 à 16 (-1,3 %/an). Bas : BPA +2 %, dividende 2,5 %, PER vers 12 (-3,6 %/an). Haut : BPA +10 %, dividende 3 %, PER quasi stable.",
     "unite": "%/an"
    }
   ],
@@ -112,32 +112,32 @@
   ],
   "tech": {
    "bas52": 28.36,
-   "cours": 41.54,
-   "coursLe": "2026-12-28",
+   "cours": 41.22,
+   "coursLe": "2026-12-29",
    "haut52": 45.08,
-   "lecture": "Cours de 41,54 au-dessus de sa moyenne 50 jours (40,70) et au-dessus de sa moyenne 200 jours (39,28). RSI 56,9 : élan neutre. Il se situe à 79 % de sa fourchette sur un an (de 28,36 à 45,08), performance sur 12 mois de 42,0 %. Clôture du 28/12/2026.",
-   "mm200": 39.28,
+   "lecture": "Cours de 41,22 au-dessus de sa moyenne 50 jours (40,70) et au-dessus de sa moyenne 200 jours (39,33). RSI 54,2 : élan neutre. Il se situe à 77 % de sa fourchette sur un an (de 28,36 à 45,08), performance sur 12 mois de 41,0 %. Clôture du 29/12/2026.",
+   "mm200": 39.33,
    "mm50": 40.7,
    "resistance": 45.5,
-   "rsi14": 56.9,
+   "rsi14": 54.2,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 38.78,
    "tendance": "haussiere"
   },
-  "verdict": "Aalberts est un industriel diversifie (batiment, industrie, semi-conducteurs) qui retrouve de la croissance organique (+5 %) et des marges en hausse, porte par ses equipements pour les usines de puces liees a l'IA et par un rachat d'actions. Apres +49 % depuis janvier, l'action se paie environ 18,7 fois le benefice 2026, un prix correct seulement si les marges continuent de monter vers l'objectif de 18 % en 2030.",
+  "verdict": "Aalberts est un industriel diversifié (bâtiment, industrie, semi-conducteurs) qui retrouve de la croissance organique (+5 %) et des marges en hausse, porté par ses équipements pour les usines de puces liées à l'IA et par un rachat d'actions. Après +49 % depuis janvier, l'action se paie environ 18,7 fois le bénéfice 2026, un prix correct seulement si les marges continuent de monter vers l'objectif de 18 % en 2030.",
   "zones": {
    "catalyseurs": [
     "22/10/2026 : publication du T3 2026",
-    "Octobre 2026 : fin prevue du rachat d'actions de 75 M€ (date a confirmer)",
-    "Fevrier 2027 : resultats annuels 2026 (date a confirmer)"
+    "Octobre 2026 : fin prévue du rachat d'actions de 75 M€ (date à confirmer)",
+    "Février 2027 : résultats annuels 2026 (date à confirmer)"
    ],
-   "interet": "Entre 35 et 38,80 € : zone du support technique (38,78 €) et de l'ancienne cassure (34,80 €), soit un PER 2027 d'environ 13 a 14,5, sous la moyenne historique.",
-   "invalidation": "Cloture sous 34,80 € ou retour a une croissance organique negative avec une marge EBITA qui repasse sous 13 %.",
+   "interet": "Entre 35 et 38,80 € : zone du support technique (38,78 €) et de l'ancienne cassure (34,80 €), soit un PER 2027 d'environ 13 à 14,5, sous la moyenne historique.",
+   "invalidation": "Clôture sous 34,80 € ou retour à une croissance organique négative avec une marge EBITA qui repasse sous 13 %.",
    "sortie": [
     "Marge EBITA qui ne progresse plus (sous 13 % deux semestres de suite)",
     "Ratio de levier au dessus de 2,5 fois",
-    "PER 2027 au dessus de 22 sans acceleration de la croissance",
+    "PER 2027 au dessus de 22 sans accélération de la croissance",
     "Retournement du carnet de commandes Semicon"
    ]
   },
@@ -165,8 +165,8 @@
   "revueLe": "2026-10-28"
  },
  "capi": "4,5 Md€",
- "cours": 41.54,
- "coursLe": "2026-12-28",
+ "cours": 41.22,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -187,10 +187,6 @@
   }
  ],
  "histo": [
-  [
-   "19/12",
-   27.84
-  ],
   [
    "22/12",
    27.96
@@ -1226,6 +1222,10 @@
   [
    "28/12",
    41.54
+  ],
+  [
+   "29/12",
+   41.22
   ]
  ],
  "nom": "Aalberts",
@@ -1234,9 +1234,9 @@
  "per26": 18.7,
  "per27": 15.8,
  "perf": {
-  "m1": 6.2,
-  "m3": -4.3,
-  "m12": 42.0
+  "m1": 3.8,
+  "m3": -3.6,
+  "m12": 41.0
  },
  "pub": "2027-02-23",
  "pubLabel": "Résultats annuels 2026",

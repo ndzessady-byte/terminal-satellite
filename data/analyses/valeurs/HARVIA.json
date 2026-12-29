@@ -1,6 +1,6 @@
 {
  "analyse": {
-  "aVerifier": "Moyenne 200 jours non lue. Moyennes 50 jours et RSI lus sur la cotation Tradegate (meme action en euros). Support et resistance deduits (moyenne 100 jours et plus haut annuel), pas publies par une source. Objectif moyen des analystes deduit de l'ecart de +12,63 % affiche par Zonebourse (environ 49 €). Couverture des interets, F-score de Piotroski et multiples des concurrents non trouves. Date du T3 (29/10) issue du calendrier publie en 2025.",
+  "aVerifier": "Moyenne 200 jours non lue. Moyennes 50 jours et RSI lus sur la cotation Tradegate (même action en euros). Support et résistance déduits (moyenne 100 jours et plus haut annuel), pas publiés par une source. Objectif moyen des analystes déduit de l'écart de +12,63 % affiché par Zonebourse (environ 49 €). Couverture des intérêts, F-score de Piotroski et multiples des concurrents non trouvés. Date du T3 (29/10) issue du calendrier publié en 2025.",
   "actu": [
    {
     "d": "09/12",
@@ -32,25 +32,25 @@
    }
   ],
   "cadres": [
-   "Buffett / Fisher (qualite, rentabilite, marges)",
+   "Buffett / Fisher (qualité, rentabilité, marges)",
    "Lynch (croissance, PEG)",
-   "Graham (solidite du bilan)",
+   "Graham (solidité du bilan)",
    "Greenblatt (formule magique)",
-   "Theorie de Dow",
+   "Théorie de Dow",
    "Weinstein (stades)",
-   "Minervini (partiel, MM200 manquante ou datee)"
+   "Minervini (partiel, MM200 manquante ou datée)"
   ],
   "conviction": "moyenne",
   "fonda": {
-   "bilan": "Dette nette de 1,2 fois l'EBITDA ajuste fin juin 2026, ratio de fonds propres de 47,4 %, flux de tresorerie operationnel libre de 15,1 M€ au semestre. Plafond fixe par le groupe : 2,5 fois. Couverture des interets non trouvee.",
-   "croissance": "Ventes de 150,5 M€ en 2023, 198,9 M€ en 2025, puis 228,7 M€ attendus en 2026 (+15 %), 257 M€ en 2027 et 283,6 M€ en 2028. BPA : 1,41 € en 2025, 1,78 € en 2026, 2,19 € en 2027, 2,50 € en 2028, soit environ +18 % par an de 2026 a 2028. Premier semestre 2026 : ventes +12,2 % (+15,7 % a changes constants), 100 % organique, BPA +16,5 %. Objectif du groupe : +10 % de croissance moyenne par an.",
-   "greenblatt": "Rendement beneficiaire d'environ 5,3 % (EBIT 2026 de 46,6 M€ sur une valeur d'entreprise d'environ 870 M€) avec une rentabilite des fonds propres d'environ 22 % : qualite elevee, prix un peu cher.",
-   "justif": "Tres bonne qualite (marge operationnelle proche de 20 %, rentabilite des fonds propres d'environ 22 %) et croissance a deux chiffres, freinees par une valorisation elevee.",
+   "bilan": "Dette nette de 1,2 fois l'EBITDA ajusté fin juin 2026, ratio de fonds propres de 47,4 %, flux de trésorerie opérationnel libre de 15,1 M€ au semestre. Plafond fixé par le groupe : 2,5 fois. Couverture des intérêts non trouvée.",
+   "croissance": "Ventes de 150,5 M€ en 2023, 198,9 M€ en 2025, puis 228,7 M€ attendus en 2026 (+15 %), 257 M€ en 2027 et 283,6 M€ en 2028. BPA : 1,41 € en 2025, 1,78 € en 2026, 2,19 € en 2027, 2,50 € en 2028, soit environ +18 % par an de 2026 à 2028. Premier semestre 2026 : ventes +12,2 % (+15,7 % à changes constants), 100 % organique, BPA +16,5 %. Objectif du groupe : +10 % de croissance moyenne par an.",
+   "greenblatt": "Rendement bénéficiaire d'environ 5,3 % (EBIT 2026 de 46,6 M€ sur une valeur d'entreprise d'environ 870 M€) avec une rentabilité des fonds propres d'environ 22 % : qualité élevée, prix un peu cher.",
+   "justif": "Très bonne qualité (marge opérationnelle proche de 20 %, rentabilité des fonds propres d'environ 22 %) et croissance à deux chiffres, freinées par une valorisation élevée.",
    "peg": 1.34,
    "piotroski": null,
-   "qualite": "Marge operationnelle de 22,4 % en 2023, 21,2 % en 2024, 19,7 % en 2025, 20,4 % attendue en 2026 ; marge operationnelle ajustee de 19,3 % au premier semestre 2026 mais 16,2 % au T2. Rentabilite des fonds propres estimee a environ 22 % (P/B 2026 de 5,54 divise par PER 2026 de 24,7). Marque de reference et position de leader, objectif long terme d'une marge au dessus de 20 %.",
+   "qualite": "Marge opérationnelle de 22,4 % en 2023, 21,2 % en 2024, 19,7 % en 2025, 20,4 % attendue en 2026 ; marge opérationnelle ajustée de 19,3 % au premier semestre 2026 mais 16,2 % au T2. Rentabilité des fonds propres estimée à environ 22 % (P/B 2026 de 5,54 divisé par PER 2026 de 24,7). Marque de référence et position de leader, objectif long terme d'une marge au dessus de 20 %.",
    "score": 7,
-   "valo": "PER 24,7 en 2026 et 20,1 en 2027 ; VE/EBITDA 16 puis 13,3 ; rendement du flux de tresorerie libre de 2,6 % ; dividende 1,9 %. Moyenne 2021-2025 : PER d'environ 26 et VE/EBITDA d'environ 16,4. L'action est donc a peu pres dans sa moyenne historique, qui est elle meme elevee. Multiples des concurrents non verifies."
+   "valo": "PER 24,7 en 2026 et 20,1 en 2027 ; VE/EBITDA 16 puis 13,3 ; rendement du flux de trésorerie libre de 2,6 % ; dividende 1,9 %. Moyenne 2021-2025 : PER d'environ 26 et VE/EBITDA d'environ 16,4. L'action est donc à peu près dans sa moyenne historique, qui est elle même élevée. Multiples des concurrents non vérifiés."
   },
   "majLe": "2026-10-30",
   "revisions": "Non trouvé. Consensus Achat, 4 analystes, objectif moyen 49,50 € (MarketScreener).",
@@ -60,7 +60,7 @@
     "central": 44.5,
     "haut": 48.5,
     "horizon": "2 mois",
-    "hypotheses": "Le T3 du 29/10 doit montrer le rattrapage des 4 M€ de livraisons decalees et le retour de la marge vers 19 a 20 %. Le central est proche du cours actuel, le haut approche l'objectif moyen implicite des analystes (environ 49 €).",
+    "hypotheses": "Le T3 du 29/10 doit montrer le rattrapage des 4 M€ de livraisons décalées et le retour de la marge vers 19 à 20 %. Le central est proche du cours actuel, le haut approche l'objectif moyen implicite des analystes (environ 49 €).",
     "unite": "€"
    },
    {
@@ -68,7 +68,7 @@
     "central": 48,
     "haut": 55,
     "horizon": "12 mois",
-    "hypotheses": "BPA 2027 attendu de 2,19 € multiplie par un PER de 17 (bas, ralentissement americain), 22 (central) ou 25 (haut, croissance a deux chiffres qui se prolonge).",
+    "hypotheses": "BPA 2027 attendu de 2,19 € multiplié par un PER de 17 (bas, ralentissement américain), 22 (central) ou 25 (haut, croissance à deux chiffres qui se prolonge).",
     "unite": "€"
    },
    {
@@ -76,7 +76,7 @@
     "central": 10,
     "haut": 17.5,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +12 %/an, dividende 2 %, PER de 24,7 a 20 (-4 %/an), soit environ 10 %/an. Bas : BPA +5 %, dividende 2 %, PER vers 14 (-10,7 %/an). Haut : BPA +16 %, dividende 2,2 %, PER stable vers 24.",
+    "hypotheses": "Central : BPA +12 %/an, dividende 2 %, PER de 24,7 à 20 (-4 %/an), soit environ 10 %/an. Bas : BPA +5 %, dividende 2 %, PER vers 14 (-10,7 %/an). Haut : BPA +16 %, dividende 2,2 %, PER stable vers 24.",
     "unite": "%/an"
    },
    {
@@ -84,7 +84,7 @@
     "central": 9.5,
     "haut": 14,
     "horizon": "10-15 ans",
-    "hypotheses": "Sur 12 ans : central BPA +9 %/an, dividende 2 %, PER de 24,7 a 20 (-1,7 %/an). Bas : BPA +4 %, dividende 2 %, PER vers 14 (-4,6 %/an). Haut : BPA +12 %, dividende 2,2 %, PER quasi stable.",
+    "hypotheses": "Sur 12 ans : central BPA +9 %/an, dividende 2 %, PER de 24,7 à 20 (-1,7 %/an). Bas : BPA +4 %, dividende 2 %, PER vers 14 (-4,6 %/an). Haut : BPA +12 %, dividende 2,2 %, PER quasi stable.",
     "unite": "%/an"
    }
   ],
@@ -114,33 +114,33 @@
   ],
   "tech": {
    "bas52": 31.8,
-   "cours": 36.6,
-   "coursLe": "2026-12-23",
+   "cours": 36.95,
+   "coursLe": "2026-12-29",
    "haut52": 45.7,
-   "lecture": "Cours de 36,60 en dessous de sa moyenne 50 jours (40,07) et en dessous de sa moyenne 200 jours (40,15). RSI 38,9 : élan neutre. Il se situe à 35 % de sa fourchette sur un an (de 31,80 à 45,70), performance sur 12 mois de -12,0 %. Clôture du 23/12/2026.",
-   "mm200": 40.15,
-   "mm50": 40.07,
+   "lecture": "Cours de 36,95 en dessous de sa moyenne 50 jours (39,75) et en dessous de sa moyenne 200 jours (40,16). RSI 42,0 : élan neutre. Il se situe à 37 % de sa fourchette sur un an (de 31,80 à 45,70), performance sur 12 mois de -13,5 %. Clôture du 29/12/2026.",
+   "mm200": 40.16,
+   "mm50": 39.75,
    "resistance": 47.65,
-   "rsi14": 38.9,
+   "rsi14": 42.0,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 4,
    "support": 39.9,
    "tendance": "baissiere"
   },
-  "verdict": "Harvia est le leader mondial des saunas, tres rentable et peu endette, avec une croissance forte tiree par l'Amerique du Nord (+38,6 % au T2, 44 % des ventes). Le prix (PER 2026 de 24,7) paie deja cette croissance et le trimestre a montre une marge plus faible (16,2 %) a cause d'un chantier informatique en usine et d'un produit mix moins favorable.",
+  "verdict": "Harvia est le leader mondial des saunas, très rentable et peu endetté, avec une croissance forte tirée par l'Amérique du Nord (+38,6 % au T2, 44 % des ventes). Le prix (PER 2026 de 24,7) paie déjà cette croissance et le trimestre a montré une marge plus faible (16,2 %) à cause d'un chantier informatique en usine et d'un produit mix moins favorable.",
   "zones": {
    "catalyseurs": [
-    "29/10/2026 : rapport du T3 2026 (rattrapage des livraisons decalees)",
+    "29/10/2026 : rapport du T3 2026 (rattrapage des livraisons décalées)",
     "Hiver 2026-2027 : saison forte des ventes de saunas",
-    "Fevrier 2027 : resultats annuels 2026 (date a confirmer)"
+    "Février 2027 : résultats annuels 2026 (date à confirmer)"
    ],
-   "interet": "Entre 38 et 40 € : zone de la moyenne 100 jours, soit un PER 2027 d'environ 17,5 a 18, sous la moyenne historique du titre.",
-   "invalidation": "Cloture sous 36 € ou croissance nord americaine qui devient negative, avec une marge ajustee annuelle sous 17 %.",
+   "interet": "Entre 38 et 40 € : zone de la moyenne 100 jours, soit un PER 2027 d'environ 17,5 à 18, sous la moyenne historique du titre.",
+   "invalidation": "Clôture sous 36 € ou croissance nord américaine qui devient négative, avec une marge ajustée annuelle sous 17 %.",
    "sortie": [
-    "Croissance en Amerique du Nord sous 5 % deux trimestres de suite",
-    "Marge operationnelle ajustee durablement sous 17 %",
-    "PER 2027 au dessus de 30 sans acceleration",
-    "Dette nette au dessus de 2,5 fois l'EBITDA apres une grosse acquisition"
+    "Croissance en Amérique du Nord sous 5 % deux trimestres de suite",
+    "Marge opérationnelle ajustée durablement sous 17 %",
+    "PER 2027 au dessus de 30 sans accélération",
+    "Dette nette au dessus de 2,5 fois l'EBITDA après une grosse acquisition"
    ]
   },
   "expoGeo": [
@@ -161,8 +161,8 @@
   "revueLe": "2026-10-30"
  },
  "capi": "0,8 Md€",
- "cours": 36.6,
- "coursLe": "2026-12-23",
+ "cours": 36.95,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -183,14 +183,6 @@
   }
  ],
  "histo": [
-  [
-   "10/12",
-   41.25
-  ],
-  [
-   "11/12",
-   42.45
-  ],
   [
    "12/12",
    42.4
@@ -1222,6 +1214,14 @@
   [
    "23/12",
    36.6
+  ],
+  [
+   "28/12",
+   36.6
+  ],
+  [
+   "29/12",
+   36.95
   ]
  ],
  "nom": "Harvia",
@@ -1230,9 +1230,9 @@
  "per26": 23.8,
  "per27": 19.4,
  "perf": {
-  "m1": -7.0,
-  "m3": -16.7,
-  "m12": -12.0
+  "m1": -5.3,
+  "m3": -14.5,
+  "m12": -13.5
  },
  "pub": "2027-02-10",
  "pubLabel": "Résultats annuels 2026",

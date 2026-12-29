@@ -41,61 +41,65 @@
    "Minervini (trend template)",
    "Weinstein (stades)"
   ],
-  "conviction": "faible",
+  "conviction": "moyenne",
   "fonda": {
-   "bilan": "Solide au sens de Graham : dette nette de 291 M€ fin 2025, soit environ 0,6 fois l'EBITDA, et 305,7 M€ fin juin 2026. Couverture des intérêts d'environ 10 fois (EBIT 2025 de 335 M€ pour 33 M€ d'intérêts). Le consensus prévoit une trésorerie nette dès 2027 si aucune grosse acquisition n'est faite.",
-   "croissance": "CA : 2 240 M€ (2023), 2 078 M€ (2024), 2 071 M€ (2025), puis 2 155 M€ (2026), 2 260 M€ (2027), 2 357 M€ (2028) selon le consensus. BPA : 2,56 € (2023), 2,12 € (2024), 1,95 € (2025), 2,15 € (2026), 2,40 € (2027), 2,62 € (2028), soit environ +10 à 11 %/an attendus. Au T2 2026 : CA +1,1 % (organique -0,7 %), EBITDA -2,8 %, bénéfice net +6,6 %. Objectif 2026 confirmé : CA organique entre -2 % et +3 %, plutôt en haut de fourchette. Au sens de Lynch, c'est une valeur cyclique qui cherche son point bas.",
-   "greenblatt": "Rendement bénéficiaire (EBIT 2026 / valeur d'entreprise) d'environ 9 % pour un rendement du capital d'environ 14 % : profil correct, redevenu intéressant grâce à la baisse du cours.",
-   "justif": "Marges élevées et bilan solide, mais activité en stagnation, rentabilité des fonds propres autour de 10 % seulement et reprise du cycle industriel encore incertaine.",
+   "bilan": "Solide au sens de Graham : dette nette de 276 M€ au 30/09/2026 contre 291,1 M€ fin 2025, soit environ 0,6 fois l'EBITDA, malgré 55,1 M€ d'acquisitions et 47,4 M€ de rachats d'actions sur 9 mois. Flux de trésorerie libre de 171,6 M€ sur 9 mois. Nouveau mandat de rachat de 1 million d'actions (au plus 45 € par action) du 10/12/2026 au 09/03/2027.",
+   "croissance": "CA : 2 240 M€ (2023), 2 078 M€ (2024), 2 071 M€ (2025), puis environ 2 160 M€ attendus en 2026 et 2 260 M€ en 2027 (consensus). BPA : 2,56 € (2023), 2,12 € (2024), 1,95 € (2025), puis 2,15 € (2026) et environ 2,40 € (2027) selon le consensus. T3 2026 : CA 535,4 M€ (+7,3 %, organique +3,8 %), hydraulique +8 % en organique, Water Jetting -4,2 %, bénéfice net 66,2 M€ (+20,4 %), BPA du trimestre 0,625 € contre 0,515 €. Sur 9 mois : CA 1 621,7 M€ (organique +1,7 %), bénéfice net 188 M€ (+9,1 %). Objectif 2026 confirmé : croissance organique de 1 à 3 %, plus environ 2,5 % apportés par les acquisitions. La direction attend une croissance organique dans les deux divisions au T4 et une amélioration du Water Jetting en 2027. Au sens de Lynch, c'est une valeur cyclique qui sort de son point bas.",
+   "greenblatt": "Rendement bénéficiaire (EBIT 2026 estimé / valeur d'entreprise) d'environ 7,5 % pour un rendement du capital d'environ 14 % : profil correct, moins attractif qu'avant la hausse du cours.",
+   "justif": "Marges élevées et bilan solide ; la croissance organique redevient positive au T3 2026 (+3,8 %) grâce à l'hydraulique, mais la rentabilité des fonds propres reste autour de 10 % et le Water Jetting recule encore.",
    "peg": 1.6,
    "piotroski": 6,
-   "qualite": "Marge d'EBITDA élevée et assez stable : 24,0 % (2023), 22,0 % (2024), 22,3 % (2025), 22,9 % au T2 2026 et objectif 2026 de 22 à 22,5 %. Rentabilité des fonds propres calculée d'environ 10 % en 2025 (208 M€ de bénéfice pour 2,11 Md€ de fonds propres) et rendement du capital employé d'environ 14 %. Zonebourse note que la création de valeur est positive mais à peine supérieure au coût du capital. L'avantage concurrentiel (Buffett, Fisher) vient de la position de leader mondial dans les pompes à piston haute pression et d'un savoir-faire d'intégration d'acquisitions (21 rachats entre 2015 et 2025, payés environ 7 à 8 fois l'EBITDA).",
-   "score": 6,
-   "valo": "PER 16,5 en 2026 et 14,8 en 2027, VE/EBITDA 8,1 en 2026 et 7,2 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 23 et VE/EBITDA environ 12. Zonebourse relève un plancher historique de valorisation vers 8 fois l'EBITDA, touché seulement lors du Covid et des craintes de droits de douane de 2025 : on y est. Rendement du flux de trésorerie libre attendu de 6,4 % en 2026. Le titre se paie moins cher que ses pairs américains cités par Zonebourse (IDEX, Graco), sans chiffres de pairs vérifiés ici."
+   "qualite": "Marge d'EBITDA élevée et assez stable : 24,0 % (2023), 22,0 % (2024), 22,3 % (2025), 22,7 % au T3 2026 (23,0 % un an plus tôt) et 22,5 % sur 9 mois, dans l'objectif 2026 de 22 à 22,5 %. Marge brute du T3 en hausse à 35,4 %. Rentabilité des fonds propres d'environ 10 % en 2025 et rendement du capital employé d'environ 14 %. L'avantage concurrentiel (Buffett, Fisher) vient de la position de leader mondial des pompes à piston haute pression et d'un savoir-faire d'acquisitions payées à bon prix (Teknoice environ 5 fois son résultat d'exploitation).",
+   "score": 6.5,
+   "valo": "Au cours de 41,54 € : PER d'environ 19,3 sur 2026 (BPA 2,15 €) et 17,3 sur 2027 (BPA 2,40 €), valeur d'entreprise d'environ 9,7 fois l'EBITDA 2026 et 9,2 fois l'EBITDA 2027 (calculs à partir du consensus). Le titre a quitté le plancher historique de 8 fois l'EBITDA relevé par Zonebourse et reste sous sa moyenne 2021 à 2025 (PER environ 23, VE/EBITDA environ 12)."
   },
   "majLe": "2026-10-28",
   "revisions": "Non chiffré (graphique MarketScreener seulement). Objectif moyen 46,81 € (8 analystes) ; Sadif passe à Conserver en septembre.",
   "scenarios": [
    {
-    "bas": 32,
-    "central": 36.5,
-    "haut": 40,
     "horizon": "2 mois",
-    "hypotheses": "Catalyseur : résultats T3 le 13/11. Central : le range 33,7 à 38 € se prolonge. Bas : croissance organique négative au T3, retour vers 32 €. Haut : premiers signes de reprise et sortie du range par le haut vers 39 à 40 €.",
-    "unite": "€"
-   },
-   {
-    "bas": 29,
+    "unite": "€",
+    "bas": 37.5,
     "central": 42,
-    "haut": 50,
+    "haut": 46,
+    "hypotheses": "Catalyseur : résultats annuels 2026 et objectifs 2027, attendus mi-février 2027 (date non confirmée). Central : un T4 conforme (croissance organique dans les deux divisions) maintient le cours vers 42 €, soit environ 17,5 fois le BPA 2027 de 2,40 €. Bas : objectifs 2027 prudents, retour vers la moyenne 50 jours puis 37 à 38 € (PER 2027 de 15,5). Haut : objectifs 2027 au-dessus des attentes et Water Jetting qui repart, vers 46 € (PER 2027 de 19)."
+   },
+   {
     "horizon": "12 mois",
-    "hypotheses": "Objectif moyen de 8 analystes : 46,81 € (39,5 à 53 €). Central : BPA 2027 de 2,40 € valorisé environ 17,5 fois. Bas : récession industrielle, BPA en baisse et PER à 14. Haut : reprise du cycle et retour vers le haut annuel de 51 €.",
-    "unite": "€"
+    "unite": "€",
+    "bas": 30,
+    "central": 45,
+    "haut": 53,
+    "hypotheses": "Fin 2027, le marché regardera le BPA 2028. Central : BPA 2028 d'environ 2,62 € (consensus) valorisé 17 fois = environ 45 €. Bas : rechute du cycle industriel, BPA 2028 ramené vers 2,10 € et PER de 14 = environ 30 €. Haut : reprise nette du Water Jetting, BPA 2028 vers 2,70 € et PER de 20 = environ 53 €, le plus haut des objectifs d'analystes connus (39,5 à 53 €, moyenne 46,56 € à début août)."
    },
    {
-    "bas": 0,
-    "central": 11,
-    "haut": 18,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +9 %/an + dividende 1 % + remontée du PER de 16,5 vers 18 (environ +1,8 %/an) = environ 11 %/an. Bas : BPA +3 %/an, PER vers 13 (environ -4,7 %/an), dividende 1 % = environ 0 %/an. Haut : BPA +11 %/an, PER vers 22 (environ +6 %/an), dividende 1 % = environ 18 %/an.",
-    "unite": "%/an"
+    "unite": "%/an",
+    "bas": -4,
+    "central": 8,
+    "haut": 15,
+    "hypotheses": "Point de départ : PER 2026 d'environ 19,3 au cours de 41,54 €, dividende d'environ 0,9 %. Central : BPA +9 %/an, PER qui revient vers 18 (environ -1,4 %/an), dividende 0,9 % = environ 8 %/an. Bas : BPA +3 %/an, PER vers 13 (environ -7,6 %/an), dividende 0,9 % = environ -4 %/an. Haut : BPA +11 %/an, PER vers 22 (environ +2,7 %/an), dividende 0,9 % = environ 15 %/an."
    },
    {
-    "bas": 3,
-    "central": 9,
-    "haut": 13,
     "horizon": "10-15 ans",
-    "hypotheses": "Sur longue période, Interpump a doublé ses ventes en 10 ans grâce aux acquisitions. Central : BPA +8 %/an, dividende 1 %, PER stable = environ 9 %/an. Bas : acquisitions moins créatrices de valeur, BPA +3 %. Haut : retour à une croissance de 10 à 12 %/an.",
-    "unite": "%/an"
+    "unite": "%/an",
+    "bas": 3,
+    "central": 8,
+    "haut": 12,
+    "hypotheses": "Interpump a doublé ses ventes en 10 ans grâce aux acquisitions. Central : BPA +8 %/an, dividende 0,9 %, PER qui passe de 19 à 18 (environ -0,5 %/an) = environ 8 %/an. Bas : acquisitions moins créatrices de valeur, BPA +3 %/an, PER stable = environ 3 %/an. Haut : croissance du BPA de 10 à 11 %/an, PER stable = environ 12 %/an."
    }
   ],
   "sources": [
+   "https://www.teleborsa.it/News/2026/11/13/interpump-utile-terzo-trimestre-20-4percent-divisione-olio-traina-confermata-la-guidance-139.html",
+   "https://quartr.com/events/interpump-group-s-p-a-ipa-q3-2026_oC2BRp4o",
+   "https://www.investing.com/news/transcripts/earnings-call-transcript-interpump-group-q3-2026-sales-rise-stock-slips-93CH-5026121",
+   "https://www.websim.it/azioni/small-mid-cap/notizie/interpump-mandato-per-l-acquisto-di-1-milione-di-azioni-proprie/",
+   "https://www.soldionline.it/?p=187599",
+   "https://stockanalysis.com/quote/bit/IP/forecast/",
    "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/interpump-fidelity-scende-al-973-del-capitale-223_2026-12-21_TLB.html?lang=it",
    "https://www.milanofinanza.it/news/interpump-ubs-e-mediobanca-alzano-il-target-price-ma-i-giudizi-sul-titolo-divergono-ecco-perche-202611161230255015",
    "https://fr.investing.com/news/transcripts/interpump-group--hausse-des-ventes-au-t3-2026-le-titre-recule-93CH-3696020",
-   "https://www.investing.com/news/transcripts/earnings-call-transcript-interpump-group-q3-2026-sales-rise-stock-slips-93CH-5026121",
    "https://www.soldionline.it/notizie/azioni-italia/conti-interpump-risultati-finanziari-primi-nove-mesi-2026",
-   "https://www.teleborsa.it/News/2026/11/13/interpump-utile-terzo-trimestre-20-4percent-divisione-olio-traina-confermata-la-guidance-139.html",
    "https://www.money.it/azioni-interpump-in-rialzo-del-3-per-gli-analisti-il-potenziale-supera-il-27",
    "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/interpump-cessato-il-rapporto-di-lavoro-con-il-dirigente-riccardo-mastronardi-189_2026-10-06_TLB.html?lang=it",
    "https://www.zonebourse.com/cours/action/INTERPUMP-GROUP-S-P-A-408413/",
@@ -112,32 +116,33 @@
   ],
   "tech": {
    "bas52": 30.98,
-   "cours": 41.54,
-   "coursLe": "2026-12-23",
+   "cours": 41.66,
+   "coursLe": "2026-12-29",
    "haut52": 51.0,
-   "lecture": "Cours de 41,54 au-dessus de sa moyenne 50 jours (38,38) et au-dessus de sa moyenne 200 jours (36,12). RSI 66,1 : élan neutre. Il se situe à 53 % de sa fourchette sur un an (de 30,98 à 51,00), performance sur 12 mois de -11,2 %. Clôture du 23/12/2026.",
-   "mm200": 36.12,
-   "mm50": 38.38,
+   "lecture": "Cours de 41,66 au-dessus de sa moyenne 50 jours (38,58) et au-dessus de sa moyenne 200 jours (36,22). RSI 66,7 : élan neutre. Il se situe à 53 % de sa fourchette sur un an (de 30,98 à 51,00), performance sur 12 mois de -10,8 %. Clôture du 29/12/2026.",
+   "mm200": 36.22,
+   "mm50": 38.58,
    "resistance": 36.7,
-   "rsi14": 66.1,
+   "rsi14": 66.7,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 33.7,
    "tendance": "haussiere"
   },
-  "verdict": "Interpump reste un bel acteur industriel (pompes haute pression et hydraulique), bien géré et peu endetté, mais sa croissance est à l'arrêt depuis 2023 et le titre a perdu environ 23 % depuis janvier après des prévisions 2026 jugées prudentes. La valorisation est redevenue basse par rapport à son histoire ; il manque encore le signal de reprise de l'activité et une tendance boursière qui se retourne.",
+  "verdict": "Interpump a montré au T3 2026 le signal attendu : la croissance organique redevient positive (+3,8 %), portée par l'hydraulique, et le bénéfice net progresse de 20 %. La dette continue de baisser malgré les acquisitions et les rachats d'actions, et les objectifs 2026 sont confirmés. Le cours a déjà bien monté (environ +17 % en trois mois) et se situe au-dessus de la zone d'intérêt. Le Water Jetting, encore en recul, reste le point à surveiller.",
   "zones": {
    "catalyseurs": [
-    "13/11/2026 : résultats du T3 2026",
-    "Février 2027 (date non confirmée) : résultats annuels 2026 et objectifs 2027",
+    "Mi-février 2027 (date non confirmée ; le 13/02 en 2026) : résultats annuels 2026 et objectifs 2027",
+    "Jusqu'au 09/03/2027 : rachat de 1 million d'actions au plus 45 € par action",
+    "Reprise du Water Jetting annoncée pour 2027 par la direction",
     "Évolution des droits de douane entre l'Europe et les États-Unis et du cycle industriel"
    ],
-   "interet": "Zone de 31 à 34 € : support de 33,7 €, plus bas annuel de 30,1 € au-dessous, et une valeur d'entreprise proche de 7,5 fois l'EBITDA 2026, sous le plancher historique de 8 fois relevé par Zonebourse.",
-   "invalidation": "Clôture sous 30 € (nouveau plus bas annuel) ou croissance organique 2026 sous le bas de la fourchette (-2 %) : le cycle serait plus long et plus profond que prévu.",
+   "interet": "35 à 38 € : moyenne 200 jours vers 36,1 €, moyenne 50 jours vers 38,4 €, un PER 2027 de 15 à 16 et une valeur d'entreprise proche de 8 fois l'EBITDA 2027, le plancher historique relevé par Zonebourse.",
+   "invalidation": "Clôture sous 33 € (sous l'ancien support de 33,7 €) ou croissance organique 2026 sous le bas de la nouvelle fourchette (1 %) : la reprise vue au T3 ne serait pas durable.",
    "sortie": [
     "Marge d'EBITDA qui passe sous 21 %",
     "Grosse acquisition qui porte la dette nette au-dessus de 2 fois l'EBITDA",
-    "PER au-dessus de 24 sans retour de la croissance organique"
+    "PER au-dessus de 24 sans accélération de la croissance organique"
    ]
   },
   "expoGeo": [
@@ -155,15 +160,19 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-10-28",
-  "aReviser": true,
-  "aReviserPour": "résultats du T3 du 13/11",
-  "aReviserDepuis": "2026-12-17",
-  "actuLe": "2026-12-29"
+  "revueLe": "2026-12-29",
+  "actuLe": "2026-12-29",
+  "aVerifier": [
+   "Aucun exercice clos depuis la dernière revue : lignes de chiffres annuels inchangées ; ligne 2026e non ajoutée faute de consensus complet recoupé par deux sources (CA, bénéfice, marge, dette).",
+   "Objectifs de cours des analystes après le T3 (UBS et Mediobanca relevés, montants non confirmés par deux sources) ; moyenne de 46,56 € datée d'août 2026.",
+   "Date des résultats annuels 2026 : calendrier financier 2027 pas encore publié.",
+   "BPA consensus 2027 (2,40 €) et 2028 (2,62 €) : une seule source récente (Zonebourse), le chiffre 2027 de 2,39 € de S&P va dans le même sens.",
+   "EBIT sur 9 mois non publié dans les sources consultées ; rendement bénéficiaire calculé sur une estimation."
+  ]
  },
  "capi": "3,7 Md€",
- "cours": 41.54,
- "coursLe": "2026-12-23",
+ "cours": 41.66,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -184,14 +193,6 @@
   }
  ],
  "histo": [
-  [
-   "15/12",
-   46.82
-  ],
-  [
-   "16/12",
-   46.82
-  ],
   [
    "17/12",
    45.78
@@ -1223,6 +1224,14 @@
   [
    "23/12",
    41.54
+  ],
+  [
+   "28/12",
+   41.66
+  ],
+  [
+   "29/12",
+   41.66
   ]
  ],
  "nom": "Interpump Group",
@@ -1231,12 +1240,12 @@
  "per26": 16.5,
  "per27": 14.8,
  "perf": {
-  "m1": 11.0,
-  "m3": 17.0,
-  "m12": -11.2
+  "m1": 9.4,
+  "m3": 15.7,
+  "m12": -10.8
  },
- "pub": "2026-11-13",
- "pubLabel": "Résultats du T3",
+ "pub": null,
+ "pubLabel": "Résultats annuels 2026 et objectifs 2027, attendus mi-février 2027 (date non confirmée)",
  "risque": "Croissance interne quasi nulle et marge en recul : si le cycle industriel ne repart pas, le titre peut encore baisser.",
  "secteur": "Équipements industriels (pompes, hydraulique)",
  "societe": {
@@ -1419,7 +1428,7 @@
    "https://thesilentinvestor.substack.com/p/interpump-4q2024"
   ],
   "suivi": {
-   "bilan": "Sur 6 points, 2 tiennent (hydraulique qui repart, bilan peu endetté) et 4 sont à surveiller ; le plus fragile est le retour de la croissance organique du groupe, encore négative au T2.",
+   "bilan": "La thèse tient : l'hydraulique repart et la croissance organique redevient positive, le bilan reste peu endetté ; le Water Jetting et la succession du fondateur restent les points à surveiller.",
    "croire": [
     {
      "c": "Que l'hydraulique (camions, construction, agriculture) sorte de son creux de 2024-2025 et que la croissance organique redevienne positive.",
@@ -1474,10 +1483,10 @@
     }
    ]
   },
-  "verifieLe": "2026-09-29"
+  "verifieLe": "2026-12-29"
  },
  "src": "https://www.soldionline.it/notizie/azioni-italia/conti-interpump-primo-semestre-2026",
- "statut": "surveiller",
+ "statut": "intacte",
  "these": "Leader mondial des pompes haute pression, marges parmi les meilleures du secteur, croissance par acquisitions autofinancées.",
  "ticker": "IP",
  "yahoo": "IP.MI",

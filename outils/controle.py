@@ -27,7 +27,7 @@ def zone(txt, px):
     return (a, b) if a >= px * .4 and b <= px * 2.5 else None
 
 px = json.load(open("data/prices.json")).get("series", {})
-prio, trous, pubs, revs = [], [], [], []
+prio, trous, pubs, revs, normes = [], [], [], [], []
 for f in sorted(glob.glob("data/analyses/valeurs/*.json")):
     v = json.load(open(f)); t = v["ticker"]; a = v.get("analyse", {})
     cours = (px.get(t) or {}).get("dernier") or v.get("cours")
@@ -47,6 +47,15 @@ for f in sorted(glob.glob("data/analyses/valeurs/*.json")):
     ko = [x for x in (v.get("societe", {}).get("suivi", {}).get("croire", []) + v.get("societe", {}).get("suivi", {}).get("questions", [])) if x.get("etat") == "ko"]
     if v.get("statut") == "cassee" or ko:
         raisons.append("thèse cassée" if v.get("statut") == "cassee" else f"{len(ko)} point(s) ko")
+    # normes de fiche (regles_analyse.md)
+    if not a.get("opa") and len(a.get("scenarios") or []) != 4:
+        normes.append(f"{t} : {len(a.get('scenarios') or [])} scénarios au lieu de 4")
+    if pub and pub[:10] < jour.isoformat() and not a.get("opa"):
+        normes.append(f"{t} : date de publication passée ({pub[:10]}), mettre la prochaine")
+    if "—" in json.dumps(v, ensure_ascii=False):
+        normes.append(f"{t} : tiret cadratin")
+    if (px.get(t) or {}).get("dernierLe") and v.get("coursLe") and v["coursLe"] < px[t]["dernierLe"]:
+        normes.append(f"{t} : cours de la fiche plus ancien que le flux (lancer maj_flux.py)")
     if a.get("aReviser"):
         revs.append((a.get("aReviserDepuis") or "", f"{t} ({a.get('aReviserPour') or 'publication'}, depuis le {a.get('aReviserDepuis') or '?'})"))
     if raisons:
@@ -62,6 +71,20 @@ for t, sr in sorted(px.items()):
         if abs(var) >= 5:
             mouv.append(f"{t} {var:+.1f} %")
 
+# flux de cours : une valeur en retard de plus d'un jour de bourse sur les autres
+dates = sorted({sr.get("dernierLe") for sr in px.values() if sr.get("dernierLe")})
+if dates:
+    ref = dates[-1]
+    for t, sr in sorted(px.items()):
+        d = sr.get("dernierLe") or ""
+        if d and (dt.date.fromisoformat(ref) - dt.date.fromisoformat(d)).days > 3:
+            normes.append(f"flux {t} : dernier cours du {d} (référence {ref})")
+noms = {json.load(open(f))["ticker"] for f in glob.glob("data/analyses/valeurs/*.json")}
+for f in sorted(glob.glob("data/analyses/propositions/*.json")):
+    tp = json.load(open(f)).get("ticker")
+    if tp in noms:
+        normes.append(f"proposition {tp} déjà dans la watchlist (à archiver)")
+
 geo = json.load(open("data/analyses/marche/geo.json"))
 points = []
 for p in geo.get("points", []):
@@ -76,5 +99,6 @@ print("PUBLICATIONS MANQUÉES :", "; ".join(pubs) or "aucune")
 print("POINTS CHAUDS EN RETARD (> 7 j) :", "; ".join(points) or "aucun")
 revs.sort()
 print("RÉVISIONS DUES (4 par passage, les plus anciennes d'abord, priorités avant) :", "; ".join(r[1] for r in revs) or "aucune")
+print("NORMES (à corriger) :", "; ".join(normes) or "aucune")
 print("TROUS (valeurs non vérifiées aujourd'hui) :", ", ".join(trous) or "aucun")
 sys.exit(1 if (trous or pubs) else 0)

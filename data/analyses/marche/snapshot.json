@@ -7,8 +7,8 @@
  ],
  "etf": {
   "nom": "Amundi PEA Monde MSCI World (DCAM)",
-  "cours": 6.42,
-  "coursLe": "2026-12-28",
+  "cours": 6.432,
+  "coursLe": "2026-12-29",
   "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
  },
  "exclues": "Exail exclue : offre de Thales à 134 € par action, le cours suit le prix de l'offre. Theon : accord de Safran du 03/12 à 47 € par action, offre obligatoire à suivre, le cours suit le prix de l'offre. Aubay : offre amicale de CGI du 17/12 à 80 € par action, le cours suit le prix de l'offre.",
@@ -63,7 +63,7 @@
    "note": "dernière clôture affichée par deux sites, date non indiquée (probablement le 28/12) ; variation d'une seule source ; un site montre 14 777 (+0,86 %) en séance non datée ; 14 128 le 17/12"
   }
  ],
- "majLe": "2026-12-29T17:18:00+01:00",
+ "majLe": "2026-12-29T17:38:00+01:00",
  "semaine": "semaine du 28 au 31 décembre",
  "semaineTexte": [
   "Lundi 28/12 : le CAC 40 gagne 0,23 % à 8 401,16 points, septième hausse de suite, porté par Thales (+1,1 %), BNP Paribas et TotalEnergies (environ +1 %) ; Stellantis (-2,4 %) et Renault (-1,4 %) reculent ; frappe américaine à Cuba, Brent à 90,15 $. Mardi 29/12 : plus haut de trois mois à 8 416 points en séance, puis hésitation autour de 8 400.",

@@ -90,6 +90,8 @@
    }
   ],
   "sources": [
+   "https://www.viscofan.com/es/relacion-con-inversores/agenda",
+   "https://www.cnmv.es/portal/Consultas/ifi/listaifi?nif=A-31065501",
    "https://ind.millenniumbcp.pt/pt/Particulares/Investimentos/Documents/eventos-corporativos/eventos-outros-emitentes/2026/11/VISCOFAN-SA_30nov26.pdf",
    "https://www.ocu.org/inversiones/invertir/acciones/articulos/viscofan-dividendo-flexible-diciembre-2026",
    "https://www.bolsamania.com/noticias/resultados-anuncios/viscofan-gana-1117-millones-septiembre-mantiene-objetivos--23908918.html",
@@ -110,14 +112,14 @@
   ],
   "tech": {
    "bas52": 52.1,
-   "cours": 53.4,
-   "coursLe": "2026-12-24",
+   "cours": 53.8,
+   "coursLe": "2026-12-29",
    "haut52": 62.1,
-   "lecture": "Cours de 53,40 en dessous de sa moyenne 50 jours (54,13) et en dessous de sa moyenne 200 jours (56,52). RSI 49,7 : élan neutre. Il se situe à 13 % de sa fourchette sur un an (de 52,10 à 62,10), performance sur 12 mois de -0,7 %. Clôture du 24/12/2026.",
-   "mm200": 56.52,
-   "mm50": 54.13,
+   "lecture": "Cours de 53,80 en dessous de sa moyenne 50 jours (54,12) et en dessous de sa moyenne 200 jours (56,47). RSI 53,7 : élan neutre. Il se situe à 17 % de sa fourchette sur un an (de 52,10 à 62,10), performance sur 12 mois de -0,2 %. Clôture du 29/12/2026.",
+   "mm200": 56.47,
+   "mm50": 54.12,
    "resistance": 57.8,
-   "rsi14": 49.7,
+   "rsi14": 53.7,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 4,
    "support": 53.11,
@@ -162,8 +164,8 @@
   "revueLe": "2026-10-22"
  },
  "capi": "2,5 Md€",
- "cours": 53.4,
- "coursLe": "2026-12-24",
+ "cours": 53.8,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -184,14 +186,6 @@
   }
  ],
  "histo": [
-  [
-   "18/12",
-   53.5
-  ],
-  [
-   "19/12",
-   53.4
-  ],
   [
    "22/12",
    53.5
@@ -1223,6 +1217,14 @@
   [
    "24/12",
    53.4
+  ],
+  [
+   "28/12",
+   53.8
+  ],
+  [
+   "29/12",
+   53.8
   ]
  ],
  "nom": "Viscofan",
@@ -1231,12 +1233,12 @@
  "per26": 15.6,
  "per27": 14.2,
  "perf": {
-  "m1": 0.2,
-  "m3": -0.6,
-  "m12": -0.7
+  "m1": 0.4,
+  "m3": 1.1,
+  "m12": -0.2
  },
- "pub": "2026-10-22",
- "pubLabel": "Résultats du T3 2026 (après la clôture)",
+ "pub": null,
+ "pubLabel": "Résultats annuels 2026 (date non confirmée ; fin février 2027 probable, le 26/02 l'an dernier après la clôture, avec une présentation le lendemain)",
  "risque": "Devises et coûts (énergie, matières, transport) : la direction vise désormais le bas de sa fourchette d'EBITDA 2026.",
  "secteur": "Boyaux alimentaires",
  "societe": {

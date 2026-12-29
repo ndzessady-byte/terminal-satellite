@@ -1,6 +1,13 @@
 {
  "analyse": {
-  "aVerifier": "MM50, MM200 et RSI datent du 18/09 (Investing.com, avant la hausse post-résultats). Haut sur 52 semaines : 212,4 € selon Zonebourse mais 262 € selon Investing.com, retenu 212,4 €. ROE et ROCE issus d'estimations EuroLand de février 2026. Couverture des intérêts, PER moyen sur 5 ans, comparaison avec les pairs et Piotroski non trouvés. Chiffres de la guidance 2027 non lus dans une source.",
+  "aVerifier": [
+   "Aucun nouvel exercice clos publié : lignes de chiffres inchangées.",
+   "Part exacte de Pricer dans l'objectif 2027 d'environ 2 Md€ (Idéal Investisseur l'inclut dans le plan, la société ne le chiffre pas).",
+   "Objectif d'EBITDA 2027 non publié.",
+   "Consensus de BPA 2026 et 2027 postérieur au 18/11 non trouvé ; BPA 2027 de 9,1 € calculé en baissant de 9 % l'ancien consensus.",
+   "Résultat de l'offre sur Pricer (seuil d'acceptation) à confirmer après le 05/01/2027.",
+   "Date de publication du CA annuel 2026 non confirmée par la société."
+  ],
   "actu": [
    {
     "d": "18/11",
@@ -43,58 +50,64 @@
   ],
   "conviction": "moyenne",
   "fonda": {
-   "bilan": "Trésorerie nette de 197 M€ au 30/06/2026 (438,9 M€ fin 2025 hors IFRS 16). Pas de dette nette, donc pas de risque de solvabilité (critère Graham satisfait). Mais le flux de trésorerie total du S1 est de -222 M€, surtout à cause du besoin en fonds de roulement (fin du préfinancement Walmart), alors que le cash-flow opérationnel est positif à 127 M€. Couverture des intérêts non trouvée dans une source lue.",
-   "croissance": "CA 2025 d'environ 1 527 M€ ajusté (+51 %), CA S1 2026 de 820 M€ (+34 %, +37 % à changes et droits de douane constants). Objectif 2026 confirmé : +15 à +20 % de CA à changes constants et marge d'EBITDA en hausse d'au moins 1 point. Logiciels et services : 125 M€ au S1 (+39 %), revenus récurrents +73 %. Selon les PER Zonebourse (15,3 fois 2026, 12,5 fois 2027), le bénéfice par action attendu progresserait d'environ 22 % en 2027. Prises de commandes S1 en baisse de 22 % à 681 M€, c'est le point à surveiller (angle Lynch : la croissance doit se renouveler après Walmart).",
-   "greenblatt": "Rendement bénéficiaire d'environ 6,5 % (1/PER 2026) et rentabilité des capitaux autour de 25 % selon les estimations de broker : la combinaison est bonne sur le papier, à condition que les bénéfices 2027 tiennent.",
-   "justif": "Croissance et rentabilité en forte hausse, bilan sans dette et valorisation modeste, mais visibilité 2027 incertaine après Walmart et flux de trésorerie total négatif au S1.",
-   "peg": 0.7,
+   "bilan": "Trésorerie nette de 197 M€ au 30/06/2026. Le rachat de Pricer (environ 88 M€ en numéraire, offre ouverte jusqu'au 05/01/2027) reste finançable sans dette nette importante. Plafond annoncé : dette nette inférieure à 2 fois l'EBITDA.",
+   "croissance": "Sur 9 mois 2026 : CA ajusté de 1 284 M€ (+28 %, +41 % à changes et droits de douane constants) ; prises de commandes du T3 de 462 M€ (+10 %). Objectif 2026 maintenu : +15 à +20 % de CA ajusté à changes constants, CA estimé entre 1,6 et 1,7 Md€, EBITDA d'environ 0,3 Md€ (19 %). Objectif 2027 : environ 2 Md€ (+20 %), contre 2,2 Md€ dans le plan Vusion'27, avec des services proches de 30 % du CA ; il intègre en partie au moins le rachat de Pricer (environ 88 M€). Plan 2030 : environ 3 Md€ de CA (+15 %/an), services d'environ 1,2 Md€ dont 0,8 Md€ récurrents.",
+   "greenblatt": "Rendement bénéficiaire d'environ 5 % (1/PER 2026) et rentabilité des capitaux vers 25 % selon des estimations de broker : bonne combinaison si le plan 2030 se réalise.",
+   "justif": "Plan 2030 ambitieux (CA doublé, services multipliés par quatre, marge d'EBITDA de 23 %) et bilan sans dette, mais objectif 2027 abaissé de 2,2 à environ 2 Md€, part de Pricer dans la croissance floue, et valorisation qui a nettement remonté avec le cours.",
+   "peg": 1,
    "piotroski": null,
-   "qualite": "Rentabilité des capitaux propres estimée autour de 26 % en 2026 par EuroLand Corporate (estimation de broker, non publiée par la société). Marge d'EBITDA ajustée de 19,1 % au S1 2026 contre 16,7 % un an plus tôt, marge brute passée de 30,8 % à 32 % grâce aux logiciels et services, pas à des hausses de prix. Position de leader mondial des étiquettes électroniques de magasin, avec plus de 500 millions d'objets connectés à son cloud. Point faible (critère Fisher) : forte dépendance à quelques très gros clients, Walmart en tête.",
-   "score": 7,
-   "valo": "PER 15,3 fois 2026 et 12,5 fois 2027 (Zonebourse, cours 125,5 € le 28/09). VE/CA 1,2 fois 2026. En février 2026, EuroLand Corporate calculait un PER 2025 de 23,9 fois : le titre est donc nettement moins cher qu'avant, après une baisse de 38,6 % depuis janvier. Oddo BHF parle d'environ 5,3 fois l'EBITDA 2027 en valeur d'entreprise. Moyenne sur 5 ans et comparaison chiffrée avec les pairs non trouvées. Consensus Zonebourse : 6 analystes, objectif moyen 203 € (fourchette 170 à 260 €)."
+   "qualite": "Marge d'EBITDA ajustée attendue vers 19 % en 2026, visée à 23 % en 2030, avec un flux de trésorerie libre au-dessus de 10 % du CA. Environ 50 % de revenus récurrents visés en 2030. Leader mondial des étiquettes électroniques, mais dépendance encore forte à Walmart et nouveaux grands clients (épiciers américains) à convertir.",
+   "score": 6.5,
+   "valo": "Au cours de 163,7 € (24/12/2026), avec les BPA tirés des PER Zonebourse de septembre (environ 8,2 € en 2026, 10 € en 2027) : environ 20 fois 2026. En ramenant le BPA 2027 vers 9,1 € pour tenir compte de l'objectif abaissé (calcul : -9 %), environ 18 fois 2027, contre 12,5 fois à la revue précédente. Berenberg vise 250 €, AlphaValue 67,30 €."
   },
   "majLe": "2026-11-05",
   "revisions": "Non trouvé ce soir (page consensus inaccessible).",
   "scenarios": [
    {
-    "bas": 110,
-    "central": 130,
-    "haut": 148,
     "horizon": "2 mois",
-    "hypotheses": "Catalyseurs : CA du T3 le 20/10 et Investor Day le 18/11. Bas : commandes décevantes et retour vers le support de 114 €. Haut : commandes solides et discours rassurant sur 2027, cassure de la résistance de 144 €.",
-    "unite": "€"
+    "bas": 140,
+    "central": 162,
+    "haut": 185,
+    "unite": "€",
+    "hypotheses": "Catalyseurs : clôture de l'offre sur Pricer le 05/01/2027 et CA annuel 2026 en février (date non confirmée). Central : cours stable autour de 18 fois le BPA 2027 estimé (9,1 € × 18 = 164 €). Haut : CA 2026 dans le haut de la fourchette et commandes du S2 proches du milliard visé, PER vers 20 fois (182 €). Bas : commandes décevantes, retour vers la moyenne mobile 50 jours (143 €) et 15 fois le BPA 2027 (137 €)."
    },
    {
-    "bas": 95,
-    "central": 155,
-    "haut": 200,
     "horizon": "12 mois",
-    "hypotheses": "Central : trajectoire 2027 jugée crédible, le PER remonte un peu (vers 15 fois 2027). Haut : proche de l'objectif moyen des analystes (203 €). Bas : creux de revenus 2027 et nouvelle sortie de trésorerie, retour sous le plus bas annuel de 99,95 €.",
-    "unite": "€"
+    "bas": 100,
+    "central": 165,
+    "haut": 205,
+    "unite": "€",
+    "hypotheses": "Dans 12 mois, le marché regardera le BPA 2028. Central : BPA 2028 d'environ 10,9 € (9,1 € + 20 %, cohérent avec le plan 2030) × PER 15 = 164 €. Haut : même BPA × PER 19 = 207 €, si les nouveaux grands clients sont signés. Bas : 2027 manqué et plan 2030 mis en doute, BPA 2028 d'environ 9 € × PER 11 = 99 €."
    },
    {
-    "bas": -3,
-    "central": 9,
-    "haut": 17,
     "horizon": "5 ans",
-    "hypotheses": "Central : bénéfice par action +8 %/an en moyenne (creux 2027 puis reprise), dividende environ 0,8 %, PER stable : environ 9 %/an. Haut : +13 %/an de BPA et PER qui remonte vers 18 fois. Bas : BPA plat et PER qui baisse vers 11 fois.",
-    "unite": "%/an"
+    "bas": -6,
+    "central": 8,
+    "haut": 16,
+    "unite": "%/an",
+    "hypotheses": "Point de départ : PER d'environ 18 fois le BPA 2027 estimé. Central : BPA +12 %/an (sous la trajectoire du plan, pour tenir compte du risque d'exécution), dividende 0,6 %, PER qui baisse de 18 à 14 fois (environ -5 %/an) : environ 8 %/an. Haut : BPA +18 %/an (plan 2030 tenu), PER vers 16 fois (environ -2,3 %/an), dividende 0,6 % : environ 16 %/an. Bas : BPA +3 %/an et PER vers 10 fois (environ -9,4 %/an) : environ -6 %/an."
    },
    {
-    "bas": 0,
+    "horizon": "10-15 ans",
+    "bas": -1,
     "central": 8,
     "haut": 13,
-    "horizon": "10-15 ans",
-    "hypotheses": "Le marché des étiquettes électroniques et des services en magasin reste en expansion. Central : BPA +7 %/an, dividende 1 %, PER stable. Bas : perte de clients géants ou arrivée de concurrents chinois moins chers qui écrasent les marges.",
-    "unite": "%/an"
+    "unite": "%/an",
+    "hypotheses": "Le marché des étiquettes électroniques et des services en magasin reste en expansion (marché adressable d'environ 12 Md€ en 2030 selon la société). Central : BPA +9 %/an, dividende 0,8 %, PER qui revient de 18 vers 14 fois sur 12 ans (environ -2 %/an) : environ 8 %/an. Haut : BPA +13 %/an avec un multiple presque stable. Bas : perte de grands clients ou concurrence chinoise qui écrase les marges, BPA plat et PER en baisse."
    }
   ],
   "sources": [
+   "https://www.prnewswire.com/fr/communiques-de-presse/vusion-devoile-ses-ambitions-strategiques-a-lhorizon-2030-302942966.html",
+   "https://www.abcbourse.com/marches/vusion-devoile-ses-ambitions-strategiques-a-l-horizon-2030_706267",
+   "https://www.abcbourse.com/marches/chiffre-d-affaires-du-3eme-trimestre-2026--forte-croissance-au-troisieme-trimes_704510",
+   "https://www.ideal-investisseur.fr/en/stock-news/vusion-targets-around-eur3-billion-in-revenue-by-2030-driven-by-services/29579.html",
+   "https://finimize.com/content/berenberg-thinks-vusion-can-hit-2027-sales-goals",
+   "https://www.ideal-investisseur.fr/agenda-bourse/vusiongroup-FR0010282822.html",
+   "https://www.zonebourse.com/cours/action/VUSIONGROUP-5151/agenda/",
    "https://www.ideal-investisseur.fr/en/stock-news/vusion-shares-rise-5-and-gain-24-in-one-month-after-two-analyst-updates/30295.html",
    "https://www.abcbourse.com/marches/la-nouvelle-feuille-de-route-de-vusion-peine-a-convaincre_706309",
    "https://www.abcbourse.com/marches/vusion-recule-en-bourse-apres-l-annonce-d-une-opa-amicale-sur-le-suedois-pricer_706219",
    "https://www.abcbourse.com/marches/vusion-annonce-une-offre-publique-d-achat-recommandee-sur-pricer_706191",
-   "https://www.prnewswire.com/fr/communiques-de-presse/vusion-devoile-ses-ambitions-strategiques-a-lhorizon-2030-302942966.html",
    "https://www.tradingsat.com/vusion-ex-ses-imagotag-FR0010282822/actualites/vusion-ex-ses-imagotag-logiciels-publicite-en-magasin-comment-citi-voit-vusion-negocier-l-apres-walmart-et-son-titre-gagner-86-en-bourse-1172953.html",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-29-vusion-finalise-une-acquisition-pour-accelerer-dans-le-retail-media-en-magasin.html",
    "https://www.abcbourse.com/marches/vusion-finalise-lacquisition-din-store-media-financee-par-un-credit-relais-de_705224",
@@ -121,32 +134,33 @@
   ],
   "tech": {
    "bas52": 101.2,
-   "cours": 163.7,
-   "coursLe": "2026-12-24",
+   "cours": 168.4,
+   "coursLe": "2026-12-29",
    "haut52": 209.0,
-   "lecture": "Cours de 163,70 au-dessus de sa moyenne 50 jours (142,99) et au-dessus de sa moyenne 200 jours (129,43). RSI 64,6 : élan neutre. Il se situe à 58 % de sa fourchette sur un an (de 101,20 à 209,00), performance sur 12 mois de -21,7 %. Clôture du 24/12/2026.",
-   "mm200": 129.43,
-   "mm50": 142.99,
+   "lecture": "Cours de 168,40 au-dessus de sa moyenne 50 jours (144,68) et au-dessus de sa moyenne 200 jours (129,96). RSI 67,6 : élan neutre. Il se situe à 62 % de sa fourchette sur un an (de 101,20 à 209,00), performance sur 12 mois de -17,9 %. Clôture du 29/12/2026.",
+   "mm200": 129.96,
+   "mm50": 144.68,
    "resistance": 144,
-   "rsi14": 64.6,
+   "rsi14": 67.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 114,
    "tendance": "haussiere"
   },
-  "verdict": "Vusion croît très vite (CA S1 +34 %, EBITDA +48 %), a une trésorerie nette et se paie environ 15 fois les bénéfices 2026, soit bien moins que ses propres multiples passés. Le vrai débat porte sur 2027 : la fin du grand déploiement Walmart et la consommation de trésorerie du S1 doivent être compensées par de nouvelles commandes, ce qui rend le dossier attractif mais encore risqué.",
+  "verdict": "Vusion a présenté un plan 2030 ambitieux : environ 3 Md€ de CA, des services multipliés par quatre et une marge d'EBITDA de 23 %. Mais l'objectif 2027 est ramené de 2,2 à environ 2 Md€ et il intègre au moins en partie le rachat de Pricer, ce qui laisse peu de croissance propre une fois le grand déploiement Walmart terminé. Le titre est remonté vers 164 € et se paie environ 18 fois les bénéfices 2027 estimés : le dossier reste prometteur mais la marge de sécurité est plus faible.",
   "zones": {
    "catalyseurs": [
-    "20/10/2026 : chiffre d'affaires du T3 (après Bourse).",
-    "18/11/2026 : Investor Day, perspectives 2027 et au-delà.",
-    "Fin février 2027 : résultats annuels 2026 (date exacte non confirmée)."
+    "05/01/2027 : clôture de l'offre publique sur Pricer.",
+    "Février 2027 : CA annuel 2026 (08/02/2027 selon Idéal Investisseur, non confirmé par la société).",
+    "Fin février ou mars 2027 : résultats annuels 2026 et précision de l'objectif 2027 (date non confirmée).",
+    "Signatures de nouveaux grands distributeurs, notamment des épiciers américains en test."
    ],
-   "interet": "Entre 105 et 115 € : proche du support Investtech de 114 € et du plus bas annuel, soit environ 13 fois les bénéfices 2026, avec une trésorerie nette.",
-   "invalidation": "Clôture durable sous 99,95 € (plus bas sur 52 semaines) ou annonce d'un recul du CA 2027 sans relais de commandes.",
+   "interet": "135 à 145 € : autour de la moyenne mobile 50 jours (143 €) et d'environ 15 fois le BPA 2027 estimé (9,1 € × 15 = 137 €), avec une trésorerie nette.",
+   "invalidation": "CA 2026 sous +15 % à changes et droits de douane constants, nouvel abaissement de l'objectif 2027, ou clôture durable sous 125 € (sous la moyenne mobile 200 jours).",
    "sortie": [
-    "Objectif de croissance 2026 ou 2027 abaissé deux fois de suite.",
+    "Objectif 2027 ou plan 2030 abaissé une nouvelle fois.",
     "Marge d'EBITDA qui repasse sous 16 % sur un semestre.",
-    "PER au-dessus de 25 fois sans reprise des prises de commandes."
+    "Croissance organique 2027 proche de zéro une fois Pricer retiré."
    ]
   },
   "expoGeo": [
@@ -164,14 +178,11 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-11-05",
-  "aReviser": true,
-  "aReviserPour": "plan 2030 et objectif 2027 abaissé du 18/11",
-  "aReviserDepuis": "2026-12-17"
+  "revueLe": "2026-12-29"
  },
  "capi": "2,06 Md€",
- "cours": 163.7,
- "coursLe": "2026-12-24",
+ "cours": 168.4,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -192,14 +203,6 @@
   }
  ],
  "histo": [
-  [
-   "18/12",
-   197.6
-  ],
-  [
-   "19/12",
-   195.8
-  ],
   [
    "22/12",
    201.8
@@ -1231,6 +1234,14 @@
   [
    "24/12",
    163.7
+  ],
+  [
+   "28/12",
+   163.0
+  ],
+  [
+   "29/12",
+   168.4
   ]
  ],
  "nom": "Vusion",
@@ -1239,12 +1250,12 @@
  "per26": 15.3,
  "per27": 12.5,
  "perf": {
-  "m1": 11.3,
-  "m3": 32.3,
-  "m12": -21.7
+  "m1": 8.6,
+  "m3": 31.8,
+  "m12": -17.9
  },
- "pub": "2026-11-18",
- "pubLabel": "Journée investisseurs à Paris (objectifs à horizon 2030)",
+ "pub": null,
+ "pubLabel": "Chiffre d'affaires annuel 2026 (date non confirmée : 08/02/2027 selon une seule source, fin février estimée par Zonebourse)",
  "risque": "Dépendance à quelques très gros clients de la distribution.",
  "secteur": "Étiquettes électroniques retail",
  "societe": {
@@ -1424,7 +1435,7 @@
    "https://www.zonebourse.com/cours/action/VUSIONGROUP-5151/valorisation-dividende/"
   ],
   "suivi": {
-   "bilan": "1 condition sur 3 tient nettement (la montée des marges grâce aux services) ; le plus fragile reste le remplacement de Walmart, avec des commandes en recul de 22 % au S1 et un objectif d'un milliard au S2 encore à prouver.",
+   "bilan": "Thèse à surveiller : la récurrence progresse et le plan 2030 est ambitieux, mais 2027 a été revu en baisse et la croissance propre doit être démontrée.",
    "croire": [
     {
      "c": "Que Vusion saura remplacer le volume de la phase actuelle de Walmart (qui se termine fin 2026) par de nouveaux grands contrats, comme les plus d'un milliard d'euros de commandes attendues au second semestre 2026.",
@@ -1479,10 +1490,10 @@
     }
    ]
   },
-  "verifieLe": "2026-09-29"
+  "verifieLe": "2026-12-29"
  },
  "src": "https://www.boursorama.com/bourse/actualites/vusion-annonce-un-ca-en-hausse-de-34-au-s1-et-confirme-ses-perspectives-7588ace1ea51f874396ab291514e78a2",
- "statut": "intacte",
+ "statut": "surveiller",
  "these": "Croissance forte et de plus en plus récurrente (services à valeur ajoutée +39 %).",
  "ticker": "VU",
  "yahoo": "VU.PA",

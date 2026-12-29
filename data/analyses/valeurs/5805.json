@@ -9,7 +9,7 @@
  "capi": "environ 408 Md¥ (environ 2,3 Md€)",
  "per26": 17.4,
  "per27": 15.7,
- "statut": "intacte",
+ "statut": "surveiller",
  "these": "Fabricant japonais de câbles haute tension, de câbles optiques et de composants, porté par le renouvellement du réseau électrique et les data centers. Après un premier trimestre très fort (bénéfice net presque doublé), la prévision annuelle et le dividende ont été relevés ; le titre se paie environ 17 fois les bénéfices de l'exercice en cours, environ 28 % sous son sommet de mai.",
  "risque": "Prix du cuivre (gonfle le chiffre d'affaires puis peut le dégonfler), retournement des investissements dans les data centers, cours très volatil (de 1 412 à 3 806 ¥ en un an, après division).",
  "faits": [
@@ -30,8 +30,8 @@
    "t": "Nouvelle chute d'environ 10 % (vers 1 668 ¥) sans publication de la société, avec la vente des valeurs japonaises liées à l'IA et aux data centers ; environ -20 % en deux séances. Résultats semestriels le 11/11."
   }
  ],
- "pub": "2026-11-11",
- "pubLabel": "Résultats du premier semestre (11/11 à 14 h)",
+ "pub": null,
+ "pubLabel": "Résultats sur 9 mois (avril à décembre 2026), début février 2027 : date non confirmée",
  "src": "https://www.daiwair.co.jp/td_download.cgi?c=5805&i=3274037",
  "notes": "Cours et BPA exprimés après la division par 5 du 01/10/2026. BPA prévu par la société : 776,43 ¥ avant division, soit 155,3 ¥ après ; PER calculé de 17,7 au cours de 2 754 ¥, PER consensus 17,4 (exercice clos en mars 2027) et 15,7 (mars 2028) selon MarketScreener. per26 = exercice avril 2026 à mars 2027. Cours, moyennes mobiles et RSI issus du flux de cours (clôture du 01/10/2026).",
  "yahoo": "5805.T",
@@ -1085,19 +1085,19 @@
  },
  "analyse": {
   "majLe": "2026-11-05",
-  "verdict": "SWCC est un câblier japonais qui a fortement amélioré sa rentabilité (ROE de 20,7 % sur l'exercice clos en mars 2026) grâce aux câbles haute tension et aux câbles optiques pour data centers. Le premier trimestre de l'exercice en cours a été très fort et la société vise maintenant un bénéfice net de 23 Md¥ (+22 %). À environ 17 fois les bénéfices attendus, la valorisation est raisonnable pour cette croissance, mais une partie de la hausse vient du prix du cuivre et le titre reste très volatil. Le dossier est cohérent tant que la marge tient autour de 10 %.",
+  "verdict": "SWCC a publié un semestre record : chiffre d'affaires +24 %, résultat opérationnel +54 % et marge au-dessus de 11 %, avec des ventes de câbles optiques pour les data centers américains multipliées par plus de trois. La société a relevé son objectif de résultat opérationnel de 33 à 36 Md¥, mais une partie de la hausse du chiffre d'affaires vient du cuivre et le bénéfice net du semestre est gonflé par la vente d'Axio. Le cours a d'abord chuté avec tout le secteur, sans lien avec ces chiffres, et le titre se paie maintenant environ 13,6 fois les bénéfices prévus. Les résultats sur 9 mois, début février, diront si la dynamique tient.",
   "conviction": "moyenne",
   "revisions": "Consensus en hausse après le T1 : la société a relevé sa propre prévision de bénéfice net de 18,5 à 23 Md¥ le 07/08, et le consensus MarketScreener (5 analystes) est à 23,4 Md¥ pour l'exercice en cours et 26 Md¥ pour le suivant. Objectif moyen 3 568 ¥ après division (environ +30 %). Mizuho est passé à l'achat le 22/06. En mai, la prévision initiale (bénéfice net -1,8 %) était sous les attentes, ce qui avait déclenché la baisse du titre.",
   "fonda": {
-   "score": 7.5,
-   "justif": "Rentabilité devenue élevée et croissance forte, bilan sain avec une dette modérée, valorisation raisonnable ; la note est freinée par la dépendance au cuivre et le caractère cyclique des chantiers.",
-   "qualite": "ROE de 12,3 % (mars 2024), 14,3 % (mars 2025) et 20,7 % (mars 2026). Marge opérationnelle de 6,0 %, 8,8 % puis 9,8 %, et 10,0 % visés cette année ; 11,1 % au T1. La branche énergie et infrastructures est la plus rentable (marge de 15,5 % en 2025-2026), la branche communication et composants l'est moins (5,0 %) mais croît très vite (+35 %). Avantage concurrentiel : savoir-faire ancien dans les câbles haute tension et les connecteurs (SICONEX), câbles optiques à haute densité (e-Ribbon) ; pouvoir de prix limité car le cuivre est répercuté.",
-   "croissance": "CA : 213,9 Md¥ (mars 2024), 237,9 Md¥ (mars 2025), 277,7 Md¥ (mars 2026), 330 Md¥ prévus (+18,8 %). Bénéfice net : 8,8 puis 11,4 puis 18,8 Md¥, 23 Md¥ prévus. BPA après division : 59,4 ¥, 77,1 ¥, 127,3 ¥ puis 155,3 ¥ prévus. Consensus suivant : bénéfice net 26 Md¥ (environ +11 %). Plan 2030 : résultat opérationnel d'au moins 40 Md¥ (contre 33 Md¥ prévus cette année). Au sens de Lynch : croissance rapide mais en partie cyclique.",
-   "bilan": "Dette financière nette calculée d'environ 28,7 Md¥ fin mars 2026 (emprunts 39,5 Md¥, trésorerie 10,8 Md¥) contre 34,7 Md¥ un an plus tôt, soit environ 0,8 fois le résultat opérationnel prévu. Ratio de fonds propres de 47,6 % (45,9 % fin juin 2026). Dette nette prévue de 24,8 Md¥ selon MarketScreener. Bilan solide au sens de Graham, sans être en trésorerie nette.",
-   "valo": "PER 17,4 (exercice en cours) et 15,7 (suivant), VE/CA 1,29 selon MarketScreener ; PER calculé de 17,7 sur la prévision de la société. Rendement du dividende d'environ 2,3 %. Comparaison avec les pairs (Fujikura, Furukawa Electric, Sumitomo Electric) non vérifiée chiffre par chiffre.",
+   "score": 8,
+   "justif": "Semestre record avec une marge opérationnelle au-dessus de 11 %, objectif annuel de résultat opérationnel relevé et valorisation devenue modeste après la baisse du cours ; la note reste freinée par la dépendance au cuivre et le caractère cyclique des chantiers.",
+   "qualite": "ROE de 12,3 % (mars 2024), 14,3 % (mars 2025) et 20,7 % (mars 2026). Marge opérationnelle de 6,0 %, 8,8 % puis 9,8 % ; 11,2 % au premier semestre 2026-2027 (17,9 Md¥ pour 160,1 Md¥ de CA) et environ 10,8 % visés sur l'année. Au semestre, la branche énergie et infrastructures dégage 12,2 Md¥ de résultat opérationnel pour 69,1 Md¥ de CA (environ 17,6 %), la branche communication et composants 6,0 Md¥ pour 87,1 Md¥ (environ 6,9 %, contre 5,0 % sur l'exercice précédent). Avantage concurrentiel : savoir-faire dans les câbles haute tension et les connecteurs (SICONEX), câbles optiques à haute densité (e-Ribbon) ; pouvoir de prix limité car le cuivre est répercuté.",
+   "croissance": "Premier semestre : CA +24,2 % à 160,1 Md¥, résultat opérationnel +53,6 % à 17,9 Md¥, bénéfice net 14,9 Md¥ (environ deux fois plus, dont un gain de 4,84 Md¥ sur la vente d'Axio). Le cuivre a ajouté environ 8,5 Md¥ de CA dans la branche énergie ; les ventes de câbles optiques à l'export ont été multipliées par 3,3 (8,8 Md¥) grâce aux data centers américains, et les produits pour semi-conducteurs progressent de 43 %. Prévision annuelle : CA 333 Md¥ (+19,9 %), résultat opérationnel 36 Md¥ (+31,8 %, contre 33 Md¥ avant), bénéfice net 23 Md¥ inchangé (BPA 155,3 ¥ après division). Plan 2030 : résultat opérationnel d'au moins 40 Md¥, déjà presque atteint. Au sens de Lynch : croissance rapide mais en partie cyclique.",
+   "bilan": "Ratio de fonds propres de 48,3 % au 30/09/2026 (47,6 % fin mars), capitaux propres de 119 Md¥ et trésorerie d'environ 16,3 Md¥. Dette nette de fin mars 2026 calculée à environ 28,7 Md¥ ; le montant des emprunts au 30/09 n'a pas pu être vérifié. Bilan solide au sens de Graham, sans être en trésorerie nette.",
+   "valo": "Au cours de 2 116 ¥, PER d'environ 13,6 sur le BPA prévu par la société (155,3 ¥), contre environ 17 lors de la dernière revue ; ce BPA inclut le gain ponctuel sur Axio, compensé selon la société par d'autres éléments puisque la prévision de bénéfice net est restée à 23 Md¥. Rendement du dividende d'environ 2,9 % (62,20 ¥). Le PER consensus de 17,4 inscrit dans la fiche date d'avant la baisse et n'a pas pu être remis à jour.",
    "peg": 1.6,
    "piotroski": null,
-   "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 33 Md¥ / valeur d'entreprise de 433 Md¥) d'environ 7,6 % et ROIC visé de 13,8 % cette année : profil correct sur la formule magique, sans être exceptionnel."
+   "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 36 Md¥ sur une valeur d'entreprise d'environ 340 Md¥) proche de 10,5 % : bon niveau sur la formule magique, avec un ROIC qui progresse."
   },
   "tech": {
    "cours": 2116.0,
@@ -1146,34 +1146,51 @@
   ],
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "JPY",
+    "bas": 1700,
+    "central": 2250,
+    "haut": 2600,
+    "hypotheses": "Central : résultats sur 9 mois début février conformes à la prévision, BPA 155 ¥ × PER 14,5 = environ 2 250 ¥. Bas : nouvelle vente des valeurs liées aux data centers, PER vers 11 × 155 ¥ = environ 1 700 ¥ (proche du plus bas de novembre). Haut : nouveau relèvement de la prévision, BPA vers 170 ¥ × PER 15,5 = environ 2 600 ¥."
+   },
+   {
     "horizon": "12 mois",
     "unite": "JPY",
-    "bas": 2000,
-    "central": 3000,
-    "haut": 3600,
-    "hypotheses": "Central : BPA de l'exercice suivant d'environ 175 ¥ (consensus 26 Md¥) valorisé environ 17 fois. Bas : baisse du cuivre et pause des data centers, PER vers 13 sur un BPA stable à 155 ¥. Haut : nouveau relèvement en novembre et retour vers l'objectif moyen des analystes (3 568 ¥)."
+    "bas": 1650,
+    "central": 2600,
+    "haut": 3400,
+    "hypotheses": "Central : BPA de l'exercice 2027-2028 d'environ 175 ¥ (hypothèse d'une hausse de 10 à 13 % du bénéfice récurrent, consensus non revérifié) × PER 15 = environ 2 600 ¥. Bas : baisse du cuivre et pause des data centers, BPA 150 ¥ × PER 11 = environ 1 650 ¥. Haut : objectif 2030 dépassé dès 2027-2028, BPA 190 ¥ × PER 18 = environ 3 400 ¥."
    },
    {
     "horizon": "5 ans",
     "unite": "%/an",
     "bas": -4,
-    "central": 9,
-    "haut": 16,
-    "hypotheses": "Central : BPA +9 %/an (vers l'objectif 2030), dividende 2,3 %, PER qui baisse un peu (17 vers 15, environ -2,5 %/an) = environ 9 %/an. Bas : cycle qui se retourne, BPA stable et PER vers 11 (environ -6 %/an), dividende 2 % = environ -4 %/an. Haut : objectifs 2030 dépassés grâce à l'international, BPA +13 %/an, PER stable, dividende 2,5 % = environ 16 %/an."
+    "central": 12,
+    "haut": 18,
+    "hypotheses": "Central : BPA +9 %/an, dividende 2,9 %, PER stable vers 13,5 = environ 12 %/an. Bas : cycle qui se retourne, BPA stable, PER de 13,6 vers 10 (environ -6 %/an), dividende 2,5 % = environ -4 %/an. Haut : BPA +13 %/an grâce à l'international, PER vers 16 (environ +3 %/an), dividende 3 % = environ 18 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 0,
+    "central": 8,
+    "haut": 13,
+    "hypotheses": "Central : BPA +6 %/an sur un cycle complet, dividende 3 %, PER vers 12 (environ -1 %/an) = environ 8 %/an. Bas : BPA +1 %/an, PER vers 9 (environ -3 %/an), dividende 2,5 % = environ 0 %/an. Haut : BPA +10 %/an porté par le réseau électrique et l'export, PER vers 14 (léger effet positif), dividende 3 % = environ 13 %/an."
    }
   ],
   "zones": {
-   "interet": "2 400 à 2 600 ¥ : entre le support de mi-septembre et les moyennes 50 et 200 jours ; le PER sur la prévision de la société y serait d'environ 15,5 à 17.",
-   "invalidation": "Prévision annuelle abaissée ou marge opérationnelle trimestrielle sous 8 %, ou clôture durable sous 2 100 ¥ (creux de fin juillet).",
+   "interet": "1 900 à 2 100 ¥ : autour de la moyenne 50 jours (2 031 ¥) et des points bas de décembre ; environ 12 à 13,5 fois le BPA prévu par la société (155 ¥).",
+   "invalidation": "Prévision annuelle abaissée, marge opérationnelle trimestrielle sous 8 %, ou clôture durable sous 1 590 ¥ (plus bas du 25/11).",
    "sortie": [
     "Marge opérationnelle annuelle qui repasse sous 8 %",
     "Croissance qui ne vient plus que du prix du cuivre, avec des volumes en baisse",
     "Dette nette qui dépasse environ 1,5 fois le résultat opérationnel après une grosse acquisition"
    ],
    "catalyseurs": [
-    "Mi-novembre 2026 (date non confirmée) : résultats du premier semestre",
-    "Février 2027 : résultats sur 9 mois",
-    "Mai 2027 : résultats annuels et prévision de l'exercice suivant"
+    "Début février 2027 (8 février selon un agrégateur, date non confirmée par la société) : résultats sur 9 mois",
+    "Fin mars 2027 : date de référence du dividende de fin d'exercice (34,20 ¥ prévus)",
+    "Mai 2027 : résultats annuels, prévision 2027-2028 et décision sur l'avenir de l'activité mobilité et industrie",
+    "Deuxième semestre 2026-2027 : effet attendu des nouvelles capacités SICONEX, e-Ribbon et TOTOKU"
    ]
   },
   "cadres": [
@@ -1187,10 +1204,14 @@
    "Weinstein (stades)"
   ],
   "sources": [
-   "https://quartr.com/events/swcc-corporation-5805-q2-2027_F6JLlW9r",
-   "https://news.mynavi.jp/techplus/article/20261113-5316404/",
-   "https://s.kabutan.jp/news/k202611110065/",
    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261111572898.pdf",
+   "https://s.kabutan.jp/news/k202611110065/",
+   "https://news.mynavi.jp/techplus/article/20261113-5316404/",
+   "https://finance.yahoo.co.jp/quote/5805.T/financials",
+   "https://strainer.jp/companies/JP-5805/dividends",
+   "https://quartr.com/companies/swcc-corporation_20222",
+   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
+   "https://quartr.com/events/swcc-corporation-5805-q2-2027_F6JLlW9r",
    "https://en.fnnews.com/news/202611051102425549",
    "https://capacityglobal.com/news/fibre-makers-slide-as-us-midterms-rattle-tokyo-ai-supply-chain/",
    "https://www.ksat.com/business/2026/11/05/asian-shares-are-mixed-after-us-midterm-elections-as-ai-related-stocks-sink-in-japan-and-south-korea/",
@@ -1205,10 +1226,17 @@
    "https://uk.marketscreener.com/quote/stock/SWCC-CORPORATION-6492184/",
    "https://www.nikkei.com/article/DGXZRST0532366U6A510C2000000/",
    "https://daiwair.webcdn.stream.ne.jp/www11/daiwair/qlviewer/pdf/2603025805x1edV2tC7.pdf",
-   "https://www.swcc.co.jp/jpn/ir/meeting/calendar.html",
-   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
+   "https://www.swcc.co.jp/jpn/ir/meeting/calendar.html"
   ],
-  "aVerifier": "Date des résultats semestriels non publiée (le 12/11 est avancé par un agrégateur, non confirmé par le calendrier SWCC). Dette nette calculée à partir des emprunts à court et long terme du bilan résumé (hors éventuelles dettes de location). PER, objectif de cours et consensus d'une seule source (MarketScreener). Piotroski non calculé. Moyennes mobiles et RSI issus du flux de cours, non recoupés. Capitalisation en euros approximative (taux de change non vérifié).",
+  "aVerifier": [
+   "Communiqué officiel du 11/11 (PDF TDnet sur Yahoo) non consulté directement, accès refusé : chiffres recoupés par Kabutan, TECH+ (Mynavi) et Yahoo Finance Japon.",
+   "Emprunts au 30/09/2026 non trouvés : dette nette du semestre non calculée ; la ligne 2026e garde l'estimation MarketScreener de 24,75 Md¥.",
+   "Raison exacte du bénéfice net inchangé malgré le gain sur Axio et la hausse du résultat opérationnel (coûts de restructuration ou impôts attendus) non vérifiée.",
+   "Consensus, objectif moyen des analystes et PER per26/per27 non remis à jour (MarketScreener inaccessible) ; la fiche affiche encore 17,4 et 15,7, à recalculer (environ 13,6 au cours du jour sur la prévision de la société).",
+   "Capitalisation de la fiche (environ 408 Md¥) calculée à l'ancien cours : environ 313 Md¥ au cours de 2 116 ¥, nombre d'actions déduit du BPA prévu (environ 148 millions), à confirmer.",
+   "Date des résultats sur 9 mois (8 février 2027) d'une seule source (Quartr), non confirmée par la société.",
+   "Dividende ramené après division : acompte de 140 ¥ avant division (28 ¥) et solde prévu de 34,20 ¥, total 62,20 ¥ ; recoupé par Kabutan et Yahoo, Strainer affiche les montants avant division."
+  ],
   "expoGeo": [
    {
     "facteur": "Cuivre",
@@ -1230,10 +1258,7 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-11-05",
-  "aReviser": true,
-  "aReviserPour": "résultats du S1 du 11/11",
-  "aReviserDepuis": "2026-12-17"
+  "revueLe": "2026-12-29"
  },
  "societe": {
   "resume": "SWCC (anciennement Showa Electric Wire & Cable) fabrique des câbles électriques, notamment haute tension, des accessoires de raccordement, des câbles optiques et des composants pour l'électronique. Concrètement, quand un opérateur électrique japonais remplace une vieille ligne enterrée ou qu'un data center a besoin de milliers de fibres dans un espace réduit, SWCC fournit les câbles et les connecteurs. Elle vend aussi des sondes de test utilisées dans la fabrication des semi-conducteurs.",
@@ -1319,9 +1344,9 @@
    },
    {
     "annee": "2026e",
-    "ca": 330000,
+    "ca": 333000,
     "rn": 23000,
-    "margeOp": 10.0,
+    "margeOp": 10.8,
     "detteNette": 24750,
     "dividende": 62.2
    }
@@ -1338,7 +1363,7 @@
   ],
   "suivi": {
    "le": "2026-12-17",
-   "bilan": "Les trois conditions tiennent pour l'instant ; le point le plus fragile est la part du cuivre dans la croissance, que la société ne chiffre pas.",
+   "bilan": "Les fondamentaux se renforcent (marge au-dessus de 11 %, objectif relevé), mais le cours a cassé le seuil technique fixé et la part du cuivre dans la croissance reste importante (environ 8,5 Md¥ de CA au semestre).",
    "croire": [
     {
      "c": "Que la demande de câbles haute tension (renouvellement du réseau électrique japonais) et de câbles optiques pour data centers reste forte plusieurs années, au-delà de l'effet du prix du cuivre.",
@@ -1403,7 +1428,7 @@
    "https://uk.marketscreener.com/quote/stock/SWCC-CORPORATION-6492184/"
   ],
   "aVerifier": "Exercices clos en mars : « 2024 » = avril 2023 à mars 2024, et ainsi de suite ; « 2026e » = exercice clos en mars 2027 (prévision de la société relevée le 07/08). Dividendes ramenés après division par 5 (90, 136, 223 et 311 ¥ avant division). Dette nette calculée (emprunts moins trésorerie), hors dettes de location ; 2026e = estimation MarketScreener. Répartition géographique non trouvée. Effectifs (4 813) d'une seule source (Japan IR), date non précisée. Date d'arrivée du président non trouvée. Date du changement de nom en SWCC (2023) non recoupée. Liste des concurrents non sourcée.",
-  "verifieLe": "2026-10-01",
+  "verifieLe": "2026-12-29",
   "corrections": []
  }
 }

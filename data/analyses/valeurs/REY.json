@@ -43,61 +43,66 @@
   ],
   "conviction": "moyenne",
   "fonda": {
-   "bilan": "Excellent au sens de Graham : trésorerie nette de 467,6 M€ fin 2025 et 402 M€ fin juin 2026 (après dividende et acquisitions). Les charges d'intérêts sont négligeables (environ 2 M€), la couverture des intérêts est donc très large.",
-   "croissance": "CA : 2 118 M€ (2023), 2 296 M€ (2024), 2 450 M€ (2025), puis 2 709 M€ (2026), 2 925 M€ (2027) et 3 138 M€ (2028) selon le consensus. BPA : 5,01 € (2023), 5,65 € (2024), 6,73 € (2025), 7,59 € (2026), 8,27 € (2027), 8,97 € (2028), soit environ +8 à 9 %/an après 2026. Premier semestre 2026 : CA +7,4 % à 1,31 Md€, bénéfice net +5,7 %. Au sens de Lynch, c'est une valeur de croissance régulière (stalwart).",
-   "greenblatt": "Rendement bénéficiaire (EBIT 2026 / valeur d'entreprise) proche de 10,8 % et rendement du capital supérieur à 35 % : profil très favorable sur la formule magique.",
-   "justif": "Qualité élevée (rentabilité, trésorerie nette, croissance régulière depuis des années) et valorisation redevenue raisonnable, avec un risque de rupture technologique lié à l'IA.",
-   "peg": 1.8,
+   "bilan": "Excellent au sens de Graham : trésorerie nette de 397,0 M€ au 30/09/2026, contre 402,0 M€ au 30/06 et 467,6 M€ fin 2025 (après dividende et acquisitions). Produits financiers nets positifs de 5,1 M€ sur 9 mois.",
+   "croissance": "CA : 2 118 M€ (2023), 2 300,5 M€ (2024), 2 483,6 M€ (2025). 9 mois 2026 : CA 1 987,9 M€ (+9,2 %), dont T3 676,0 M€ (+12,9 %, acquisitions comprises comme FedTec). Croissance hors acquisitions non publiée dans le communiqué ; Intermonte l'estime à 7,2 % pour 2026 et 7,7 % pour 2027. Consensus Zonebourse (une seule source) : BPA 7,59 € (2026), 8,27 € (2027), 8,97 € (2028). Au sens de Lynch, une valeur de croissance régulière (stalwart).",
+   "greenblatt": "Rendement bénéficiaire (EBIT 2026 estimé d'environ 400 M€ / valeur d'entreprise d'environ 5,0 Md€) d'environ 8 %, contre près de 10,8 % en septembre, avec un rendement du capital toujours supérieur à 35 % : profil encore favorable sur la formule magique, mais moins qu'avant la hausse.",
+   "justif": "Qualité élevée (croissance régulière, trésorerie nette de 397 M€, très faible besoin de capital) confirmée par les 9 mois : CA +9,2 % et accélération au T3 (+12,9 %). La marge reste le point faible (EBIT de 14,4 % du CA sur 9 mois contre 15,4 % un an plus tôt) et l'action, après sa hausse, n'est plus aussi bon marché qu'en septembre.",
+   "peg": 2.2,
    "piotroski": 8,
-   "qualite": "Rentabilité des fonds propres calculée d'environ 17 % en 2025 (251 M€ de bénéfice pour 1,49 Md€ de fonds propres) et rendement du capital employé très élevé (plus de 35 %, car le groupe a beaucoup de trésorerie). Marge EBIT stable : 13,8 % (2023), 14,4 % (2024), 16,0 % (2025), environ 15 % attendus en 2026. Au premier semestre 2026, la marge d'EBITDA a légèrement baissé (17,8 % contre 18,3 %). L'avantage concurrentiel (Buffett, Fisher) repose sur un modèle de petites sociétés spécialisées très réactives (cloud, données, IA, SAP) et une clientèle de grands groupes fidèles ; le pouvoir de fixer les prix reste celui d'un prestataire, pas d'un éditeur de logiciel.",
+   "qualite": "Marge EBIT de 14,4 % sur 9 mois 2026 (286,7 M€) contre 15,4 % sur 9 mois 2025 (281,0 M€ pour 1 819,8 M€), en partie à cause des ajustements de compléments de prix sur acquisitions (-13,2 M€ contre +16,8 M€ un an plus tôt). Marge d'EBITDA de 17,9 % contre 18,4 %. Rentabilité des fonds propres d'environ 17 % en 2025. L'avantage concurrentiel (Buffett, Fisher) repose sur un réseau de sociétés spécialisées réactives (cloud, données, IA) ; le président décrit le passage à une IA qui exécute des tâches comme une source de projets.",
    "score": 8,
-   "valo": "PER 15,5 en 2026 et 14,2 en 2027, VE/EBITDA 7,7 en 2026 et 6,7 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 27 et VE/EBITDA environ 14. L'action est donc nettement moins chère que son historique. Rendement du flux de trésorerie libre attendu de 6,3 % en 2026 et 7,7 % en 2027. Comparaison fine avec les pairs européens (Capgemini, Sopra Steria, Alten) non vérifiée chiffre par chiffre."
+   "valo": "Au cours de 143,20 € : PER calculé d'environ 18,9 sur le BPA 2026 attendu (7,59 €) et d'environ 17,3 sur 2027 (8,27 €), contre environ 15,5 et 14,2 lors de la revue de septembre. L'action reste sous sa moyenne historique (PER d'environ 27 de 2021 à 2025) mais une partie de la décote a disparu avec la hausse d'environ 20 % depuis septembre. Valeur d'entreprise calculée d'environ 5,0 Md€ (environ 37,4 M d'actions, nombre non revérifié), soit environ 12 fois l'EBIT 2026 estimé par Intermonte (401,8 M€)."
   },
   "majLe": "2026-09-28",
   "revisions": "Sens non confirmé : MarketScreener évoque quelques baisses d'estimations après les publications, sans chiffre. Objectif moyen 153,36 € (11 analystes).",
   "scenarios": [
    {
-    "bas": 108,
-    "central": 120,
-    "haut": 130,
     "horizon": "2 mois",
-    "hypotheses": "Catalyseur : résultats T3 le 12/11. Central : maintien dans la zone 115 à 125 €. Bas : déception sur la croissance ou nouvelle vague de craintes sur l'IA, retour vers la moyenne 100 jours (107 €). Haut : bonne publication et test du sommet de 129 €.",
-    "unite": "€"
-   },
-   {
-    "bas": 95,
-    "central": 135,
+    "unite": "EUR",
+    "bas": 125,
+    "central": 143,
     "haut": 155,
+    "hypotheses": "Pas de publication prévue avant mi-mars (résultats annuels). Central : PER 2027 stable autour de 17,3 × 8,27 € = environ 143 €. Bas : prises de bénéfices après la hausse ou retour des craintes sur l'IA, PER vers 15 × 8,27 € = environ 125 €, proche de la moyenne 50 jours (132,9 €) puis en dessous. Haut : PER vers 18,7 × 8,27 € = environ 155 €, niveau des objectifs d'Equita (154 €) et d'Intesa Sanpaolo (155 €)."
+   },
+   {
     "horizon": "12 mois",
-    "hypotheses": "Objectif moyen des 11 analystes : 153 € (fourchette 121 à 195 €). Central : BPA 2027 de 8,27 € valorisé environ 16 fois. Bas : retour des craintes IA et PER vers 12. Haut : le marché revient vers l'objectif moyen des analystes.",
-    "unite": "€"
+    "unite": "EUR",
+    "bas": 105,
+    "central": 152,
+    "haut": 184,
+    "hypotheses": "Dans un an, le marché regardera le BPA 2028 (8,97 € selon le consensus, une seule source). Central : 8,97 € × PER 17 = environ 152 €, proche de l'objectif moyen de 153 € (11 analystes, Investing.com, octobre). Bas : l'IA fait baisser les prix des services, BPA vers 8 € et PER vers 13 = environ 105 €. Haut : croissance au-dessus de 10 % et marge qui remonte, BPA d'environ 9,2 € × PER 20 = environ 184 €, proche de l'objectif d'Intermonte (185 €)."
    },
    {
-    "bas": -1,
-    "central": 10,
-    "haut": 17,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +8,5 %/an + dividende 1,3 % + léger gain de PER (15,5 vers 16, environ +0,6 %/an) = environ 10 %/an. Bas : BPA +3 %/an (l'IA fait baisser les prix des services), PER vers 12 (environ -5 %/an), dividende 1,3 % = environ -1 %/an. Haut : BPA +11 %/an et PER vers 20 (environ +5 %/an) = environ 17 %/an.",
-    "unite": "%/an"
+    "unite": "%/an",
+    "bas": -5,
+    "central": 7,
+    "haut": 14,
+    "hypotheses": "Central : BPA +8,5 %/an + dividende d'environ 1,1 % (1,52 € attendu pour 143,20 €) - baisse du PER de 18,9 vers 17 (environ -2 %/an) = environ 7 %/an. Bas : BPA +3 %/an, PER vers 12 (environ -8,7 %/an), dividende 1 % = environ -5 %/an. Haut : BPA +11 %/an, PER vers 21 (environ +2 %/an), dividende 1,1 % = environ 14 %/an."
    },
    {
-    "bas": 3,
-    "central": 9,
-    "haut": 13,
     "horizon": "10-15 ans",
-    "hypotheses": "Reply a su se réinventer à chaque vague technologique depuis 30 ans. Central : BPA +8 %/an, dividende 1,5 %, PER stable = environ 9 %/an. Bas : services informatiques durablement banalisés, BPA +3 %. Haut : Reply devient un intégrateur IA de référence en Europe, BPA +11 %.",
-    "unite": "%/an"
+    "unite": "%/an",
+    "bas": 1,
+    "central": 8,
+    "haut": 12,
+    "hypotheses": "Sur 12 ans environ ; Reply s'est réinventé à chaque vague technologique depuis 30 ans. Central : BPA +8 %/an, dividende 1,3 %, PER de 18,9 vers 16 (environ -1,4 %/an) = environ 8 %/an. Bas : services informatiques banalisés, BPA +3 %/an, PER vers 12 (environ -3,7 %/an), dividende 1,5 % = environ 1 %/an. Haut : intégrateur IA de référence en Europe, BPA +11 %/an, PER vers 20 (environ +0,5 %/an), dividende 1,2 % = environ 12 %/an."
    }
   ],
   "sources": [
-   "https://www.teleborsa.it/News/2026/11/13/reply-intermonte-abbassa-target-price-e-conferma-buy-129.html",
-   "https://www.teleborsa.it/DettaglioNews/145_2026-11-12_TLB/Reply-nei-nove-mesi-ricavi-a-92-a-quasi-2-miliardi-Accelera-il-terzo-trimestre.html",
    "https://www.reply.com/en/newsroom/financial-news/the-board-of-directors-approves-the-quarterly-financial-report-as-of-30-september-2026",
+   "https://www.teleborsa.it/DettaglioNews/145_2026-11-12_TLB/Reply-nei-nove-mesi-ricavi-a-92-a-quasi-2-miliardi-Accelera-il-terzo-trimestre.html",
+   "https://www.teleborsa.it/News/2026/11/13/reply-intermonte-abbassa-target-price-e-conferma-buy-129.html",
+   "https://www.soldionline.it/raccomandazioni/IT0005282865.html",
+   "https://www.investing.com/equities/reply-spa-consensus-estimates",
+   "https://www.tradingview.com/symbols/MIL:REY",
+   "https://www.reply.com/en/newsroom/financial-news/company-events-2026-calendar",
+   "https://www.zonebourse.com/cours/action/REPLY-S-P-A-38135655/finances/",
+   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "https://www.reply.com/it/newsroom/financial-news/company-events-2026-calendar",
    "https://www.reply.com/it/newsroom/financial-news/reply-launch-of-a-share-buyback-program-for-a-maximum-number-of-3607950-shares",
    "https://www.reply.com/it/newsroom/financial-news/share-buyback-program-july-2026",
    "https://www.zonebourse.com/cours/action/REPLY-S-P-A-38135655/",
-   "https://www.zonebourse.com/cours/action/REPLY-S-P-A-38135655/finances/",
    "https://www.zonebourse.com/cours/action/REPLY-S-P-A-38135655/valorisation/",
    "https://www.zonebourse.com/cours/action/REPLY-S-P-A-38135655/cotations/",
    "https://www.zonebourse.com/cours/action/REPLY-S-P-A-38135655/agenda/",
@@ -108,28 +113,29 @@
   ],
   "tech": {
    "bas52": 77.15,
-   "cours": 143.2,
-   "coursLe": "2026-12-23",
-   "haut52": 144.0,
-   "lecture": "Cours de 143,20 au-dessus de sa moyenne 50 jours (132,89) et au-dessus de sa moyenne 200 jours (110,85). RSI 64,7 : élan neutre. Il se situe à 99 % de sa fourchette sur un an (de 77,15 à 144,00), performance sur 12 mois de 24,8 %. Clôture du 23/12/2026.",
-   "mm200": 110.85,
-   "mm50": 132.89,
+   "cours": 145.8,
+   "coursLe": "2026-12-29",
+   "haut52": 145.8,
+   "lecture": "Cours de 145,80 au-dessus de sa moyenne 50 jours (133,56) et au-dessus de sa moyenne 200 jours (111,47). RSI 68,0 : élan neutre. Il se situe à 100 % de sa fourchette sur un an (de 77,15 à 145,80), performance sur 12 mois de 26,8 %. Clôture du 29/12/2026.",
+   "mm200": 111.47,
+   "mm50": 133.56,
    "resistance": 118.6,
-   "rsi14": 64.7,
+   "rsi14": 68.0,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 114.4,
    "tendance": "haussiere"
   },
-  "verdict": "Reply est une société de services informatiques très rentable, sans dette et avec plus de 400 M€ de trésorerie nette, valorisée environ 15 fois ses bénéfices 2026, bien sous sa moyenne historique. Le principal risque est que l'intelligence artificielle réduise à terme la demande de services facturés au temps passé, ce que le marché a déjà sanctionné début 2026 avant un fort rebond.",
+  "verdict": "Reply a publié de bons chiffres à fin septembre : CA +9,2 % sur 9 mois, accélération au T3 (+12,9 %) et trésorerie nette stable vers 400 M€. La marge continue de reculer légèrement, en partie pour des raisons comptables liées aux acquisitions, et reste le point à surveiller. Après une hausse d'environ 20 % depuis septembre, l'action vaut environ 17 fois les bénéfices attendus pour 2027 : moins bon marché qu'avant, mais encore sous sa moyenne historique.",
   "zones": {
    "catalyseurs": [
-    "12/11/2026 : résultats du T3 2026",
-    "Mars 2027 (date non confirmée) : résultats annuels 2026 et dividende",
+    "Mi-mars 2027 (16/03 selon TradingView seul, date non confirmée par la société) : résultats annuels 2026 et proposition de dividende",
+    "Janvier 2027 : publication attendue du calendrier financier 2027 de Reply",
+    "Printemps 2027 : assemblée générale et renouvellement du conseil pour 2027 à 2029",
     "Annonces de contrats IA avec de grands clients européens"
    ],
-   "interet": "Zone de 105 à 115 € : support de 114,9 €, moyenne 50 jours à 115 € et moyenne 100 jours à 107 € ; le PER 2026 y serait d'environ 14 à 15, très en dessous de la moyenne historique.",
-   "invalidation": "Croissance organique qui tombe sous 3 % pendant deux trimestres, ou clôture durable sous 100 € : ce serait le signe que l'IA commence à réduire la demande de services.",
+   "interet": "115 à 125 EUR : PER d'environ 15 à 16,5 sur le BPA 2026 attendu (7,59 €) et d'environ 14 à 15 sur 2027 (8,27 €), soit 13 % à 20 % sous le cours actuel, au niveau de l'ancienne résistance de 118,6 € ; la zone de 105 à 115 € de septembre a été dépassée par la hausse du cours et des estimations.",
+   "invalidation": "Croissance hors acquisitions sous 3 % pendant deux trimestres, marge EBIT annuelle sous 14 %, ou clôture durable sous 105 € (sous la moyenne 200 jours de 110,85 €) : ce serait le signe que l'IA commence à réduire la demande de services.",
    "sortie": [
     "Marge EBIT qui passe sous 14 % deux semestres de suite",
     "Croissance du CA inférieure à 3 % sur un an",
@@ -151,14 +157,20 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-09-28",
-  "aReviser": true,
-  "aReviserPour": "résultats du T3 du 12/11",
-  "aReviserDepuis": "2026-12-17"
+  "revueLe": "2026-12-29",
+  "aVerifier": [
+   "Consensus BPA 2026 à 2028 (7,59 €, 8,27 €, 8,97 €) : Zonebourse seul, datant de septembre ; second consensus non trouvé (page Yahoo Finance non lue).",
+   "Lignes de chiffres non modifiées : pas d'exercice clos depuis la dernière revue et pas de consensus recoupé pour remplacer la ligne 2026e (Intermonte seul : CA 2 732,7 M€, EBIT 401,8 M€).",
+   "Croissance hors acquisitions du T3 non publiée dans le communiqué de la société.",
+   "Nombre d'actions (environ 37,4 M) utilisé pour la valeur d'entreprise, non revérifié.",
+   "Date des résultats annuels 2026 (16/03/2027 selon TradingView seul) en attente du calendrier officiel 2027.",
+   "Le fichier garde per26 à 16,2 et per27 à 14,8 alors que le calcul au cours de 143,20 € donne environ 18,9 et 17,3 ; les support et résistance techniques (114,4 € et 118,6 €) sont aussi anciens.",
+   "Objectif moyen des analystes (153,36 €, 11 analystes) daté d'octobre, avant la publication du T3."
+  ]
  },
  "capi": "4,4 Md€",
- "cours": 143.2,
- "coursLe": "2026-12-23",
+ "cours": 145.8,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -179,14 +191,6 @@
   }
  ],
  "histo": [
-  [
-   "15/12",
-   116.3
-  ],
-  [
-   "16/12",
-   114.8
-  ],
   [
    "17/12",
    114.2
@@ -1218,6 +1222,14 @@
   [
    "23/12",
    143.2
+  ],
+  [
+   "28/12",
+   144.8
+  ],
+  [
+   "29/12",
+   145.8
   ]
  ],
  "nom": "Reply",
@@ -1226,12 +1238,12 @@
  "per26": 16.2,
  "per27": 14.8,
  "perf": {
-  "m1": 10.8,
-  "m3": 21.8,
-  "m12": 24.8
+  "m1": 12.0,
+  "m3": 24.1,
+  "m12": 26.8
  },
- "pub": "2026-11-12",
- "pubLabel": "Résultats du T3 2026",
+ "pub": null,
+ "pubLabel": "Résultats annuels 2026 et proposition de dividende, attendus mi-mars 2027 (16/03 selon TradingView seul) : date non confirmée",
  "risque": "Coupes dans les budgets IT des grands clients ou automatisation d'une partie du conseil par l'IA.",
  "secteur": "Services informatiques et conseil",
  "societe": {
@@ -1420,7 +1432,7 @@
    "https://www.reply.com/en/investors/financial-reports/2025/report-on-operations.html"
   ],
   "suivi": {
-   "bilan": "2 conditions sur 3 tiennent (IA porteuse, discipline financière) ; le plus fragile est la marge, qui recule légèrement pendant que Reply réinvestit ses gains de productivité.",
+   "bilan": "La croissance accélère et le bilan reste solide, ce qui confirme que l'IA apporte des projets ; la marge, en léger recul, reste le point fragile de la thèse.",
    "croire": [
     {
      "c": "Que l'intelligence artificielle est une source de nouveaux projets pour Reply (aider les clients à l'adopter) plutôt qu'une menace qui réduit le nombre d'heures facturées.",
@@ -1475,7 +1487,7 @@
     }
    ]
   },
-  "verifieLe": "2026-09-29"
+  "verifieLe": "2026-12-29"
  },
  "src": "https://www.teleborsa.it/News/2026/07/30/reply-fatturato-primo-semestre-sale-a-1-31-miliardi-di-euro-141.html",
  "statut": "intacte",

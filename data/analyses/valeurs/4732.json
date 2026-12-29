@@ -30,8 +30,8 @@
    "t": "Enchères du T2 (juillet à septembre) : voitures présentées +14,7 %, voitures vendues +8,5 %, taux de vente 64,8 % contre 68,6 % un an plus tôt."
   }
  ],
- "pub": "2026-11-10",
- "pubLabel": "Résultats du premier semestre (10/11 selon les calendriers boursiers, pas encore confirmé par la société)",
+ "pub": null,
+ "pubLabel": "Résultats du T3 de l'exercice (avril à décembre 2026) (date non confirmée ; vers le 10/02/2027, le 10/02 l'an dernier ; un calendrier boursier indique le 11/02)",
  "src": "https://finance.biggo.jp/news/jpx_tdnet_140120260512524281",
  "notes": "Pas de division récente (la dernière, 1 pour 2, date d'avril 2024 ; chiffres antérieurs ajustés). PER 18,4 (exercice clos en mars 2027) et 17,5 (mars 2028) selon MarketScreener ; PER calculé de 20,0 sur la prévision initiale de BPA (91,35 ¥), relevée depuis en août. Cours, moyennes mobiles et RSI issus du flux de cours (clôture du 01/10/2026).",
  "yahoo": "4732.T",
@@ -1204,6 +1204,8 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://s.kabutan.jp/news/k202602100267/",
+   "https://earningscall.biz/e/tse/s/4732-t/y/2027/q/q3",
    "https://japanir.jp/en/company/company-4732/ir/4732-20261110-01_wp_financial_summary/",
    "https://japanir.jp/en/company/company-4732/ir/4732-20261110-02_wp_financial_summary/",
    "https://quartr.com/events/uss-co-ltd-4732-q2-2027_F4WrbOc7",

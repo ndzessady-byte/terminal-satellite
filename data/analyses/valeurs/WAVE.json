@@ -1,6 +1,14 @@
 {
  "analyse": {
-  "aVerifier": "Moyenne mobile 200 jours non confirmée (Investing affichait 33,51 € le 09/09, chiffre incohérent avec une moyenne 100 jours de 37,92 € chez Zonebourse, donc écarté). RSI 14 calculé par nous en moyenne simple sur les clôtures Investing, pas lu sur un site. ROE estimée par calcul. Prix exact de Sand Cherry et taille totale du programme de rachat d'actions non confirmés. Date des résultats semestriels à confirmer. Piotroski non calculable faute de bilan détaillé.",
+  "aVerifier": [
+   "Communiqué Wavestone du 02/12/2026 et agenda financier non lus directement sur wavestone.com (pages bloquées par l'outil) : chiffres repris de la reproduction du communiqué sur ABC Bourse et recoupés avec Boursier.com (Fortuneo) et Tradingsat.",
+   "Bénéfices par action attendus (2,98 € ; 3,83 € ; 4,05 €), chiffre d'affaires attendu 2026/27 (980,6 M€) et résultat opérationnel attendu (117,7 M€) : une seule source de consensus (Zonebourse), donc non reportés dans les chiffres 2026/27e (seuls la marge d'environ 12 % et la trésorerie nette d'environ 120 M€ visées par la société sont retenues).",
+   "Capitalisation du fichier (730 M€) et PER racine (per26 9,38 ; per27 8,09) obsolètes au cours de 45,55 € : capitalisation d'environ 1,15 Md€ estimée par calcul (environ 25 millions d'actions), à confirmer.",
+   "Support (28,65 €), résistance (31,65 €) et stade 1 du bloc technique datent de l'automne et ne correspondent plus au cours.",
+   "Date des résultats annuels 2026/27 non confirmée (début juin par analogie avec le 03/06/2026).",
+   "Rachats d'actions : 279 053 actions à 32,11 € en moyenne (9,0 M€) au titre de la campagne salariés ; taille totale du programme toujours non confirmée.",
+   "PEG d'environ 1 calculé par nous (PER 2026/27 de 15,3 fois rapporté à une croissance attendue du bénéfice par action d'environ 16 %/an jusqu'en 2028/29, consensus Zonebourse)."
+  ],
   "actu": [
    {
     "d": "21/12",
@@ -42,58 +50,65 @@
   ],
   "conviction": "faible",
   "fonda": {
-   "bilan": "Trésorerie nette de 121,4 M€ fin mars 2026 (contre 25,6 M€ un an plus tôt) et flux de trésorerie disponible de 118,9 M€. Pas de dette nette, donc pas de risque financier au sens de Graham. Cette trésorerie est en partie utilisée en 2026 : AI Builders (19,3 M€), Sand Cherry (environ 35 M$ selon Zonebourse), rachats d'actions et dividende de 0,50 €. Le consensus prévoit encore 143 M€ de trésorerie nette fin mars 2027.",
-   "croissance": "Chiffre d'affaires 2025/26 de 954,3 M€ (+1 %, +1 % organique), bénéfice par action 3,34 € (+8 %). Premier trimestre 2026/27 : 227 M€, -2 %. Objectif annuel ramené à une évolution organique entre -1 % et une légère hausse. Le consensus Zonebourse attend un bénéfice par action de 3,17 € en 2026/27 (-5 %) puis 3,68 € en 2027/28 et 3,88 € en 2028/29. Plan 2030 : 1,4 Md€ de chiffre d'affaires et 14 à 16 % de marge, ce qui suppose des acquisitions (AI Builders, Sand Cherry). Selon la grille de Lynch, c'est aujourd'hui une valeur en phase de retournement, pas une valeur de croissance.",
-   "greenblatt": "Rendement des bénéfices très élevé (résultat opérationnel attendu de 113,8 M€ pour une valeur d'entreprise d'environ 650 M€, soit environ 17 %) et rentabilité des capitaux correcte (environ 11 à 12 %) : la formule magique de Greenblatt classe bien le titre, à condition que les bénéfices ne continuent pas à baisser.",
-   "justif": "Bilan solide et forte génération de trésorerie, valorisation au plus bas historique, mais croissance à l'arrêt et objectifs révisés à la baisse : la qualité est là, la dynamique ne l'est plus.",
-   "peg": 0.9,
+   "bilan": "Trésorerie nette (hors IFRS 16) de 20,8 M€ au 30/09/2026 contre 121,4 M€ fin mars, après 48,6 M€ d'acquisitions (AI Builders, Sand Cherry), 12,4 M€ de dividende, 7,4 M€ de rachats d'actions et un flux d'exploitation négatif de 21,9 M€ lié à un retard de facturation (changement de système informatique). La société vise environ 120 M€ de trésorerie nette fin mars 2027 hors nouvelle acquisition, ce qui suppose un fort rattrapage des encaissements. Capitaux propres de 708 M€, dont 577,1 M€ d'écarts d'acquisition. Pas de risque financier au sens de Graham.",
+   "croissance": "Chiffre d'affaires semestriel de 457,2 M€, stable (-1 % à périmètre et change constants). Carnet de commandes de 4,1 mois fin septembre (3,6 mois un an plus tôt, 4,4 mois fin mars). Activités liées à l'IA : 24 % du chiffre d'affaires du semestre contre 17 % sur 2025/26. Objectif annuel relevé dans sa formulation : croissance organique désormais positive et croissance totale supérieure à 2,5 % avec AI Builders et Sand Cherry. Consensus Zonebourse (une seule source) : bénéfice par action de 2,98 € en 2026/27, 3,83 € en 2027/28 et 4,05 € en 2028/29. Grille de Lynch : valeur en retournement, pas encore en croissance.",
+   "greenblatt": "Résultat opérationnel attendu de 117,7 M€ en 2026/27 (consensus Zonebourse) pour une valeur d'entreprise d'environ 1 Md€ (capitalisation d'environ 1,15 Md€ moins la trésorerie nette visée de 120 M€) : rendement des bénéfices d'environ 11 à 12 %, contre environ 17 % en octobre. La formule magique classe encore correctement le titre, mais nettement moins bien qu'avant la hausse.",
+   "justif": "Bilan toujours sain et objectif annuel resserré au milieu de la fourchette, mais semestre faible (marge 9,1 %, bénéfice -40 %, trésorerie consommée) et, après +54 % en trois mois, la valorisation n'est plus au plancher : le titre n'est plus une aubaine évidente, il devient un pari sur la remontée de la marge au second semestre.",
+   "peg": 1.0,
    "piotroski": null,
-   "qualite": "Marge opérationnelle courante de 12,6 % en 2025/26, stable sur un an et proche de 12 à 13 % depuis plusieurs années (Zonebourse). Rentabilité des fonds propres d'environ 11 à 12 % (calcul : bénéfice net 82,1 M€ rapporté à des capitaux propres estimés à partir du ratio cours/actif net de Zonebourse, non confirmé par la société). Au sens de Buffett et Fisher, c'est une bonne entreprise de conseil, mais sans barrière à l'entrée très forte : le taux d'occupation des consultants (71 %) et le prix journalier moyen (926 €, en baisse de 1,3 %) montrent que le pouvoir de fixer les prix s'est affaibli.",
-   "score": 6,
-   "valo": "Au cours de 29,8 € : PER d'environ 9,4 fois pour 2026/27 et 8,1 fois pour 2027/28 (bénéfices par action de 3,17 € et 3,68 € selon Zonebourse), contre une moyenne d'environ 17 fois sur les cinq exercices 2021/22 à 2025/26 (18 ; 17,7 ; 20,7 ; 15,7 ; 13,7). Valeur d'entreprise sur EBITDA d'environ 4,7 fois pour 2026/27 et rendement du flux de trésorerie disponible proche de 13 % (Zonebourse). C'est l'une des valorisations les plus basses du secteur des services informatiques en France."
+   "qualite": "Marge opérationnelle récurrente de 9,1 % au premier semestre 2026/27 contre 10,3 % un an plus tôt (résultat opérationnel récurrent 41,6 M€, -12 %). Taux d'utilisation des consultants stable à 72 %, prix journalier moyen en baisse de 1,6 % à 923 € (deux tiers du recul dus au mix géographique). Dépréciation de 13,1 M€ (8,9 M€ après impôt) sur l'activité de logiciels embarqués automobiles issue de Q_PERIOR, qui a perdu environ 40 % de son chiffre d'affaires en deux ans. La société reconnaît avoir réagi trop lentement au virage de ses clients vers l'IA et un manque d'efficacité opérationnelle. Au sens de Buffett et Fisher, bonne entreprise de conseil mais pouvoir de prix affaibli.",
+   "score": 5,
+   "valo": "Au cours de 45,55 € : PER d'environ 15,3 fois pour 2026/27 et 11,9 fois pour 2027/28 (bénéfices par action de 2,98 € et 3,83 € selon le consensus Zonebourse), contre une moyenne d'environ 17 fois sur 2021/22 à 2025/26. Portzamparc calcule une valeur d'entreprise sur résultat opérationnel de 7,5 fois à 12 mois contre 11 fois en moyenne historique, soit une décote d'environ 30 %. Objectif moyen des 4 analystes suivis par Zonebourse : 45,18 € (33 à 50 €), au niveau du cours. Le titre n'est plus parmi les moins chers du secteur comme en septembre."
   },
   "majLe": "2026-10-30",
   "revisions": "Stables : BPA 2026 attendu à 3,35 €, identique il y a 1 et 3 mois ; 3,28 € en 2027 (Boursorama).",
   "scenarios": [
    {
-    "bas": 26,
-    "central": 30.5,
-    "haut": 34,
     "horizon": "2 mois",
-    "hypotheses": "Catalyseur principal : chiffre d'affaires du 2e trimestre le 29/10/2026. Bas : nouvelle baisse d'activité et cassure du support de 28,65 €. Haut : stabilisation de l'activité et retour vers la moyenne 50 jours (environ 34 €).",
-    "unite": "€"
+    "bas": 38,
+    "central": 45,
+    "haut": 50,
+    "unite": "€",
+    "hypotheses": "Catalyseur : chiffre d'affaires du 3e trimestre le 01/02/2027. Le titre a pris 54 % en trois mois et son RSI est à 89, signe de surchauffe. Central : consolidation autour du cours actuel, soit environ 11,7 fois le bénéfice par action 2027/28 attendu (3,83 € × 11,7 = 45 €). Bas : déception sur l'activité de janvier, retour vers la moyenne 200 jours, soit 10 fois 3,83 € = 38 €. Haut : T3 solide confirmant la marge annuelle d'environ 12 %, 13 fois 3,83 € = 50 € (objectif le plus haut des analystes)."
    },
    {
-    "bas": 24,
-    "central": 36,
-    "haut": 46,
     "horizon": "12 mois",
-    "hypotheses": "Objectif moyen des 4 analystes suivis par Zonebourse : 44,10 € (fourchette 33 à 54 €). Central : activité stable et léger regain de valorisation vers 10 à 11 fois les bénéfices. Haut : reprise de la croissance et retour vers l'objectif moyen. Bas : nouvelle baisse des objectifs et PER qui reste autour de 8 fois sur des bénéfices en recul.",
-    "unite": "€"
+    "bas": 34,
+    "central": 47,
+    "haut": 55,
+    "unite": "€",
+    "hypotheses": "Valorisation fin 2027 sur le bénéfice par action 2028/29 attendu (4,05 € selon Zonebourse). Central : bénéfices conformes au consensus et PER de 11,5 fois : 4,05 × 11,5 = 47 €, proche de l'objectif moyen des analystes (45,18 €). Bas : marge bloquée vers 11 %, bénéfice par action limité à 3,40 € et PER de 10 fois : 34 €. Haut : marge qui remonte vers 13 à 14 %, PER de 13,5 fois sur 4,05 € : 55 €."
    },
    {
-    "bas": 2,
-    "central": 10,
-    "haut": 17,
     "horizon": "5 ans",
-    "hypotheses": "Central : bénéfice par action en hausse d'environ 6 %/an (acquisitions et retour d'une croissance modeste), dividende d'environ 1,7 %, et PER qui remonte de 9 à environ 11 fois (environ +2 à 3 %/an) : 6 + 1,7 + 2,5 = environ 10 %. Bas : bénéfices stables, PER inchangé, seul le dividende rapporte. Haut : plan 2030 tenu (bénéfice +10 %/an) et PER qui revient vers 14 fois.",
-    "unite": "%/an"
+    "bas": -2,
+    "central": 7,
+    "haut": 14,
+    "unite": "%/an",
+    "hypotheses": "Central : bénéfice par action d'environ 4,90 € en 2031 (3,83 € en 2027/28 puis environ +6 %/an avec les acquisitions), PER de 12,5 fois, soit environ 61 € : environ +6 %/an de cours, plus un dividende d'environ 1,2 % : environ 7 %/an. Bas : marge bloquée à 11 %, bénéfice par action de 3,50 € et PER de 11 fois (38,5 €) : environ -3 %/an de cours plus 1,2 % de dividende, soit environ -2 %/an. Haut : plan 2030 tenu (1,4 Md€ de chiffre d'affaires, marge de 15 %), bénéfice par action d'environ 5,70 € et PER de 15 fois (environ 85 €) : environ +13 %/an plus le dividende, soit environ 14 %/an."
    },
    {
-    "bas": 3,
-    "central": 8,
-    "haut": 12,
     "horizon": "10-15 ans",
-    "hypotheses": "Sur longue période l'effet de revalorisation s'estompe : croissance des bénéfices de 5 à 8 %/an plus un dividende de 1,5 à 2 %. Bas : l'IA réduit durablement la taille du marché du conseil. Haut : Wavestone devient un acteur européen de référence du conseil en transformation et en IA.",
-    "unite": "%/an"
+    "bas": 2,
+    "central": 7,
+    "haut": 11,
+    "unite": "%/an",
+    "hypotheses": "Sur longue période l'effet de multiple s'efface : croissance des bénéfices de 5 à 6 %/an plus un dividende de 1,2 à 1,5 % donne environ 7 %/an en central. Bas : l'IA réduit durablement le marché du conseil classique et la croissance tombe vers 1 %/an, plus le dividende. Haut : Wavestone devient un acteur européen et nord-américain de référence du conseil en transformation et en IA, avec une croissance de 9 à 10 %/an plus le dividende."
    }
   ],
   "sources": [
-   "https://www.tradingsat.com/wavestone-FR0013357621/actualites/wavestone-wavestone-finit-l-annee-en-boulet-de-canon-portzamparc-calme-le-jeu-1176037.html",
+   "https://www.wavestone.com/en/regul-information/h1-2026-27-9-1-recurring-operating-margin-net-income-impacted-by-a-customer-relationships-impairment-fy-2026-27-targets-refined/",
+   "https://www.abcbourse.com/marches/1er-semestre-202627-marge-operationnelle-recurrente-de-9-1-resultat-net-imp_707025",
+   "https://www.wavestone.com/en/investors/regulated-information/",
+   "https://bourse.fortuneo.fr/actualites/wavestone-vise-desormais-une-marge-operationnelle-recurrente-2026-2027-d-environ-12-6016494",
+   "https://www.tradingsat.com/wavestone-FR0013357621/actualites/wavestone-wavestone-devisse-les-analystes-partages-sur-le-rebond-1174897.html",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-21-wavestone-finit-lannee-en-boulet-de-canon-portzamparc-calme-le-jeu.html",
+   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-17-lopa-sur-aubay-reveille-la-speculation-sur-les-esn.html",
+   "https://www.zonebourse.com/cours/action/WAVESTONE-45568714/consensus/",
+   "https://www.zonebourse.com/cours/action/WAVESTONE-45568714/finances/",
+   "https://www.tradingsat.com/wavestone-FR0013357621/actualites/wavestone-wavestone-finit-l-annee-en-boulet-de-canon-portzamparc-calme-le-jeu-1176037.html",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-03-wavestone-se-reprend-les-analystes-partages-sur-le-rebond.html",
    "https://www.abcbourse.com/marches/wavestone-affiche-une-marge-operationnelle-recurrente-de-9-1-au-1er-semestre_707032",
-   "https://www.abcbourse.com/marches/1er-semestre-202627-marge-operationnelle-recurrente-de-9-1-resultat-net-imp_707025",
    "https://www.boursorama.com/bourse/actualites/wavestone-chiffre-d-affaires-stable-au-1er-semestre-2026-27-457-2-m-eur-confirmation-des-objectifs-2026-27-revises-2a2174bd6e16e0f3c5faab8553506b1a",
    "https://www.webdisclosure.fr/press-release/wavestone-epa-wave-chiffre-daffaires-stable-au-1er-semestre-202627-4572-m-eur-confirmation-des-objectifs-202627-revises-Nahja90fZ9L",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-29-wavestone-cherche-un-nouveau-souffle-dans-lia-apres-un-semestre-difficile.html",
@@ -104,8 +119,6 @@
    "https://www.wavestone.com/en/regul-information/q1-2026-27-revenue-down-2-annual-targets-adjusted-ai-builders-targeted-acquisition-of-a-french-ai-and-data-player/",
    "https://www.wavestone.com/fr/regul-information/resultats-2025-26-resultat-net-en-progression-de-8-lead-the-shift-le-plan-strategique-de-wavestone-a-lhorizon-2030-2/",
    "https://www.zonebourse.com/actualite-bourse/le-marche-punit-wavestone-apres-une-nouvelle-deception-ce7f50dad98bf726",
-   "https://www.zonebourse.com/cours/action/WAVESTONE-45568714/consensus/",
-   "https://www.zonebourse.com/cours/action/WAVESTONE-45568714/finances/",
    "https://www.zonebourse.com/cours/action/WAVESTONE-45568714/valorisation/",
    "https://www.zonebourse.com/cours/action/WAVESTONE-45568714/cotations/",
    "https://www.investing.com/equities/solucom-historical-data",
@@ -116,32 +129,33 @@
   ],
   "tech": {
    "bas52": 28.95,
-   "cours": 45.55,
-   "coursLe": "2026-12-24",
+   "cours": 46.4,
+   "coursLe": "2026-12-29",
    "haut52": 61.8,
-   "lecture": "Cours de 45,55 au-dessus de sa moyenne 50 jours (35,90) et au-dessus de sa moyenne 200 jours (38,32). RSI 89,4 : élan fort. Il se situe à 51 % de sa fourchette sur un an (de 28,95 à 61,80), performance sur 12 mois de -17,2 %. Clôture du 24/12/2026.",
-   "mm200": 38.32,
-   "mm50": 35.9,
+   "lecture": "Cours de 46,40 au-dessus de sa moyenne 50 jours (36,54) et au-dessus de sa moyenne 200 jours (38,31). RSI 89,6 : élan fort. Il se situe à 53 % de sa fourchette sur un an (de 28,95 à 61,80), performance sur 12 mois de -14,7 %. Clôture du 29/12/2026.",
+   "mm200": 38.31,
+   "mm50": 36.54,
    "resistance": 31.65,
-   "rsi14": 89.4,
+   "rsi14": 89.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 28.65,
    "tendance": "neutre"
   },
-  "verdict": "Wavestone est une société de conseil rentable, sans dette et très peu chère (environ 9 fois les bénéfices attendus), mais son activité recule, ses objectifs ont été abaissés en juillet et le marché craint que l'IA réduise le besoin de conseil classique. Le prix intègre déjà beaucoup de pessimisme, mais tant que le chiffre d'affaires ne se stabilise pas et que le cours reste en tendance baissière, le dossier reste un pari sur un redressement plutôt qu'une thèse confirmée.",
+  "verdict": "Wavestone a publié un semestre faible (marge de 9,1 %, bénéfice en baisse de 40 % à cause d'une dépréciation sur l'automobile, trésorerie consommée), mais a resserré son objectif annuel autour de 12 % de marge avec une croissance organique redevenue positive. Le marché a salué ce redressement et l'offre de CGI sur Aubay : le titre a pris environ 54 % en trois mois. À environ 12 fois les bénéfices attendus pour 2027/28, la décote reste réelle mais elle est en grande partie rattrapée, et tout repose désormais sur un second semestre nettement meilleur que le premier.",
   "zones": {
    "catalyseurs": [
-    "29/10/2026 : chiffre d'affaires du 2e trimestre 2026/27.",
-    "Début décembre 2026 (date à confirmer) : résultats semestriels.",
-    "Suite du programme de rachat d'actions et intégration de Sand Cherry et AI Builders."
+    "01/02/2027, après la clôture : chiffre d'affaires du 3e trimestre 2026/27 (date confirmée par la société). Test du démarrage des projets en janvier.",
+    "Fin mars 2027 : rattrapage des encaissements retardés par le changement de système informatique (objectif d'environ 120 M€ de trésorerie nette).",
+    "Début juin 2027 (date non confirmée) : résultats annuels 2026/27 et dividende.",
+    "Contexte sectoriel : l'offre de CGI sur Aubay (prime d'environ 43 %) a relancé la spéculation sur les sociétés de services informatiques françaises."
    ],
-   "interet": "Entre 26 et 29 € : moins de 9 fois les bénéfices attendus, trésorerie nette, et zone du plus bas annuel (28,90 €) et du support (28,65 €). Le rapport entre risque et potentiel devient attractif surtout si le chiffre d'affaires du 29/10 montre une stabilisation.",
-   "invalidation": "Clôture durable sous 26 € ou nouvelle révision à la baisse des objectifs annuels (marge sous 11 %), qui prouverait que la baisse d'activité n'est pas passagère.",
+   "interet": "34 à 38 € : 9 à 10 fois le bénéfice par action 2027/28 attendu (3,83 €), zone de la moyenne 200 jours (38,32 €) et du décalage de cours laissé après les résultats du 02/12 (35 à 37 €), avec une trésorerie nette attendue d'environ 120 M€ fin mars 2027. Au cours actuel de 45,55 €, le titre est au-dessus de cette zone.",
+   "invalidation": "Nouvel abaissement des objectifs 2026/27 (marge annuelle sous 11 %) ou trésorerie nette fin mars 2027 nettement sous 100 M€, ce qui montrerait que la faiblesse du semestre n'est pas passagère ; côté cours, clôture durable sous 33 € (objectif le plus bas des analystes).",
    "sortie": [
-    "Deuxième baisse des objectifs sur l'exercice 2026/27 ou marge opérationnelle sous 11 %.",
-    "Recul du taux d'occupation des consultants sous 70 % pendant deux trimestres.",
-    "Retour du PER au-dessus de 15 fois sans reprise de la croissance organique."
+    "Marge opérationnelle récurrente annuelle 2026/27 sous 11 % ou nouvelle dépréciation importante.",
+    "Croissance organique de nouveau négative au T3 ou au T4 malgré l'objectif d'une croissance positive.",
+    "PER au-dessus de 15 fois les bénéfices 2027/28 sans reprise confirmée de la croissance organique."
    ]
   },
   "expoGeo": [
@@ -153,15 +167,12 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-10-30",
-  "aReviser": true,
-  "aReviserPour": "résultats semestriels du 02/12",
-  "aReviserDepuis": "2026-12-17",
+  "revueLe": "2026-12-29",
   "actuLe": "2026-12-29"
  },
  "capi": "730 M€",
- "cours": 45.55,
- "coursLe": "2026-12-24",
+ "cours": 46.4,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -182,14 +193,6 @@
   }
  ],
  "histo": [
-  [
-   "18/12",
-   55.5
-  ],
-  [
-   "19/12",
-   54.6
-  ],
   [
    "22/12",
    55.4
@@ -1221,6 +1224,14 @@
   [
    "24/12",
    45.55
+  ],
+  [
+   "28/12",
+   45.45
+  ],
+  [
+   "29/12",
+   46.4
   ]
  ],
  "nom": "Wavestone",
@@ -1229,12 +1240,12 @@
  "per26": 9.38,
  "per27": 8.09,
  "perf": {
-  "m1": 33.8,
-  "m3": 54.4,
-  "m12": -17.2
+  "m1": 33.1,
+  "m3": 58.4,
+  "m12": -14.7
  },
  "pub": "2027-02-01",
- "pubLabel": "CA du T3 2026/27, après la clôture",
+ "pubLabel": "Chiffre d'affaires du 3e trimestre 2026/27, après la clôture d'Euronext Paris",
  "risque": "Conseil cyclique, -46 % depuis janvier, nouvelle direction.",
  "secteur": "Conseil",
  "societe": {
@@ -1285,9 +1296,9 @@
    {
     "annee": "2026/27e",
     "ca": null,
-    "detteNette": null,
+    "detteNette": -120,
     "dividende": null,
-    "margeOp": 13,
+    "margeOp": 12,
     "rn": null
    }
   ],
@@ -1466,7 +1477,7 @@
    "https://www.zonebourse.com/cours/action/WAVESTONE-111962627/societe-actionnaires/"
   ],
   "suivi": {
-   "bilan": "Aucune condition ne tient pleinement (2 mitigées, 1 contredite) ; le plus fragile est la marge, dont l'objectif a été abaissé alors que le taux d'activité et les prix reculent.",
+   "bilan": "Thèse sous surveillance : l'objectif annuel est tenu et resserré, mais la marge du semestre (9,1 %) reste loin des 14 à 16 % visés pour 2030 et la forte hausse du cours a consommé l'essentiel de l'argument de valorisation très basse.",
    "croire": [
     {
      "c": "Que la vague de l'IA crée plus de missions de conseil (le groupe vise 25 % d'activité nouvelle) qu'elle n'en détruit.",
@@ -1521,7 +1532,7 @@
     }
    ]
   },
-  "verifieLe": "2026-09-29"
+  "verifieLe": "2026-12-29"
  },
  "src": "https://www.zonebourse.com/cours/action/WAVESTONE-45568714/actualite/",
  "statut": "surveiller",

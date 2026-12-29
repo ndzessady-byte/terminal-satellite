@@ -3,8 +3,8 @@
  "nom": "Simpson Manufacturing",
  "pays": "US",
  "secteur": "Industrie (produits de construction)",
- "cours": 182.42,
- "coursLe": "2026-12-28",
+ "cours": 180.435,
+ "coursLe": "2026-12-29",
  "devise": "USD",
  "capi": "7,0 Md USD (environ 6,2 Md EUR)",
  "per26": null,
@@ -31,16 +31,12 @@
   }
  ],
  "pub": null,
- "pubLabel": "Résultats annuels 2026 (date non encore publiée)",
+ "pubLabel": "Résultats du T4 et de l'année 2026, avec la prévision 2027 (date non confirmée ; probablement début ou mi-février 2027, le 09/02 l'an dernier)",
  "src": "https://www.prnewswire.com/news-releases/simpson-manufacturing-co-inc-announces-2026-second-quarter-financial-results-and-updates-2026-guidance-302835215.html",
  "notes": "PER 2026 d'environ 19 (BPA 2026 attendu de 9,06 $, 5 analystes) selon une seule source (StockAnalysis), non retenu. Clôture du 30/09/2026 à 170,88 $ (flux de cours Yahoo, confirmée par WallStreetZen).",
  "yahoo": "SSD",
  "compte": "CTO",
  "histo": [
-  [
-   "15/12",
-   168.88
-  ],
   [
    "16/12",
    168.97
@@ -1076,12 +1072,16 @@
   [
    "28/12",
    182.42
+  ],
+  [
+   "29/12",
+   180.44
   ]
  ],
  "perf": {
-  "m1": -8.4,
-  "m3": 4.4,
-  "m12": 9.1
+  "m1": -10.5,
+  "m3": 3.7,
+  "m12": 8.5
  },
  "analyse": {
   "majLe": "2026-10-01",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 de 458,1 M$ / valeur d'entreprise d'environ 6,9 Md$) proche de 6,6 % et rendement du capital élevé : profil correct mais pas exceptionnel sur la formule magique. Piotroski non calculé (bilan 2024 complet non vérifié)."
   },
   "tech": {
-   "cours": 182.42,
-   "coursLe": "2026-12-28",
-   "mm50": 191.45,
-   "mm200": 186.02,
-   "rsi14": 38.8,
+   "cours": 180.435,
+   "coursLe": "2026-12-29",
+   "mm50": 191.53,
+   "mm200": 186.03,
+   "rsi14": 35.9,
    "haut52": 210.06,
    "bas52": 161.47,
    "support": 158.0,
    "resistance": 184.0,
    "tendance": "neutre",
    "stade": 3,
-   "lecture": "Cours de 182,42 en dessous de sa moyenne 50 jours (191,45) et en dessous de sa moyenne 200 jours (186,02). RSI 38,8 : élan neutre. Il se situe à 43 % de sa fourchette sur un an (de 161,47 à 210,06), performance sur 12 mois de 9,1 %. Clôture du 28/12/2026.",
+   "lecture": "Cours de 180,44 en dessous de sa moyenne 50 jours (191,53) et en dessous de sa moyenne 200 jours (186,03). RSI 35,9 : élan neutre. Il se situe à 39 % de sa fourchette sur un an (de 161,47 à 210,06), performance sur 12 mois de 8,5 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1139,12 +1139,20 @@
   ],
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "USD",
+    "bas": 162,
+    "central": 184,
+    "haut": 200,
+    "hypotheses": "Cours de départ 182,42 $ (28/12/2026). Fenêtre qui couvre les résultats annuels et la prévision 2027 (le 09/02 l'an dernier). Central : marge annuelle dans la prévision (20,0 à 20,5 %), cours vers la résistance de 184 $, environ 20 fois un BPA 2026 d'environ 9,1 $. Bas : prévision 2027 prudente sur les volumes, retour vers le plus bas d'un an (161,47 $), environ 18 fois le BPA. Haut : hausses de prix 2027 qui tiennent et rachats accélérés, environ 22 fois le BPA, au-dessus de la moyenne mobile 50 jours (191 $)."
+   },
+   {
     "horizon": "12 mois",
     "unite": "USD",
     "bas": 145,
     "central": 190,
     "haut": 219,
-    "hypotheses": "Objectif moyen des 5 analystes : 219 $ (fourchette 212 à 230 $). Central : BPA 2026 d'environ 9,1 $ valorisé 21 fois, proche de la moyenne récente. Bas : logement en baisse et marge vers 18 %, PER vers 16. Haut : baisse des taux et reprise des mises en chantier, retour vers l'objectif des analystes."
+    "hypotheses": "Central : BPA 2026 d'environ 9,1 $ valorisé 21 fois, proche de la moyenne récente. Bas : logement en baisse et marge vers 18 %, PER vers 16. Haut : baisse des taux et reprise des mises en chantier, environ 24 fois le BPA 2026, au niveau de l'objectif moyen des 5 analystes relevé avant le T3 (219 $, fourchette 212 à 230 $)."
    },
    {
     "horizon": "5 ans",
@@ -1153,6 +1161,14 @@
     "central": 8,
     "haut": 13,
     "hypotheses": "Central : BPA +7 %/an (prix, rachats d'actions, reprise modérée du logement), dividende 0,7 %, PER stable = environ 8 %/an. Bas : logement durablement faible, BPA +2 %/an et PER vers 15. Haut : cycle de reprise du logement américain et marge au-dessus de 22 %, BPA +11 %/an et léger gain de PER."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 1,
+    "central": 8,
+    "haut": 12,
+    "hypotheses": "Central : BPA +7 %/an sur un cycle complet du logement (prix, rachats avec l'autorisation de 1,0 Md$, volumes modérés), dividende d'environ 0,7 %, PER stable vers 20 = environ 8 %/an. Bas : BPA +3 %/an et PER vers 15 (environ -2,5 %/an), dividende 0,7 % = environ 1 %/an. Haut : BPA +10 %/an avec une reprise durable des mises en chantier, PER vers 22 (environ +1 %/an), dividende 0,7 % = environ 12 %/an."
    }
   ],
   "zones": {
@@ -1179,6 +1195,8 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://finviz.com/news/286827/simpson-manufacturing-co-inc-to-announce-fourth-quarter-and-full-year-2025-financial-results-on-monday-february-9th",
+   "https://www.sec.gov/Archives/edgar/data/920371/000162828026006438/ssd-20260209.htm",
    "https://www.sec.gov/Archives/edgar/data/0000920371/000162828026067288/q32026ex991earningsrelease.htm",
    "https://finviz.com/news/401256/simpson-manufacturing-co-inc-to-announce-third-quarter-2026-financial-results-on-monday-october-26th",
    "https://www.sec.gov/Archives/edgar/data/0000920371/000162828026065254/ssd-20261006.htm",

@@ -3,8 +3,8 @@
  "nom": "DNO ASA",
  "pays": "NO",
  "secteur": "Pétrole et gaz",
- "cours": 21.1,
- "coursLe": "2026-12-23",
+ "cours": 21.98,
+ "coursLe": "2026-12-29",
  "devise": "NOK",
  "capi": "environ 18,6 Md NOK (environ 1,95 Md$)",
  "per26": 6.0,
@@ -31,20 +31,12 @@
   }
  ],
  "pub": "2027-02-04",
- "pubLabel": "Résultats du T4 2026",
+ "pubLabel": "Résultats du T4 2026 et politique de distribution 2027",
  "src": "https://www.globenewswire.com/news-release/2026/08/13/3344212/0/en/dno-reports-record-revenue-as-it-chases-new-growth.html",
  "notes": "Cours : clôture du 30/09/2026 en couronnes (flux de cours). Les comptes sont publiés en dollars, le dividende est versé en couronnes. PER 2026 et 2027 : MarketScreener (6,06 et 5,56 au cours de 19,28 NOK), ajustés au cours du 30/09 ; une seule source. Date du 29/10 confirmée par le calendrier financier publié par DNO (11/05/2026) et MarketScreener. Vérifier que le courtier accepte le titre en PEA.",
  "yahoo": "DNO.OL",
  "compte": "PEA",
  "histo": [
-  [
-   "10/12",
-   14.92
-  ],
-  [
-   "11/12",
-   15.25
-  ],
   [
    "12/12",
    15.35
@@ -1076,42 +1068,50 @@
   [
    "23/12",
    21.1
+  ],
+  [
+   "28/12",
+   21.46
+  ],
+  [
+   "29/12",
+   21.98
   ]
  ],
  "perf": {
-  "m1": 4.9,
-  "m3": 9.4,
-  "m12": 37.9
+  "m1": 10.7,
+  "m3": 14.2,
+  "m12": 41.3
  },
  "analyse": {
   "majLe": "2026-11-04",
-  "verdict": "DNO est devenu en 2025 un producteur de la mer du Nord grâce au rachat de Sval Energi, et c'est ce qui l'a protégé en 2026 : malgré l'arrêt presque total du Kurdistan depuis février, le groupe a dégagé un CA record et 290 M$ de trésorerie libre au T2. Valorisé environ 6 fois les bénéfices 2026 attendus avec un rendement d'environ 7,9 %, le titre est bon marché, mais ce prix reflète une forte dépendance au pétrole et une fiscalité norvégienne très lourde. La discipline montrée sur Capricorn et Genel est un bon signe pour l'actionnaire.",
+  "verdict": "Le démarrage de Bestla le 03/12, en avance et sous le budget, ajoute environ 10 000 barils équivalent par jour à DNO au plateau et confirme que la mer du Nord, qui finance seule le dividende, continue de croître. Le groupe sort d'un T3 record (production de 142 768 barils équivalent par jour, 326,5 M$ de trésorerie libre) et sa dette nette est tombée à 232 M$. Valorisé environ 6 fois les bénéfices attendus avec un rendement d'environ 7 %, le titre reste peu cher, mais ce prix reflète une forte dépendance au pétrole, un Brent très volatil et une fiscalité norvégienne lourde.",
   "conviction": "moyenne",
   "revisions": "Sens non confirmé. Consensus MarketScreener au 25/09 : bénéfice net de 348 M$ en 2026 et 376 M$ en 2027, CA de 2,89 Md$ puis 2,84 Md$, dette nette de 362 M$ fin 2026 et 224 M$ fin 2027. Arctic et Clarksons Platou visent 23 NOK (opinion favorable), objectif moyen non trouvé.",
   "fonda": {
    "score": 6,
    "justif": "Production et trésorerie libre en forte hausse, dette qui baisse vite et dividende régulier, mais résultats très cycliques, bénéfices nets faibles ou négatifs en 2024 et 2025, et Kurdistan imprévisible.",
    "qualite": "Marge opérationnelle très variable : 32,7 % (2023), 0,9 % (2024, dépréciations), 34,8 % (2025), puis 57,7 % au T2 2026 avec des prix élevés. Le résultat net reste faible car l'impôt norvégien sur le pétrole est d'environ 78 % : bénéfice net de 18,6 M$ (2023), -27,1 M$ (2024), -25,2 M$ (2025). Coût d'extraction bas (6,5 $ par baril en 2024). Pas d'avantage concurrentiel durable au sens de Buffett : le prix est fixé par le marché mondial ; la force du dossier est la qualité des actifs et la discipline de la direction.",
-   "croissance": "Production nette : 52 566 barils par jour (2023), 77 269 (2024), 110 667 (2025, avec Sval), 88 430 au T2 2026 (dont 84 912 en mer du Nord, Kurdistan quasiment à l'arrêt). CA : 667,5 M$ (2023), 666,8 M$ (2024), 1 474 M$ (2025), puis 2,89 Md$ attendus en 2026 et 2,84 Md$ en 2027. Au sens de Lynch, c'est une valeur cyclique : les bénéfices suivent le prix du pétrole.",
-   "bilan": "Correct et en amélioration : trésorerie nette de 152,7 M$ fin 2023 et 99 M$ fin 2024, puis dette nette de 885,9 M$ fin 2025 après le rachat de Sval, ramenée à 790 M$ fin mars et 552,9 M$ fin juin 2026 (environ 0,4 fois le résultat opérationnel des deux derniers trimestres). Le consensus vise 362 M$ fin 2026.",
-   "valo": "PER d'environ 6,0 en 2026 et 5,5 en 2027 (MarketScreener, ajusté au cours du 30/09). Valeur d'entreprise d'environ 2,5 Md$ (capitalisation d'environ 1,95 Md$ et dette nette de 553 M$). Rendement du dividende d'environ 7,9 % (1,50 NOK par an). Les pétrolières de la mer du Nord se payent souvent peu cher à cause de la fiscalité et de la durée de vie limitée des gisements ; comparaison chiffrée avec Aker BP, Vår Energi et Harbour non vérifiée.",
+   "croissance": "Production nette : 52 566 barils équivalent par jour (2023), 77 269 (2024), 110 667 (2025, avec Sval), 88 430 au T2 2026 puis record de 142 768 au T3 2026 (85 364 en mer du Nord, 54 914 au Kurdistan après la reprise de Tawke). Objectif 2026 d'environ 86 000 en mer du Nord et 100 000 en 2030. Bestla, en production depuis le 03/12/2026 en avance et sous le budget, doit apporter environ 10 000 barils équivalent par jour à DNO au plateau (39,3 % de 25 000), soit environ 12 % de plus en mer du Nord ; cinq projets livrés depuis 2025, six en cours et six proches de la décision d'investissement. CA : 667,5 M$ (2023), 666,8 M$ (2024), 1 474 M$ (2025), 1 023 M$ sur le seul T3 2026. Au sens de Lynch, c'est une valeur cyclique : les bénéfices suivent le prix du pétrole.",
+   "bilan": "En nette amélioration : trésorerie nette de 152,7 M$ fin 2023 et 99 M$ fin 2024, puis dette nette de 885,9 M$ fin 2025 après le rachat de Sval, ramenée à 552,9 M$ fin juin et 231,9 M$ fin septembre 2026 grâce à 326,5 M$ de trésorerie libre au T3. Le niveau est déjà sous le consensus de fin d'année (362 M$).",
+   "valo": "Au cours de 21,10 NOK : PER d'environ 6,3 en 2026 et 5,8 en 2027 sur le consensus MarketScreener (348 et 376 M$ de bénéfice net, environ 975 millions d'actions, environ 9,4 NOK pour un dollar). Capitalisation d'environ 20,6 Md NOK (environ 2,2 Md$) et valeur d'entreprise d'environ 2,4 Md$ avec 232 M$ de dette nette. Rendement du dividende d'environ 7,1 % (1,50 NOK par an). Objectif moyen de 4 analystes d'environ 2,44 $ (environ 23 NOK) au 23/10. Les pétrolières de la mer du Nord se payent souvent peu cher à cause de la fiscalité et de la durée de vie limitée des gisements.",
    "peg": null,
    "piotroski": null,
    "greenblatt": "Rendement bénéficiaire avant impôt (résultat opérationnel / valeur d'entreprise) très élevé, plus de 25 % sur la base du premier semestre 2026, mais trompeur : l'impôt norvégien d'environ 78 % ramène la rentabilité réelle pour l'actionnaire à un niveau bien plus modeste. Profil flatteur sur la formule magique à prendre avec prudence."
   },
   "tech": {
-   "cours": 21.1,
-   "coursLe": "2026-12-23",
+   "cours": 21.98,
+   "coursLe": "2026-12-29",
    "mm50": 21.38,
-   "mm200": 19.16,
-   "rsi14": 54.1,
+   "mm200": 19.21,
+   "rsi14": 61.6,
    "haut52": 24.44,
    "bas52": 15.08,
    "support": 18.1,
    "resistance": 19.75,
-   "tendance": "neutre",
-   "stade": 3,
-   "lecture": "Cours de 21,10 en dessous de sa moyenne 50 jours (21,38) et au-dessus de sa moyenne 200 jours (19,16). RSI 54,1 : élan neutre. Il se situe à 64 % de sa fourchette sur un an (de 15,08 à 24,44), performance sur 12 mois de 37,9 %. Clôture du 23/12/2026.",
+   "tendance": "haussiere",
+   "stade": 2,
+   "lecture": "Cours de 21,98 au-dessus de sa moyenne 50 jours (21,38) et au-dessus de sa moyenne 200 jours (19,21). RSI 61,6 : élan neutre. Il se situe à 74 % de sa fourchette sur un an (de 15,08 à 24,44), performance sur 12 mois de 41,3 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1146,12 +1146,20 @@
   ],
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "NOK",
+    "bas": 18.5,
+    "central": 21.5,
+    "haut": 24,
+    "hypotheses": "Le rendez-vous est le T4 2026 du 04/02/2027, avec la politique de distribution pour 2027. Central : Brent autour de 90 $, dividende maintenu à 0,375 NOK, PER 2026 d'environ 6,4 sur un BPA d'environ 3,36 NOK = environ 21,5 NOK. Bas : détente au Moyen-Orient et Brent vers 75 à 80 $, PER vers 5,5 = environ 18,5 NOK, sous la moyenne 200 jours (19,16). Haut : Brent au-dessus de 100 $ et dividende relevé ou rachats annoncés, PER vers 7,1 = environ 24 NOK, près du plus haut sur un an (24,44)."
+   },
+   {
     "horizon": "12 mois",
     "unite": "NOK",
-    "bas": 14,
-    "central": 22,
-    "haut": 26,
-    "hypotheses": "Central : objectif d'environ 23 NOK de deux analystes (Arctic, Clarksons Platou), PER 2027 vers 6,5 avec le dividende d'environ 1,50 NOK en plus. Bas : retombée du pétrole vers 65 $ après une détente au Moyen-Orient, retour vers le niveau de début 2026 (14 à 15 NOK). Haut : pétrole durablement élevé et reprise des exportations du Kurdistan, test puis dépassement du plus haut de 21,92 NOK."
+    "bas": 15,
+    "central": 23,
+    "haut": 27,
+    "hypotheses": "Central : objectif moyen des analystes d'environ 23 NOK, soit un PER 2027 d'environ 6,3 sur un BPA d'environ 3,63 NOK (consensus de 376 M$), plus 1,50 NOK de dividende. Bas : Brent vers 65 $ après une détente durable, bénéfice divisé par environ deux et retour vers le niveau de début 2026 (15 NOK). Haut : Brent durablement au-dessus de 95 $, Bestla au plateau et exportations du Kurdistan au prix international, PER vers 7,5 sur 3,63 NOK = environ 27 NOK."
    },
    {
     "horizon": "5 ans",
@@ -1159,11 +1167,19 @@
     "bas": -5,
     "central": 8,
     "haut": 15,
-    "hypotheses": "Central : dividende d'environ 7,5 %/an, production à peu près stable grâce aux nouveaux projets en mer du Nord, cours globalement stable = environ 8 %/an. Bas : pétrole vers 55 à 60 $, baisse de la production, dividende réduit et cours en recul = environ -5 %/an. Haut : Kurdistan relancé et rachat créateur de valeur, PER qui remonte vers 8 = environ 15 %/an."
+    "hypotheses": "Central : dividende d'environ 7 %/an, production à peu près stable ou en légère hausse grâce aux projets en mer du Nord (objectif de 100 000 barils équivalent par jour en 2030), cours en légère hausse d'environ 1 %/an = environ 8 %/an. Bas : pétrole vers 55 à 60 $, baisse de la production, dividende réduit et cours en recul = environ -5 %/an. Haut : Kurdistan relancé à l'export et rachat créateur de valeur, PER qui remonte vers 8 (environ +6 %/an), dividende 7 %, croissance des bénéfices de 2 %/an = environ 15 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": -3,
+    "central": 5,
+    "haut": 11,
+    "hypotheses": "Central : dividende d'environ 7 %/an, mais déclin naturel des gisements et demande de pétrole qui plafonne, cours en baisse d'environ 2 %/an = environ 5 %/an. Bas : baisse structurelle de la demande avec la transition énergétique, Brent durablement bas, dividende coupé et actifs en fin de vie : environ -3 %/an. Haut : la direction remplace les réserves à bon prix par des rachats et des découvertes, bénéfices +4 %/an, PER stable, dividende 7 % = environ 11 %/an."
    }
   ],
   "zones": {
-   "interet": "17 à 18,2 NOK : entre la moyenne 200 jours (17,60 NOK) et la moyenne 50 jours (18,23 NOK), soit un PER 2026 d'environ 5,4 à 5,8 et un rendement du dividende d'environ 8,2 à 8,8 %.",
+   "interet": "18,5 à 19,5 NOK : autour de la moyenne 200 jours (19,16 NOK), soit un PER 2026 d'environ 5,5 à 5,8 sur le consensus et un rendement du dividende d'environ 7,7 à 8,1 %.",
    "invalidation": "Baisse du dividende trimestriel sous 0,375 NOK, ou Brent durablement sous 65 $, ou clôture durable sous 16 NOK (plus bas de l'été 2026).",
    "sortie": [
     "Rachat jugé trop cher, financé par une forte hausse de la dette ou par émission d'actions",
@@ -1172,10 +1188,11 @@
     "Rendement du dividende sous 5 % sans hausse des bénéfices (titre devenu cher)"
    ],
    "catalyseurs": [
-    "29/10/2026 : résultats du T3 2026",
-    "Retour des exportations de pétrole du Kurdistan par oléoduc",
-    "Prochain projet de rachat après Capricorn et Genel",
-    "Février 2027 (date non confirmée) : résultats annuels 2026 et dividende"
+    "04/02/2027 : résultats du T4 2026 et politique de distribution pour 2027 (date confirmée par la société)",
+    "11/03/2027 : rapport annuel 2026",
+    "05/05/2027 : résultats du T1 2027, premier trimestre complet avec Bestla",
+    "03/06/2027 : assemblée générale",
+    "Retour des exportations de pétrole du Kurdistan par oléoduc et prochain projet de rachat"
    ]
   },
   "cadres": [
@@ -1188,10 +1205,16 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://www.placera.se/pressmeddelanden/dno-dno-announces-first-oil-from-bestla-field-20261203",
+   "https://www.inderes.dk/releases/dno-financial-calendar-7",
+   "https://www.energy-pedia.com/news/general/dno-races-ahead-on-stronger-production--higher-prices-205904",
+   "https://worldoil.com/news/2026/12/3/okea-starts-production-from-bestla-first-tie-back-to-brage-platform/",
+   "https://uk.marketscreener.com/quote/stock/DNO-ASA-1413123/consensus/",
+   "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "https://mfn.se/all/a/dno",
    "https://www.worldoil.com/news/2026/11/9/dno-s-offer-for-capricorn-energy-lapses-leaving-genel-as-sole-bidder/",
    "https://www.inderes.dk/en/releases/dno-financial-calendar-7",
-   "https://www.placera.se/pressmeddelanden/dno-dno-announces-first-oil-from-bestla-field-20261203",
    "https://www.nbcnews.com/business/energy/oil-prices-iran-war-midterms-rcna607448",
    "https://www.thenationalnews.com/business/energy/2026/11/04/brent-oil-slides-to-94-on-iran-uncertainty-after-us-midterms/",
    "https://www.investing.com/news/transcripts/earnings-call-transcript-dno-posts-record-q3-2026-revenue-as-shares-hover-near-high-93CH-4982250",
@@ -1209,10 +1232,16 @@
    "https://www.inderes.fi/en/releases/dno-financial-calendar-6",
    "https://www.marketscreener.com/quote/stock/DNO-ASA-1413123/calendar/",
    "https://www.marketscreener.com/quote/stock/DNO-ASA-1413123/",
-   "https://www.kurdistan24.net/en/story/932289/dno-moves-to-raise-output-at-kurdistan-regions-tawke-field",
-   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
+   "https://www.kurdistan24.net/en/story/932289/dno-moves-to-raise-output-at-kurdistan-regions-tawke-field"
   ],
-  "aVerifier": "Consensus 2026 et 2027 (MarketScreener seul) et donc PER ; objectif moyen des analystes non trouvé (seulement 23 NOK chez Arctic et Clarksons Platou) ; montant exact de l'offre DNO sur Capricorn en valeur totale (396 M$ selon la presse) ; état actuel de la production au Kurdistan après juillet ; Piotroski non calculé.",
+  "aVerifier": [
+   "Consensus 2026 et 2027 (348 et 376 M$) d'une seule source (MarketScreener, au 25/09) et donc PER ; objectif moyen d'environ 2,44 $ au 23/10 (4 analystes), converti en couronnes avec environ 9,4 NOK pour un dollar.",
+   "Dette nette de fin septembre (231,9 M$) lue avec un signe négatif dans la reprise du communiqué, interprétée comme une dette nette par cohérence avec les 885,9 M$ de fin 2025.",
+   "Coût et budget de Bestla non chiffrés dans le communiqué ; date du plateau non précisée.",
+   "Cours du 23/12/2026, dernière clôture disponible dans le flux de cours.",
+   "Pas de ligne de chiffres modifiée : Bestla est une nouvelle d'exploitation, sans nouveaux comptes annuels.",
+   "Communiqués du T3 sur GlobeNewswire et calendrier financier sur inderes.dk (version en anglais) non ouverts dans cette session (accès refusé) ; chiffres du T3 lus sur energy-pedia, calendrier sur inderes.dk (version danoise)."
+  ],
   "expoGeo": [
    {
     "facteur": "Pétrole et gaz",
@@ -1228,10 +1257,7 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-11-04",
-  "aReviser": true,
-  "aReviserPour": "premier pétrole sur Bestla du 03/12",
-  "aReviserDepuis": "2026-12-17"
+  "revueLe": "2026-12-29"
  },
  "societe": {
   "resume": "DNO est la plus ancienne compagnie pétrolière norvégienne. Elle produit du pétrole et du gaz, aujourd'hui surtout en mer du Nord (Norvège et Royaume-Uni), et possède aussi de grands gisements au Kurdistan irakien et des parts en Afrique de l'Ouest. Concrètement, quand une raffinerie européenne se procure un cargo de pétrole de la mer du Nord, une partie peut venir des champs où DNO détient des parts.",
@@ -1363,7 +1389,7 @@
   ],
   "suivi": {
    "le": "2026-12-17",
-   "bilan": "Les trois conditions tiennent : la mer du Nord porte le groupe, les prix sont élevés et la direction a refusé de surpayer ; le point fragile reste la dépendance totale au prix du pétrole.",
+   "bilan": "Les trois conditions tiennent et Bestla renforce la mer du Nord ; le prochain test est la politique de distribution 2027 annoncée avec le T4 le 04/02/2027, le point fragile restant la dépendance au prix du pétrole.",
    "croire": [
     {
      "c": "Que la mer du Nord (environ 85 000 barils équivalent par jour) continue de produire comme prévu et de financer seule le dividende, même si le Kurdistan reste à l'arrêt.",
@@ -1433,7 +1459,7 @@
    "https://www.kurdistan24.net/en/story/932289/dno-moves-to-raise-output-at-kurdistan-regions-tawke-field"
   ],
   "aVerifier": "Chiffres 2023 et 2024 tirés du rapport annuel 2024 ; 2025 du communiqué annuel (dette nette de 885,9 M$ affichée avec un signe négatif dans la source, interprétée comme une dette nette, cohérente avec 790 M$ fin mars 2026). Dividendes = montants versés dans l'année civile (site DNO et stockanalysis). Ligne 2026e = consensus MarketScreener (une seule source), marge non disponible. Effectif de 1 070 salariés à fin 2024 (avant Sval, sans doute plus élevé aujourd'hui). Années 2004 (Kurdistan) et 2019 (Faroe Petroleum), pourcentage détenu par Bijan Mossavar-Rahmani, dates d'arrivée des dirigeants et liste des concurrents non vérifiés dans une source primaire. Répartition par zone donnée en production et non en CA.",
-  "verifieLe": "2026-10-01",
+  "verifieLe": "2026-12-29",
   "corrections": []
  }
 }

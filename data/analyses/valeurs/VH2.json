@@ -96,6 +96,8 @@
    }
   ],
   "sources": [
+   "https://www.finanzen.net/nachricht/aktien/eqs-adhoc-friedrich-vorwerk-generates-revenues-of-704-million-in-the-2025-fiscal-year-with-an-ebitda-margin-of-23-2-thus-significantly-exceeding-the-forecast-15435427",
+   "https://www.eqs-news.com/company/friedrich-vorwerk-group-se/events/e301606d-77ad-1015-a120-234e05d60f5f",
    "https://live.deutsche-boerse.com/news/EQS-Adhoc-FRIEDRICH-VORWERK-increases-EBITDA-by-58--to-809-million-in-the-third-quarter-and-raises-its-2026-forecast-to-760-790-million-revenue-and-220-230-million-EBITDA-dbbdc457-8a84-41c2-97f9-6f79afcf8a30",
    "https://www.friedrich-vorwerk-group.de/en/investor-relations/financial-calendar/",
    "https://quartr.com/events/friedrich-vorwerk-group-se-vh2-q3-2026_F9aRpRFG",
@@ -128,14 +130,14 @@
   ],
   "tech": {
    "bas52": 56.75,
-   "cours": 85.75,
-   "coursLe": "2026-12-28",
+   "cours": 85.95,
+   "coursLe": "2026-12-29",
    "haut52": 95.3,
-   "lecture": "Cours de 85,75 au-dessus de sa moyenne 50 jours (76,88) et au-dessus de sa moyenne 200 jours (70,94). RSI 60,4 : élan neutre. Il se situe à 75 % de sa fourchette sur un an (de 56,75 à 95,30), performance sur 12 mois de 1,2 %. Clôture du 28/12/2026.",
-   "mm200": 70.94,
-   "mm50": 76.88,
+   "lecture": "Cours de 85,95 au-dessus de sa moyenne 50 jours (77,27) et au-dessus de sa moyenne 200 jours (70,99). RSI 60,8 : élan neutre. Il se situe à 76 % de sa fourchette sur un an (de 56,75 à 95,30), performance sur 12 mois de -1,5 %. Clôture du 29/12/2026.",
+   "mm200": 70.99,
+   "mm50": 77.27,
    "resistance": 68.4,
-   "rsi14": 60.4,
+   "rsi14": 60.8,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 61,
@@ -176,8 +178,8 @@
   "actuLe": "2026-12-29"
  },
  "capi": "1,3 Md€",
- "cours": 85.75,
- "coursLe": "2026-12-28",
+ "cours": 85.95,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -198,10 +200,6 @@
   }
  ],
  "histo": [
-  [
-   "16/12",
-   80.0
-  ],
   [
    "17/12",
    78.1
@@ -1237,6 +1235,10 @@
   [
    "28/12",
    85.75
+  ],
+  [
+   "29/12",
+   85.95
   ]
  ],
  "nom": "Friedrich Vorwerk",
@@ -1245,12 +1247,12 @@
  "per26": 12.5,
  "per27": 12.2,
  "perf": {
-  "m1": 12.0,
-  "m3": 36.2,
-  "m12": 1.2
+  "m1": 8.1,
+  "m3": 35.0,
+  "m12": -1.5
  },
- "pub": "2026-11-12",
- "pubLabel": "Résultats définitifs du T3",
+ "pub": null,
+ "pubLabel": "Chiffres préliminaires de l'année 2026 (date non confirmée ; fin janvier 2027 probable, le 26/01 l'an dernier par communiqué ad hoc), puis rapport annuel fin mars (le 31/03 l'an dernier)",
  "risque": "Dépend de grands projets publics dont le calendrier peut glisser ; croissance des bénéfices qui pourrait plafonner après 2026.",
  "secteur": "Infrastructures énergétiques",
  "societe": {

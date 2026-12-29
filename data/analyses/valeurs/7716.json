@@ -30,8 +30,8 @@
    "t": "Division de l'action par deux (effet au 01/10/2026) : le cours passe d'environ 2 900 ¥ à environ 1 450 ¥, sans changement de valeur."
   }
  ],
- "pub": "2026-11-13",
- "pubLabel": "Résultats du T3 (13/11 selon un calendrier boursier, pas encore confirmé par la société)",
+ "pub": null,
+ "pubLabel": "Résultats annuels 2026 et objectif 2027, mi-février 2027 : date non confirmée",
  "src": "https://finance.biggo.jp/news/jpx_tdnet_140120260806511592",
  "notes": "Cours de clôture du 01/10/2026 (flux de cours, déjà ajusté de la division par deux). PER 2026 calculé sur le BPA prévu par la société après division (81,55 ¥) : 1 481 / 81,55 = 18,2, ce qui recoupe l'estimation d'environ 18 de la proposition. Pas de consensus d'analystes accessible pour 2027. Dividendes exprimés après division par deux. Action japonaise : compte-titres uniquement.",
  "yahoo": "7716.T",
@@ -1085,19 +1085,19 @@
  },
  "analyse": {
   "majLe": "2026-10-28",
-  "verdict": "Nakanishi est un champion mondial discret des instruments dentaires, très rentable et peu endetté, dont la croissance est repartie fortement en 2026 après une année 2025 plombée par la dépréciation de sa filiale américaine DCI. Valorisée environ 18 fois le bénéfice prévu pour 2026, l'action n'est pas chère pour sa qualité, mais elle a déjà progressé d'environ 43 % sur un an. Les points à suivre sont le redressement de DCI, l'effet des droits de douane américains et la part organique de la croissance.",
+  "verdict": "Nakanishi confirme sa reprise : sur 9 mois, ventes +19,8 %, résultat opérationnel +52 % et bénéfice net doublé, avec de la croissance dans toutes les activités. La société n'a pas relevé son objectif annuel alors qu'elle en a déjà atteint 86 % au niveau opérationnel, ce qui le rend prudent, mais le troisième trimestre a été aidé par un remboursement de droits de douane américains. Le cours a fortement monté depuis et l'action se paie environ 20,5 fois le bénéfice visé, plus cher qu'à la dernière revue. Les résultats annuels de février, avec le détail de DCI et l'objectif 2027, sont le prochain test.",
   "conviction": "moyenne",
   "revisions": "À la hausse côté société : l'objectif 2026 publié en février (ventes 88,2 Md¥, résultat opérationnel 15,6 Md¥, bénéfice net 10,9 Md¥) a été relevé en août à 94,5 Md¥, 18,6 Md¥ et 13,5 Md¥. Aucun consensus d'analystes vérifiable (réservé aux abonnés sur Yahoo Finance Japon).",
   "fonda": {
-   "score": 7,
-   "justif": "Excellente qualité du métier dentaire et bilan solide, croissance relancée, mais historique récent d'acquisition coûteuse (DCI) et peu de suivi par les analystes.",
-   "qualite": "Marge opérationnelle de 23,9 % (2023), 18,9 % (2024), 17,4 % (2025) et 19,7 % visée en 2026 : la baisse vient surtout de l'intégration de DCI, déficitaire (perte opérationnelle de 0,5 Md¥ en 2025). Le métier dentaire seul dégage 16,9 Md¥ de résultat opérationnel pour 48,2 Md¥ de ventes, soit environ 35 % de marge, et la chirurgie environ 48 %. L'avantage concurrentiel (Buffett) tient à la précision mécanique (turbines à plus de 400 000 tours par minute), à la marque NSK reconnue des dentistes et à une production intégrée au Japon.",
-   "croissance": "Ventes : 59,7 Md¥ (2023), 77,0 Md¥ (2024), 81,2 Md¥ (2025), 94,5 Md¥ visés en 2026 (+16,4 %). Résultat opérationnel : 14,3, 14,6, 14,1 puis 18,6 Md¥ visés (+32 %). Croissance 2026 portée en partie par les acquisitions (Acra Cut, Intech), part organique non publiée dans les éléments consultés. Au sens de Lynch : croissance régulière (stalwart) avec une reprise.",
-   "bilan": "Solide au sens de Graham : ratio de fonds propres de 71 % fin 2025, trésorerie de 46,0 Md¥ pour environ 19,0 Md¥ de dettes financières, soit environ 27 Md¥ de trésorerie nette. Trésorerie ramenée à 40,4 Md¥ au 30/06/2026 après les acquisitions.",
-   "valo": "PER 2026 d'environ 18,2 sur l'objectif de la société. Rendement du dividende d'environ 2,0 % (30 ¥ par action après division attendus en 2026). Valeur d'entreprise d'environ 220 Md¥ pour 18,6 Md¥ de résultat opérationnel visé, soit environ 12 fois. Moyenne historique de valorisation non vérifiée.",
+   "score": 7.5,
+   "justif": "Excellente qualité du métier dentaire, bilan solide et croissance forte confirmée sur 9 mois avec une marge en nette hausse ; la note reste freinée par le passé coûteux de DCI, un trimestre aidé par un remboursement de droits de douane et l'absence de suivi par les analystes.",
+   "qualite": "Marge opérationnelle de 23,9 % (2023), 18,9 % (2024), 17,4 % (2025) et 19,7 % visée en 2026 ; sur 9 mois, 16,0 Md¥ pour 70,4 Md¥ de ventes, soit environ 22,7 %, et une marge d'EBITDA de 30,1 % (+4,9 points). La marge d'EBITDA du T3 seul (36,3 %) inclut un remboursement de droits de douane américains, donc ponctuel. Le métier dentaire seul dégageait environ 35 % de marge en 2025. L'avantage concurrentiel (Buffett) tient à la précision mécanique, à la marque NSK et à une production intégrée au Japon.",
+   "croissance": "9 mois (janvier à septembre 2026) : ventes 70,4 Md¥ (+19,8 %, +11,9 % à change constant, acquisitions comprises), résultat opérationnel 16,0 Md¥ (+51,9 %), résultat courant 17,0 Md¥ (+56,0 %), bénéfice net 12,5 Md¥ (+102 %), croissance à deux chiffres dans les quatre activités. Objectif annuel inchangé (ventes 94,5 Md¥, résultat opérationnel 18,6 Md¥, bénéfice net 13,5 Md¥) : 86 % du résultat opérationnel et 92 % du bénéfice net déjà atteints, ce qui suppose un quatrième trimestre bien plus faible que celui de 2025. Part purement organique toujours non publiée. Au sens de Lynch : croissance régulière (stalwart) avec une reprise.",
+   "bilan": "Solide au sens de Graham : ratio de fonds propres de 69,2 % au 30/09/2026 (71,0 % fin 2025), trésorerie d'environ 50,0 Md¥ pour 22,3 Md¥ de dettes financières, soit environ 27,7 Md¥ de trésorerie nette calculée, après les acquisitions et le rachat d'actions.",
+   "valo": "Au cours de 1 671 ¥, PER d'environ 20,5 sur l'objectif de la société (BPA 81,55 ¥), contre environ 18 lors de la dernière revue : le cours a monté plus vite que les bénéfices visés. Rendement du dividende d'environ 1,8 % (30 ¥ après division). Valeur d'entreprise d'environ 250 Md¥ pour 18,6 Md¥ de résultat opérationnel visé, soit environ 13 fois. Si l'objectif est dépassé comme le suggèrent les 9 mois, le PER réel sera plus bas.",
    "peg": null,
    "piotroski": null,
-   "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2026 visé de 18,6 Md¥ sur une valeur d'entreprise d'environ 220 Md¥) proche de 8,5 % : bon niveau. Rendement du capital non calculé."
+   "greenblatt": "Rendement bénéficiaire (résultat opérationnel visé de 18,6 Md¥ sur une valeur d'entreprise d'environ 250 Md¥) proche de 7,5 % : correct, en baisse avec la hausse du cours. Rendement du capital non calculé."
   },
   "tech": {
    "cours": 1671.0,
@@ -1146,34 +1146,50 @@
   ],
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "JPY",
+    "bas": 1450,
+    "central": 1700,
+    "haut": 1900,
+    "hypotheses": "Central : résultats annuels du 12/02 au-dessus de l'objectif, BPA 2026 vers 88 ¥ (hypothèse à partir des 9 mois) × PER 19 = environ 1 700 ¥. Bas : objectif 2027 prudent ou nouvelle alerte sur DCI, BPA 81,55 ¥ × PER 17,8 = environ 1 450 ¥. Haut : objectif 2027 vers 100 ¥ de BPA × PER 19 = environ 1 900 ¥."
+   },
+   {
     "horizon": "12 mois",
     "unite": "JPY",
-    "bas": 1150,
-    "central": 1650,
-    "haut": 1950,
-    "hypotheses": "Central : BPA 2027 d'environ 90 ¥ (hypothèse +10 %, sans consensus vérifiable) valorisé environ 18 fois. Bas : déception sur DCI ou droits de douane, PER vers 14 sur le BPA 2026. Haut : nouvelle hausse de l'objectif et PER vers 21."
+    "bas": 1300,
+    "central": 1800,
+    "haut": 2200,
+    "hypotheses": "Central : BPA 2027 d'environ 95 ¥ (hypothèse +8 % sur un BPA 2026 vers 88 ¥, sans consensus vérifiable) × PER 19 = environ 1 800 ¥. Bas : droits de douane ou DCI qui pèsent, BPA 85 ¥ × PER 15 = environ 1 300 ¥. Haut : chirurgie et acquisitions qui accélèrent, BPA 105 ¥ × PER 21 = environ 2 200 ¥."
    },
    {
     "horizon": "5 ans",
     "unite": "%/an",
-    "bas": 0,
-    "central": 9,
-    "haut": 14,
-    "hypotheses": "Central : BPA +8 %/an et dividende 2 %, PER stable vers 18 = environ 9 à 10 %/an. Bas : BPA +3 %/an, PER vers 13 (environ -6 %/an) et dividende 2 % = environ 0 %/an. Haut : BPA +11 %/an grâce à la chirurgie, PER légèrement en hausse, dividende 2 % = environ 14 %/an. Résultat en euros soumis au change du yen."
+    "bas": -3,
+    "central": 7,
+    "haut": 13,
+    "hypotheses": "Central : BPA +8 %/an, dividende 1,8 %, PER de 20,5 vers 18 (environ -2,5 %/an) = environ 7 %/an. Bas : BPA +3 %/an, PER vers 14 (environ -7 %/an), dividende 1,8 % = environ -3 %/an. Haut : BPA +11 %/an grâce à la chirurgie, PER stable, dividende 2 % = environ 13 %/an. Résultat en euros soumis au change du yen."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 1,
+    "central": 8,
+    "haut": 12,
+    "hypotheses": "Central : BPA +7 %/an, dividende 2 %, PER vers 17 (environ -1 %/an) = environ 8 %/an. Bas : BPA +3 %/an, PER vers 13 (environ -4 %/an), dividende 2 % = environ 1 %/an. Haut : BPA +10 %/an, PER stable vers 20, dividende 2 % = environ 12 %/an. Résultat en euros soumis au change du yen."
    }
   ],
   "zones": {
-   "interet": "1 300 à 1 420 JPY : sous le plancher de consolidation de 1 450 ¥, soit environ 16 à 17 fois le bénéfice 2026 visé par la société.",
-   "invalidation": "Objectif 2026 abaissé, ou nouvelle dépréciation importante sur une acquisition.",
+   "interet": "1 450 à 1 550 JPY : ancienne zone de consolidation de l'été et moyenne 200 jours (1 498 ¥) ; environ 17,8 à 19 fois le BPA 2026 visé par la société.",
+   "invalidation": "Objectif annuel abaissé, nouvelle dépréciation importante sur une acquisition, ou objectif 2027 en baisse du résultat opérationnel.",
    "sortie": [
     "Marge opérationnelle annuelle qui retombe sous 15 %",
     "Trésorerie nette qui devient une dette nette à cause d'acquisitions",
     "PER au-dessus de 28 sans accélération de la croissance"
    ],
    "catalyseurs": [
-    "Mi-novembre 2026 (date non confirmée) : résultats du T3",
-    "Février 2027 : résultats annuels 2026 et objectif 2027",
-    "Évolution des droits de douane américains sur les dispositifs médicaux japonais"
+    "Mi-février 2027 (12 février selon un agrégateur, date non confirmée par la société) : résultats annuels 2026 et objectif 2027",
+    "Fin mars 2027 : assemblée générale",
+    "Évolution des droits de douane américains sur les dispositifs médicaux japonais (remboursement déjà constaté au T3)"
    ]
   },
   "cadres": [
@@ -1187,15 +1203,26 @@
   ],
   "sources": [
    "https://quartr.com/events/nakanishi-inc-7716-q3-2026_FsA5emNO",
+   "https://www.traders.co.jp/stocks/62_7716/news/2219340",
+   "https://finance.yahoo.co.jp/quote/7716.T/financials",
+   "https://quartr.com/companies/nakanishi-inc_17870",
+   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "https://www.thestar.com.my/business/business-news/2026/11/05/japan039s-nikkei-tumbles-on-tech-rout-despite-strength-in-wider-market",
    "https://japanir.jp/en/company/company-7716/",
    "https://www.nakanishi-inc.jp/app/wp-content/uploads/2026/02/FY2025Q4_FR.pdf",
    "https://finance.biggo.jp/news/jpx_tdnet_140120260806511592",
    "https://finance.yahoo.co.jp/quote/7716.T/performance",
-   "https://minkabu.jp/stock/7716/settlement",
-   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
+   "https://minkabu.jp/stock/7716/settlement"
   ],
-  "aVerifier": "Résultats du S1 2026 et nouvel objectif lus via un résumé du dépôt TDnet (BigGo) et recoupés par Yahoo Finance Japon pour l'objectif ; le PDF officiel du S1 n'a pas pu être consulté. Date des résultats du T3 non confirmée. Aucun consensus d'analystes ni PER 2027 vérifiable. Part organique de la croissance 2026 non trouvée.",
+  "aVerifier": [
+   "Communiqué officiel du T3 (TDnet et site de la société) non consulté directement, accès refusé : chiffres recoupés par Quartr, Traders Web et Yahoo Finance Japon.",
+   "Trésorerie (50,0 Md¥) et dettes (22,3 Md¥) au 30/09 d'une seule source (résumé Yahoo Finance Japon) : trésorerie nette calculée d'environ 27,7 Md¥ à confirmer ; ligne 2026e laissée à null.",
+   "Montant du remboursement de droits de douane américains inclus dans le T3 non trouvé.",
+   "Résultats de DCI et de chaque activité sur 9 mois non trouvés (croissance à deux chiffres annoncée sans chiffres).",
+   "Part organique de la croissance (hors acquisitions Acra Cut et Intech) non publiée ; le +11,9 % à change constant inclut les acquisitions.",
+   "BPA 2026 vers 88 ¥ utilisé dans les scénarios : hypothèse calculée, pas un chiffre publié. Aucun consensus ni PER 2027 vérifiable.",
+   "Date des résultats annuels (12 février 2027) d'une seule source (Quartr), non confirmée par la société."
+  ],
   "expoGeo": [
    {
     "facteur": "Droits de douane américains",
@@ -1211,10 +1238,7 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-10-28",
-  "aReviser": true,
-  "aReviserPour": "résultats du T3 du 13/11",
-  "aReviserDepuis": "2026-12-17"
+  "revueLe": "2026-12-29"
  },
  "societe": {
   "resume": "Nakanishi est une société japonaise qui fabrique, sous la marque NSK, les instruments qui tournent à très grande vitesse dans la bouche du patient chez le dentiste (turbines, contre-angles, moteurs), ainsi que des fauteuils dentaires, des instruments pour la chirurgie et des broches pour l'industrie. Concrètement, quand un dentiste soigne une carie, la « fraise » qui siffle est souvent montée sur une turbine NSK. Elle vend dans le monde entier et réalise près de 90 % de ses ventes hors du Japon.",
@@ -1362,7 +1386,7 @@
   ],
   "suivi": {
    "le": "2026-10-28",
-   "bilan": "3 conditions sur 4 tiennent ou progressent ; le point fragile reste DCI, dont le redressement n'est pas encore prouvé par les chiffres consultés.",
+   "bilan": "Les quatre conditions tiennent ou progressent sur 9 mois ; DCI reste le point à vérifier, le détail par activité n'étant pas encore disponible.",
    "croire": [
     {
      "c": "Que NSK garde sa place de premier fabricant mondial d'instruments rotatifs dentaires (turbines, contre-angles) et sa marge très élevée sur ce métier.",
@@ -1434,7 +1458,7 @@
    "https://www.nakanishi-inc.jp/ir/financial-report/"
   ],
   "aVerifier": "Dividendes 2023 et 2024 et dette nette 2023, 2024 et 2026 non confirmés (null). Bénéfice net 2023 (22,8 Md¥) probablement gonflé par un gain lié à la prise de contrôle de DCI, non vérifié. Effectif de 2 204 (source secondaire unique, the-shashi). Actionnariat familial non chiffré. Répartition 2025 par activité et par zone lue dans le résumé du rapport annuel (part « Autres » regroupant le reste du monde).",
-  "verifieLe": "2026-10-01",
+  "verifieLe": "2026-12-29",
   "corrections": []
  }
 }

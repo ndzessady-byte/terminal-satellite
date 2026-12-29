@@ -95,13 +95,13 @@
   "tech": {
    "bas52": 40.5,
    "cours": 78.1,
-   "coursLe": "2026-12-24",
+   "coursLe": "2026-12-29",
    "haut52": 78.3,
-   "lecture": "Cours de 78,10 au-dessus de sa moyenne 50 jours (54,46) et au-dessus de sa moyenne 200 jours (52,67). RSI 87,9 : élan fort. Il se situe à 99 % de sa fourchette sur un an (de 40,50 à 78,30), performance sur 12 mois de 39,5 %. Clôture du 24/12/2026.",
-   "mm200": 52.67,
-   "mm50": 54.46,
+   "lecture": "Cours de 78,10 au-dessus de sa moyenne 50 jours (55,60) et au-dessus de sa moyenne 200 jours (53,04). RSI 87,5 : élan fort. Il se situe à 99 % de sa fourchette sur un an (de 40,50 à 78,30), performance sur 12 mois de 39,5 %. Clôture du 29/12/2026.",
+   "mm200": 53.04,
+   "mm50": 55.6,
    "resistance": 52.3,
-   "rsi14": 87.9,
+   "rsi14": 87.5,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 46.47,
@@ -143,7 +143,7 @@
  },
  "capi": "647 M€",
  "cours": 78.1,
- "coursLe": "2026-12-24",
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -164,14 +164,6 @@
   }
  ],
  "histo": [
-  [
-   "18/12",
-   54.3
-  ],
-  [
-   "19/12",
-   54.5
-  ],
   [
    "22/12",
    54.9
@@ -1203,6 +1195,14 @@
   [
    "24/12",
    78.1
+  ],
+  [
+   "28/12",
+   78.0
+  ],
+  [
+   "29/12",
+   78.1
   ]
  ],
  "nom": "Aubay",
@@ -1211,7 +1211,7 @@
  "per26": 13.6,
  "per27": 12.4,
  "perf": {
-  "m1": 57.9,
+  "m1": 55.0,
   "m3": 53.7,
   "m12": 39.5
  },

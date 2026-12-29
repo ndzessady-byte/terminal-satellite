@@ -1,6 +1,13 @@
 {
  "analyse": {
-  "aVerifier": "Cours du 28/09 non lu (dernier cours confirmé 303,5 € le 25/09, la fiche d'origine indique environ 309 €). MM50, MM200 et RSI non disponibles à jour (page Investing.com figée au 05/08), mis à null. Haut et bas sur 52 semaines lus sur Investing.com au 05/08. ROE et dette nette/EBITDA calculés à partir des ratios Zonebourse. Couverture des intérêts, comparaison avec les pairs et Piotroski non trouvés.",
+  "aVerifier": [
+   "Aucun nouvel exercice clos publié : lignes de chiffres inchangées.",
+   "BPA 2026 et 2027 du consensus antérieurs au rachat d'Axiota ; impact sur le BPA non chiffré par la société.",
+   "Financement d'Axiota (trésorerie ou dette) non précisé ; dette nette après l'opération calculée, non publiée.",
+   "EBITDA et rentabilité d'Axiota non publiés.",
+   "Date des résultats annuels : 17/03/2027 ou 25/03/2027, la page de la société est incohérente.",
+   "Objectif de marge de 20 % en 2030 lu dans deux reprises du communiqué (Feedstuffs, Pulse 2.0), pas dans le texte officiel consulté."
+  ],
   "actu": [
    {
     "d": "25/11",
@@ -42,61 +49,67 @@
   ],
   "conviction": "moyenne",
   "fonda": {
-   "bilan": "Dette nette de 195,9 M€ au 30/06/2026 (172,8 M€ fin 2025), hausse saisonnière. Rapportée à l'EBITDA 2026 d'environ 316 M€ (calcul à partir du VE/EBITDA de 8,73 fois), cela fait environ 0,6 fois : bilan sain (Graham). Génération de trésorerie attendue d'environ 80 M€ en 2026 après 125 M€ d'investissements. Couverture des intérêts non trouvée.",
-   "croissance": "CA S1 2026 de 768 M€, +7,4 % à changes constants (+4 % publié) : animaux de compagnie +10 %, animaux de production +6,7 %. Résultat net part du groupe 87,4 M€ (+6 %). Objectif 2026 : haut de la fourchette +5,5 % à +7,5 %. BPA selon Zonebourse : 18,00 € en 2025, 20,43 € en 2026 (+13,5 %), 22,60 € en 2027 (+10,6 %). PEG d'environ 1,4.",
-   "greenblatt": "Rendement bénéficiaire d'environ 6,5 % (1/PER 2026) et rentabilité des capitaux vers 13 %, avec une marge opérationnelle proche de 17 % : combinaison attractive pour un laboratoire de qualité.",
-   "justif": "Croissance régulière, marges en hausse, dette faible et multiples au plus bas depuis plusieurs années, freinés par une rentabilité des capitaux correcte mais pas exceptionnelle et un secteur sous pression.",
-   "peg": 1.4,
+   "bilan": "Dette nette de 195,9 M€ au 30/06/2026. Axiota est payé 315 M$ (environ 287 M€) en numéraire. Calcul : dette nette fin 2026 estimée vers 100 à 120 M€ (172,8 M€ fin 2025, environ 80 M€ de trésorerie générée en 2026, moins le dividende), puis vers 390 à 410 M€ après Axiota, soit environ 1,2 fois l'EBITDA (environ 316 M€ attendus en 2026, plus la contribution d'Axiota). Le bilan reste sain, loin du seuil de 2,5 fois.",
+   "croissance": "CA du T3 2026 de 400 M€ (+8,8 % à change et périmètre constants, +9,8 % publié) ; sur 9 mois 1 168 M€ (+7,9 % à change constant). Objectif 2026 : haut de la fourchette +5,5 % à +7,5 % à change constant. Axiota apporte environ 65 M$ de CA (80 % aux États-Unis), soit environ 4 % du CA du groupe, avec des produits pour bovins (Multimin, Lactipro). BPA attendu selon Zonebourse (avant Axiota) : 20,43 € en 2026 et 22,60 € en 2027.",
+   "greenblatt": "Rendement bénéficiaire d'environ 5,3 % (1/PER 2026) et rentabilité des capitaux vers 13 % : combinaison correcte mais moins attractive qu'en septembre, du fait de la hausse du cours.",
+   "justif": "Croissance organique régulière et en accélération (+8,8 % au T3), marge visée à 20 % en 2030 et dette qui reste modérée même après Axiota ; la note baisse d'un demi-point car le titre a monté d'environ 25 % en trois mois et ne se paie plus au plus bas de ses multiples.",
+   "peg": 1.7,
    "piotroski": null,
-   "qualite": "Rentabilité des capitaux propres d'environ 13 % (calcul : BPA 2026 attendu de 20,43 € et cours/actif net de 2,06 fois selon Zonebourse). Marge opérationnelle ajustée de 18,8 % au S1 2026 contre 18,3 % (objectif annuel environ 17 %, le S2 étant moins rentable). Laboratoire indépendant spécialisé en santé animale (61 % du CA dans les animaux de compagnie), face à Zoetis, Elanco et Boehringer : marché porteur et barrières réglementaires élevées (critère Fisher).",
-   "score": 7.5,
-   "valo": "PER 15,4 fois 2026 et 13,9 fois 2027, VE/EBITDA 8,7 fois 2026, rendement du cash-flow libre 2,9 % en 2026 puis 4,4 % en 2027 (Zonebourse, cours 314,5 € le 18/09). Sur 2023-2025, le PER était de 18 à 25 fois et le VE/EBITDA de 10 à 12,8 fois : le titre est nettement sous ses multiples récents. Zonebourse note moins de 9 fois l'EBITDA, sous les prix des rachats dans le secteur. Consensus : 8 analystes, objectif moyen 412,75 € (360 à 440 €)."
+   "qualite": "Marge opérationnelle courante ajustée visée vers 17 % en 2026 à change et périmètre constants. Virbac vise désormais 20 % en 2030 ; Axiota doit ajouter environ 0,3 point de marge dès 2027 et environ 0,5 point d'ici 2030 selon la société. Laboratoire indépendant de santé animale, face à Zoetis, Elanco et Boehringer.",
+   "score": 7,
+   "valo": "Au cours de 384,5 € (24/12/2026) : environ 18,8 fois le BPA 2026 attendu (20,43 €) et 17 fois le BPA 2027 (22,60 €), contre 15,4 et 13,9 fois à la revue précédente. C'est revenu dans le bas de la fourchette historique 2023-2025 (18 à 25 fois), mais ce n'est plus une décote marquée. Axiota est payé environ 4,8 fois son CA (calcul)."
   },
   "majLe": "2026-10-19",
   "revisions": "Stables : BPA 2026 attendu à 20,74 € (comme il y a 1 mois, niveau proche il y a 3 mois), 22,92 € en 2027 (Boursorama).",
   "scenarios": [
    {
-    "bas": 280,
-    "central": 310,
-    "haut": 335,
     "horizon": "2 mois",
-    "hypotheses": "Catalyseur : CA du T3 le 19/10. Bas : ralentissement de la croissance et cassure du plus bas annuel (296 €). Haut : croissance maintenue au-dessus de 7 % et retour au-dessus de la résistance de 317 €.",
-    "unite": "€"
-   },
-   {
-    "bas": 265,
-    "central": 350,
+    "bas": 345,
+    "central": 385,
     "haut": 410,
+    "unite": "€",
+    "hypotheses": "Catalyseurs : CA annuel 2026 le 19/01/2027 et finalisation d'Axiota attendue fin janvier. Central : cours stable, la bonne croissance est déjà dans le prix (RSI 65, plus haut sur 52 semaines à 386,5 €). Haut : CA 2026 au-dessus de +7,5 % à change constant, PER vers 18 fois le BPA 2027 (22,60 € × 18 = 407 €). Bas : CA dans le bas de la fourchette ou retard d'Axiota, retour vers les moyennes mobiles 50 et 200 jours (358 et 344 €)."
+   },
+   {
     "horizon": "12 mois",
-    "hypotheses": "Central : BPA 2027 proche de 22,60 € et PER qui remonte vers 15,5 fois. Haut : objectif moyen des analystes (412,75 €). Bas : secteur toujours déprimé, PER vers 12 fois.",
-    "unite": "€"
+    "bas": 300,
+    "central": 395,
+    "haut": 445,
+    "unite": "€",
+    "hypotheses": "Dans 12 mois, le marché regardera le BPA 2028. Central : BPA 2028 d'environ 24,9 € (22,60 € + 10 %) × PER 16 = 398 €. Haut : même BPA × PER 18 = 448 €, si la marge progresse vers l'objectif 2030. Bas : BPA 2028 d'environ 23 € (intégration d'Axiota difficile, pression sur les prix) × PER 13 = 299 €."
    },
    {
-    "bas": 2,
-    "central": 10,
-    "haut": 14,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +9 %/an, dividende 0,6 %, PER qui remonte de 15 vers 17 fois (environ +2,5 %/an) : environ 10 %/an. Haut : BPA +11 %/an et PER vers 20 fois. Bas : BPA +5 %/an et PER qui baisse vers 12 fois.",
-    "unite": "%/an"
+    "bas": -1,
+    "central": 8,
+    "haut": 12,
+    "unite": "%/an",
+    "hypotheses": "Point de départ : PER d'environ 17 fois le BPA 2027. Central : BPA +9 %/an, dividende 0,5 %, PER qui revient de 17 à 16 fois (environ -1,2 %/an) : environ 8 %/an. Haut : BPA +11 %/an (marge vers 20 % en 2030), PER qui monte vers 18 fois (environ +1 %/an), dividende 0,5 % : environ 12 %/an. Bas : BPA +5 %/an et PER qui baisse vers 12 fois (environ -6,7 %/an) : environ -1 %/an."
    },
    {
-    "bas": 4,
-    "central": 9,
-    "haut": 12,
     "horizon": "10-15 ans",
-    "hypotheses": "La santé animale croît structurellement (humanisation des animaux, marchés émergents). Central : BPA +8 %/an, dividende 1 %, multiple stable. Bas : acquisition ratée ou pression durable sur les prix.",
-    "unite": "%/an"
+    "bas": 3,
+    "central": 7,
+    "haut": 10,
+    "unite": "%/an",
+    "hypotheses": "La santé animale croît structurellement (humanisation des animaux, élevage plus soigné). Central : BPA +8 %/an, dividende 0,5 %, PER qui revient de 17 vers 15 fois sur 12 ans (environ -1 %/an) : environ 7 %/an. Haut : BPA +10 %/an avec multiple stable. Bas : BPA +5 %/an, acquisitions mal intégrées et PER vers 12 fois."
    }
   ],
   "sources": [
+   "https://corporate.virbac.com/en/home/investors.html",
+   "https://www.webdisclosure.com/press-release/virbac-to-acquire-axiota-animal-health-inc-creating-a-leading-global-platform-for-innovative-cattle-health-solutions-HWH9IsJZKBg",
+   "https://kyodonewsprwire.jp/release/202611261040",
+   "https://www.feedstuffs.com/agribusiness-news/virbac-to-acquire-axiota-animal-health",
+   "https://pulse2.com/virbac-to-acquire-axiota-animal-health-for-315-million-to-expand-its-cattle-health-business/",
+   "https://www.abcbourse.com/marches/virbac-affiche-1-168-milliard-deuros-de-chiffre-daffaires-a-fin-septembre-2026_704443",
+   "https://www.ideal-investisseur.fr/agenda-bourse/virbac-FR0000031577.html",
+   "https://ca.marketscreener.com/quote/stock/VIRBAC-9908973/calendar/",
    "https://www.abcbourse.com/marches/virbac-annonce-plus-de-320-millions-deuros-dinvestissements-en-france-dici-20_706519",
    "https://www.abcbourse.com/marches/virbac-rachete-pour-315-millions-de-dollars-l-americain-axiota-animal-health_706690",
-   "https://kyodonewsprwire.jp/release/202611261040",
    "https://www.tradingsat.com/virbac-FR0000031577/actualites/virbac-apres-un-troisieme-trimestre-dynamique-virbac-vise-toujours-le-haut-de-ses-objectifs-mais-la-bourse-reste-impassible-1172065.html",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-20-peu-de-reaction-du-titre-virbac-malgre-une-bonne-publication-et-des-objectifs-desormais-vises-dans-le-haut-de-la-fourchette.html",
    "https://www.globenewswire.com/news-release/2026/10/19/3383692/0/fr/virbac-solide-croissance-de-7-9-%C3%A0-tcc-%C3%A0-fin-septembre-2026-port%C3%A9e-par-la-croissance-%C3%A0-deux-chiffres-de-nos-plateformes-supercharge.html",
    "https://www.boursorama.com/bourse/actualites/virbac-ca-a-8-8-au-t3-confirmation-de-ses-objectifs-2026-7fb489030febdf3592b9399aa6776133",
-   "https://www.abcbourse.com/marches/virbac-affiche-1-168-milliard-deuros-de-chiffre-daffaires-a-fin-septembre-2026_704443",
    "https://www.ideal-investisseur.fr/actions-b/65-en-un-mois-laction-virbac-gagne-encore-2-avant-ses-ventes-trimestrielles/27095.html",
    "https://corporate.virbac.com/home/news-media.html",
    "https://www.globenewswire.com/news-release/2026/09/17/3364214/0/fr/virbac-une-marge-op%C3%A9rationnelle2-solide-de-18-8-port%C3%A9e-par-une-croissance-soutenue-du-chiffre-d-affaires-de-7-4.html",
@@ -112,32 +125,33 @@
   ],
   "tech": {
    "bas52": 302.0,
-   "cours": 384.5,
-   "coursLe": "2026-12-24",
-   "haut52": 386.5,
-   "lecture": "Cours de 384,50 au-dessus de sa moyenne 50 jours (358,12) et au-dessus de sa moyenne 200 jours (343,60). RSI 65,5 : élan neutre. Il se situe à 98 % de sa fourchette sur un an (de 302,00 à 386,50), performance sur 12 mois de 8,8 %. Clôture du 24/12/2026.",
-   "mm200": 343.6,
-   "mm50": 358.12,
+   "cours": 388.0,
+   "coursLe": "2026-12-29",
+   "haut52": 388.0,
+   "lecture": "Cours de 388,00 au-dessus de sa moyenne 50 jours (360,06) et au-dessus de sa moyenne 200 jours (344,01). RSI 66,9 : élan neutre. Il se situe à 100 % de sa fourchette sur un an (de 302,00 à 388,00), performance sur 12 mois de 9,1 %. Clôture du 29/12/2026.",
+   "mm200": 344.01,
+   "mm50": 360.06,
    "resistance": 317,
-   "rsi14": 65.5,
+   "rsi14": 66.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 296,
    "tendance": "haussiere"
   },
-  "verdict": "Virbac livre une croissance organique régulière (+7,4 % au S1) avec une marge en hausse et vise le haut de sa fourchette 2026, alors que le titre se paie environ 15 fois les bénéfices 2026, près de ses plus bas de valorisation depuis plusieurs années. La tendance boursière reste baissière, freinée par la prudence sur la santé animale (Zoetis) et par le doute sur les acquisitions, donc la patience est de mise.",
+  "verdict": "Virbac accélère : +8,8 % de croissance au T3 et l'objectif 2026 est visé dans le haut de la fourchette. Le rachat d'Axiota (315 M$ en numéraire) renforce les bovins aux États-Unis et doit améliorer la marge, avec un nouvel objectif de 20 % en 2030, pour une dette qui reste raisonnable. En revanche, le titre a pris environ 25 % en trois mois et se paie maintenant environ 17 fois les bénéfices 2027 : la bonne nouvelle est en grande partie dans le cours.",
   "zones": {
    "catalyseurs": [
-    "19/10/2026 : CA du T3.",
-    "19/01/2027 : CA du T4.",
-    "Mars 2027 : résultats annuels et objectifs 2027 (date exacte non confirmée)."
+    "19/01/2027 : CA du T4 et annuel 2026, après Bourse (date confirmée par la société).",
+    "Fin janvier 2027 : finalisation attendue du rachat d'Axiota, sous réserve de l'autorisation antitrust américaine.",
+    "17/03/2027 : résultats annuels 2026 et objectifs 2027, après Bourse (date affichée par la société, sa page indique aussi le 25/03 : à reconfirmer).",
+    "26/03/2027 : réunion SFAF sur les résultats et la stratégie."
    ],
-   "interet": "Entre 280 et 300 € : autour du plus bas sur 52 semaines, soit environ 12,5 à 13 fois les bénéfices 2027 attendus.",
-   "invalidation": "Objectif de croissance 2026 abaissé sous +5,5 %, ou clôture durable nettement sous 280 € sans explication liée au marché.",
+   "interet": "330 à 350 € : autour de la moyenne mobile 200 jours (343,6 €) et d'environ 15 fois le BPA 2027 attendu (22,60 € × 15 = 339 €), un niveau qui reste sous les multiples moyens 2023-2025.",
+   "invalidation": "CA 2026 sous +5,5 % à change constant, objectif 2027 nettement sous +5 % de croissance, ou clôture durable sous 320 € sans explication liée au marché.",
    "sortie": [
     "Croissance organique sous 4 % sur deux trimestres de suite.",
-    "Marge opérationnelle ajustée annuelle sous 15 %.",
-    "Acquisition importante qui fait passer la dette nette au-dessus de 2,5 fois l'EBITDA."
+    "Marge opérationnelle ajustée annuelle sous 15 %, ou objectif de 20 % en 2030 abandonné.",
+    "Dette nette au-dessus de 2,5 fois l'EBITDA après Axiota ou une nouvelle acquisition."
    ]
   },
   "expoGeo": [
@@ -155,14 +169,11 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-10-19",
-  "aReviser": true,
-  "aReviserPour": "rachat d'Axiota",
-  "aReviserDepuis": "2026-12-17"
+  "revueLe": "2026-12-29"
  },
  "capi": "2,54 Md€",
- "cours": 384.5,
- "coursLe": "2026-12-24",
+ "cours": 388.0,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -183,14 +194,6 @@
   }
  ],
  "histo": [
-  [
-   "18/12",
-   346.0
-  ],
-  [
-   "19/12",
-   349.5
-  ],
   [
    "22/12",
    350.5
@@ -1222,6 +1225,14 @@
   [
    "24/12",
    384.5
+  ],
+  [
+   "28/12",
+   383.0
+  ],
+  [
+   "29/12",
+   388.0
   ]
  ],
  "nom": "Virbac",
@@ -1230,12 +1241,12 @@
  "per26": 14.7,
  "per27": 13.2,
  "perf": {
-  "m1": 12.4,
-  "m3": 25.0,
-  "m12": 8.8
+  "m1": 10.9,
+  "m3": 24.6,
+  "m12": 9.1
  },
- "pub": null,
- "pubLabel": "Résultats annuels 2026 (date non encore publiée)",
+ "pub": "2027-01-19",
+ "pubLabel": "Chiffre d'affaires du T4 et annuel 2026 (après Bourse)",
  "risque": "Peu de marge d'erreur sur l'exécution.",
  "secteur": "Santé animale",
  "societe": {
@@ -1435,7 +1446,7 @@
    "https://www.zonebourse.com/cours/action/VIRBAC-5234/societe/"
   ],
   "suivi": {
-   "bilan": "Le T3 accélère (+8,8 % à change constant), les États-Unis repartent et l'objectif 2026 est visé dans le haut de la fourchette : thèse renforcée. Reste à voir la marge réelle aux résultats annuels et l'apport de Sasaeah et Mopsan.",
+   "bilan": "Thèse intacte : croissance en accélération et marge en progrès, mais valorisation désormais normale et intégration d'Axiota à réussir.",
    "croire": [
     {
      "c": "Que la santé animale, en particulier pour les chiens et chats, continuera de croître plus vite que l'économie, et que Virbac gagnera des parts de marché (objectif 2026 : +5,5 % à +7,5 % à taux et périmètre constants).",
@@ -1490,7 +1501,7 @@
     }
    ]
   },
-  "verifieLe": "2026-09-29"
+  "verifieLe": "2026-12-29"
  },
  "src": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-09-17-virbac-vise-le-haut-de-la-fourchette-de-ses-objectifs.html",
  "statut": "intacte",

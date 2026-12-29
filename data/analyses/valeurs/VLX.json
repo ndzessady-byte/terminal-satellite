@@ -3,8 +3,8 @@
  "nom": "Volex",
  "pays": "GB",
  "secteur": "Câbles, faisceaux et connectique (data centers, électrification)",
- "cours": 544.0,
- "coursLe": "2026-12-24",
+ "cours": 557.0,
+ "coursLe": "2026-12-29",
  "devise": "GBp",
  "capi": "environ 0,97 Md£ (181,9 millions d'actions)",
  "per26": 12.7,
@@ -37,10 +37,6 @@
  "yahoo": "VLX.L",
  "compte": "CTO",
  "histo": [
-  [
-   "16/12",
-   400.5
-  ],
   [
    "17/12",
    398.0
@@ -1076,12 +1072,16 @@
   [
    "24/12",
    544.0
+  ],
+  [
+   "29/12",
+   557.0
   ]
  ],
  "perf": {
-  "m1": 19.8,
-  "m3": -13.9,
-  "m12": 31.4
+  "m1": 18.9,
+  "m3": -14.0,
+  "m12": 33.3
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT attendu sur valeur d'entreprise) proche de 11 % (VE/EBIT d'environ 9 selon MarketScreener) et ROCE de 23,3 % : profil favorable sur la formule magique."
   },
   "tech": {
-   "cours": 544.0,
-   "coursLe": "2026-12-24",
-   "mm50": 524.52,
-   "mm200": 564.69,
-   "rsi14": 59.3,
+   "cours": 557.0,
+   "coursLe": "2026-12-29",
+   "mm50": 522.92,
+   "mm200": 565.3,
+   "rsi14": 63.0,
    "haut52": 699.0,
    "bas52": 408.5,
    "support": 510,
    "resistance": 570,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 544,00 au-dessus de sa moyenne 50 jours (524,52) et en dessous de sa moyenne 200 jours (564,69). RSI 59,3 : élan neutre. Il se situe à 47 % de sa fourchette sur un an (de 408,50 à 699,00), performance sur 12 mois de 31,4 %. Clôture du 24/12/2026.",
+   "lecture": "Cours de 557,00 au-dessus de sa moyenne 50 jours (522,92) et en dessous de sa moyenne 200 jours (565,30). RSI 63,0 : élan neutre. Il se situe à 51 % de sa fourchette sur un an (de 408,50 à 699,00), performance sur 12 mois de 33,3 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

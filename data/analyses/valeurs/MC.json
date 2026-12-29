@@ -55,23 +55,43 @@
   "revisions": "En baisse nette : l'objectif moyen des analystes est passé d'environ 646,7 € en mars (Tout sur mes finances) à 424,13 € (ABC Bourse, 23/10). Avant les ventes du T3, BofA a abaissé son objectif de 640 à 520 €, UBS de 645 à 525 € (achat maintenu) ; Goldman Sachs a démarré à l'achat avec 500 € ; RBC est neutre. Le BPA 2026 attendu était de 23,18 € en mars ; les chiffres actuels diffèrent selon les sources (environ 22 à 23,2 €).",
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "€",
+    "bas": 335,
+    "central": 375,
+    "haut": 410,
+    "hypotheses": "Cours de départ 373,20 € (24/12/2026). Le test est la publication des résultats annuels 2026 en janvier. Central : marge tenue et dividende maintenu, cours proche du niveau actuel, environ 16,5 fois le BPA 2026 attendu (22 à 23 €). Bas : marge de la Mode et Maroquinerie en recul et prudence sur 2027, retour vers 15 fois le BPA 2026, sous le plus bas de six ans (357,70 €) et dans la zone d'intérêt. Haut : premiers signes de reprise de la mode, environ 18 fois le BPA 2026, au-dessus de la moyenne mobile 50 jours (390 €)."
+   },
+   {
+    "horizon": "12 mois",
+    "unite": "€",
     "bas": 320,
     "central": 425,
     "haut": 520,
-    "horizon": "12 mois",
-    "hypotheses": "Central : BPA 2027 vers 23 € et PER qui remonte vers 18 fois, proche de l'objectif moyen des analystes (424 €). Haut : la mode redevient positive, PER vers 21 fois, proche des objectifs de BofA et UBS (520 à 525 €). Bas : nouveau recul de la Chine et de la marge, PER vers 14 fois sur un BPA de 22 €.",
-    "unite": "€"
+    "hypotheses": "Central : BPA 2027 vers 23 € et PER qui remonte vers 18 fois, proche de l'objectif moyen des analystes (424 €). Haut : la mode redevient positive, PER vers 21 fois, proche des objectifs de BofA et UBS (520 à 525 €). Bas : nouveau recul de la Chine et de la marge, PER vers 14 fois sur un BPA de 22 €."
    },
    {
+    "horizon": "5 ans",
+    "unite": "%/an",
     "bas": 0,
     "central": 8,
     "haut": 13,
-    "horizon": "5 ans",
-    "hypotheses": "Central : BPA +5 %/an, dividende 3,4 %, PER stable à légèrement en hausse : environ 8 %/an. Haut : reprise du luxe avec BPA +8 %/an et PER vers 22 fois. Bas : bénéfices stables et PER bloqué vers 15 fois, seul le dividende rapporte, compensé par une nouvelle baisse du multiple.",
-    "unite": "%/an"
+    "hypotheses": "Central : BPA +5 %/an, dividende 3,4 %, PER stable à légèrement en hausse : environ 8 %/an. Haut : reprise du luxe avec BPA +8 %/an et PER vers 22 fois. Bas : bénéfices stables et PER bloqué vers 15 fois, seul le dividende rapporte, compensé par une nouvelle baisse du multiple."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 3,
+    "central": 8,
+    "haut": 12,
+    "hypotheses": "Central : BPA +5 %/an sur la durée (croissance du luxe et pouvoir de prix des marques), dividende d'environ 3,5 % (13 € au cours de 373 €), PER stable vers 16 à 17 = environ 8 %/an. Bas : BPA +2 %/an, PER qui baisse vers 13 (environ -2 %/an), dividende 3,5 % = environ 3 %/an. Haut : BPA +7 %/an et PER qui remonte vers 21 (environ +2 %/an), dividende 3,5 % = environ 12 %/an. Le contrôle familial renforcé (Agache) rend une offre sur LVMH peu probable."
    }
   ],
   "sources": [
+   "https://www.lvmh.com/static/lettre-aux-actionnaires-juillet-2026/",
+   "https://www.lvmh.com/fr/publications/performance-solide-dans-un-contexte-economique-et-geopolitique-mondial-perturbe",
+   "https://www.zonebourse.com/cours/action/LVMH-9317443/agenda/",
+   "https://www.ideal-investisseur.fr/agenda-bourse/lvmh-FR0000121014.html",
    "https://www.ideal-investisseur.fr/actions-b/laction-lvmh-se-reprend-au-lendemain-de-son-plus-bas-de-six-ans-devant-hermes/31977.html",
    "https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-track-the-cac-40-while-hermes-and-kering-move-against-the-trend/32362.html",
    "https://fashionunited.com/news/business/christian-dior-restructuring-arnault-family-announces-426-euro-per-share-cash-offer/2026122476457",
@@ -107,14 +127,14 @@
   ],
   "tech": {
    "bas52": 357.7,
-   "cours": 373.2,
-   "coursLe": "2026-12-24",
+   "cours": 373.3,
+   "coursLe": "2026-12-29",
    "haut52": 652.1,
-   "lecture": "Cours de 373,20 en dessous de sa moyenne 50 jours (390,47) et en dessous de sa moyenne 200 jours (441,90). RSI 42,1 : élan neutre. Il se situe à 5 % de sa fourchette sur un an (de 357,70 à 652,10), performance sur 12 mois de -41,9 %. Clôture du 24/12/2026.",
-   "mm200": 441.9,
-   "mm50": 390.47,
+   "lecture": "Cours de 373,30 en dessous de sa moyenne 50 jours (389,70) et en dessous de sa moyenne 200 jours (440,94). RSI 42,6 : élan neutre. Il se situe à 5 % de sa fourchette sur un an (de 357,70 à 652,10), performance sur 12 mois de -42,1 %. Clôture du 29/12/2026.",
+   "mm200": 440.94,
+   "mm50": 389.7,
    "resistance": 390,
-   "rsi14": 42.1,
+   "rsi14": 42.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 4,
    "support": 375.65,
@@ -163,8 +183,8 @@
  },
  "capi": "188,8 Md€",
  "compte": "PEA",
- "cours": 373.2,
- "coursLe": "2026-12-24",
+ "cours": 373.3,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -185,14 +205,6 @@
   }
  ],
  "histo": [
-  [
-   "18/12",
-   637.4
-  ],
-  [
-   "19/12",
-   631.7
-  ],
   [
    "22/12",
    627.7
@@ -1224,6 +1236,14 @@
   [
    "24/12",
    373.2
+  ],
+  [
+   "28/12",
+   375.5
+  ],
+  [
+   "29/12",
+   373.3
   ]
  ],
  "nom": "LVMH Moët Hennessy Louis Vuitton",
@@ -1232,12 +1252,12 @@
  "per26": null,
  "per27": null,
  "perf": {
-  "m1": -4.6,
-  "m3": -6.4,
-  "m12": -41.9
+  "m1": -6.9,
+  "m3": -4.3,
+  "m12": -42.1
  },
  "pub": null,
- "pubLabel": "Résultats annuels 2026 (fin janvier 2027, date non encore publiée) ; détachement de l'acompte de 5,50 € le 01/12/2026",
+ "pubLabel": "Résultats annuels 2026, marge et dividende (date non confirmée : LVMH annonce janvier 2027 sans jour précis ; fin janvier probable, le 27/01 l'an dernier, les agrégateurs divergent entre le 25 et le 31/01)",
  "risque": "La mode recule à nouveau (-5 % au T3) et la Chine ralentit.",
  "secteur": "Luxe",
  "societe": {

@@ -86,11 +86,29 @@ for code, m in etfs.items():
         }
     except Exception as e:
         out["erreurs"]["ETF_" + code] = f"{sym} : {e}"
+# Yahoo oublie parfois la dernière séance d'une valeur : on la redemande une fois.
+dates = sorted({s["dernierLe"] for s in out["series"].values()})
+if dates:
+    for code, s in list(out["series"].items()):
+        if s["dernierLe"] < dates[-1]:
+            try:
+                h = yf.Ticker(s["symbole"]).history(period="5d", interval="1d", auto_adjust=False).dropna(subset=["Close"])
+                for d, c in zip(h.index, h["Close"]):
+                    d = d.strftime("%Y-%m-%d")
+                    if d > s["dernierLe"]:
+                        s["histo"] = (s["histo"] + [[d, round(float(c), 2)]])[-260:]
+                        s["dernier"], s["dernierLe"] = round(float(c), 3), d
+            except Exception as e:
+                out["erreurs"][code] = f"{s['symbole']} : nouvel essai : {e}"
 # Yahoo renvoie parfois une série en retard d'un jour : on garde alors la version précédente, plus récente.
+# Les valeurs retirées de tickers.json, matieres.json ou etfs.json ne sont pas gardées.
+listes = {"series": tickers, "matieres": matieres, "etfs": etfs}
 try:
     ancien = json.load(open("data/prices.json"))
     for rub in ("series", "matieres", "etfs"):
         for code, s in ancien.get(rub, {}).items():
+            if code not in listes[rub]:
+                continue
             n = out[rub].get(code)
             if n is None or (s.get("dernierLe") or "") > (n.get("dernierLe") or ""):
                 out[rub][code] = s

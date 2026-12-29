@@ -3,8 +3,8 @@
  "nom": "Mycronic",
  "pays": "SE",
  "secteur": "Équipements pour l'électronique (graveurs de masques, assemblage de cartes)",
- "cours": 307.8,
- "coursLe": "2026-12-23",
+ "cours": 319.8,
+ "coursLe": "2026-12-29",
  "devise": "SEK",
  "capi": "environ 61,8 Md SEK (195,3 millions d'actions)",
  "per26": 29.5,
@@ -37,14 +37,6 @@
  "yahoo": "MYCR.ST",
  "compte": "PEA",
  "histo": [
-  [
-   "10/12",
-   216.8
-  ],
-  [
-   "11/12",
-   220.8
-  ],
   [
    "12/12",
    218.7
@@ -1076,12 +1068,20 @@
   [
    "23/12",
    307.8
+  ],
+  [
+   "28/12",
+   314.0
+  ],
+  [
+   "29/12",
+   319.8
   ]
  ],
  "perf": {
-  "m1": 6.7,
-  "m3": -7.8,
-  "m12": 40.2
+  "m1": 12.6,
+  "m3": -5.2,
+  "m12": 43.8
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT 2026 attendu de 2 726 M SEK sur une valeur d'entreprise d'environ 59 Md SEK) proche de 4,6 %, calcul ; rendement du capital élevé (fonds propres rémunérés à plus de 20 %). Bon sur la qualité, moyen sur le prix."
   },
   "tech": {
-   "cours": 307.8,
-   "coursLe": "2026-12-23",
-   "mm50": 297.26,
-   "mm200": 299.46,
-   "rsi14": 54.0,
+   "cours": 319.8,
+   "coursLe": "2026-12-29",
+   "mm50": 297.9,
+   "mm200": 300.5,
+   "rsi14": 60.7,
    "haut52": 359.0,
    "bas52": 188.88,
    "support": 277,
    "resistance": 346,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 307,80 au-dessus de sa moyenne 50 jours (297,26) et au-dessus de sa moyenne 200 jours (299,46). RSI 54,0 : élan neutre. Il se situe à 70 % de sa fourchette sur un an (de 188,88 à 359,00), performance sur 12 mois de 40,2 %. Clôture du 23/12/2026.",
+   "lecture": "Cours de 319,80 au-dessus de sa moyenne 50 jours (297,90) et au-dessus de sa moyenne 200 jours (300,50). RSI 60,7 : élan neutre. Il se situe à 77 % de sa fourchette sur un an (de 188,88 à 359,00), performance sur 12 mois de 43,8 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

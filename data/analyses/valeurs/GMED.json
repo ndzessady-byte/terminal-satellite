@@ -3,8 +3,8 @@
  "nom": "Globus Medical",
  "pays": "US",
  "secteur": "Santé : implants rachidiens et robotique chirurgicale",
- "cours": 80.54,
- "coursLe": "2026-12-28",
+ "cours": 79.3,
+ "coursLe": "2026-12-29",
  "devise": "USD",
  "capi": "environ 10,0 Md$ (134,3 millions d'actions)",
  "per26": 14.9,
@@ -31,16 +31,12 @@
   }
  ],
  "pub": null,
- "pubLabel": "Résultats annuels 2026 (février 2027, date non publiée)",
+ "pubLabel": "Résultats du T4 et de l'année 2026, avec le premier objectif 2027 (date non confirmée ; probablement fin février 2027, le 24/02 l'an dernier, avec des ventes préliminaires du T4 publiées début janvier l'an dernier)",
  "src": "https://www.globenewswire.com/news-release/2026/08/06/3340797/0/en/globus-medical-reports-second-quarter-2026-results.html",
  "notes": "Cours de clôture du 01/10/2026 (flux de cours). PER 2026 et 2027 calculés sur le BPA ajusté du consensus (5,00 $ et 5,40 $, StockAnalysis), cohérent avec l'objectif de la société (4,95 à 5,05 $). Sur le bénéfice comptable des 12 derniers mois, le PER est d'environ 19. Pas de dividende. Société américaine : éligible au compte-titres uniquement.",
  "yahoo": "GMED",
  "compte": "CTO",
  "histo": [
-  [
-   "15/12",
-   86.5
-  ],
   [
    "16/12",
    85.79
@@ -1076,12 +1072,16 @@
   [
    "28/12",
    80.54
+  ],
+  [
+   "29/12",
+   79.3
   ]
  ],
  "perf": {
-  "m1": 11.6,
-  "m3": 7.7,
-  "m12": -8.9
+  "m1": 8.9,
+  "m3": 4.8,
+  "m12": -10.3
  },
  "analyse": {
   "majLe": "2026-11-06",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel comptable 2025 de 479,8 M$ sur une valeur d'entreprise d'environ 9,2 Md$) proche de 5 % : moyen, car le résultat comptable est réduit par l'amortissement des actifs de NuVasive. Rendement du capital non calculé."
   },
   "tech": {
-   "cours": 80.54,
-   "coursLe": "2026-12-28",
-   "mm50": 76.31,
-   "mm200": 80.53,
-   "rsi14": 63.2,
+   "cours": 79.3,
+   "coursLe": "2026-12-29",
+   "mm50": 76.36,
+   "mm200": 80.5,
+   "rsi14": 58.0,
    "haut52": 96.82,
    "bas52": 66.89,
    "support": 73.5,
    "resistance": 80,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 80,54 au-dessus de sa moyenne 50 jours (76,31) et au-dessus de sa moyenne 200 jours (80,53). RSI 63,2 : élan neutre. Il se situe à 46 % de sa fourchette sur un an (de 66,89 à 96,82), performance sur 12 mois de -8,9 %. Clôture du 28/12/2026.",
+   "lecture": "Cours de 79,30 au-dessus de sa moyenne 50 jours (76,36) et en dessous de sa moyenne 200 jours (80,50). RSI 58,0 : élan neutre. Il se situe à 41 % de sa fourchette sur un an (de 66,89 à 96,82), performance sur 12 mois de -10,3 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1146,12 +1146,20 @@
   ],
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "USD",
+    "bas": 70,
+    "central": 82,
+    "haut": 90,
+    "hypotheses": "Cours de départ 80,54 $ (28/12/2026). Fenêtre avant les résultats annuels (24/02 l'an dernier) ; l'an dernier, des ventes préliminaires du T4 avaient été publiées début janvier. Central : environ 15 fois le BPA ajusté 2027 attendu (5,40 $), proche du cours actuel. Bas : ventes du T4 encore faibles dans la colonne vertébrale américaine, retour vers 13 fois le BPA 2027, dans la zone d'intérêt et au-dessus du plus bas d'un an (66,89 $). Haut : ventes du T4 rassurantes et premier objectif 2027 solide, environ 18 fois le BPA ajusté 2026 (5,00 $)."
+   },
+   {
     "horizon": "12 mois",
     "unite": "USD",
     "bas": 62,
     "central": 86,
     "haut": 105,
-    "hypotheses": "Central : BPA ajusté 2027 de 5,40 $ valorisé environ 16 fois. Bas : nouvelle déception sur Nevro et les robots, PER ajusté vers 11,5. Haut : retour vers l'objectif moyen des analystes (103 $), soit environ 19 fois le BPA 2027."
+    "hypotheses": "Central : BPA ajusté 2027 de 5,40 $ valorisé environ 16 fois. Bas : nouvelle déception sur Nevro et les robots, PER ajusté vers 11,5. Haut : croissance de la colonne vertébrale revenue au-dessus du marché, environ 19 fois le BPA 2027, au-dessus du plus haut d'un an (96,82 $)."
    },
    {
     "horizon": "5 ans",
@@ -1160,6 +1168,14 @@
     "central": 9,
     "haut": 15,
     "hypotheses": "Central : BPA ajusté +8 %/an et rachats d'actions environ +1 %/an, PER stable vers 15 = environ 9 %/an. Bas : croissance de 3 %/an et PER vers 11 (environ -6 %/an) = environ -2 %/an. Haut : BPA +11 %/an avec la reprise de Nevro et des robots, PER vers 19 = environ 15 %/an. Pas de dividende ; résultat en euros soumis au change."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 0,
+    "central": 7,
+    "haut": 12,
+    "hypotheses": "Central : BPA ajusté +6 à 7 %/an sur la durée (marché de la colonne vertébrale en croissance d'environ 4 %, gains de parts et marges), rachats environ +1 %/an, PER qui passe d'environ 16 (BPA 2026) à 15 (environ -0,5 %/an) = environ 7 %/an. Bas : croissance de 3 %/an et PER vers 11 (environ -3 %/an) = environ 0 %/an. Haut : BPA +10 %/an, rachats +1 %/an, PER vers 19 (environ +1,5 %/an) = environ 12 %/an. Pas de dividende ; résultat en euros soumis au change."
    }
   ],
   "zones": {
@@ -1187,6 +1203,8 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://www.biospace.com/press-releases/globus-medical-schedules-fourth-quarter-and-full-year-2025-earnings-release-and-conference-call",
+   "https://www.sec.gov/Archives/edgar/data/1237831/000162828026001189/gmedrevenue8k-exhibit991.htm",
    "https://quartr.com/events/globus-medical-inc-gmed-jefferies-global-healthcare-conference_3PJok1WT",
    "https://www.investors.globusmedical.com/news-events/press-releases",
    "https://goldesel.de/aktien/news/globus-medical-aktie-btig-stuft-auf-kaufen-hoch-und-setzt-kursziel-bei-85-us-dollar",

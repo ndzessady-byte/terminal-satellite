@@ -3,8 +3,8 @@
  "nom": "NKT",
  "pays": "DK",
  "secteur": "Câbles haute tension",
- "cours": 783.0,
- "coursLe": "2026-12-23",
+ "cours": 788.0,
+ "coursLe": "2026-12-29",
  "devise": "DKK",
  "capi": "environ 42 Md DKK (environ 5,6 Md€)",
  "per26": null,
@@ -37,14 +37,6 @@
  "yahoo": "NKT.CO",
  "compte": "PEA",
  "histo": [
-  [
-   "08/12",
-   809.5
-  ],
-  [
-   "09/12",
-   789.0
-  ],
   [
    "10/12",
    789.0
@@ -1076,12 +1068,20 @@
   [
    "23/12",
    783.0
+  ],
+  [
+   "28/12",
+   788.0
+  ],
+  [
+   "29/12",
+   788.0
   ]
  ],
  "perf": {
-  "m1": 3.8,
-  "m3": -14.7,
-  "m12": 1.2
+  "m1": 5.7,
+  "m3": -10.0,
+  "m12": 1.1
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire faible : EBIT 2025 de 257 M€ pour une valeur d'entreprise d'environ 5,15 Md€, soit environ 5 %. Le rendement du capital est appelé à monter (cible 2030 supérieure à 22 %) mais il est encore dilué par les usines en construction. Profil peu favorable sur la formule magique aujourd'hui."
   },
   "tech": {
-   "cours": 783.0,
-   "coursLe": "2026-12-23",
-   "mm50": 806.71,
-   "mm200": 898.14,
-   "rsi14": 50.0,
+   "cours": 788.0,
+   "coursLe": "2026-12-29",
+   "mm50": 804.25,
+   "mm200": 897.82,
+   "rsi14": 51.6,
    "haut52": 1112.0,
    "bas52": 710.5,
    "support": 710,
    "resistance": 870,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 783,00 en dessous de sa moyenne 50 jours (806,71) et en dessous de sa moyenne 200 jours (898,14). RSI 50,0 : élan neutre. Il se situe à 18 % de sa fourchette sur un an (de 710,50 à 1 112,00), performance sur 12 mois de 1,2 %. Clôture du 23/12/2026.",
+   "lecture": "Cours de 788,00 en dessous de sa moyenne 50 jours (804,25) et en dessous de sa moyenne 200 jours (897,82). RSI 51,6 : élan neutre. Il se situe à 19 % de sa fourchette sur un an (de 710,50 à 1 112,00), performance sur 12 mois de 1,1 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

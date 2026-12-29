@@ -3,8 +3,8 @@
  "nom": "Mueller Industries",
  "pays": "US",
  "secteur": "Industrie (tubes et raccords en cuivre)",
- "cours": 52.87,
- "coursLe": "2026-12-28",
+ "cours": 52.17,
+ "coursLe": "2026-12-29",
  "devise": "USD",
  "capi": "environ 13,4 Md$ (environ 11,8 Md€)",
  "per26": 14.4,
@@ -31,16 +31,12 @@
   }
  ],
  "pub": null,
- "pubLabel": "Résultats du T4 et de l'année 2026 (début février 2027, le 03/02 l'an dernier ; date non confirmée)",
+ "pubLabel": "Résultats du T4 et de l'année 2026 (date non confirmée ; début février 2027 probable, le 03/02 l'an dernier, les calendriers boursiers indiquent le 01/02 ou le 02/02)",
  "src": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000029/exhibit991q22026earningsre.htm",
  "notes": "Tous les montants par action sont ajustés de la division par 2 du 30/06/2026 (BPA 2025 publié 6,86 $, soit environ 3,43 $ après division). PER 2026 de 14,4 sur un consensus de 2 analystes seulement. Clôture du 30/09/2026 à 60,61 $ (flux de cours Yahoo).",
  "yahoo": "MLI",
  "compte": "CTO",
  "histo": [
-  [
-   "15/12",
-   57.31
-  ],
   [
    "16/12",
    56.87
@@ -1076,12 +1072,16 @@
   [
    "28/12",
    52.87
+  ],
+  [
+   "29/12",
+   52.17
   ]
  ],
  "perf": {
-  "m1": -1.8,
-  "m3": -13.3,
-  "m12": -10.5
+  "m1": -3.6,
+  "m3": -14.2,
+  "m12": -11.4
  },
  "analyse": {
   "majLe": "2026-10-29",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 / valeur d'entreprise) proche de 8 % et rendement du capital très élevé (peu d'investissements nécessaires) : profil favorable sur la formule magique. Piotroski estimé à 6 sur 9 (ratio de liquidité 2025 et marge brute non vérifiés)."
   },
   "tech": {
-   "cours": 52.87,
-   "coursLe": "2026-12-28",
-   "mm50": 53.74,
-   "mm200": 60.65,
-   "rsi14": 51.0,
+   "cours": 52.17,
+   "coursLe": "2026-12-29",
+   "mm50": 53.58,
+   "mm200": 60.63,
+   "rsi14": 46.3,
    "haut52": 70.42,
    "bas52": 49.85,
    "support": 59.9,
    "resistance": 64.2,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 52,87 en dessous de sa moyenne 50 jours (53,74) et en dessous de sa moyenne 200 jours (60,65). RSI 51,0 : élan neutre. Il se situe à 15 % de sa fourchette sur un an (de 49,85 à 70,42), performance sur 12 mois de -10,5 %. Clôture du 28/12/2026.",
+   "lecture": "Cours de 52,17 en dessous de sa moyenne 50 jours (53,58) et en dessous de sa moyenne 200 jours (60,63). RSI 46,3 : élan neutre. Il se situe à 11 % de sa fourchette sur un an (de 49,85 à 70,42), performance sur 12 mois de -11,4 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1146,12 +1146,20 @@
   ],
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "USD",
+    "bas": 48,
+    "central": 54,
+    "haut": 60,
+    "hypotheses": "Cours de départ 52,87 $ (28/12/2026). Fenêtre qui couvre les résultats annuels 2026 (début février). Central : marge du T4 proche de celle du T3 (environ 20 %), cours vers la moyenne mobile 50 jours (53,74 $), environ 13 fois un BPA 2026 d'environ 4,2 $. Bas : marge en nouveau recul ou baisse du cuivre, cassure du plus bas d'un an (49,85 $), environ 11,5 fois le BPA. Haut : marge qui se stabilise, retour vers l'ancienne zone de support de 59,90 $, environ 14 fois le BPA."
+   },
+   {
     "horizon": "12 mois",
     "unite": "USD",
     "bas": 48,
     "central": 66,
     "haut": 75,
-    "hypotheses": "Objectif moyen des 2 analystes : 75 $. Central : BPA autour de 4,2 $ maintenu et PER vers 15,5. Bas : baisse du cuivre et de la demande, BPA vers 3,5 $ et PER vers 13 (retour au plus bas d'un an). Haut : reprise du logement américain et marge maintenue, retour vers l'objectif des analystes."
+    "hypotheses": "Central : BPA autour de 4,2 $ maintenu et PER vers 15,5. Bas : baisse du cuivre et de la demande, BPA vers 3,5 $ et PER vers 13 (retour au plus bas d'un an). Haut : reprise du logement américain et marge maintenue, environ 18 fois un BPA de 4,2 $, au niveau de l'objectif moyen de 75 $ relevé avant le T3 (2 analystes, peut-être abaissé depuis)."
    },
    {
     "horizon": "5 ans",
@@ -1160,6 +1168,14 @@
     "central": 7,
     "haut": 12,
     "hypotheses": "Central : BPA +4 %/an en moyenne (cycle du cuivre lissé, rachats d'actions), dividende 1,2 %, PER stable = environ 6 à 7 %/an. Bas : retour des marges vers 15 % et PER vers 11, environ -3 %/an. Haut : acquisitions réussies et marges durablement au-dessus de 22 %, BPA +8 %/an et PER vers 17."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 0,
+    "central": 7,
+    "haut": 11,
+    "hypotheses": "Central : BPA +5 %/an sur un cycle complet (prix, acquisitions et rachats payés par la trésorerie), dividende d'environ 1,3 % (0,175 $ par trimestre), PER stable vers 13 = environ 6 à 7 %/an. Bas : bénéfices 2026 jugés en haut de cycle, BPA +1 %/an et PER vers 10 (environ -2 %/an), dividende 1,3 % = environ 0 %/an. Haut : BPA +8 %/an et PER vers 16 (environ +1,5 %/an), dividende 1,3 % = environ 11 %/an."
    }
   ],
   "zones": {
@@ -1187,6 +1203,9 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://www.boardroomalpha.com/sec/mli-8-k-2026-02-03-0000089439-26-000002",
+   "https://bullstory.io/en/stocks/mli/earnings/2026-q4",
+   "https://www.earningswhispers.com/stocks/mli",
    "https://www.placera.se/pressmeddelanden/mueller-industries-investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-mueller-industries-inc-mli-20261112",
    "https://finviz.com/news/418598/mueller-industries-inc-declares-cash-dividend-for-fourth-quarter",
    "https://www.sec.gov/Archives/edgar/data/0000089439/000008943926000041/mli-20260926.htm",

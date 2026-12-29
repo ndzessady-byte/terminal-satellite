@@ -3,7 +3,7 @@
  "nom": "Sandfire Resources",
  "pays": "AU",
  "secteur": "Mines de cuivre (et zinc, argent)",
- "cours": 19.02,
+ "cours": 19.06,
  "coursLe": "2026-12-29",
  "devise": "AUD",
  "capi": "environ 8,3 Md A$ (environ 467 M d'actions à 17,81 A$)",
@@ -1075,13 +1075,13 @@
   ],
   [
    "29/12",
-   19.02
+   19.06
   ]
  ],
  "perf": {
-  "m1": 10.0,
-  "m3": -13.3,
-  "m12": 5.7
+  "m1": 10.2,
+  "m3": -13.1,
+  "m12": 5.9
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT sous-jacent 2026 de 549 M$ US sur une valeur d'entreprise d'environ 5 Md$ US, conversion approximative) proche de 10 %, mais sur un EBIT record ; rendement du capital correct (actif net tangible de 4,30 $ US par action)."
   },
   "tech": {
-   "cours": 19.02,
+   "cours": 19.06,
    "coursLe": "2026-12-29",
    "mm50": 18.85,
    "mm200": 19.39,
-   "rsi14": 54.6,
+   "rsi14": 55.1,
    "haut52": 24.15,
    "bas52": 14.72,
    "support": 16.6,
    "resistance": 19.0,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 19,02 au-dessus de sa moyenne 50 jours (18,85) et en dessous de sa moyenne 200 jours (19,39). RSI 54,6 : élan neutre. Il se situe à 46 % de sa fourchette sur un an (de 14,72 à 24,15), performance sur 12 mois de 5,7 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 19,06 au-dessus de sa moyenne 50 jours (18,85) et en dessous de sa moyenne 200 jours (19,39). RSI 55,1 : élan neutre. Il se situe à 46 % de sa fourchette sur un an (de 14,72 à 24,15), performance sur 12 mois de 5,9 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

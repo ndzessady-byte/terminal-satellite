@@ -44,56 +44,60 @@
   "conviction": "moyenne",
   "fonda": {
    "bilan": "Graham serait satisfait : trésorerie nette de 31,6 M€ fin 2025 (après une dette nette de 113,5 M€ en 2024), trésorerie nette attendue sur 2026 à 2028 selon le consensus. Couverture des intérêts d'environ 6,6 fois (EBIT 2025 de 63 M€ pour 9,6 M€ de charges d'intérêts). Seul bémol : les nouvelles usines (Longum en Norvège, Horsens au Danemark) vont consommer du cash.",
-   "croissance": "Chiffre d'affaires : 775 M€ (2023), 647 M€ (2024), 738 M€ (2025), puis 1 119 M€ attendus en 2026, 1 313 M€ en 2027 et 1 527 M€ en 2028 (consensus Zonebourse). La société vise désormais 1 050 à 1 150 M€ de CA et 97 à 112 M€ d'EBIT en 2026 (relèvement du 24/08). BPA consensus : 0,22 € (2025), 0,38 € (2026), 0,46 € (2027), 0,55 € (2028), soit environ +20 % par an après 2026. Au sens de Lynch, c'est une valeur de croissance rapide, portée par un cycle (la défense).",
-   "greenblatt": "Rendement bénéficiaire (EBIT 2026 / valeur d'entreprise) d'environ 5,5 % pour un rendement du capital proche de 22 % : bonne qualité mais prix déjà élevé, profil moyen sur la formule magique.",
-   "justif": "Croissance exceptionnelle et bilan redevenu sain (trésorerie nette), mais métier de sous-traitant électronique à marges fines et valorisation supérieure à sa moyenne historique.",
+   "croissance": "Chiffre d'affaires : 775 M€ (2023), 647 M€ (2024), 738 M€ (2025). Objectif 2026 confirmé le 08/12 : CA de 1 050 à 1 150 M€ et EBIT de 97 à 112 M€. Nouvel objectif 2027 : CA de 1 250 à 1 350 M€ (environ +18 % au milieu des deux fourchettes) et marge d'EBIT au-dessus de 9 %. L'ambition de 1,5 Md€ de CA pourrait être atteinte dès 2028. La défense et l'aéronautique doivent croître de 20 à 30 % par an ; leurs ventes passent d'environ 332 M€ prévus il y a un an à environ 510 M€ en 2026 (+118 % sur 2025). Carnet de commandes de 843 M€ fin septembre (+41 % sur un an). BPA consensus : 0,22 € (2025), 0,38 € (2026), environ 0,46 € (2027), 0,55 € (2028). Au sens de Lynch, c'est une valeur de croissance rapide portée par un cycle (la défense).",
+   "greenblatt": "Rendement bénéficiaire (EBIT 2026 au milieu de l'objectif / valeur d'entreprise) d'environ 6 % pour un rendement du capital proche de 22 % : bonne qualité à un prix moyen sur la formule magique.",
+   "justif": "Croissance exceptionnelle prolongée en 2027 par les nouveaux objectifs, bilan sain, mais métier de sous-traitant électronique à marges fines (objectif de long terme d'un peu plus de 9 %) et dépendance croissante à la défense.",
    "peg": 1.2,
    "piotroski": 7,
    "qualite": "Kitron est un sous-traitant électronique (EMS) : il fabrique des cartes et systèmes pour la défense, l'industrie, la santé et l'énergie. Marge opérationnelle (EBIT) autour de 9 % : 9,1 % en 2023, 7,4 % en 2024, 8,7 % en 2025, 9,6 % au T2 2026. C'est correct pour ce métier mais peu protégé : le pouvoir de fixer les prix reste limité face aux grands clients. Rentabilité des fonds propres calculée à partir des chiffres Zonebourse : environ 14 % en 2025 (43,8 M€ de bénéfice pour 314 M€ de fonds propres, gonflés par une augmentation de capital), rendement du capital employé autour de 22 %. L'avantage concurrentiel (Buffett) tient surtout aux certifications défense, aux usines en Europe du Nord et à la confiance des clients militaires, un atout réel mais pas une barrière infranchissable (Fisher : direction ambitieuse, objectif de 1,5 Md€ de CA et rendement du capital opérationnel supérieur à 25 %).",
    "score": 7,
-   "valo": "PER 23,8 en 2026 et 19,7 en 2027, VE/EBITDA 14,6 en 2026 et 12,1 en 2027 (Zonebourse). Moyenne 2021 à 2025 calculée : PER environ 22 et VE/EBITDA environ 12,3. L'action est donc un peu plus chère que sa moyenne, ce qui se justifie par la croissance. Rendement du flux de trésorerie libre attendu faible en 2026 (1,7 %) à cause des investissements, puis 3,9 % en 2027. Comparaison avec les pairs nordiques (Scanfil, Incap) non vérifiée chiffre par chiffre."
+   "valo": "Au cours de 95,3 NOK (environ 8,9 € avec un euro à 10,75 NOK) : PER d'environ 23 sur 2026 (BPA 0,38 €) et 19 à 20 sur 2027 (BPA 0,45 à 0,46 €). Moyenne 2021 à 2025 calculée : PER environ 22. L'action se paie donc un peu moins que sa moyenne sur 2027, ce qui reste cohérent avec une croissance d'environ 20 % par an. Comparaison avec les pairs nordiques (Scanfil, Incap) non vérifiée chiffre par chiffre."
   },
   "majLe": "2026-10-28",
   "revisions": "Non chiffré. Signes récents plutôt positifs : Pareto à Achat (objectif 100 NOK, 25/08), Danske Bank à Conserver (96 NOK, 14/08).",
   "scenarios": [
    {
-    "bas": 85,
-    "central": 98,
-    "haut": 110,
     "horizon": "2 mois",
-    "hypotheses": "Catalyseur principal : résultats T3 le 22/10. Central : confirmation des objectifs, cours autour du consensus bas (96 à 100 NOK des courtiers). Bas : déception sur les marges ou le carnet, retour vers la zone 85 à 89 NOK. Haut : nouvelle hausse des objectifs et cassure de 101 NOK.",
-    "unite": "NOK"
+    "unite": "NOK",
+    "bas": 85,
+    "central": 97,
+    "haut": 108,
+    "hypotheses": "Catalyseur : résultats du T4 2026 le 11/02/2027, avec la confirmation des objectifs 2027. Central : objectif 2026 atteint et objectif 2027 confirmé, cours vers 97 NOK, soit environ 20 fois le BPA 2027 de 0,45 € (4,84 NOK). Bas : trésorerie encore absorbée par les stocks ou commandes défense irrégulières, retour vers le plus bas d'octobre (85 NOK, PER 2027 de 17,5). Haut : carnet de commandes record et relèvement de l'objectif 2027, vers 108 NOK (PER 2027 de 22)."
    },
    {
+    "horizon": "12 mois",
+    "unite": "NOK",
     "bas": 75,
     "central": 108,
     "haut": 130,
-    "horizon": "12 mois",
-    "hypotheses": "Objectifs des courtiers relevés entre 96 et 130 NOK, moyenne proche de 105 à 110 NOK. Central : BPA 2027 d'environ 0,46 € valorisé autour de 21 à 22 fois. Bas : ralentissement des commandes défense et PER qui retombe vers 16. Haut : croissance au-dessus du consensus et retour vers le haut annuel puis au-delà (objectif Norne 130 NOK).",
-    "unite": "NOK"
+    "hypotheses": "Fin 2027, le marché regardera le BPA 2028 (euro à 10,75 NOK). Central : BPA 2028 d'environ 0,53 € (5,70 NOK) valorisé 19 fois = environ 108 NOK. Bas : ralentissement des commandes défense, BPA 2028 bloqué vers 0,45 € (4,84 NOK) et PER de 15 = environ 75 NOK. Haut : 1,5 Md€ de CA dès 2028, BPA 2028 vers 0,58 € (6,24 NOK) et PER de 21 = environ 130 NOK."
    },
    {
-    "bas": -3,
-    "central": 8,
-    "haut": 18,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +12 %/an + dividende 1,5 % - baisse du PER de 24 vers 18 (environ -5,5 %/an) = environ 8 %/an. Bas : BPA +5 %/an, PER vers 14 (environ -10 %/an), dividende 1,5 % = environ -3 %/an. Haut : BPA +18 %/an, PER stable vers 22, dividende 1,5 % = environ 18 %/an.",
-    "unite": "%/an"
+    "unite": "%/an",
+    "bas": -5,
+    "central": 8,
+    "haut": 17,
+    "hypotheses": "Point de départ : PER 2026 d'environ 23, dividende d'environ 1,5 %. Central : BPA +13 %/an, PER qui revient vers 17 (environ -6 %/an), dividende 1,5 % = environ 8 %/an. Bas : BPA +5 %/an, PER vers 13 (environ -11 %/an), dividende 1,5 % = environ -5 %/an. Haut : BPA +18 %/an, PER vers 21 (environ -2 %/an), dividende 1,5 % = environ 17 %/an."
    },
    {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
     "bas": 2,
     "central": 8,
     "haut": 13,
-    "horizon": "10-15 ans",
-    "hypotheses": "Sur très long terme, la croissance devrait revenir vers celle du marché EMS (6 à 10 %/an) et le PER vers 15 à 18. Central : BPA +8 %, dividende 2 %, léger effet négatif du PER = environ 8 %/an. Bas : fin du cycle défense, BPA +3 %. Haut : Kitron devient un acteur européen majeur, BPA +11 %.",
-    "unite": "%/an"
+    "hypotheses": "Sur très long terme, la croissance devrait revenir vers celle du marché de la sous-traitance électronique (6 à 10 %/an) et le PER vers 15 à 18. Central : BPA +8 %/an, dividende 2 %, léger effet négatif du PER (environ -2 %/an) = environ 8 %/an. Bas : fin du cycle défense, BPA +3 %/an, PER en baisse = environ 2 %/an. Haut : Kitron devient un acteur européen majeur, BPA +11 %/an, dividende 2 %, PER stable = environ 13 %/an."
    }
   ],
   "sources": [
+   "https://via.ritzau.dk/pressemeddelelse/15335942/kitron-asa?publisherId=90446",
+   "https://www.inderes.dk/releases/kit-financial-calendar-5",
+   "https://evertiq.com/news/2026-12-08-kitron-targets-up-to-135-billion-in-revenue-in-2027",
+   "https://www.placera.se/telegram/kitron-kitron-siktar-pa-fortsatt-stark-tillvaxt-2027-kan-na-miljardmal-redan-2028-20261208",
+   "https://easyfrancenow.com/facts/fx-nok-per-eur",
    "https://www.inderes.dk/en/releases/kit-financial-calendar-5",
    "https://iconnect007.com/article/152760/kitron-expands-group-management/152757/aep",
    "https://globenewswire.com/news-release/2026/12/08/3416916/0/en/kitron-targeting-continued-strong-growth.html",
-   "https://via.ritzau.dk/pressemeddelelse/15335942/kitron-asa?publisherId=90446",
    "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
    "https://e24.no/boers-og-finans/i/GrA2Wx/komplett-og-yara-faller-kraftig-paa-oslo-boers-etter-tallslipp",
    "https://www.globenewswire.com/news-release/2026/10/22/3386014/0/en/kitron-strong-and-broad-based-growth.html",
@@ -111,29 +115,30 @@
    "https://www.zonebourse.com/actualite-bourse/kitron-rehausse-ses-ambitions-de-croissance-apres-un-essor-accelere-du-secteur-de-la-defense-ce7d51d3dd81f024"
   ],
   "tech": {
-   "bas52": 70.85,
-   "cours": 95.3,
-   "coursLe": "2026-12-23",
+   "bas52": 72.7,
+   "cours": 98.25,
+   "coursLe": "2026-12-29",
    "haut52": 114.3,
-   "lecture": "Cours de 95,30 au-dessus de sa moyenne 50 jours (90,74) et en dessous de sa moyenne 200 jours (96,93). RSI 58,2 : élan neutre. Il se situe à 56 % de sa fourchette sur un an (de 70,85 à 114,30), performance sur 12 mois de 34,5 %. Clôture du 23/12/2026.",
+   "lecture": "Cours de 98,25 au-dessus de sa moyenne 50 jours (90,67) et au-dessus de sa moyenne 200 jours (96,93). RSI 63,6 : élan neutre. Il se situe à 61 % de sa fourchette sur un an (de 72,70 à 114,30), performance sur 12 mois de 34,3 %. Clôture du 29/12/2026.",
    "mm200": 96.93,
-   "mm50": 90.74,
+   "mm50": 90.67,
    "resistance": 101.2,
-   "rsi14": 58.2,
+   "rsi14": 63.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 89.3,
    "tendance": "neutre"
   },
-  "verdict": "Kitron profite à plein du réarmement européen : chiffre d'affaires en hausse de 72 % au deuxième trimestre, carnet de commandes record et objectifs 2026 relevés deux fois. Le dossier est solide mais déjà bien valorisé (PER 2026 proche de 24), donc le rendement futur dépendra surtout de la capacité à tenir la croissance après 2026.",
+  "verdict": "Kitron prolonge sa forte croissance : l'objectif 2026 est confirmé et la société vise 1 250 à 1 350 M€ de chiffre d'affaires en 2027, soit environ +18 %, avec une marge d'EBIT au-dessus de 9 %. La défense, qui a plus que doublé en 2026, reste le moteur principal et rend le groupe plus dépendant de ce secteur. Au cours actuel, le titre vaut environ 19 à 20 fois les bénéfices attendus en 2027, au-dessus de la zone d'intérêt.",
   "zones": {
    "catalyseurs": [
-    "22/10/2026 : résultats du T3 2026",
-    "11/02/2027 : résultats annuels 2026 et objectifs 2027",
+    "11/02/2027 : résultats du T4 2026 et point sur l'objectif 2027",
+    "19/03/2027 : rapport annuel 2026",
+    "22/04/2027 : résultats du T1 2027 et assemblée générale",
     "Décisions budgétaires défense en Europe (OTAN, budgets nationaux 2027)"
    ],
-   "interet": "Zone de 80 à 89 NOK : elle correspond au plus bas du mois (89,3), à la moyenne 200 jours (environ 88) et ramènerait le PER 2027 vers 17 à 18, plus proche de la moyenne historique.",
-   "invalidation": "Clôture durable sous 80 NOK, ou un nouvel abaissement des objectifs combiné à un carnet de commandes en baisse : la thèse d'une croissance défense durable serait alors remise en cause.",
+   "interet": "80 à 89 NOK : plus bas d'octobre (85,45 NOK) et un PER 2027 ramené vers 17 à 18 (BPA 0,45 € à 10,75 NOK l'euro), plus bas que la moyenne historique d'environ 22.",
+   "invalidation": "Clôture durable sous 80 NOK, ou un abaissement de l'objectif 2027 combiné à un carnet de commandes en baisse : la thèse d'une croissance défense durable serait alors remise en cause.",
    "sortie": [
     "Marge EBIT qui repasse sous 8 % pendant deux trimestres de suite",
     "Carnet de commandes en baisse deux trimestres de suite",
@@ -161,14 +166,19 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-10-28",
-  "aReviser": true,
-  "aReviserPour": "journée investisseurs et objectifs 2027 du 08/12",
-  "aReviserDepuis": "2026-12-17"
+  "revueLe": "2026-12-29",
+  "aVerifier": [
+   "Aucun exercice clos depuis la dernière revue : lignes de chiffres annuels inchangées.",
+   "BPA consensus 2027 (0,46 €) et 2028 (0,55 €) : une seule source (Zonebourse), non remis à jour après le 08/12.",
+   "Objectifs de cours des courtiers après la journée investisseurs : non recoupés par deux sources.",
+   "Taux de change de 10,75 NOK pour un euro (référence BCE du 04/12/2026 via un site tiers) utilisé pour les conversions.",
+   "Nombre d'actions (environ 199 millions, déduit du bénéfice et du BPA 2025) et dette nette au 30/09/2026 non vérifiés.",
+   "Investissements et politique de dividende présentés le 08/12 : contenu de la présentation non lu."
+  ]
  },
  "capi": "1,98 Md€",
- "cours": 95.3,
- "coursLe": "2026-12-23",
+ "cours": 98.25,
+ "coursLe": "2026-12-29",
  "devise": "NOK",
  "faits": [
   {
@@ -189,14 +199,6 @@
   }
  ],
  "histo": [
-  [
-   "10/12",
-   66.0
-  ],
-  [
-   "11/12",
-   68.25
-  ],
   [
    "12/12",
    68.0
@@ -1228,6 +1230,14 @@
   [
    "23/12",
    95.3
+  ],
+  [
+   "28/12",
+   96.6
+  ],
+  [
+   "29/12",
+   98.25
   ]
  ],
  "nom": "Kitron",
@@ -1236,12 +1246,12 @@
  "per26": 23.8,
  "per27": 19.7,
  "perf": {
-  "m1": 11.1,
-  "m3": -2.7,
-  "m12": 34.5
+  "m1": 15.6,
+  "m3": 0.7,
+  "m12": 34.3
  },
  "pub": "2027-02-11",
- "pubLabel": "Résultats du T4 2026",
+ "pubLabel": "Résultats du T4 2026 (exercice 2026)",
  "risque": "Valorisation déjà élevée, guidance 2026 non confirmée.",
  "secteur": "Sous-traitance électronique",
  "societe": {
@@ -1428,7 +1438,7 @@
    "https://www.marketscreener.com/quote/stock/KITRON-ASA-1413186/company/"
   ],
   "suivi": {
-   "bilan": "Les 3 conditions tiennent, avec un objectif 2026 relevé deux fois ; le point le plus fragile est la dépendance croissante à la défense (la moitié des ventes) et à quelques gros clients, dont Kitron ne publie pas le poids.",
+   "bilan": "La thèse tient : objectif 2026 confirmé et croissance d'environ 18 % visée en 2027 ; la marge visée reste un peu au-dessus de 9 % et la dépendance à la défense augmente.",
    "croire": [
     {
      "c": "Que le réarmement européen dure plusieurs années et que Kitron reste un fournisseur clé des industriels de la défense.",
@@ -1483,10 +1493,10 @@
     }
    ]
   },
-  "verifieLe": "2026-09-29"
+  "verifieLe": "2026-12-29"
  },
  "src": "https://www.globenewswire.com/news-release/2026/09/15/3361639/0/en/kitron-asa-initiation-of-share-buyback-program.html",
- "statut": "surveiller",
+ "statut": "intacte",
  "these": "Exposition à la défense européenne.",
  "ticker": "KIT",
  "yahoo": "KIT.OL",

@@ -1,6 +1,6 @@
 {
  "analyse": {
-  "aVerifier": "Moyenne 200 jours non lue. RSI divergent selon les sources (39,4 chez Boursorama le 25/09, 54,6 chez Zonebourse le 23/09). Objectif moyen des analystes : 74,62 € chez Boursorama (18/08), un autre site cite 83,60 € et un objectif Bernstein a 97 € non verifies. ROE calcule (P/B / PER) et non publie. Couverture des interets, F-score de Piotroski et multiples des concurrents non trouves.",
+  "aVerifier": "Moyenne 200 jours non lue. RSI divergent selon les sources (39,4 chez Boursorama le 25/09, 54,6 chez Zonebourse le 23/09). Objectif moyen des analystes : 74,62 € chez Boursorama (18/08), un autre site cite 83,60 € et un objectif Bernstein à 97 € non vérifiés. ROE calculé (P/B / PER) et non publié. Couverture des intérêts, F-score de Piotroski et multiples des concurrents non trouvés.",
   "actu": [
    {
     "d": "12/11",
@@ -32,25 +32,25 @@
    }
   ],
   "cadres": [
-   "Buffett / Fisher (qualite, rentabilite, marges)",
+   "Buffett / Fisher (qualité, rentabilité, marges)",
    "Lynch (croissance, PEG)",
-   "Graham (solidite du bilan)",
+   "Graham (solidité du bilan)",
    "Greenblatt (formule magique)",
-   "Theorie de Dow",
+   "Théorie de Dow",
    "Weinstein (stades)",
-   "Minervini (partiel, MM200 manquante ou datee)"
+   "Minervini (partiel, MM200 manquante ou datée)"
   ],
   "conviction": "moyenne",
   "fonda": {
-   "bilan": "Dette nette estimee a 287 M€ fin 2025 pour un EBITDA de 187 M€, soit environ 1,5 fois l'EBITDA, et 1,15 fois attendu fin 2026 (238 M€ pour 207 M€ d'EBITDA, Zonebourse). Endettement modere. Couverture des interets non trouvee dans les sources lues. Point de vigilance : le dividende (3,70 € par action) est superieur au BPA 2026 attendu (3,04 €), il est donc en partie finance par la dette ou la tresorerie.",
-   "croissance": "Ventes en baisse en 2025 (839,6 M€ contre 932,8 M€ en 2024) puis reprise attendue : 868,6 M€ en 2026, 952,7 M€ en 2027, 1 042 M€ en 2028 (consensus Zonebourse). BPA : 2,78 € en 2025, 3,04 € en 2026, 3,96 € en 2027, 4,75 € en 2028, soit environ +25 % par an entre 2026 et 2028. Au premier semestre 2026, ventes +2 % et benefice net -14 %. Objectif de ventes du second semestre : 445 a 455 M€.",
-   "greenblatt": "Rendement beneficiaire d'environ 5,3 % (EBIT 2026 de 157 M€ sur une valeur d'entreprise d'environ 2,9 Md€) pour une rentabilite des capitaux d'environ 28 % : tres bonne qualite, prix moyen.",
-   "justif": "Entreprise de grande qualite (rentabilite des fonds propres proche de 28 %) mais en bas de cycle automobile, avec un leger endettement et une valorisation qui n'est pas bon marche sur 2026.",
+   "bilan": "Dette nette estimée à 287 M€ fin 2025 pour un EBITDA de 187 M€, soit environ 1,5 fois l'EBITDA, et 1,15 fois attendu fin 2026 (238 M€ pour 207 M€ d'EBITDA, Zonebourse). Endettement modéré. Couverture des intérêts non trouvée dans les sources lues. Point de vigilance : le dividende (3,70 € par action) est supérieur au BPA 2026 attendu (3,04 €), il est donc en partie financé par la dette ou la trésorerie.",
+   "croissance": "Ventes en baisse en 2025 (839,6 M€ contre 932,8 M€ en 2024) puis reprise attendue : 868,6 M€ en 2026, 952,7 M€ en 2027, 1 042 M€ en 2028 (consensus Zonebourse). BPA : 2,78 € en 2025, 3,04 € en 2026, 3,96 € en 2027, 4,75 € en 2028, soit environ +25 % par an entre 2026 et 2028. Au premier semestre 2026, ventes +2 % et bénéfice net -14 %. Objectif de ventes du second semestre : 445 à 455 M€.",
+   "greenblatt": "Rendement bénéficiaire d'environ 5,3 % (EBIT 2026 de 157 M€ sur une valeur d'entreprise d'environ 2,9 Md€) pour une rentabilité des capitaux d'environ 28 % : très bonne qualité, prix moyen.",
+   "justif": "Entreprise de grande qualité (rentabilité des fonds propres proche de 28 %) mais en bas de cycle automobile, avec un léger endettement et une valorisation qui n'est pas bon marché sur 2026.",
    "peg": 0.88,
    "piotroski": null,
-   "qualite": "Rentabilite des capitaux propres estimee a environ 28 % (calcul : P/B 2026 de 6,14 divise par PER 2026 de 22, donnees Zonebourse). Marge brute de 40,5 % et marge operationnelle de 17,8 % au T2 2026, contre 23,6 % en 2024 et 16 % en 2025 : la marge est elevee mais varie avec le cycle automobile. Position forte de niche (capteurs de position, de courant, pilotes de moteurs), 89 % des ventes dans l'automobile ; la robotique est un relais de croissance naissant.",
+   "qualite": "Rentabilité des capitaux propres estimée à environ 28 % (calcul : P/B 2026 de 6,14 divisé par PER 2026 de 22, données Zonebourse). Marge brute de 40,5 % et marge opérationnelle de 17,8 % au T2 2026, contre 23,6 % en 2024 et 16 % en 2025 : la marge est élevée mais varie avec le cycle automobile. Position forte de niche (capteurs de position, de courant, pilotes de moteurs), 89 % des ventes dans l'automobile ; la robotique est un relais de croissance naissant.",
    "score": 6,
-   "valo": "PER 22 en 2026 et 16,9 en 2027 ; VE/EBITDA 14,2 puis 11,7 ; rendement du flux de tresorerie libre attendu a 7,3 % en 2026 ; rendement du dividende 5,5 %. Moyenne 2021-2025 : PER d'environ 20 et VE/EBITDA d'environ 13,8. L'action est donc un peu plus chere que sa moyenne sur 2026 mais moins chere sur 2027 si le rebond du benefice se confirme. Comparaison chiffree avec les concurrents (Infineon, STMicro, NXP) non verifiee."
+   "valo": "PER 22 en 2026 et 16,9 en 2027 ; VE/EBITDA 14,2 puis 11,7 ; rendement du flux de trésorerie libre attendu à 7,3 % en 2026 ; rendement du dividende 5,5 %. Moyenne 2021-2025 : PER d'environ 20 et VE/EBITDA d'environ 13,8. L'action est donc un peu plus chère que sa moyenne sur 2026 mais moins chère sur 2027 si le rebond du bénéfice se confirme. Comparaison chiffrée avec les concurrents (Infineon, STMicro, NXP) non vérifiée."
   },
   "majLe": "2026-10-29",
   "revisions": "Non trouvé ce soir.",
@@ -60,7 +60,7 @@
     "central": 67,
     "haut": 75,
     "horizon": "2 mois",
-    "hypotheses": "Le detachement de l'acompte de 1,30 € le 13/10 baisse mecaniquement le cours. Le chiffre du T3 le 28/10 (objectif 220 a 225 M€) decide de la sortie de la zone 62,80 a 70,80 € ; le haut correspond a l'objectif moyen des analystes (74,62 €).",
+    "hypotheses": "Le détachement de l'acompte de 1,30 € le 13/10 baisse mécaniquement le cours. Le chiffre du T3 le 28/10 (objectif 220 à 225 M€) décide de la sortie de la zone 62,80 à 70,80 € ; le haut correspond à l'objectif moyen des analystes (74,62 €).",
     "unite": "€"
    },
    {
@@ -68,7 +68,7 @@
     "central": 75,
     "haut": 90,
     "horizon": "12 mois",
-    "hypotheses": "BPA 2027 attendu de 3,96 € multiplie par un PER de 13 (bas, reprise automobile ratee), 19 (central, proche de la moyenne historique) ou 22,5 (haut, robotique et marges retrouvees vers 20 %).",
+    "hypotheses": "BPA 2027 attendu de 3,96 € multiplié par un PER de 13 (bas, reprise automobile ratée), 19 (central, proche de la moyenne historique) ou 22,5 (haut, robotique et marges retrouvées vers 20 %).",
     "unite": "€"
    },
    {
@@ -76,7 +76,7 @@
     "central": 6,
     "haut": 15,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +8 %/an, dividende 4,5 %, PER qui revient de 22 a 16 (environ -6 %/an), soit environ 6 %/an. Bas : BPA +3 %, dividende 4 %, PER vers 13 (-10 %/an). Haut : BPA +12 %, dividende 5 %, PER stable vers 20 (-2 %/an).",
+    "hypotheses": "Central : BPA +8 %/an, dividende 4,5 %, PER qui revient de 22 à 16 (environ -6 %/an), soit environ 6 %/an. Bas : BPA +3 %, dividende 4 %, PER vers 13 (-10 %/an). Haut : BPA +12 %, dividende 5 %, PER stable vers 20 (-2 %/an).",
     "unite": "%/an"
    },
    {
@@ -84,7 +84,7 @@
     "central": 8,
     "haut": 12.5,
     "horizon": "10-15 ans",
-    "hypotheses": "Sur 12 ans l'effet du PER est dilue. Central : BPA +6 %/an, dividende 4 %, PER de 22 a 17 (-2 %/an). Bas : BPA +2 %, dividende 3,5 %, PER vers 13 (-4 %/an). Haut : BPA +9 %, dividende 4,5 %, PER vers 20 (-1 %/an).",
+    "hypotheses": "Sur 12 ans l'effet du PER est dilué. Central : BPA +6 %/an, dividende 4 %, PER de 22 à 17 (-2 %/an). Bas : BPA +2 %, dividende 3,5 %, PER vers 13 (-4 %/an). Haut : BPA +9 %, dividende 4,5 %, PER vers 20 (-1 %/an).",
     "unite": "%/an"
    }
   ],
@@ -112,33 +112,33 @@
   ],
   "tech": {
    "bas52": 50.5,
-   "cours": 57.1,
-   "coursLe": "2026-12-24",
+   "cours": 57.2,
+   "coursLe": "2026-12-29",
    "haut52": 85.8,
-   "lecture": "Cours de 57,10 au-dessus de sa moyenne 50 jours (55,84) et en dessous de sa moyenne 200 jours (66,26). RSI 54,6 : élan neutre. Il se situe à 19 % de sa fourchette sur un an (de 50,50 à 85,80), performance sur 12 mois de -2,8 %. Clôture du 24/12/2026.",
-   "mm200": 66.26,
-   "mm50": 55.84,
+   "lecture": "Cours de 57,20 au-dessus de sa moyenne 50 jours (55,82) et en dessous de sa moyenne 200 jours (66,31). RSI 55,0 : élan neutre. Il se situe à 19 % de sa fourchette sur un an (de 50,50 à 85,80), performance sur 12 mois de -7,7 %. Clôture du 29/12/2026.",
+   "mm200": 66.31,
+   "mm50": 55.82,
    "resistance": 70.8,
-   "rsi14": 54.6,
+   "rsi14": 55.0,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 62.8,
    "tendance": "neutre"
   },
-  "verdict": "Melexis est un specialiste tres rentable des capteurs et puces pour l'automobile qui sort d'un creux de cycle : les marges remontent (17,8 % de marge operationnelle au T2) et le consensus attend un fort rebond du benefice en 2027. Le prix actuel (PER 2026 de 22) integre deja une partie de ce rebond, le graphique reste fragile sous ses moyennes, et le dividende eleve depasse aujourd'hui le benefice, ce qui limite la marge d'erreur.",
+  "verdict": "Melexis est un spécialiste très rentable des capteurs et puces pour l'automobile qui sort d'un creux de cycle : les marges remontent (17,8 % de marge opérationnelle au T2) et le consensus attend un fort rebond du bénéfice en 2027. Le prix actuel (PER 2026 de 22) intègre déjà une partie de ce rebond, le graphique reste fragile sous ses moyennes, et le dividende élevé dépasse aujourd'hui le bénéfice, ce qui limite la marge d'erreur.",
   "zones": {
    "catalyseurs": [
-    "13/10/2026 : detachement de l'acompte sur dividende de 1,30 €",
-    "28/10/2026 : resultats du T3 2026 (objectif 220 a 225 M€)",
-    "03/02/2027 : resultats annuels 2026 et objectifs 2027"
+    "13/10/2026 : détachement de l'acompte sur dividende de 1,30 €",
+    "28/10/2026 : résultats du T3 2026 (objectif 220 à 225 M€)",
+    "03/02/2027 : résultats annuels 2026 et objectifs 2027"
    ],
-   "interet": "Entre 55 et 60 €, soit un PER 2027 d'environ 14 a 15, au niveau des multiples bas de 2024, et au dessus du plus bas annuel de 48,60 €.",
-   "invalidation": "Cloture sous 48,60 € (plus bas sur 52 semaines) ou baisse de l'objectif de ventes du second semestre sous 445 M€ avec une marge operationnelle qui repasse sous 15 %.",
+   "interet": "Entre 55 et 60 €, soit un PER 2027 d'environ 14 à 15, au niveau des multiples bas de 2024, et au dessus du plus bas annuel de 48,60 €.",
+   "invalidation": "Clôture sous 48,60 € (plus bas sur 52 semaines) ou baisse de l'objectif de ventes du second semestre sous 445 M€ avec une marge opérationnelle qui repasse sous 15 %.",
    "sortie": [
-    "Objectifs de ventes abaisses deux trimestres de suite",
-    "Marge operationnelle sous 15 % pendant deux trimestres",
-    "PER 2027 au dessus de 25 sans acceleration de la croissance",
-    "Baisse du dividende non expliquee par un investissement de croissance"
+    "Objectifs de ventes abaissés deux trimestres de suite",
+    "Marge opérationnelle sous 15 % pendant deux trimestres",
+    "PER 2027 au dessus de 25 sans accélération de la croissance",
+    "Baisse du dividende non expliquée par un investissement de croissance"
    ]
   },
   "expoGeo": [
@@ -159,8 +159,8 @@
   "revueLe": "2026-10-29"
  },
  "capi": "2,7 Md€",
- "cours": 57.1,
- "coursLe": "2026-12-24",
+ "cours": 57.2,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "faits": [
   {
@@ -181,14 +181,6 @@
   }
  ],
  "histo": [
-  [
-   "18/12",
-   55.9
-  ],
-  [
-   "19/12",
-   56.85
-  ],
   [
    "22/12",
    56.4
@@ -1220,6 +1212,14 @@
   [
    "24/12",
    57.1
+  ],
+  [
+   "28/12",
+   57.05
+  ],
+  [
+   "29/12",
+   57.2
   ]
  ],
  "nom": "Melexis",
@@ -1228,9 +1228,9 @@
  "per26": 22,
  "per27": 16.9,
  "perf": {
-  "m1": 10.7,
-  "m3": -14.8,
-  "m12": -2.8
+  "m1": 2.7,
+  "m3": -17.2,
+  "m12": -7.7
  },
  "pub": "2027-02-03",
  "pubLabel": "Résultats annuels 2026 (7 h)",

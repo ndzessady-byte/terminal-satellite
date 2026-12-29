@@ -3,8 +3,8 @@
  "nom": "Theon International",
  "pays": "CY",
  "secteur": "Défense (vision nocturne et optronique)",
- "cours": 44.58,
- "coursLe": "2026-12-28",
+ "cours": 44.68,
+ "coursLe": "2026-12-29",
  "devise": "€",
  "capi": "environ 2,3 Md€",
  "per26": 19.5,
@@ -30,17 +30,13 @@
    "t": "Point d'activité : CA 9 mois 382,8 M€ (+37,1 %), marge EBIT ajustée du T3 26,2 %, commandes 285,2 M€ (ratio commandes sur ventes de 0,74), carnet 1 377 M€, dette 1,6 fois l'EBITDA. Prévision 2026 (environ 600 M€) confirmée ; croissance organique à moyen terme relevée à plus de 20 % par an."
   }
  ],
- "pub": "2026-11-09",
- "pubLabel": "Point d'activité du T3 2026 (après la clôture)",
+ "pub": null,
+ "pubLabel": "Offre de Safran à 47 € : prochaine étape, la consultation des représentants du personnel puis la signature du contrat de cession du bloc de 70,1 % (sans date annoncée) ; autorisations de concurrence et d'investissement étranger ensuite ; rachat du bloc attendu au S2 2027, puis offre obligatoire au même prix après accord de l'AFM néerlandaise",
  "src": "https://www.globenewswire.com/news-release/2026/09/07/3357256/0/en/publication-of-h1-2026-report.html",
  "notes": "Accord de Safran du 03/12/2026 à 47 € par action. Analyse remise en mode OPA le 17/12.",
  "yahoo": "THEON.AS",
  "compte": "PEA",
  "histo": [
-  [
-   "19/12",
-   27.4
-  ],
   [
    "22/12",
    27.9
@@ -1076,12 +1072,16 @@
   [
    "28/12",
    44.58
+  ],
+  [
+   "29/12",
+   44.68
   ]
  ],
  "perf": {
-  "m1": 62.8,
-  "m3": 53.7,
-  "m12": 58.4
+  "m1": 56.2,
+  "m3": 55.4,
+  "m12": 56.2
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT 2026 attendu / valeur d'entreprise) d'environ 6,2 % et rendement du capital élevé hors participations (peu d'investissements industriels) : profil correct mais pas exceptionnel sur la formule magique, car la valeur d'entreprise intègre désormais une dette et des participations financières."
   },
   "tech": {
-   "cours": 44.58,
-   "coursLe": "2026-12-28",
-   "mm50": 33.95,
-   "mm200": 32.6,
-   "rsi14": 80.8,
-   "haut52": 44.6,
+   "cours": 44.68,
+   "coursLe": "2026-12-29",
+   "mm50": 34.27,
+   "mm200": 32.65,
+   "rsi14": 81.0,
+   "haut52": 44.68,
    "bas52": 24.9,
    "support": 27.25,
    "resistance": 31.8,
    "tendance": "haussiere",
    "stade": 2,
-   "lecture": "Cours de 44,58 au-dessus de sa moyenne 50 jours (33,95) et au-dessus de sa moyenne 200 jours (32,60). RSI 80,8 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 24,90 à 44,60), performance sur 12 mois de 58,4 %. Clôture du 28/12/2026.",
+   "lecture": "Cours de 44,68 au-dessus de sa moyenne 50 jours (34,27) et au-dessus de sa moyenne 200 jours (32,65). RSI 81,0 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 24,90 à 44,68), performance sur 12 mois de 56,2 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1185,6 +1185,8 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03",
+   "https://theon.com/en/news/2026/safran-to-acquire-701-stake-in-theon-with-intention-to-acquire-full-ownership",
    "https://www.ideal-investisseur.fr/en/stock-news/theon-internat/CY0200751713?page=1",
    "https://business-news-today.com/theon-raises-growth-ambitions-to-20-as-e1-38bn-defence-backlog-faces-scrutiny/",
    "https://www.ariva.de/news/theon-completes-hgh-acquisition-12228189",

@@ -9,7 +9,7 @@
  "capi": "environ 112 Md¥ (environ 630 M€)",
  "per26": 17.0,
  "per27": 16.0,
- "statut": "intacte",
+ "statut": "surveiller",
  "these": "Leader mondial du casque moto haut de gamme (environ 60 % du marché premium selon la société), fabriqué uniquement au Japon, sans dette et avec environ 20 Md¥ de trésorerie, ROE autour de 20 %. Sur 9 mois, le résultat opérationnel atteint déjà 88 % de l'objectif annuel, qui paraît prudent ; reprise des volumes après deux années de baisse.",
  "risque": "Petite capitalisation peu liquide, dépendante de la moto haut de gamme et de la conjoncture européenne ; production 100 % japonaise, donc sensible au yen et aux droits de douane américains.",
  "faits": [
@@ -31,7 +31,7 @@
   }
  ],
  "pub": null,
- "pubLabel": "Résultats annuels de l'exercice clos le 30/09/2026 (date non publiée ; le 07/11 l'an dernier, donc possible dès cette semaine)",
+ "pubLabel": "Résultats du premier trimestre de l'exercice 2027 (fin janvier 2027, date non confirmée)",
  "src": "https://finance.matsui.co.jp/stock/7839/settlement/index",
  "notes": "Exercice clos fin septembre. Pas de division d'actions récente. PER 16,5 (exercice clos en septembre 2026) et 15,5 (septembre 2027) selon MarketScreener au cours du 01/09 (2 093 ¥), recalculés à 17,0 et 16,0 au cours de 2 161 ¥ ; PER de 18,5 sur la prévision de la société (BPA 116,67 ¥), jugée prudente. Cours, moyennes mobiles et RSI issus du flux de cours (clôture du 01/10/2026).",
  "yahoo": "7839.T",
@@ -1085,19 +1085,19 @@
  },
  "analyse": {
   "majLe": "2026-10-28",
-  "verdict": "SHOEI est une petite entreprise de très grande qualité : marque de référence du casque moto premium, marge opérationnelle proche de 28 à 30 %, aucune dette et une trésorerie qui représente environ 18 % de sa capitalisation. Après deux années de baisse des volumes, l'exercice qui vient de se terminer s'annonce meilleur que la prévision officielle, en partie grâce au yen faible. À environ 17 fois les bénéfices, le prix est raisonnable, mais le titre est déjà au plus haut sur un an et les résultats de novembre devront confirmer la reprise.",
+  "verdict": "SHOEI a battu nettement sa propre prévision sur l'exercice clos en septembre 2026 : résultat opérationnel en hausse de 11,7 %, marge de 28,6 % et ROE de 21,6 %, avec un dividende relevé à 70 ¥. Pour 2027, la société prévoit pourtant un bénéfice en baisse d'environ 5 %, à cause d'un yen supposé plus fort, de la fin d'un remboursement de droits de douane et de plus de R&D, alors qu'elle vise 8,4 % de volumes en plus. À environ 17,5 fois la prévision prudente, le prix est raisonnable pour cette qualité, mais le premier trimestre devra montrer que les volumes suivent.",
   "conviction": "moyenne",
   "revisions": "En hausse : le consensus IFIS attend un résultat ordinaire de 9,6 Md¥ (+7,9 %) contre 8,38 Md¥ (-5,8 %) dans la prévision de la société, non relevée au 31/07. Consensus MarketScreener (3 analystes) : bénéfice net de 6,62 Md¥ pour l'exercice clos en septembre 2026 et 7,0 Md¥ pour le suivant, objectif moyen 2 250 ¥ (environ +4 % au cours actuel). Un courtier japonais a relevé son objectif à 2 400 ¥ (IFIS).",
   "fonda": {
    "score": 8,
-   "justif": "Qualité élevée (marque dominante, marges, absence de dette, ROE autour de 20 %) et valorisation raisonnable ; la note est limitée par la taille, la faible liquidité et la sensibilité au yen.",
-   "qualite": "Marge opérationnelle de 29,2 % (septembre 2023), 28,9 % (2024), 27,5 % (2025) puis 30,1 % sur 9 mois de l'exercice 2026. ROE calculé d'environ 20 % en 2025 (6,3 Md¥ de bénéfice pour environ 31 Md¥ de fonds propres moyens), objectif de la société : ROE autour de 20 %. Avantage concurrentiel (Buffett) : marque premium, environ 60 % du marché mondial du casque haut de gamme selon la société, production artisanale au Japon difficile à copier ; pouvoir de prix démontré (hausses de prix qui ont compensé en partie la baisse des volumes en 2025).",
-   "croissance": "CA : 33,6 Md¥ (septembre 2023), 35,8 Md¥ (2024), 32,4 Md¥ (2025), 34,3 Md¥ attendus par le consensus pour 2026. Bénéfice net : 7,07, 7,38 puis 6,32 Md¥. Volumes : 788 000 casques (2023), 721 000 (2024), 636 000 (2025), 661 000 prévus. Consensus : bénéfice net 6,62 Md¥ (2026) puis 7,0 Md¥ (2027), soit environ +6 %/an. Au sens de Lynch : une valeur régulière avec un cycle.",
-   "bilan": "Aucune dette financière et 19,9 Md¥ de trésorerie fin septembre 2025 (15,4 Md¥ un an plus tôt), ratio de fonds propres de 85,1 %. Trésorerie nette attendue de 21,9 Md¥ fin septembre 2026 selon MarketScreener. Bilan excellent au sens de Graham.",
-   "valo": "PER d'environ 17 (2026) et 16 (2027) recalculés sur le consensus MarketScreener ; VE/CA d'environ 2,5 ; rendement du dividende d'environ 2,8 % (60 ¥). Hors trésorerie, la valeur d'entreprise (environ 90 Md¥) représente environ 11 fois le résultat opérationnel attendu. Moyenne historique de PER non vérifiée.",
+   "justif": "Exercice 2026 au-dessus de l'objectif de la société (résultat opérationnel +11,7 % au lieu d'une baisse prévue), marge de 28,6 %, ROE de 21,6 % et aucune dette. La note reste limitée par la taille, la faible liquidité, la sensibilité au yen et une prévision 2027 en baisse.",
+   "qualite": "Marge opérationnelle de 29,2 % (septembre 2023), 28,9 % (2024), 27,5 % (2025) puis 28,6 % (2026), et 25,6 % dans la prévision 2027 de la société. ROE de 21,6 % en 2026 selon la société (objectif autour de 20 %). Avantage concurrentiel (Buffett) : marque premium, environ 60 % du marché mondial du casque haut de gamme selon la société, production au Japon difficile à copier ; pouvoir de prix démontré (hausse des prix au Japon depuis le 01/10/2026, meilleurs prix unitaires cités parmi les moteurs de l'exercice).",
+   "croissance": "CA : 33,6 Md¥ (septembre 2023), 35,8 Md¥ (2024), 32,4 Md¥ (2025), 34,8 Md¥ (2026, +7,6 %). Bénéfice net : 7,07, 7,38, 6,32 puis 7,22 Md¥ (+14,3 %). Volumes : +1,7 % en 2026 (Chine et Japon en hausse, Europe en baisse), 701 000 casques visés en 2027 (+8,4 %). Prévision 2027 de la société : CA 36,9 Md¥ (+6,0 %), bénéfice net 6,85 Md¥ (-5,2 %), BPA 132,82 ¥, avec 155 ¥ pour un dollar et 175 ¥ pour un euro. Au sens de Lynch : une valeur régulière avec un cycle.",
+   "bilan": "Aucune dette financière indiquée, trésorerie et équivalents de 17,98 Md¥ fin septembre 2026 (19,94 Md¥ un an plus tôt), la baisse venant surtout de placements à terme, des investissements et des rachats d'actions. Ratio de fonds propres de 84,2 %. Nombre d'actions émises ramené de 53,71 à 52,32 millions (annulation probable d'actions rachetées). Bilan excellent au sens de Graham.",
+   "valo": "Au cours de 2 324 ¥ : PER d'environ 17,5 sur la prévision de la société (BPA 132,82 ¥) et d'environ 16 sur le consensus MarketScreener (bénéfice net 7,38 Md¥, soit environ 144 ¥ par action, 2 analystes). Capitalisation d'environ 119 Md¥ (51,2 millions d'actions hors autocontrôle), dont environ 15 % en trésorerie. Rendement du dividende d'environ 2,8 % sur les 66 ¥ prévus. Moyenne historique de PER non vérifiée.",
    "peg": 2.8,
    "piotroski": null,
-   "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel 2025 de 8,9 Md¥ / valeur d'entreprise d'environ 90 Md¥) proche de 10 % et rendement du capital très élevé (environ 20 % de ROE avec beaucoup de trésorerie inutilisée) : profil favorable sur la formule magique."
+   "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel 2026 de 9,94 Md¥ / valeur d'entreprise d'environ 101 Md¥) proche de 10 % et ROE de 21,6 % malgré beaucoup de trésorerie inutilisée : profil favorable sur la formule magique."
   },
   "tech": {
    "cours": 2324.0,
@@ -1146,34 +1146,51 @@
   ],
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "JPY",
+    "bas": 2050,
+    "central": 2350,
+    "haut": 2550,
+    "hypotheses": "Le rendez-vous est le premier trimestre, attendu fin janvier 2027. Central : trimestre en ligne avec l'objectif semestriel (résultat opérationnel de 4,8 Md¥ au premier semestre), PER d'environ 17,7 sur le BPA prévu de 132,82 ¥ = environ 2 350 ¥. Bas : trimestre décevant ou yen qui remonte nettement, PER vers 15,4 sur 132,82 ¥ = environ 2 050 ¥, près du support de 2 040 ¥. Haut : volumes nettement en hausse et lancement réussi du X-Fifteen 02, PER vers 17,7 sur un BPA de 144 ¥ (consensus) = environ 2 550 ¥, au-dessus du plus haut sur un an (2 505 ¥)."
+   },
+   {
     "horizon": "12 mois",
     "unite": "JPY",
-    "bas": 1700,
-    "central": 2300,
-    "haut": 2600,
-    "hypotheses": "Central : BPA 2027 d'environ 135 ¥ (consensus de 7,0 Md¥) valorisé environ 17 fois. Bas : rechute de la demande en Europe et yen plus fort, PER vers 14 sur un BPA de 120 ¥, retour vers la moyenne 200 jours. Haut : résultats annuels nettement au-dessus de la prévision et prévision 2027 en hausse, PER vers 19."
+    "bas": 1750,
+    "central": 2400,
+    "haut": 2750,
+    "hypotheses": "Central : BPA 2027 d'environ 140 ¥ (entre les 132,82 ¥ de la société et les 144 ¥ du consensus) valorisé 17 fois = environ 2 400 ¥, plus 66 ¥ de dividende. Bas : rechute de la demande en Europe et yen plus fort, BPA vers 125 ¥ et PER vers 14 = environ 1 750 ¥. Haut : la société dépasse encore sa prévision comme en 2026, BPA vers 150 ¥ et PER vers 18,5 = environ 2 750 ¥."
    },
    {
     "horizon": "5 ans",
     "unite": "%/an",
-    "bas": 0,
+    "bas": -3,
     "central": 9,
-    "haut": 14,
-    "hypotheses": "Central : BPA +6 %/an (volumes +3 %, prix +3 %), dividende 3 %, PER stable vers 17 = environ 9 %/an. Bas : yen fort et demande de motos premium en recul, BPA stable, PER vers 13 (environ -5 %/an), dividende 3 % = environ 0 %/an (sans compter la trésorerie). Haut : nouveaux records de volumes (au-delà de 790 000 casques), BPA +9 %/an, PER stable, dividende 3 %, plus rachats d'actions = environ 14 %/an."
+    "haut": 13,
+    "hypotheses": "Central : BPA +6 %/an (volumes +3 %, prix +3 %), dividende d'environ 3 %, PER stable vers 17 = environ 9 %/an. Bas : yen fort et demande de motos premium en recul, BPA stable, PER de 17,5 à 13 (environ -6 %/an), dividende 3 % = environ -3 %/an (sans compter la trésorerie). Haut : nouveaux records de volumes (au-delà de 790 000 casques), BPA +9 %/an, PER stable, dividende 3 % et rachats d'actions d'environ 1 %/an = environ 13 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 1,
+    "central": 8,
+    "haut": 11,
+    "hypotheses": "Central : BPA +5 %/an (prix et volumes modestes, marge stable vers 26 à 28 %), dividende d'environ 3 %, PER stable = environ 8 %/an. Bas : recul durable de la moto haut de gamme ou montée de concurrents moins chers, BPA +1 %/an, PER de 17 à 12 sur 12 ans (environ -3 %/an), dividende 3 % = environ 1 %/an. Haut : la marque gagne l'Amérique du Nord et l'Asie, BPA +8 %/an, PER stable, dividende 3 % = environ 11 %/an."
    }
   ],
   "zones": {
-   "interet": "1 900 à 2 050 ¥ : entre la moyenne 50 jours et les niveaux de fin juillet ; le PER sur le consensus 2026 y serait d'environ 15 à 16, et la trésorerie représenterait environ 20 % de la capitalisation.",
-   "invalidation": "Résultats annuels en dessous de la prévision officielle ou prévision 2027 en baisse, ou clôture durable sous 1 830 ¥ (moyenne 200 jours).",
+   "interet": "2 000 à 2 150 ¥ : autour de la moyenne 200 jours (1 999 ¥) et du support de 2 040 ¥ ; le PER sur la prévision prudente de la société (BPA 132,82 ¥) y serait d'environ 15 à 16, et la trésorerie représenterait environ 17 % de la capitalisation.",
+   "invalidation": "Volumes en baisse au premier semestre 2027 alors que la société vise +8,4 % sur l'année, ou résultat opérationnel semestriel nettement sous les 4,8 Md¥ prévus, ou clôture durable sous 1 900 ¥ (nettement sous la moyenne 200 jours).",
    "sortie": [
     "Marge opérationnelle annuelle sous 22 %",
     "Volumes de casques en baisse deux exercices de suite après la reprise",
     "Utilisation de la trésorerie pour une acquisition hors du casque premium"
    ],
    "catalyseurs": [
-    "Mi-novembre 2026 (date non confirmée) : résultats annuels, prévision 2027 et dividende",
-    "Fin janvier 2027 : résultats du premier trimestre",
-    "Lancements de nouveaux modèles en Europe"
+    "Fin janvier 2027 (date non confirmée, le 30/01 l'an dernier) : résultats du premier trimestre",
+    "Janvier 2027 : lancement du casque de course X-Fifteen 02 et nouvelle décoration du Z-9",
+    "Fin avril 2027 (date non confirmée) : résultats semestriels, à comparer à l'objectif de 4,8 Md¥ de résultat opérationnel",
+    "Évolution du yen face à l'euro et au dollar (hypothèses de la société : 175 ¥ et 155 ¥)"
    ]
   },
   "cadres": [
@@ -1187,9 +1204,14 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://www2.jpx.co.jp/disc/78390/081220261113577696_tse-acedjpsm-78390-20261113378390-ixbrl.htm",
+   "https://quartr.com/events/shoei-co-ltd-7839-q4-2026_F3JfXl2f",
+   "https://s.minkabu.jp/stock/7839/settlement",
+   "https://www.marketscreener.com/quote/stock/SHOEI-CO-LTD-6497171/",
+   "https://www.tipranks.com/stocks/jp:7839/earnings",
+   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "https://japanir.jp/en/company/company-7839/",
    "https://minkabu.jp/stock/7839/settlement_summary",
-   "https://quartr.com/events/shoei-co-ltd-7839-q4-2026_F3JfXl2f",
    "https://www.shoei.com/ir/news/",
    "https://response.jp/article/2026/10/24/418167.html",
    "https://www.shoei.com/news/",
@@ -1197,12 +1219,18 @@
    "https://www.shoei.com/en/ir/library/",
    "https://www.tipranks.com/news/company-announcements/shoeis-third-quarter-earnings-rise-on-strong-sales-and-favorable-fx",
    "https://kabuyoho.ifis.co.jp/index.php?action=tp1&sa=report&bcode=7839",
-   "https://www.marketscreener.com/quote/stock/SHOEI-CO-LTD-6497171/",
    "https://www.shoei.com/ir/docs/bd889f12048e070d4456723aa0a9b2ac9704247f.pdf",
-   "https://www.shoei.com/ir/docs/35a515003510b12a84a7bb6660321a65977d1cda.pdf",
-   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
+   "https://www.shoei.com/ir/docs/35a515003510b12a84a7bb6660321a65977d1cda.pdf"
   ],
-  "aVerifier": "Chiffres des 9 mois (résultat opérationnel 7 329 M¥, bénéfice net 5 200 M¥) lus sur Matsui Securities ; le CA (24 348 M¥) est confirmé par TipRanks et le résultat ordinaire (7 558 M¥) par IFIS, mais le document de la société n'a pas pu être ouvert. Date des résultats annuels non publiée. PER et objectifs d'une seule source (MarketScreener, cours du 01/09) ; capitalisation calculée avec environ 52 millions d'actions hors autocontrôle (rachats récents non intégrés). PEG approximatif (croissance attendue d'environ 6 %/an). Piotroski non calculé. Moyennes mobiles et RSI issus du flux de cours.",
+  "aVerifier": [
+   "Trésorerie nette = trésorerie et équivalents seuls (17 975 M¥) ; les placements à terme ne sont pas chiffrés ici et aucune dette financière n'est indiquée sur la page du communiqué consultée.",
+   "La ligne 2026 remplace l'ancienne ligne « 2026e » (même exercice, désormais publié).",
+   "Consensus 2027 (bénéfice net 7,38 Md¥, objectif moyen 2 600 ¥, 2 analystes) d'une seule source (MarketScreener, au 21/11) : pas de ligne 2027e ajoutée faute de recoupement.",
+   "Montants du remboursement de droits de douane et de la hausse de R&D non publiés dans les sources consultées.",
+   "Baisse du nombre d'actions émises (1 395 100 titres) : annulation probable, non confirmée par un communiqué consulté.",
+   "Date des résultats du premier trimestre non publiée par la société (27/01/2027 estimé par TipRanks, 30/01 l'an dernier).",
+   "Piotroski non calculé ; PEG approximatif (croissance attendue d'environ 6 %/an)."
+  ],
   "expoGeo": [
    {
     "facteur": "Droits de douane américains",
@@ -1224,10 +1252,7 @@
    }
   ],
   "veilleLe": "2026-12-29",
-  "revueLe": "2026-10-28",
-  "aReviser": true,
-  "aReviserPour": "résultats annuels du 13/11",
-  "aReviserDepuis": "2026-12-17"
+  "revueLe": "2026-12-29"
  },
  "societe": {
   "resume": "SHOEI fabrique des casques de moto haut de gamme, conçus et produits uniquement au Japon, et vendus dans le monde entier par des réseaux de distributeurs. Concrètement, un motard européen qui s'offre un casque intégral à 600 ou 800 € chez un concessionnaire a de bonnes chances de choisir un SHOEI, et des pilotes de MotoGP comme Marc Márquez portent la marque. La société produit aussi des casques pour l'administration japonaise.",
@@ -1336,12 +1361,12 @@
     "dividende": 60
    },
    {
-    "annee": "2026e",
-    "ca": 34300,
-    "rn": 6620,
-    "margeOp": null,
-    "detteNette": -21900,
-    "dividende": 60
+    "annee": "2026",
+    "ca": 34814,
+    "rn": 7223,
+    "margeOp": 28.6,
+    "detteNette": -17975,
+    "dividende": 70
    }
   ],
   "croire": [
@@ -1356,7 +1381,7 @@
   ],
   "suivi": {
    "le": "2026-12-17",
-   "bilan": "Les trois conditions tiennent ; le doute principal est la part du yen faible dans la reprise, qui sera mieux mesurée avec les résultats annuels de novembre.",
+   "bilan": "Exercice 2026 meilleur que prévu et pouvoir de prix confirmé, mais prévision 2027 en baisse avec un yen supposé plus fort : la thèse tient sous surveillance, en attendant que le premier trimestre confirme la hausse des volumes.",
    "croire": [
     {
      "c": "Que la demande de casques moto haut de gamme repart durablement en Europe, au Japon et en Chine après la baisse des volumes de 2024 et 2025.",
@@ -1421,7 +1446,7 @@
    "https://en.wikipedia.org/wiki/Shoei"
   ],
   "aVerifier": "Exercices clos fin septembre : « 2025 » = octobre 2024 à septembre 2025 ; « 2026e » = exercice clos le 30/09/2026, non encore publié (consensus MarketScreener pour CA, bénéfice et trésorerie, dividende = prévision de la société). Chiffres 2023 lus sur Matsui Securities (CA, résultats) ; dividende et trésorerie 2023 non trouvés. Dette nette = trésorerie seule (aucune dette financière indiquée). Effectifs : 817 selon la présentation de la société (dont 147 contrats temporaires), 670 selon MarketScreener. Part de marché de 60 % : chiffre de la société, non recoupé. Liste des concurrents non sourcée.",
-  "verifieLe": "2026-10-01",
+  "verifieLe": "2026-12-29",
   "corrections": []
  }
 }
