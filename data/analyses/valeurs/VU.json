@@ -121,14 +121,14 @@
   ],
   "tech": {
    "bas52": 101.2,
-   "cours": 159.9,
-   "coursLe": "2026-12-18",
+   "cours": 163.7,
+   "coursLe": "2026-12-24",
    "haut52": 209.0,
-   "lecture": "Cours de 159,90 au-dessus de sa moyenne 50 jours (139,67) et au-dessus de sa moyenne 200 jours (128,42). RSI 66,1 : élan neutre. Il se situe à 54 % de sa fourchette sur un an (de 101,20 à 209,00), performance sur 12 mois de -19,7 %. Clôture du 18/12/2026.",
-   "mm200": 128.42,
-   "mm50": 139.67,
+   "lecture": "Cours de 163,70 au-dessus de sa moyenne 50 jours (142,99) et au-dessus de sa moyenne 200 jours (129,43). RSI 64,6 : élan neutre. Il se situe à 58 % de sa fourchette sur un an (de 101,20 à 209,00), performance sur 12 mois de -21,7 %. Clôture du 24/12/2026.",
+   "mm200": 129.43,
+   "mm50": 142.99,
    "resistance": 144,
-   "rsi14": 66.1,
+   "rsi14": 64.6,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 114,
@@ -163,15 +163,15 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "revueLe": "2026-11-05",
   "aReviser": true,
   "aReviserPour": "plan 2030 et objectif 2027 abaissé du 18/11",
   "aReviserDepuis": "2026-12-17"
  },
  "capi": "2,06 Md€",
- "cours": 159.9,
- "coursLe": "2026-12-18",
+ "cours": 163.7,
+ "coursLe": "2026-12-24",
  "devise": "€",
  "faits": [
   {
@@ -192,22 +192,6 @@
   }
  ],
  "histo": [
-  [
-   "12/12",
-   202.2
-  ],
-  [
-   "15/12",
-   199.5
-  ],
-  [
-   "16/12",
-   200.2
-  ],
-  [
-   "17/12",
-   197.0
-  ],
   [
    "18/12",
    197.6
@@ -1230,7 +1214,23 @@
   ],
   [
    "18/12",
-   159.9
+   166.5
+  ],
+  [
+   "21/12",
+   163.7
+  ],
+  [
+   "22/12",
+   162.7
+  ],
+  [
+   "23/12",
+   160.2
+  ],
+  [
+   "24/12",
+   163.7
   ]
  ],
  "nom": "Vusion",
@@ -1239,9 +1239,9 @@
  "per26": 15.3,
  "per27": 12.5,
  "perf": {
-  "m1": 9.5,
-  "m3": 20.2,
-  "m12": -19.7
+  "m1": 11.3,
+  "m3": 32.3,
+  "m12": -21.7
  },
  "pub": "2026-11-18",
  "pubLabel": "Journée investisseurs à Paris (objectifs à horizon 2030)",

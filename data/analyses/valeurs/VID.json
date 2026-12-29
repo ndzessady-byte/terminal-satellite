@@ -111,14 +111,14 @@
   ],
   "tech": {
    "bas52": 68.29,
-   "cours": 91.5,
-   "coursLe": "2026-12-18",
+   "cours": 94.9,
+   "coursLe": "2026-12-24",
    "haut52": 96.8,
-   "lecture": "Cours de 91,50 au-dessus de sa moyenne 50 jours (90,01) et au-dessus de sa moyenne 200 jours (81,66). RSI 46,8 : élan neutre. Il se situe à 81 % de sa fourchette sur un an (de 68,29 à 96,80), performance sur 12 mois de 7,9 %. Clôture du 18/12/2026.",
-   "mm200": 81.66,
-   "mm50": 90.01,
+   "lecture": "Cours de 94,90 au-dessus de sa moyenne 50 jours (90,74) et au-dessus de sa moyenne 200 jours (82,13). RSI 60,4 : élan neutre. Il se situe à 93 % de sa fourchette sur un an (de 68,29 à 96,80), performance sur 12 mois de 10,0 %. Clôture du 24/12/2026.",
+   "mm200": 82.13,
+   "mm50": 90.74,
    "resistance": 91.7,
-   "rsi14": 46.8,
+   "rsi14": 60.4,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 86.8,
@@ -153,12 +153,12 @@
     "point": "ormuz"
    }
   ],
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "revueLe": "2026-10-28"
  },
  "capi": "3,1 Md€",
- "cours": 91.5,
- "coursLe": "2026-12-18",
+ "cours": 94.9,
+ "coursLe": "2026-12-24",
  "devise": "€",
  "faits": [
   {
@@ -179,22 +179,6 @@
   }
  ],
  "histo": [
-  [
-   "12/12",
-   81.91
-  ],
-  [
-   "15/12",
-   81.62
-  ],
-  [
-   "16/12",
-   81.71
-  ],
-  [
-   "17/12",
-   82.19
-  ],
   [
    "18/12",
    84.0
@@ -1217,7 +1201,23 @@
   ],
   [
    "18/12",
-   91.5
+   92.2
+  ],
+  [
+   "21/12",
+   93.0
+  ],
+  [
+   "22/12",
+   94.3
+  ],
+  [
+   "23/12",
+   95.3
+  ],
+  [
+   "24/12",
+   94.9
   ]
  ],
  "nom": "Vidrala",
@@ -1226,9 +1226,9 @@
  "per26": 13.7,
  "per27": 12.8,
  "perf": {
-  "m1": 1.8,
-  "m3": 7.3,
-  "m12": 7.9
+  "m1": 4.5,
+  "m3": 11.8,
+  "m12": 10.0
  },
  "pub": null,
  "pubLabel": "Résultats annuels 2026 (février 2027, date non confirmée)",

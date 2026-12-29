@@ -3,8 +3,8 @@
  "nom": "Volex",
  "pays": "GB",
  "secteur": "Câbles, faisceaux et connectique (data centers, électrification)",
- "cours": 541.5,
- "coursLe": "2026-12-18",
+ "cours": 544.0,
+ "coursLe": "2026-12-24",
  "devise": "GBp",
  "capi": "environ 0,97 Md£ (181,9 millions d'actions)",
  "per26": 12.7,
@@ -37,22 +37,6 @@
  "yahoo": "VLX.L",
  "compte": "CTO",
  "histo": [
-  [
-   "10/12",
-   401.5
-  ],
-  [
-   "11/12",
-   407.5
-  ],
-  [
-   "12/12",
-   403.5
-  ],
-  [
-   "15/12",
-   403.0
-  ],
   [
    "16/12",
    400.5
@@ -1075,18 +1059,34 @@
   ],
   [
    "18/12",
-   541.5
+   543.0
+  ],
+  [
+   "21/12",
+   546.0
+  ],
+  [
+   "22/12",
+   534.0
+  ],
+  [
+   "23/12",
+   538.0
+  ],
+  [
+   "24/12",
+   544.0
   ]
  ],
  "perf": {
-  "m1": 6.6,
-  "m3": -14.7,
-  "m12": 30.5
+  "m1": 19.8,
+  "m3": -13.9,
+  "m12": 31.4
  },
  "analyse": {
   "majLe": "2026-12-17",
   "revueLe": "2026-12-17",
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "verdict": "Volex a publié un premier semestre record (chiffre d'affaires +24 %, résultat sous-jacent +41 %, marge de 11,1 %) grâce aux data centers et aux véhicules électriques, et se paie environ 12 à 13 fois ses bénéfices attendus, peu pour cette croissance. Le marché doute toutefois de la suite : prévisions annuelles inchangées, ventes aux data centers qui se normalisent, conversion de trésorerie de 56,5 % et dette nette en hausse. La thèse tient ; la valeur reste sensible à toute déception sur les data centers.",
   "conviction": "moyenne",
   "revisions": "Hausse en octobre (point d'activité : résultat annuel visé dans le haut des attentes), puis stabilité après les semestriels du 12/11 (prévisions inchangées). Consensus après octobre : chiffre d'affaires d'environ 1 407 M$ et BPA sous-jacent de 51,5 cents pour l'exercice 2026-27 (Stockopedia) ; MarketScreener affiche 1 432 M$. Objectifs de cours moyens au-dessus de 700 pence selon les agrégateurs, chiffre exact non confirmé.",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT attendu sur valeur d'entreprise) proche de 11 % (VE/EBIT d'environ 9 selon MarketScreener) et ROCE de 23,3 % : profil favorable sur la formule magique."
   },
   "tech": {
-   "cours": 541.5,
-   "coursLe": "2026-12-18",
-   "mm50": 534.65,
-   "mm200": 562.68,
-   "rsi14": 60.0,
+   "cours": 544.0,
+   "coursLe": "2026-12-24",
+   "mm50": 524.52,
+   "mm200": 564.69,
+   "rsi14": 59.3,
    "haut52": 699.0,
    "bas52": 408.5,
    "support": 510,
    "resistance": 570,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 541,50 au-dessus de sa moyenne 50 jours (534,65) et en dessous de sa moyenne 200 jours (562,68). RSI 60,0 : élan neutre. Il se situe à 46 % de sa fourchette sur un an (de 408,50 à 699,00), performance sur 12 mois de 30,5 %. Clôture du 18/12/2026.",
+   "lecture": "Cours de 544,00 au-dessus de sa moyenne 50 jours (524,52) et en dessous de sa moyenne 200 jours (564,69). RSI 59,3 : élan neutre. Il se situe à 47 % de sa fourchette sur un an (de 408,50 à 699,00), performance sur 12 mois de 31,4 %. Clôture du 24/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

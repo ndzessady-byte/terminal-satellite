@@ -1,6 +1,13 @@
 {
  "analyse": {
-  "aVerifier": "Montant du CA S1 2026 contradictoire selon les sources (273,2 M€ ou 287,95 M€), seule la croissance a été retenue. Date de publication du CA du T3 non trouvée dans le calendrier lu. Nom et taille des sociétés acquises qui expliquent la croissance externe non trouvés. ROE calculé à partir des ratios Zonebourse. Couverture des intérêts, PER moyen sur 5 ans complet, comparaison avec les pairs et Piotroski non trouvés.",
+  "aVerifier": [
+   "Raison du départ de Guillaume Robin non donnée par la société (communiqué du 30/11).",
+   "Dates du CA annuel (15/01/2027), des résultats annuels (03/03/2027) et de l'assemblée générale (05/04/2027) d'un agrégateur (Idéal Investisseur), non confirmées par la société.",
+   "Cours retenu : 68,50 € (clôture du 24/12 dans le flux de cours) ; Zonebourse et ABC Bourse affichent 67,40 € à la clôture du 28/12, toujours au-dessus de 67 €.",
+   "Consensus : BPA 2026 de 5,33 € (Zonebourse) à 5,37 € (EasyBourse), BPA 2027 de 5,71 à 5,75 € ; dividende 2026 attendu divergent (2,20 € contre 2,12 €) ; objectif moyen 89,33 € (Zonebourse) ou médian 94 € (Idéal Investisseur).",
+   "Chiffres de la fiche non modifiés : le changement de directeur général ne publie aucun chiffre.",
+   "ROE calculé à partir de ratios d'agrégateur. Couverture des intérêts, PER moyen sur 5 ans complet, comparaison avec les pairs et Piotroski non trouvés."
+  ],
   "actu": [
    {
     "d": "17/12",
@@ -41,100 +48,105 @@
    "Stades de Weinstein",
    "Minervini (gabarit de tendance)"
   ],
-  "conviction": "moyenne",
+  "conviction": "faible",
   "fonda": {
    "bilan": "Trésorerie nette de 104,2 M€ hors découverts au 30/06/2026, pour 39,5 M€ de dettes bancaires et 414 M€ de capitaux propres. Stocks en baisse de 5,6 %, besoin en fonds de roulement ramené à 38,1 % du CA sur 12 mois contre 43,6 %. Bilan très solide au sens de Graham. Couverture des intérêts non trouvée mais sans enjeu vu la trésorerie nette.",
    "croissance": "CA S1 2026 +11,3 %, dont +5,6 % à périmètre constant. Résultat opérationnel +17,3 % à 35,09 M€, résultat net part du groupe +17,6 % à 26,17 M€. BPA : 4,56 € en 2025, 5,385 € attendu en 2026 (+18 %), 5,695 € en 2027 (+6 %) selon Zonebourse. PEG d'environ 2,2 sur 2027, donc la croissance future seule ne justifie pas un rattrapage rapide (angle Lynch).",
    "greenblatt": "Rendement bénéficiaire d'environ 7,7 % (1/PER 2026) et rentabilité des capitaux vers 11 % : profil correct plutôt que remarquable dans une logique de formule magique.",
-   "justif": "Bilan très solide, marges en hausse et multiples bas, mais rentabilité des capitaux moyenne et marché de la rénovation encore mou.",
+   "justif": "Bilan très solide, marges en hausse au S1 et multiples bas, mais rentabilité des capitaux moyenne, marché de la rénovation encore mou et gouvernance en transition depuis le départ inexpliqué du directeur général le 27/11.",
    "peg": 2.2,
    "piotroski": null,
-   "qualite": "Rentabilité des capitaux propres d'environ 11 % (calcul : BPA 2026 attendu de 5,385 € et ratio cours/actif net de 1,48 fois selon Zonebourse), en retrait des niveaux passés. Marge opérationnelle de 12,2 % au S1 2026 contre 11,6 % un an plus tôt. Modèle de distribution spécialisée (chauffage, plomberie, sanitaire) avec forte culture d'entreprise et gestion prudente. Pouvoir de prix limité : effet prix de -0,9 % au S1.",
+   "qualite": "Rentabilité des capitaux propres d'environ 11 % (calcul : BPA 2026 attendu d'environ 5,35 € et ratio cours/actif net d'environ 1,5 fois), en retrait des niveaux passés. Marge opérationnelle de 12,2 % au S1 2026 contre 11,6 % un an plus tôt. Modèle de distribution spécialisée avec forte culture d'entreprise et gestion prudente. Gouvernance (Fisher) : le 27/11, Guillaume Robin (dans le groupe depuis 1999, directeur général depuis 2011) est remplacé sans explication par Xavier Isaac, directeur général délégué depuis avril 2025 et responsable de l'activité Industrie, pour un mandat de 18 mois pendant lequel le conseil poursuit ses travaux sur la gouvernance de long terme ; Patricia Mavigner reste directrice générale déléguée. Continuité de culture (dirigeant maison), mais solution de transition. Pouvoir de prix limité : effet prix de -0,2 % sur 9 mois.",
    "score": 7,
-   "valo": "PER 13 fois 2026 et 12,3 fois 2027, VE/EBITDA 7,35 fois 2026, rendement 3,4 %, rendement du cash-flow libre 8,4 % (Zonebourse, cours 70 € le 25/09). Moyenne 2023-2025 de Zonebourse : PER 14,1 à 17 fois et VE/EBITDA 8,6 à 9,4 fois, donc le titre est sous ses multiples récents. Moyenne sur 5 ans complète et comparaison avec les pairs non trouvées. Consensus : 3 analystes, objectif moyen 92,67 € (91 à 94 €)."
+   "valo": "Au cours de 68,50 € : PER d'environ 12,8 fois 2026 et 12 fois 2027 sur les BPA attendus (5,33 à 5,37 € puis 5,71 à 5,75 €, Zonebourse et EasyBourse), rendement d'environ 3,2 % sur un dividende 2026 attendu de 2,12 à 2,20 €. Moyenne 2023-2025 de Zonebourse : PER 14,1 à 17 fois, donc le titre reste sous ses multiples récents. Objectifs des analystes entre environ 89 et 94 € (3 analystes, selon les sources)."
   },
   "majLe": "2026-10-23",
   "revisions": "Stables : BPA 2026 attendu à 5,46 €, identique il y a 1 et 3 mois (3 analystes, Boursorama, page peut-être datée du 23/09).",
   "scenarios": [
    {
-    "bas": 65,
-    "central": 71,
-    "haut": 76,
     "horizon": "2 mois",
-    "hypotheses": "Catalyseur : CA du T3 attendu mi-octobre. Bas : base de comparaison défavorable du T3 et cassure du support de 66,76 €. Haut : T3 meilleur que craint, rebond depuis la zone de survente vers le milieu du rectangle.",
-    "unite": "€"
-   },
-   {
+    "unite": "€",
     "bas": 62,
-    "central": 80,
-    "haut": 92,
+    "central": 69,
+    "haut": 75,
+    "hypotheses": "Catalyseurs : CA annuel 2026 le 15/01/2027 et résultats annuels le 03/03/2027 (dates d'agrégateur). Central : BPA 2027 attendu d'environ 5,73 € × PER 12 = environ 69 €, la bourse attend les chiffres du nouveau directeur général. Bas : T4 sans croissance à périmètre constant, PER vers 10,8 (5,73 × 10,8) et retour vers le seuil de 62 €. Haut : reprise organique visible au T4, PER vers 13 (5,73 × 13 = environ 75 €)."
+   },
+   {
     "horizon": "12 mois",
-    "hypotheses": "Central : BPA 2027 proche de 5,7 € et PER vers 14 fois. Haut : reprise de la rénovation et objectif moyen des analystes (92,67 €). Bas : bâtiment qui rechute avec la hausse des taux, PER vers 11,5 fois.",
-    "unite": "€"
+    "unite": "€",
+    "bas": 58,
+    "central": 75,
+    "haut": 86,
+    "hypotheses": "Central : BPA 2027 d'environ 5,73 € (consensus) × PER 13 = environ 75 €, plus environ 2,15 € de dividende. Haut : reprise de la rénovation et nouvelle gouvernance bien reçue, BPA d'environ 5,75 € × PER 15 = environ 86 €, encore sous les objectifs des analystes (89 à 94 €). Bas : bâtiment qui reste faible et incertitude sur la direction, BPA stable vers 5,3 € × PER 11 = environ 58 €."
    },
    {
-    "bas": 3,
-    "central": 9,
-    "haut": 13,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +5 %/an (organique plus acquisitions), dividende 3,4 %, PER qui remonte de 13 vers 15 fois (environ +3 %/an) : environ 9 %/an. Haut : BPA +8 %/an et PER vers 17 fois. Bas : BPA +1 %/an, PER stable, dividende seul.",
-    "unite": "%/an"
+    "unite": "%/an",
+    "bas": 1,
+    "central": 9,
+    "haut": 14,
+    "hypotheses": "Central : BPA +4 %/an (organique plus acquisitions), dividende 3,2 %, PER qui remonte de 12,8 vers 14 fois (environ +1,8 %/an) = environ 9 %/an. Bas : BPA +1 %/an, PER de 12,8 vers 11 fois (environ -3 %/an), dividende 3,2 % = environ 1 %/an. Haut : BPA +8 %/an, PER vers 15 fois (environ +3,2 %/an), dividende 3 % = environ 14 %/an."
    },
    {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
     "bas": 3,
     "central": 8,
     "haut": 11,
-    "horizon": "10-15 ans",
-    "hypotheses": "Historique de croissance régulière par acquisitions et marché du remplacement (rénovation, transition énergétique) : BPA +5 %/an plus 3 % de dividende, multiple stable.",
-    "unite": "%/an"
+    "hypotheses": "Central : historique de croissance régulière par acquisitions et marché du remplacement (rénovation, transition énergétique), BPA +5 %/an plus 3 % de dividende, multiple stable = environ 8 %/an. Bas : BPA +1 %/an, multiple stable, dividende 2 à 3 % = environ 3 %/an. Haut : BPA +7 %/an, dividende 3 %, léger relèvement du multiple = environ 11 %/an."
    }
   ],
   "sources": [
-   "https://www.ideal-investisseur.fr/agenda-bourse/thermador-groupe-FR0013333432.html",
-   "https://www.ideal-investisseur.fr/actions-b/thermador-sa-filiale-c2ai-rachete-le-distributeur-vendeen-diffusion-service-pour-200-k/30750.html",
-   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-30-xavier-isaac-prend-les-renes-de-thermador-groupe.html",
+   "https://www.thermador-groupe.fr/app/uploads/cp-nominationxi-en.pdf",
+   "https://www.thermador-groupe.fr/en/shareholders/regulated-information/",
    "https://www.abcbourse.com/marches/thermador-groupe-nomme-xavier-isaac-directeur-general-pour-18-mois_706821",
+   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-30-xavier-isaac-prend-les-renes-de-thermador-groupe.html",
+   "https://www.ideal-investisseur.fr/agenda-bourse/thermador-groupe-FR0013333432.html",
+   "https://www.ideal-investisseur.fr/avis-analystes-consensus/thermador-groupe/FR0013333432.html",
+   "https://www.easybourse.com/action-consensus/thermador-groupe/FR0013333432-25",
+   "https://www.zonebourse.com/cours/action/THERMADOR-GROUPE-43328026/valorisation/",
+   "https://www.zonebourse.com/cours/action/THERMADOR-GROUPE-43328026/consensus/",
+   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
+   "https://www.ideal-investisseur.fr/actions-b/thermador-sa-filiale-c2ai-rachete-le-distributeur-vendeen-diffusion-service-pour-200-k/30750.html",
    "https://www.webdisclosure.com/press-release/thermador-groupe-epa-thep-thermador-groupe-ca-t3-2026-v3CtcnDZ8n7",
    "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-16-thermador-groupe-legere-croissance-au-troisieme-trimestre-prudence-pour-la-suite.html",
    "https://www.abcbourse.com/marches/newsContent/704110",
    "https://www.batiweb.com/actualites/legislation/budget-2027-anah-baisse-200-millions-maprimerenov-49378",
    "https://www.sudradio.fr/societe/maprimerenov-le-budget-de-lanah-en-baisse-de-200-millions-deuros",
    "https://www.toutsurmesfinances.com/argent/a/loi-de-finances-2027",
-   "https://www.thermador-groupe.fr/en/shareholders/regulated-information/",
    "https://www.banquedesterritoires.fr/budget-2027-le-gouvernement-prevoit-un-effort-inedit-de-54-milliards-deuros",
    "https://www.webdisclosure.fr/press-release/thermador-groupe-epa-thep-thermador-groupe-resultats-semestriels-2026-WX5JFZaKsx6",
    "https://www.boursorama.com/bourse/actualites/thermador-groupe-publication-des-resultats-semestriels-2026-df3a66b15db6cff8a5416c1fd98cac89",
    "https://www.tradingsat.com/thermador-groupe-FR0013333432/actualites/thermador-groupe-thermador-groupe-confirme-sa-dynamique-au-premier-semestre-1166637.html",
    "https://www.boursorama.com/bourse/actualites/thermador-groupe-signature-d-un-contrat-de-rachat-d-actions-eaf765438c069a02a0b96d93212548a6",
-   "https://www.zonebourse.com/cours/action/THERMADOR-GROUPE-43328026/valorisation/",
-   "https://www.zonebourse.com/cours/action/THERMADOR-GROUPE-43328026/consensus/",
    "https://in.investing.com/equities/thermador-groupe-technical",
    "https://www.investtech.com/main/market.php?CompanyID=33504436",
    "https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-pour-la-deuxieme-fois-cette-annee-8646994bbc091afc77809cc582993d85"
   ],
   "tech": {
    "bas52": 60.3,
-   "cours": 65.6,
-   "coursLe": "2026-12-18",
+   "cours": 68.5,
+   "coursLe": "2026-12-24",
    "haut52": 81.8,
-   "lecture": "Cours de 65,60 au-dessus de sa moyenne 50 jours (63,64) et en dessous de sa moyenne 200 jours (70,25). RSI 55,1 : élan neutre. Il se situe à 25 % de sa fourchette sur un an (de 60,30 à 81,80), performance sur 12 mois de -14,8 %. Clôture du 18/12/2026.",
-   "mm200": 70.25,
-   "mm50": 63.64,
+   "lecture": "Cours de 68,50 au-dessus de sa moyenne 50 jours (63,77) et en dessous de sa moyenne 200 jours (70,15). RSI 65,1 : élan neutre. Il se situe à 38 % de sa fourchette sur un an (de 60,30 à 81,80), performance sur 12 mois de -13,1 %. Clôture du 24/12/2026.",
+   "mm200": 70.15,
+   "mm50": 63.77,
    "resistance": 71.7,
-   "rsi14": 55.1,
+   "rsi14": 65.1,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 66.76,
    "tendance": "neutre"
   },
-  "verdict": "Thèse cassée le 23/10/2026 : clôture durable sous 62 € (seuil d'invalidation) après un T3 sans reprise à périmètre constant. Société saine, mais le scénario de reprise du bâtiment n'est pas au rendez-vous.",
+  "verdict": "La thèse reste cassée depuis le 23/10 : le seuil de 62 € a été franchi après un T3 sans reprise à périmètre constant. Le 27/11, le directeur général a été remplacé sans explication par un dirigeant maison pour 18 mois, ce qui assure la continuité mais ajoute une incertitude sur la direction durable. Le cours est remonté juste au-dessus de la zone 63 à 67 €, mais la reprise organique, l'autre condition de retour, n'est pas encore visible ; le CA annuel du 15/01/2027 sera le premier test.",
   "zones": {
    "catalyseurs": [
-    "Mi-octobre 2026 : CA du T3 (date du 15/10 non confirmée par une source lue).",
-    "Mi-janvier 2027 : CA annuel 2026 (date non confirmée).",
-    "Début 2027 : résultats annuels et dividende (date non confirmée)."
+    "15/01/2027 : CA annuel 2026, premier test de la reprise à périmètre constant (date d'agrégateur, non confirmée par la société).",
+    "03/03/2027 : résultats annuels 2026 et dividende (date d'agrégateur, non confirmée).",
+    "05/04/2027 : assemblée générale (date d'agrégateur), possible point sur la gouvernance de long terme.",
+    "D'ici mai 2028 : fin du mandat de 18 mois de Xavier Isaac et décision du conseil sur la direction durable."
    ],
-   "interet": "Entre 63 et 67 € : bas du rectangle technique et PER 2026 proche de 12 fois, avec un rendement du dividende supérieur à 3,5 %.",
+   "interet": "63 à 67 € : bas du rectangle technique et zone de retour fixée après la cassure ; PER d'environ 11 à 11,7 fois le BPA 2027 attendu (environ 5,73 €) et rendement du dividende 2026 attendu d'environ 3,2 à 3,5 %.",
    "invalidation": "Clôture durable sous 62 € (sortie par le bas du rectangle) ou retour à une croissance organique négative sur deux trimestres.",
    "sortie": [
     "Marge opérationnelle qui repasse sous 10 % sur un exercice.",
@@ -162,15 +174,12 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-12-17",
-  "revueLe": "2026-10-23",
-  "aReviser": true,
-  "aReviserPour": "changement de directeur général du 27/11",
-  "aReviserDepuis": "2026-12-17"
+  "veilleLe": "2026-12-29",
+  "revueLe": "2026-12-29"
  },
  "capi": "642 M€",
- "cours": 65.6,
- "coursLe": "2026-12-18",
+ "cours": 68.5,
+ "coursLe": "2026-12-24",
  "devise": "€",
  "faits": [
   {
@@ -191,22 +200,6 @@
   }
  ],
  "histo": [
-  [
-   "12/12",
-   76.2
-  ],
-  [
-   "15/12",
-   77.8
-  ],
-  [
-   "16/12",
-   75.3
-  ],
-  [
-   "17/12",
-   77.0
-  ],
   [
    "18/12",
    74.9
@@ -1230,6 +1223,22 @@
   [
    "18/12",
    65.6
+  ],
+  [
+   "21/12",
+   66.6
+  ],
+  [
+   "22/12",
+   67.3
+  ],
+  [
+   "23/12",
+   67.4
+  ],
+  [
+   "24/12",
+   68.5
   ]
  ],
  "nom": "Thermador Groupe",
@@ -1238,9 +1247,9 @@
  "per26": 13,
  "per27": 12.3,
  "perf": {
-  "m1": 1.4,
-  "m3": -9.6,
-  "m12": -14.8
+  "m1": 7.4,
+  "m3": -1.0,
+  "m12": -13.1
  },
  "pub": "2027-01-15",
  "pubLabel": "CA annuel 2026 (date donnée par un agrégateur, non encore confirmée par la société)",
@@ -1442,7 +1451,7 @@
    "https://www.zonebourse.com/cours/action/THERMADOR-GROUPE-43328026/societe/"
   ],
   "suivi": {
-   "bilan": "Thèse cassée le 23/10 : le cours reste sous 62 € (seuil d'invalidation) et la reprise de la rénovation ne vient pas. Bilan toujours très solide ; à réexaminer seulement si la croissance à périmètre constant repart nettement.",
+   "bilan": "Thèse toujours cassée : la bourse est revenue au-dessus de 62 € et près du haut de la zone 63 à 67 €, mais la reprise à périmètre constant n'est pas démontrée et la direction est en transition pour 18 mois.",
    "croire": [
     {
      "c": "Que le bâtiment et la rénovation énergétique en France vont repartir (aides, pompes à chaleur, objectifs de construction) après trois années difficiles.",
@@ -1497,7 +1506,7 @@
     }
    ]
   },
-  "verifieLe": "2026-09-29"
+  "verifieLe": "2026-12-29"
  },
  "src": "https://www.boursorama.com/cours/actualites/1rPTHEP/",
  "statut": "cassee",

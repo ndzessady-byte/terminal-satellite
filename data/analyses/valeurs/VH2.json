@@ -1,7 +1,28 @@
 {
  "analyse": {
-  "aVerifier": "Cours lu en seance le 28/09 a 11h29 (cloture du 25/09 non lue). Moyenne 200 jours datee du 14/09. RSI de 60 affiche par Boursorama peu coherent avec la baisse recente, a verifier. Plus haut et plus bas annuels differents selon la place (109,20/55,10 € Xetra, 108,40/55,65 € Tradegate). PEG calcule sur la croissance 2025-2028 (environ 9 %/an) car le BPA est quasi plat apres 2026. Couverture des interets sans objet (tresorerie nette), F-score de Piotroski et multiples des concurrents non trouves. Montant du rachat de Meter-Q non verifie.",
+  "aVerifier": [
+   "Consensus 2026e et 2027e non recoupé : Zonebourse seul donne pour 2026 un CA de 776,9 M€, un EBITDA de 232,5 M€ (au-dessus de l'objectif de la société), un bénéfice net de 136,5 M€, un BPA de 6,82 €, un dividende de 1,72 € et une trésorerie nette de 334 M€ ; pour 2027 un BPA de 6,25 €. La ligne 2026e existante (CA 772,4, rn 110,8, margeOp 21,7, detteNette -288, dividende 1,3) est conservée mais paraît dépassée par l'objectif relevé.",
+   "Bénéfice par action 2026 de 6,3 € : estimation de notre part au prorata de l'objectif d'EBITDA, pas un chiffre publié.",
+   "Bénéfice net ajusté 9 mois de 97,9 M€ et BPA de 4,90 € ajusté / 4,89 € IFRS lus sur le résumé Quartr, non lus dans le rapport trimestriel lui-même.",
+   "Le verdict précédent citait encore l'objectif de 180 à 200 M€ d'EBITDA alors qu'il a été relevé à 220 à 230 M€ dès le 21/10.",
+   "Date des chiffres annuels 2026 absente du calendrier financier de la société.",
+   "Objectif moyen de 111,69 € (aktien.guide et stocksguide, probablement le même fournisseur de données) non recoupé par une source indépendante."
+  ],
   "actu": [
+   {
+    "d": "22/12",
+    "fait": "Nouvelle commande de TenneT pour le poste électrique de Wahle, étalée de 2027 à 2033, et prolongation du directeur financier jusqu'en 2031.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Montre que la société gagne aussi des travaux de postes électriques, hors câbles enterrés, ce qui aide à reconstituer le carnet ; le montant n'est pas connu. La direction financière reste stable."
+   },
+   {
+    "d": "18/12",
+    "fait": "Le Bundesrat laisse passer la loi qui donne la priorité aux lignes aériennes sur les câbles enterrés pour les futures lignes à courant continu.",
+    "impact": "negatif",
+    "horizon": "long",
+    "lecture": "La fin de la priorité à l'enterré est désormais une loi : les futurs grands projets de câbles, cœur des commandes électriques de Vorwerk, seront moins nombreux. Les projets déjà au plan, comme SuedLink, gardent l'enterré."
+   },
    {
     "d": "10/12",
     "fait": "Vote au Bundestag du texte qui fait passer les nouvelles lignes de transport en aérien en priorité. Les grands projets déjà inscrits (SuedLink, SuedOstLink) restent en câbles enterrés.",
@@ -15,20 +36,6 @@
     "impact": "positif",
     "horizon": "court",
     "lecture": "Les analystes restent très partagés (72 € chez Jefferies, 115 € chez Berenberg) : tout se jouera sur les commandes de 2027."
-   },
-   {
-    "d": "12/11",
-    "fait": "Chiffres définitifs du T3 : marges record, trésorerie nette de 262,7 M€, mais commandes sur 9 mois inférieures aux ventes et carnet en baisse sur un an. La direction annonce un bon début 2027 et une première activité aux États-Unis.",
-    "impact": "neutre",
-    "horizon": "moyen",
-    "lecture": "Rien de nouveau sur les marges ; la question du carnet reste entière, et le relais américain est encore petit."
-   },
-   {
-    "d": "21/10",
-    "fait": "Après le T3, Jefferies garde son opinion Conserver et son objectif de 72 €, en citant la forte baisse des prises de commandes.",
-    "impact": "neutre",
-    "horizon": "moyen",
-    "lecture": "Le débat porte sur le carnet de commandes, pas sur les marges : c'est la condition la plus fragile de la thèse."
    }
   ],
   "cadres": [
@@ -42,103 +49,112 @@
   ],
   "conviction": "moyenne",
   "fonda": {
-   "bilan": "Tresorerie nette de 212 M€ fin juin 2026, et 288 M€ attendus fin 2026 selon le consensus Zonebourse, soit environ 20 % de la capitalisation. Pas de dette nette, donc aucun risque financier a court terme.",
-   "croissance": "Ventes de 373 M€ en 2023, 704 M€ en 2025, 772 M€ attendus en 2026, 867 M€ en 2027 et 947 M€ en 2028. BPA : 4,33 € en 2025, 5,53 € en 2026, puis 5,66 € en 2027 et 5,59 € en 2028, soit un benefice quasi plat apres 2026. Premier semestre 2026 : ventes +11 % a 337,3 M€, EBITDA +70 % a 92,6 M€. Prises de commandes du semestre (321 M€) un peu inferieures au chiffre d'affaires.",
-   "greenblatt": "Rendement beneficiaire tres eleve d'environ 17 % (EBIT 2026 de 167,5 M€ sur une valeur d'entreprise d'environ 1 Md€ apres deduction de la tresorerie) et rentabilite d'environ 29 % : la formule magique classe le titre tres haut, sous reserve que ces benefices durent.",
-   "justif": "Bilan tres solide et valorisation faible pour une rentabilite actuelle excellente, mais activite par projets tres cyclique et forte incertitude politique sur les commandes futures.",
+   "bilan": "Trésorerie nette de 262,7 M€ au 30/09/2026 (111,4 M€ un an plus tôt), soit environ 13 € par action et environ 15 % de la capitalisation. Pas de dette nette, aucun risque financier à court terme.",
+   "croissance": "9 mois 2026 : ventes 565,6 M€ (+12 %), EBITDA 173,4 M€ (+64 %), production réalisée 791,7 M€ (+40 %). Objectif 2026 relevé le 21/10 : ventes de 760 à 790 M€ (contre 730 à 780) et EBITDA de 220 à 230 M€ (contre 180 à 200). Mais commandes sur 9 mois de 451,4 M€, inférieures aux ventes, volume total de projets acquis de 618,1 M€ contre 815,3 M€, et carnet hors coentreprises de 907,2 M€ contre 1 101,5 M€ un an plus tôt (1 245,5 M€ avec coentreprises). La direction annonce un bon début 2027 et une activité de soudure aux États-Unis qui pourrait apporter un chiffre d'affaires de plusieurs dizaines de millions d'euros dès 2028.",
+   "greenblatt": "Rendement des bénéfices d'environ 13 % (EBIT ajusté annuel estimé par nous vers 190 M€ à partir des 149,7 M€ sur 9 mois, pour une valeur d'entreprise d'environ 1,45 Md€) et rentabilité des capitaux élevée : le classement reste bon, mais moins qu'en septembre car le cours a fortement monté.",
+   "justif": "Le T3 confirme une rentabilité record et un bilan très solide, avec un objectif 2026 relevé, mais le carnet de commandes recule de 18 % sur un an et les commandes restent inférieures aux ventes : la durée de ces marges n'est pas acquise.",
    "peg": 1.3,
    "piotroski": null,
-   "qualite": "Marge operationnelle passee de 3,8 % en 2023 a 11,9 % en 2024, 19,4 % en 2025 et 21,7 % attendue en 2026 : le niveau actuel est excellent mais l'historique montre qu'il peut chuter vite. Rentabilite des fonds propres estimee a environ 29 % (P/B 2026 de 3,42 divise par PER 2026 de 11,6). Position forte dans les reseaux de gaz, d'hydrogene et d'electricite enterres en Allemagne, carnet de commandes d'environ 1 Md€.",
+   "qualite": "Marge d'EBIT ajusté de 26,5 % sur 9 mois (149,7 M€ pour 565,6 M€ de ventes) et marge d'EBITDA de 35,4 % au T3 (80,9 M€ pour 228,3 M€), en partie grâce aux coentreprises et à des matières moins chères. Le niveau est excellent mais l'historique (3,8 % de marge en 2023) montre qu'il peut chuter vite. Position forte dans les réseaux de gaz, d'hydrogène et d'électricité enterrés en Allemagne.",
    "score": 7,
-   "valo": "PER 11,6 en 2026 et 11,3 en 2027 ; VE/EBITDA 5,0 puis 4,4 ; rendement du flux de tresorerie libre de 8,8 % ; dividende 2 %. Moyenne 2021-2025 : PER d'environ 22 et VE/EBITDA d'environ 7,7. L'action est donc nettement moins chere que son historique, ce qui reflete le doute sur les commandes futures. Multiples des concurrents non verifies."
+   "valo": "Au cours de 85,75 € (28/12), avec un bénéfice par action 2026 estimé par nous vers 6,3 € (BPA IFRS de 4,89 € sur 9 mois, porté à l'année au prorata de l'objectif d'EBITDA de 220 à 230 M€) : PER d'environ 13,6, ou environ 11,5 hors trésorerie nette. Valeur d'entreprise d'environ 6,5 fois l'EBITDA visé (milieu de fourchette). Rendement du dividende d'environ 1,3 % sur la base du dernier versé (1,10 €). Moyenne 2021-2025 : PER d'environ 22. L'action reste sous son historique mais n'est plus aussi décotée qu'en septembre."
   },
   "majLe": "2026-10-29",
   "revisions": "Non trouvé. BPA 2026 attendu vers 5,25 € (onvista), objectif moyen 90 € (wallstreet-online).",
   "scenarios": [
    {
-    "bas": 54,
-    "central": 64,
-    "haut": 74,
     "horizon": "2 mois",
-    "hypotheses": "Le T3 du 12/11 (prises de commandes, confirmation de l'objectif) et l'avancee du projet de loi sur le reseau electrique sont les juges de paix. Bas : test du bas de canal vers 54 €. Haut : retour vers la moyenne 200 jours.",
-    "unite": "€"
+    "unite": "€",
+    "bas": 72,
+    "central": 86,
+    "haut": 96,
+    "hypotheses": "Base : bénéfice par action 2026 estimé vers 6,3 €. Pas de publication de la société d'ici fin février (date des chiffres annuels non confirmée) ; catalyseurs : vote du Bundesrat sur la priorité aux lignes aériennes et conférences investisseurs (Kepler le 20/01, Berenberg le 04/03). Bas : 6,3 € × 11,4 = environ 72 €, retour vers la moyenne 50 jours (76,88 €) et en dessous. Central : 6,3 € × 13,6 = environ 86 €, cours stable. Haut : 6,3 € × 15,2 = environ 96 €, test du plus haut annuel (95,30 €)."
    },
    {
-    "bas": 50,
-    "central": 72,
-    "haut": 90,
     "horizon": "12 mois",
-    "hypotheses": "BPA 2027 attendu de 5,66 € multiplie par un PER de 9 (bas, commandes en baisse), 12,5 (central) ou 16 (haut, commandes relancees par le plan d'investissement allemand). L'objectif moyen des analystes (97,83 €) est plus eleve que notre haut.",
-    "unite": "€"
+    "unite": "€",
+    "bas": 55,
+    "central": 84,
+    "haut": 110,
+    "hypotheses": "Bénéfice par action 2027 supposé entre 5 et 6,5 € (carnet en baisse mais bon début 2027 annoncé ; Zonebourse, source unique, attend 6,25 €). Bas : 5 € × 11 = 55 €, commandes qui ne repartent pas et marges qui reculent. Central : 6 € × 14 = 84 €. Haut : 6,5 € × 17 = environ 110 €, commandes relancées par le gaz, l'hydrogène et les centrales. Objectif moyen de 7 analystes selon aktien.guide et stocksguide (même fournisseur) : 111,69 €."
    },
    {
-    "bas": -7,
-    "central": 6,
-    "haut": 17,
     "horizon": "5 ans",
-    "hypotheses": "Central : BPA +3 %/an, dividende 2 %, PER stable vers 12 (+0,7 %/an), soit environ 6 %/an. Bas : marges qui retombent vers 12 %, BPA -6 %/an, dividende 1,5 %, PER vers 10 (-3 %/an). Haut : BPA +8 %, dividende 2,5 %, PER vers 16 (+6,6 %/an).",
-    "unite": "%/an"
+    "unite": "%/an",
+    "bas": -10,
+    "central": 2,
+    "haut": 13,
+    "hypotheses": "Point de départ : PER d'environ 13,6 sur 6,3 € de bénéfice par action 2026 et dividende d'environ 1,5 %. Central : bénéfice par action +3 %/an, dividende 1,5 %, PER qui revient vers 12 (-2,5 %/an) : environ 2 %. Bas : marges qui retombent, bénéfice -6 %/an, dividende 1,5 %, PER vers 10 (-6 %/an) : environ -10 %. Haut : bénéfice +8 %/an, dividende 2 %, PER vers 16 (+3,3 %/an) : environ 13 %."
    },
    {
-    "bas": -2.5,
-    "central": 5.5,
-    "haut": 12,
     "horizon": "10-15 ans",
-    "hypotheses": "Sur 12 ans : central BPA +3 %/an, dividende 2 %, PER quasi stable. Bas : BPA -3 %, dividende 1,5 %, PER vers 10 (-1,2 %/an). Haut : BPA +7 %, dividende 2,5 %, PER vers 16 (+2,7 %/an). La tresorerie accumulee peut ajouter du rendement si elle est bien utilisee.",
-    "unite": "%/an"
+    "unite": "%/an",
+    "bas": -4,
+    "central": 3.5,
+    "haut": 10,
+    "hypotheses": "Sur 12 ans : central bénéfice +3 %/an, dividende 1,5 %, PER de 13,6 vers 12 (-1 %/an) : environ 3,5 %. Bas : bénéfice -3 %/an, dividende 1,5 %, PER vers 10 (-2,5 %/an) : environ -4 %. Haut : bénéfice +7 %/an, dividende 2 %, PER vers 16 (+1,3 %/an) : environ 10 %. La trésorerie accumulée peut ajouter du rendement si elle est bien utilisée."
    }
   ],
   "sources": [
+   "https://live.deutsche-boerse.com/news/EQS-Adhoc-FRIEDRICH-VORWERK-increases-EBITDA-by-58--to-809-million-in-the-third-quarter-and-raises-its-2026-forecast-to-760-790-million-revenue-and-220-230-million-EBITDA-dbbdc457-8a84-41c2-97f9-6f79afcf8a30",
+   "https://www.friedrich-vorwerk-group.de/en/investor-relations/financial-calendar/",
+   "https://quartr.com/events/friedrich-vorwerk-group-se-vh2-q3-2026_F9aRpRFG",
+   "https://finanzwire.com/press-release/friedrich-vorwerk-group-se-epa-eqs-adhoc-friedrich-vorwerk-increases-ebitda-by-58-to-809-million-in-the-third-quarter-and-raises-its-2026-forecast-to-760-790-million-revenue-and-220-230-million-ebitda-MiYWo4a31W8",
+   "https://www.zonebourse.com/cours/action/FRIEDRICH-VORWERK-GROUP-S-120380247/finances/",
+   "https://www.zonebourse.com/cours/action/FRIEDRICH-VORWERK-GROUP-S-120380247/",
+   "https://aktien.guide/kursziel/Friedrich-Vorwerk-Group-DE000A255F11",
+   "https://stocksguide.com/en/forecast/Friedrich-Vorwerk-Group-DE000A255F11",
+   "https://goldesel.de/aktien/news/frvorwerk-grp-se-inh-on-aktie-auftrag-fur-wahle-cfo-bis-2031-gebunden",
+   "https://www.webdisclosure.com/article/friedrich-vorwerk-decroche-le-projet-de-la-sous-station-de-wahle-et-renouvelle-son-contrat-de-directeur-financier-N0vvCPwzhZG",
+   "https://dserver.bundestag.de/brd/2026/0730-1-26.pdf",
+   "https://dserver.bundestag.de/brd/2026/0730-26B.pdf",
    "https://www.cleanthinking.de/bundesbedarfsplangesetz/",
    "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html",
    "https://stock3.com/news/friedrich-vorwerk-neues-sechsmonatshoch-bestaetigt-den-aufwaertstrend-17416474",
    "https://goldesel.de/aktien/news/frvorwerk-grp-se-inh-on-aktie-berenberg-hebt-kursziel-erholung-gewinnt-nach-prognoseplus-an-schwung",
    "https://www.boerse-global.de/friedrich-vorwerk-aktie-zahlen-anleger-zu-viel-fuer-die-rekordmarge/845757",
-   "https://quartr.com/events/friedrich-vorwerk-group-se-vh2-q3-2026_F9aRpRFG",
    "https://www.boerse.de/nachrichten/JEFFERIES-Friedrich-Vorwerk-Group-hold/38680886",
    "https://www.wallstreet-online.de/nachricht/21559142-jefferies-stuft-friedrich-vorwerk-hold",
    "https://onvista.de/news/2026/10-21-roundup-friedrich-vorwerk-und-grossaktionaer-mbb-heben-erneut-jahresziele-0-10-26566672",
    "https://www.finanzen.at/nachrichten/aktien/aktien-im-fokus-friedrich-vorwerk-nach-prognoseerhoehung-stark-mbb-zieht-mit-1036648789",
    "https://www.webdisclosure.com/article/friedrich-vorwerk-group-se-epa-friedrich-vorwerk-reports-70-ebitda-growth-in-h1-2026-raises-full-year-forecast-SFVdRSynTAo",
-   "https://www.zonebourse.com/cours/action/FRIEDRICH-VORWERK-GROUP-S-120380247/",
    "https://www.zonebourse.com/cours/action/FRIEDRICH-VORWERK-GROUP-S-120380247/valorisation/",
-   "https://www.zonebourse.com/cours/action/FRIEDRICH-VORWERK-GROUP-S-120380247/finances/",
    "https://www.boursorama.com/cours/1zVH2/",
    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/friedrich-vorwerk-aktie-kurs-faellt-unter-200-tage-linie/70098661",
    "https://www.finanzen.net/nachricht/aktien/friedrich-vorwerk-die-schmerzen-sind-wohl-noch-nicht-vorbei-15934814",
    "https://www.wallstreet-online.de/nachricht/21141890-gesetz-bremst-vorwerk-aktie-faellt-20-berenberg-kursziel-110",
    "https://www.wallstreet-online.de/nachricht/21432561-berenberg-stuft-friedrich-vorwerk-buy",
-   "https://www.boerse-express.com/news/articles/friedrich-vorwerk-aktie-3036-minus-in-30-tagen-913819",
-   "https://www.friedrich-vorwerk-group.de/en/investor-relations/financial-calendar/"
+   "https://www.boerse-express.com/news/articles/friedrich-vorwerk-aktie-3036-minus-in-30-tagen-913819"
   ],
   "tech": {
    "bas52": 56.75,
-   "cours": 86.75,
-   "coursLe": "2026-12-18",
+   "cours": 85.75,
+   "coursLe": "2026-12-28",
    "haut52": 95.3,
-   "lecture": "Cours de 86,75 au-dessus de sa moyenne 50 jours (75,36) et au-dessus de sa moyenne 200 jours (70,83). RSI 62,9 : élan neutre. Il se situe à 78 % de sa fourchette sur un an (de 56,75 à 95,30), performance sur 12 mois de 6,7 %. Clôture du 18/12/2026.",
-   "mm200": 70.83,
-   "mm50": 75.36,
+   "lecture": "Cours de 85,75 au-dessus de sa moyenne 50 jours (76,88) et au-dessus de sa moyenne 200 jours (70,94). RSI 60,4 : élan neutre. Il se situe à 75 % de sa fourchette sur un an (de 56,75 à 95,30), performance sur 12 mois de 1,2 %. Clôture du 28/12/2026.",
+   "mm200": 70.94,
+   "mm50": 76.88,
    "resistance": 68.4,
-   "rsi14": 62.9,
+   "rsi14": 60.4,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 61,
    "tendance": "haussiere"
   },
-  "verdict": "Friedrich Vorwerk affiche des resultats records (EBITDA semestriel +70 %, objectif annuel releve a 180 a 200 M€), une tresorerie nette de 212 M€ et une valorisation basse (PER 2026 de 11,6, VE/EBITDA de 5). Mais le cours est en tendance baissiere depuis que l'Allemagne envisage de privilegier les lignes aeriennes aux cables enterres, ce qui menace la croissance future, et le consensus ne voit presque plus de hausse du benefice apres 2026.",
+  "verdict": "Les chiffres définitifs du T3 confirment des marges record et une trésorerie nette de 263 M€, et la société a relevé son objectif 2026 à 220 à 230 M€ d'EBITDA. Mais les commandes restent inférieures aux ventes et le carnet hors coentreprises a baissé de 18 % sur un an, alors que l'Allemagne donne la priorité aux lignes aériennes pour les futurs projets. Après une hausse de 36 % en trois mois, l'action à 85,75 € vaut environ 13,6 fois les bénéfices estimés pour 2026, bien au-dessus de la zone d'intérêt. Tout se jouera sur les commandes de 2027.",
   "zones": {
    "catalyseurs": [
-    "12/11/2026 : resultats du T3 2026 (prises de commandes)",
-    "23-25/11/2026 : German Equity Forum a Francfort",
-    "Avancee du projet de loi allemand sur les lignes aeriennes contre cables enterres (date non connue)"
+    "Vote du Bundesrat sur la priorité aux lignes aériennes (date non connue).",
+    "20/01/2027 : Kepler UniCredit German Corporate Conference ; 04/03/2027 : Berenberg EU Opportunities Conference.",
+    "Chiffres annuels 2026 et objectif 2027 (date non confirmée au calendrier de la société).",
+    "01/06/2027 : assemblée générale."
    ],
-   "interet": "Entre 55 et 58 € : zone du plus bas annuel (55,10 €) et proche du bas de canal (54 €), soit un PER 2027 d'environ 10 avec environ 14 € de tresorerie nette par action attendue fin 2026.",
-   "invalidation": "Cloture sous 54 € ou baisse de l'objectif d'EBITDA 2026, ou carnet de commandes qui passe sous 800 M€.",
+   "interet": "62 à 70 € : 10 à 11 fois un bénéfice par action 2026 estimé vers 6,3 € (8 à 9 fois hors trésorerie nette d'environ 13 € par action), zone qui couvre le support de 61 € et l'ancienne résistance de 68,40 €, et laisse une marge de sécurité face à la baisse du carnet.",
+   "invalidation": "Carnet de commandes hors coentreprises sous 800 M€ (907,2 M€ au 30/09), baisse de l'objectif d'EBITDA 2026 de 220 à 230 M€, ou clôture sous le plus bas annuel de 56,75 €.",
    "sortie": [
-    "Carnet de commandes en baisse deux semestres de suite",
-    "Marge d'EBITDA sous 15 %",
-    "Confirmation du passage en aerien des grands corridors avec annulation de projets deja attribues"
+    "Carnet de commandes en baisse deux semestres de suite.",
+    "Marge d'EBITDA annuelle sous 15 %.",
+    "Confirmation du passage en aérien des grands corridors avec annulation de projets déjà attribués."
    ]
   },
   "expoGeo": [
@@ -155,51 +171,33 @@
     "point": "ormuz"
    }
   ],
-  "veilleLe": "2026-12-17",
-  "revueLe": "2026-10-29",
-  "aReviser": true,
-  "aReviserPour": "chiffres définitifs du T3 du 12/11",
-  "aReviserDepuis": "2026-12-17"
+  "veilleLe": "2026-12-29",
+  "revueLe": "2026-12-29",
+  "actuLe": "2026-12-29"
  },
  "capi": "1,3 Md€",
- "cours": 86.75,
- "coursLe": "2026-12-18",
+ "cours": 85.75,
+ "coursLe": "2026-12-28",
  "devise": "€",
  "faits": [
   {
+   "d": "22/12",
+   "t": "Commande de TenneT, en coentreprise, pour rénover et agrandir le poste électrique de Wahle (Vechelde, 380/220 kV) : génie civil, béton, acier et anticorrosion, travaux par phases de 2027 à 2033. Montant non communiqué."
+  },
+  {
+   "d": "22/12",
+   "t": "Le contrat du directeur financier Tim Hameister est prolongé jusqu'à fin décembre 2031."
+  },
+  {
+   "d": "18/12",
+   "t": "Le Bundesrat ne bloque pas la réforme du plan de réseau votée le 10/12 (pas de commission de conciliation) : la priorité aux lignes aériennes pour les futures lignes à courant continu est définitivement adoptée."
+  },
+  {
    "d": "10/12",
    "t": "Le Bundestag vote la réforme du plan de réseau qui donne la priorité aux lignes aériennes sur les câbles enterrés pour les nouveaux projets ; SuedLink et les projets déjà au plan gardent l'enterré. Le Bundesrat doit encore se prononcer."
-  },
-  {
-   "d": "16/11",
-   "t": "Berenberg reste à l'achat et relève son objectif de 110 à 115 € ; le titre gagne environ 7 %, vers 78 €. Jefferies reste à Conserver (72 €) fin novembre."
-  },
-  {
-   "d": "12/11",
-   "t": "Rapport du T3 publié : chiffres du 21/10 confirmés (9 mois : CA 565,6 M€, EBITDA ajusté 173,4 M€). Commandes 9 mois 451,4 M€ ; carnet 907,2 M€ hors coentreprises (1 245,5 M€ avec), sous l'an dernier. Trésorerie nette 262,7 M€."
-  },
-  {
-   "d": "12/11",
-   "t": "La direction dit que le volume de projets acquis prépare un bon début 2027 ; coentreprise aux États-Unis (5C-Tech Americas, soudure de pipelines au Texas), premier projet début 2027."
   }
  ],
  "histo": [
-  [
-   "10/12",
-   85.7
-  ],
-  [
-   "11/12",
-   83.2
-  ],
-  [
-   "12/12",
-   80.4
-  ],
-  [
-   "15/12",
-   81.6
-  ],
   [
    "16/12",
    80.0
@@ -1222,7 +1220,23 @@
   ],
   [
    "18/12",
-   86.75
+   84.95
+  ],
+  [
+   "21/12",
+   84.0
+  ],
+  [
+   "22/12",
+   84.15
+  ],
+  [
+   "23/12",
+   85.0
+  ],
+  [
+   "28/12",
+   85.75
   ]
  ],
  "nom": "Friedrich Vorwerk",
@@ -1231,9 +1245,9 @@
  "per26": 12.5,
  "per27": 12.2,
  "perf": {
-  "m1": 18.6,
-  "m3": 29.3,
-  "m12": 6.7
+  "m1": 12.0,
+  "m3": 36.2,
+  "m12": 1.2
  },
  "pub": "2026-11-12",
  "pubLabel": "Résultats définitifs du T3",
@@ -1432,7 +1446,7 @@
    "https://moatsandmarkets.com/friedrich-vorwerk-group/"
   ],
   "suivi": {
-   "bilan": "Sur 6 conditions, 1 tient (contrats mieux protégés), 4 sont à surveiller et 1 est contredite : le plus fragile est la fin annoncée de la priorité aux câbles enterrés, qui menace les futures commandes électriques.",
+   "bilan": "Les marges et le bilan dépassent les attentes et l'objectif 2026 est relevé, mais le carnet recule et les futurs projets électriques passent en aérien : la thèse est à surveiller jusqu'aux commandes de 2027.",
    "croire": [
     {
      "c": "Que l'Allemagne va continuer d'investir massivement dans ses réseaux électriques enterrés, gaziers et hydrogène pendant plus de dix ans.",
@@ -1453,21 +1467,21 @@
     {
      "c": "Que la loi sur la priorité aux câbles enterrés ne sera pas vidée de sa substance.",
      "etat": "ko",
-     "preuve": "Communiqué du ministère du 11/12/2026 : priorité de principe aux lignes aériennes sur les câbles enterrés.",
+     "preuve": "Décision du Bundesrat du 18/12/2026 (1071e séance) sur la deuxième loi de modification du Bundesbedarfsplangesetz, votée par le Bundestag le 10/12/2026.",
      "prochain": "Vote au Bundestag puis au Bundesrat, date non connue",
-     "reponse": "Le texte qui supprime la priorité aux câbles enterrés pour les nouvelles lignes de transport a été voté au Bundestag le 10/12 ; seuls les projets déjà au plan, comme SuedLink, la gardent. Le Bundesrat doit encore se prononcer.",
-     "source": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html"
+     "reponse": "Confirmé : la réforme est définitivement adoptée, le Bundesrat n'a pas demandé de conciliation.",
+     "source": "https://dserver.bundestag.de/brd/2026/0730-26B.pdf"
     }
    ],
-   "le": "2026-12-17",
+   "le": "2026-12-29",
    "questions": [
     {
      "etat": "watch",
-     "preuve": "Commandes 9 mois 451,4 M€ pour 565,6 M€ de CA ; carnet 907,2 M€ au 30/09 (environ 1 Md€ fin juin).",
+     "preuve": "Communiqué relayé le 22/12/2026.",
      "prochain": "Point trimestriel T3 le 12/11/2026",
      "q": "Le carnet de commandes (environ 1 Md€ fin 2025, en baisse sur un an) se reconstitue-t-il assez vite pour soutenir la croissance ?",
-     "reponse": "Pas encore : sur 9 mois, les commandes restent inférieures aux ventes et le carnet hors coentreprises tombe à 907 M€ ; la direction parle d'un bon début 2027.",
-     "source": "https://www.boerse-global.de/friedrich-vorwerk-aktie-zahlen-anleger-zu-viel-fuer-die-rekordmarge/845757"
+     "reponse": "Nouvelle commande TenneT pour le poste de Wahle (2027 à 2033), mais montant non publié : impossible de mesurer l'effet sur le carnet.",
+     "source": "https://www.webdisclosure.com/article/friedrich-vorwerk-decroche-le-projet-de-la-sous-station-de-wahle-et-renouvelle-son-contrat-de-directeur-financier-N0vvCPwzhZG"
     },
     {
      "etat": "ok",
@@ -1487,10 +1501,10 @@
     }
    ]
   },
-  "verifieLe": "2026-09-29"
+  "verifieLe": "2026-12-29"
  },
  "src": "https://www.finanznachrichten.de/nachrichten-2026-07/69088389-eqs-adhoc-friedrich-vorwerk-group-se-friedrich-vorwerk-steigert-ebitda-um-70-auf-93-mio-euro-im-ersten-halbjahr-und-erhoeht-die-prognose-2026-auf-180-022.htm",
- "statut": "intacte",
+ "statut": "surveiller",
  "these": "Profite des investissements publics allemands (réseaux électriques, gaz, hydrogène), carnet de commandes de plus d'1 Md€, prévision relevée.",
  "ticker": "VH2",
  "yahoo": "VH2.DE",

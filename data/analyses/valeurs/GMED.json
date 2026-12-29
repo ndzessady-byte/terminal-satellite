@@ -3,8 +3,8 @@
  "nom": "Globus Medical",
  "pays": "US",
  "secteur": "Santé : implants rachidiens et robotique chirurgicale",
- "cours": 77.23,
- "coursLe": "2026-12-17",
+ "cours": 80.54,
+ "coursLe": "2026-12-28",
  "devise": "USD",
  "capi": "environ 10,0 Md$ (134,3 millions d'actions)",
  "per26": 14.9,
@@ -37,30 +37,6 @@
  "yahoo": "GMED",
  "compte": "CTO",
  "histo": [
-  [
-   "05/12",
-   91.1
-  ],
-  [
-   "08/12",
-   89.0
-  ],
-  [
-   "09/12",
-   88.42
-  ],
-  [
-   "10/12",
-   87.82
-  ],
-  [
-   "11/12",
-   88.88
-  ],
-  [
-   "12/12",
-   86.7
-  ],
   [
    "15/12",
    86.5
@@ -1076,12 +1052,36 @@
   [
    "17/12",
    77.23
+  ],
+  [
+   "18/12",
+   78.2
+  ],
+  [
+   "21/12",
+   79.2
+  ],
+  [
+   "22/12",
+   79.16
+  ],
+  [
+   "23/12",
+   80.48
+  ],
+  [
+   "24/12",
+   80.18
+  ],
+  [
+   "28/12",
+   80.54
   ]
  ],
  "perf": {
-  "m1": 10.3,
-  "m3": 4.3,
-  "m12": -9.2
+  "m1": 11.6,
+  "m3": 7.7,
+  "m12": -8.9
  },
  "analyse": {
   "majLe": "2026-11-06",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel comptable 2025 de 479,8 M$ sur une valeur d'entreprise d'environ 9,2 Md$) proche de 5 % : moyen, car le résultat comptable est réduit par l'amortissement des actifs de NuVasive. Rendement du capital non calculé."
   },
   "tech": {
-   "cours": 77.23,
-   "coursLe": "2026-12-17",
-   "mm50": 75.87,
-   "mm200": 80.75,
-   "rsi14": 55.7,
+   "cours": 80.54,
+   "coursLe": "2026-12-28",
+   "mm50": 76.31,
+   "mm200": 80.53,
+   "rsi14": 63.2,
    "haut52": 96.82,
    "bas52": 66.89,
    "support": 73.5,
    "resistance": 80,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 77,23 au-dessus de sa moyenne 50 jours (75,87) et en dessous de sa moyenne 200 jours (80,75). RSI 55,7 : élan neutre. Il se situe à 35 % de sa fourchette sur un an (de 66,89 à 96,82), performance sur 12 mois de -9,2 %. Clôture du 17/12/2026.",
+   "lecture": "Cours de 80,54 au-dessus de sa moyenne 50 jours (76,31) et au-dessus de sa moyenne 200 jours (80,53). RSI 63,2 : élan neutre. Il se situe à 46 % de sa fourchette sur un an (de 66,89 à 96,82), performance sur 12 mois de -8,9 %. Clôture du 28/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1225,7 +1225,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "revueLe": "2026-11-06"
  },
  "societe": {

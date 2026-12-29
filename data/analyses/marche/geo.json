@@ -1,6 +1,6 @@
 {
- "lecture": "Le budget 2027 est définitivement adopté depuis le 18/12, ce qui lève une incertitude et aide le CAC 40 à repasser au-dessus de 8 200 points le 21/12 (+0,82 %), porté par l'automobile et la défense, même si Vinci et Eiffage abaissent leurs objectifs à cause des nouvelles contributions. Les grandes banques centrales ont toutes monté leurs taux en décembre : la Fed le 09/12, la BCE le 17/12 (dépôt à 2,75 %, effet au 23/12) et la Banque du Japon le 18/12 (1,5 %), car le choc énergétique lié à la guerre avec l'Iran dure. Le détroit d'Ormuz reste fermé et les attaques continuent (pétrolier touché au large d'Oman le 21/12), ce qui ramène le Brent au-dessus de 90 $, mais il reste loin des 117,6 $ du 30/10 car le marché anticipe un surplus en 2027. La semaine est courte (Paris ferme jeudi à 14h05) et le seul grand rendez-vous est l'inflation PCE américaine du 23/12.",
- "majLe": "2026-12-21",
+ "lecture": "Le CAC 40 aligne sept hausses de suite et finit le 28/12 à 8 401 points, près de son plus haut de trois mois, malgré un Golfe toujours tendu. Les attaques de pétroliers continuent près d'Ormuz (deux touchés au large d'Oman le 28/12) et l'Iran refuse des discussions directes sans levée des sanctions et du blocus, mais le Brent reste autour de 90 $ car le marché attend un surplus de pétrole en 2027. Les taux français remontent (OAT 10 ans à 4,71 %, écart avec l'Allemagne à 144 pb) en attendant la décision du Conseil constitutionnel sur le budget 2027 d'ici le 31/12, et la Chine et les États-Unis prolongent leur trêve jusqu'au 10/07 tout en se tendant sur les puces.",
+ "majLe": "2026-12-29",
  "matieres": {
   "ALU": {
    "moteurs": "L'aluminium reste haut (environ 3 260 $/t, +22 % sur un an) car la production du Golfe s'est effondrée avec la guerre, mais le dollar fort et les exportations chinoises le plafonnent.",
@@ -64,41 +64,33 @@
    "valeurs": []
   }
  },
- "notes": "Contexte connu vérifié : BCE dépôt 2,50 % le 10/09 confirmé ; Brent > 100 $ confirmé ; cargo touché près d'Ormuz confirmé (Cape Dao, 23/09). Non confirmé : OAT 10 ans vers 4,7 % (4,63 % le 25/09) et écart OAT/Bund > 110 pb (105,4 pb le 25/09, plus haut sur un an 109,9 pb). Nombre de passages à Ormuz divergent selon les sources (Al Jazeera : 132 sur la semaine du 21 au 27/09 ; straits.live : 1 le 20/09). Dates exactes des prochaines réunions Fed et BCE non vérifiées.",
+ "notes": "Mise à jour du 29/12/2026. Non confirmé ou divergent : clôture du CAC 40 le 28/12 (8 401,16 selon deux sources, 8 392 selon une troisième, retenu 8 401) ; Brent du 28/12 (90,15 $ selon deux sources, 87,60 $ selon une autre, non retenu) ; OAT vers 4,75 % le 29/12 en séance (une seule source) ; CAC Mid & Small : dernière clôture 14 650,76 sans date affichée, variation d'une seule source ; programme de financement 2027 de 340 Md€ (une seule source) ; pétroliers touchés par des mines revendiqués par l'Iran du 23 au 27/12 (sources iraniennes contradictoires, démenties par les États-Unis) ; menace de frappe massive russe (une seule source) ; dates des trêves en Ukraine différentes entre Washington et Moscou ; cuivre entre 5,40 et 5,49 $ selon les sources. L'aluminium du flux de prix de l'appli (2 587,75 le 28/12, -11,7 % sur une semaine) ne correspond pas aux 3 260 $/t cités dans les moteurs : contrat différent probable, à vérifier.",
  "points": [
   {
    "faits": [
+    {
+     "d": "28/12",
+     "t": "Deux pétroliers touchés au large du Musandam (Oman), près de Kumzar et de Khasab, un marin blessé (UKMTO) ; l'Iran juge des discussions directes avec Washington « sans intérêt » sans levée des sanctions et du blocus, et Trump menace à nouveau le site de Pickaxe Mountain ; le Brent finit à 90,15 $ (-0,7 %)."
+    },
+    {
+     "d": "24/12",
+     "t": "Un pétrolier est attaqué à 19 milles nautiques au nord-est de Khasab en sortant du détroit, équipage sain et sauf (UKMTO) ; du 23 au 27/12, l'armée et les Gardiens de la révolution iraniens revendiquent de nombreux pétroliers touchés par des mines, avec des chiffres contradictoires, que les États-Unis démentent."
+    },
+    {
+     "d": "22/12",
+     "t": "Trump reçoit le Premier ministre israélien Gadi Eisenkot et dit n'avoir « aucun plan immédiat » de nouvelle action militaire contre l'Iran ; le Brent bondit de 3,6 % à 93,90 $, plus haut de près de trois semaines, après des attaques de pétroliers jusqu'au port irakien de Bassora."
+    },
     {
      "d": "21/12",
      "t": "Un pétrolier est touché par un projectile au large de Sohar (Oman), équipage sain et sauf ; le Brent (contrat février) clôture à 90,61 $ (+0,7 %), quatrième hausse de suite, freiné par l'excédent d'offre attendu en 2027 (AIE)."
     },
     {
-     "d": "20/12",
-     "t": "Un projectile touche le port saoudien de Jazan et tue un ouvrier ; les attaques houthies contre des installations saoudiennes et des pétroliers soutiennent le pétrole."
-    },
-    {
      "d": "17/12",
-     "t": "Le Brent remonte vers 89 $ (environ +3,6 %) après de nouvelles attaques de navires dans le Golfe, deux séances après un plus bas de quatre mois (une seule source pour la cause)."
+     "t": "Au moins huit pétroliers touchés en 24 heures, un record depuis le début de la guerre, du Golfe jusqu'au large de Djibouti où un pétrolier a coulé ; le Brent remonte vers 89 $."
     },
     {
      "d": "14/12",
      "t": "Le méthanier qatari Al Kharsaah est touché par un projectile près de Khasab (Oman), avec deux autres navires le même jour ; huit alertes d'attaque de l'UKMTO dans la zone entre le 06 et le 14/12."
-    },
-    {
-     "d": "11/12",
-     "t": "L'autorité iranienne du détroit annonce que les navires faisant escale dans un port israélien à partir du 01/01/2027 seront interdits de passage jusqu'à 24 mois ; un pétrolier prend feu après une mine selon les Gardiens de la révolution."
-    },
-    {
-     "d": "10/12",
-     "t": "Netanyahu est renversé à la Knesset (58 voix contre 50), Gadi Eisenkot devient Premier ministre ; le même jour, la Chambre américaine vote une résolution pour mettre fin à la guerre (213 contre 208), à portée surtout symbolique."
-    },
-    {
-     "d": "01/12",
-     "t": "Le Qatar dit que les contacts continuent pour relancer les négociations, au point mort depuis des mois ; le Brent dépasse brièvement 96 $ le 02/12 après des pétroliers touchés par des mines."
-    },
-    {
-     "d": "09/11",
-     "t": "Téhéran réaffirme ses sept conditions pour rouvrir le détroit, dont la levée du blocus et des sanctions ; le Brent perd environ 18 % sur le mois de novembre."
     }
    ],
    "id": "ormuz",
@@ -126,27 +118,26 @@
    ],
    "niveau": "eleve",
    "region": "Moyen-Orient / Golfe",
-   "resume": "Le détroit reste fermé, le blocus américain des ports iraniens continue et Téhéran maintient ses sept conditions ; les attaques de navires se sont intensifiées en décembre, dont deux méthaniers qataris touchés en une semaine. Côté politique, le départ de Netanyahu et un nouveau vote de la Chambre américaine contre la guerre réduisent un peu le risque d'escalade, et le pétrole a plus baissé que le risque.",
+   "resume": "Le détroit reste fermé, le blocus américain des ports iraniens continue et les attaques de pétroliers se multiplient : record d'au moins huit navires touchés en 24 heures le 17/12, puis des attaques presque quotidiennes jusqu'au 28/12. Côté diplomatie, Trump dit n'avoir « aucun plan immédiat » de nouvelle frappe mais l'Iran refuse des discussions directes sans levée des sanctions et du blocus. Le Brent reste vers 90 $, loin des 117,6 $ d'octobre, car l'offre mondiale tient et un surplus est attendu en 2027.",
    "sources": [
-    "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-    "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
-    "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
-    "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-    "https://www.timesofisrael.com/qatar-touts-efforts-to-revive-us-iran-talks-despite-months-long-deadlock/",
-    "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
-    "https://aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+    "https://www.hngn.com/articles/274270/20261229/tankers-hit-off-oman-iran-sets-terms-us-talks.htm",
+    "https://thedefensepost.com/2026/12/29/iran-us-talks-sanctions/",
+    "https://www.engine.online/news/oils-gain-from-us-strike-on-cuba-proves-brief-8619",
     "https://tradingeconomics.com/commodity/brent-crude-oil",
-    "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/",
-    "https://www.boursorama.com/bourse/actualites/wall-street-vue-dans-le-vert-l-europe-avance-avant-noel-6ece90bc7809939c447590afc8687507"
+    "https://warhistory.org/maps/iran/2026-12-24/ukmto-says-a-tanker-was-attacked-19-nautical-miles-north-east-of-khasab-oman-as-it-left-the-strait-of-hormuz-the-crew-is-safe-irans-navy-reports-an-explosion-on-a-tanker-east-of-the-strait",
+    "https://www.ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+    "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+    "https://www.nationthailand.com/news/world/40074950",
+    "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+    "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/"
    ],
    "surveiller": [
-    "22/12 : rencontre de Trump et du nouveau Premier ministre israélien Gadi Eisenkot, l'Iran en tête de l'ordre du jour",
     "01/01/2027 : entrée en vigueur de l'interdiction iranienne visant les navires liés aux ports israéliens",
-    "Nombre de passages dans le détroit (118 la semaine au 06/12 selon MarineTraffic, contre 131 fin novembre) et nouvelles attaques signalées par l'UKMTO",
-    "Reprise éventuelle des discussions États-Unis / Iran via le Qatar et ligne du nouveau gouvernement israélien",
-    "03/01/2027 : les démocrates prennent le contrôle des deux chambres du Congrès, avec des tentatives de couper le financement de la guerre"
+    "03/01/2027 : les démocrates prennent le contrôle des deux chambres du Congrès, avec des tentatives de couper le financement de la guerre",
+    "Réponse américaine aux conditions iraniennes, avec le Pakistan et le Qatar comme intermédiaires, et menaces de Trump sur de nouvelles frappes",
+    "Passages dans le détroit : 174 du 10 au 16/12 selon l'UKMTO, environ 80 % sous l'avant-guerre (une seule source), et nouvelles attaques signalées"
    ],
-   "tendance": "stable",
+   "tendance": "hausse",
    "titre": "Iran, États-Unis et détroit d'Ormuz",
    "valeurs": [
     {
@@ -199,6 +190,14 @@
   {
    "faits": [
     {
+     "d": "29/12",
+     "t": "Les taux longs remontent : OAT 10 ans vers 4,75 % en séance, plus haut depuis fin novembre (une seule source), Bund 10 ans vers 3,27 à 3,29 % ; l'euro reste vers 1,067 $ et se dirige vers sa pire année depuis 2015 (près de -9 %)."
+    },
+    {
+     "d": "23/12",
+     "t": "Inflation PCE américaine à 3,8 % sur un an en novembre (3,9 % en octobre), indice sous-jacent à 3,4 %, plus haut depuis novembre 2023 (deux sources) ; le taux de dépôt de la BCE à 2,75 % entre en vigueur."
+    },
+    {
      "d": "18/12",
      "t": "La Banque du Japon monte son taux directeur à 1,5 % (vote à 7 contre 2), son plus haut niveau depuis 1995 ; l'euro efface le même jour son gain de la veille après la BCE."
     },
@@ -213,18 +212,6 @@
     {
      "d": "09/12",
      "t": "La Fed, présidée par Kevin Warsh, monte ses taux de 0,25 point à 4 à 4,25 % à l'unanimité et prévoit deux hausses en 2027, malgré les appels de Trump à baisser."
-    },
-    {
-     "d": "08/12",
-     "t": "Inflation de la zone euro estimée à 3,7 % sur un an en novembre, après 4,0 % en octobre (deux sources)."
-    },
-    {
-     "d": "06/11",
-     "t": "Emploi américain d'octobre bien plus fort que prévu : 165 000 créations (environ 59 000 attendues), chômage à 4,1 % (BLS). Cela soutient l'hypothèse d'une hausse des taux de la Fed en décembre."
-    },
-    {
-     "d": "05/11",
-     "t": "La Banque d'Angleterre relève son taux de 3,75 % à 4 %, sa première hausse depuis 2023, comme attendu."
     }
    ],
    "id": "taux",
@@ -244,21 +231,21 @@
    ],
    "niveau": "eleve",
    "region": "Zone euro / États-Unis",
-   "resume": "La Fed a monté ses taux le 09/12 à 4 à 4,25 % et prévoit deux hausses de plus en 2027 ; la BCE a suivi le 17/12 avec un dépôt à 2,75 %, sa troisième hausse de l'année. La BCE relève ses prévisions d'inflation (3,1 % en 2026 et 2027) mais juge les risques plus équilibrés, ce qui a calmé les craintes d'un emballement en 2027 et fait remonter les marchés le jour même. La Banque du Japon a suivi le 18/12 en passant à 1,5 %.",
+   "resume": "La Fed a monté ses taux le 09/12 à 4 à 4,25 % et prévoit deux hausses de plus en 2027 ; la BCE a suivi avec un dépôt à 2,75 %, en vigueur depuis le 23/12, et la Banque du Japon est passée à 1,5 %. L'inflation PCE américaine de novembre (3,8 %, sous-jacente 3,4 %, plus haut depuis 2023) entretient l'idée de nouvelles hausses de la Fed, ce qui soutient le dollar : l'euro va vers sa pire année depuis 2015 et les taux longs européens remontent en fin d'année.",
    "sources": [
-    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-    "https://www.ecb.europa.eu/press/press_conference/html/index.en.html",
-    "https://allnews.ch/node/162905",
-    "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/",
-    "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
-    "https://www.nationthailand.com/news/world/40074464",
+    "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
+    "https://abcnews.com/US/wireStory/feds-favored-inflation-measure-shows-prices-climbed-38-139145464",
+    "https://tradingeconomics.com/france/government-bond-yield",
     "https://tradingeconomics.com/euro-area/currency",
-    "https://www.ideal-investisseur.fr/en/stocks-cryptocurrencies/cac-40-just-points-away-from-its-record-the-paris-index-holds-its-breath-in-late-afternoon-ahead-of-the-fed-34193.html",
+    "https://lalibre.be/economie/conjoncture/2026/12/24/leuro-en-route-vers-sa-pire-annee-depuis-2015-H4UOSOISVVGW7G3Y33MWJPKO6E",
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/",
     "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/",
-    "https://www.fxstreet.com/news/euro-keeps-its-gain-from-the-ecb-rate-rise-for-a-single-day-202612182219"
+    "https://www.ecb.europa.eu/press/press_conference/html/index.en.html",
+    "https://allnews.ch/node/162905"
    ],
    "surveiller": [
-    "23/12 : indice d'inflation PCE américain, seul grand rendez-vous de la semaine, et entrée en vigueur du taux BCE à 2,75 %",
+    "30/12 à 20h (heure de Paris) : compte rendu de la réunion de la Fed du 09/12",
     "Début janvier : inflation de décembre en zone euro, première donnée après la hausse de la BCE",
     "07/02/2027 : départ de Christine Lagarde, Pablo Hernández de Cos pressenti pour lui succéder (une seule source)",
     "Prochaine réunion BCE début 2027 : HSBC voit une hausse de plus en mars, Berenberg une pause"
@@ -326,8 +313,12 @@
   {
    "faits": [
     {
+     "d": "29/12",
+     "t": "OAT 10 ans à 4,71 % et écart avec le Bund à 144,1 pb à la clôture du 28/12 (Bund 3,27 %), après 4,70 % le 23/12 ; vers 4,75 % en séance le 29/12 (une seule source) ; programme de financement de l'État pour 2027 annoncé à 340 Md€ (une seule source)."
+    },
+    {
      "d": "21/12",
-     "t": "Vinci (-3,75 %) et Eiffage (-2,2 %) abaissent leurs objectifs 2026 à cause des contributions prévues dans les textes budgétaires 2027 ; l'OAT 10 ans remonte vers 4,55 % en séance."
+     "t": "Six recours devant le Conseil constitutionnel sur la loi de finances (Premier ministre, trois groupes de députés, deux de sénateurs) : indemnités de rupture, abattement sur les pensions, TVA sur la télévision payante, meublés LMNP, contrats photovoltaïques, FCTVA. Le même jour, Vinci (-3,75 %) et Eiffage (-2,2 %) abaissent leurs objectifs 2026 à cause des contributions prévues."
     },
     {
      "d": "18/12",
@@ -342,20 +333,8 @@
      "t": "Écart OAT/Bund à 131,8 pb à la clôture (OAT 4,41 %, Bund 3,09 %), toujours au-dessus du seuil d'alerte de 110 pb mais bien en dessous de fin octobre (une seule source)."
     },
     {
-     "d": "14/12",
-     "t": "Quatre motions de censure de gauche rejetées (au mieux 172 voix sur 288 nécessaires) sur les recettes du budget de l'État et de la Sécurité sociale ; deux nouveaux 49.3 sur les dépenses."
-    },
-    {
-     "d": "09/12",
-     "t": "La commission mixte paritaire sur le budget de l'État échoue, le texte repart en nouvelle lecture à l'Assemblée avec 49.3."
-    },
-    {
      "d": "27/11",
      "t": "S&P maintient la note A+ mais passe la perspective à négative, avec un déficit attendu à 5,3 % du PIB en 2027 ; l'Insee a mesuré un PIB en recul de 0,2 % au 3e trimestre."
-    },
-    {
-     "d": "04/11",
-     "t": "L'Assemblée rejette à l'unanimité la partie recettes du budget 2027 (458 voix contre, 0 pour) ; la version initiale du gouvernement part au Sénat, examen annoncé en décembre. Le 49.3 reste possible ; sans vote d'ici le 17/12, le gouvernement pourrait passer par ordonnances."
     }
    ],
    "id": "france",
@@ -367,22 +346,22 @@
    ],
    "niveau": "eleve",
    "region": "France",
-   "resume": "Le budget 2027 est définitivement adopté depuis le 18/12 après une série de 49.3, toutes les motions de censure ayant échoué car le RN et la Droite républicaine ne les votent pas ; le Conseil constitutionnel doit encore se prononcer avant une publication visée d'ici le 31/12. La tension sur la dette s'est détendue par rapport à octobre (OAT 10 ans vers 4,5 % contre plus de 5 %), mais la France est en récession, S&P a mis sa note A+ sous perspective négative et les hausses de contributions commencent à peser sur certaines entreprises (Vinci, Eiffage).",
+   "resume": "Les budgets 2027 sont adoptés depuis le 18/12 mais pas encore publiés : le Conseil constitutionnel, saisi de six recours sur la loi de finances et de trois sur la Sécurité sociale, doit trancher d'ici le 31/12 pour une application au 01/01. Les taux français sont repartis en hausse (OAT 10 ans à 4,71 % le 28/12, écart avec le Bund à 144 pb, plus haut depuis fin novembre), dans un pays en récession, sous perspective négative chez S&P, où les nouvelles contributions pèsent déjà sur certaines entreprises (Vinci, Eiffage).",
    "sources": [
-    "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493",
-    "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement",
-    "https://www.moneyvox.fr/credit/actualites/111473/dette-de-la-france-sp-maintient-la-note-de-la-france-mais-menace-de-la-degrader",
-    "https://tradingeconomics.com/france/government-bond-yield",
+    "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html",
+    "https://stephanelarue.com/budget-2027-au-25-decembre-aucune-des-deux-lois-n-est-encore-en-vigueur/",
     "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html",
-    "https://tradingeconomics.com/france/stock-market",
-    "https://fr.euronews.com/2026/11/05/budget-2027-lassemblee-nationale-rejette-le-texte-a-lunanimite",
-    "https://www.france24.com/fr/france/20261104-assemblee-nationale-rejette-unanimite-en-premiere-lecture-budget-etat-2027-pib-finances",
+    "https://tradingeconomics.com/france/government-bond-yield",
+    "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-flirte-avec-un-record-a-3-mois-mais-la-prudence-domine-34351.html",
     "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html",
-    "https://www.ad-hoc-news.de/boerse/news/marktberichte/cac-40-closes-0-82-prozent-higher-at-8-221-56-on-monday/70693506"
+    "https://www.moneyvox.fr/credit/actualites/111473/dette-de-la-france-sp-maintient-la-note-de-la-france-mais-menace-de-la-degrader",
+    "https://www.ad-hoc-news.de/boerse/news/marktberichte/cac-40-closes-0-82-prozent-higher-at-8-221-56-on-monday/70693506",
+    "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493",
+    "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
    ],
    "surveiller": [
-    "Décision du Conseil constitutionnel puis publication de la loi de finances, visée avant le 31/12",
-    "Écart OAT/Bund : au-dessus de 110 pb, signal d'alerte toujours actif (vers 135 pb le 21/12)",
+    "Décision du Conseil constitutionnel puis publication des lois de finances et de Sécurité sociale, attendues d'ici le 31/12",
+    "Écart OAT/Bund : au-dessus de 110 pb, signal d'alerte toujours actif (144 pb le 28/12)",
     "Révisions d'objectifs d'autres entreprises françaises liées aux mesures fiscales 2027",
     "Prochaines revues des agences de notation et campagne présidentielle 2027"
    ],
@@ -419,28 +398,28 @@
   {
    "faits": [
     {
+     "d": "29/12",
+     "t": "Le TTF passe sous 64 €/MWh en séance, plus bas depuis août, sur des prévisions de temps doux et de fortes importations de GNL (une seule source) ; vers 66 € à la clôture du 28/12."
+    },
+    {
+     "d": "26/12",
+     "t": "Stocks de l'UE à 54,8 % (France 50,5 %, Allemagne 45,4 %) ; au 24/12, 54,74 % selon GIE, à peine au-dessus du plus bas de 2021 pour la date et environ 73 % de la moyenne sur cinq ans."
+    },
+    {
+     "d": "24/12",
+     "t": "Le TTF vers 65 €/MWh se dirige vers une sixième baisse hebdomadaire de suite, plus longue série depuis juin 2023 ; l'UE arrête les importations de GNL russe à partir du 01/01/2027."
+    },
+    {
+     "d": "17/12",
+     "t": "Stocks de l'UE à 56 % au 16/12, Allemagne à 44,8 % ; le TTF remonte de 1,7 % à 68,14 €/MWh sur le froid en Asie et la hausse du pétrole."
+    },
+    {
      "d": "14/12",
      "t": "Le TTF tombe à 72,50 €/MWh (plus bas depuis fin septembre) ; stocks de l'UE sous 57,7 % contre plus de 70 % un an plus tôt (AGSI, via Belga)."
     },
     {
      "d": "14/12",
      "t": "Deuxième méthanier qatari touché en une semaine près d'Ormuz ; Ras Laffan expédie environ deux cargaisons par jour en décembre contre trois avant la guerre."
-    },
-    {
-     "d": "06/12",
-     "t": "Stocks à 59,6 % en France, 47,4 % en Allemagne et 60,8 % en moyenne dans l'UE (GIE AGSI)."
-    },
-    {
-     "d": "01/12",
-     "t": "Les stocks français ont perdu environ 22 points en novembre, un record depuis 2011 ; à ce rythme ils seraient vides fin février 2027 (GIE AGSI)."
-    },
-    {
-     "d": "05/11",
-     "t": "Le gaz européen recule nettement sur l'espoir diplomatique avec l'Iran (plus de 15 % de baisse sur la semaine, niveau exact incertain), mais les stocks sont à environ 74 % le 04/11, au plus bas pour la saison depuis plus de dix ans, avec du froid annoncé."
-    },
-    {
-     "d": "02/11",
-     "t": "Le gaz européen recule nettement après son pic au-dessus de 100 € le MWh, sur l'espoir de discussions avec l'Iran."
     }
    ],
    "id": "gaz-hiver",
@@ -452,23 +431,24 @@
    ],
    "niveau": "eleve",
    "region": "Europe",
-   "resume": "Les stocks européens se vident au rythme le plus rapide depuis dix ans et restent très en dessous de la normale, surtout en Allemagne et en France. Le prix a pourtant reculé (TTF vers 72,5 €/MWh le 14/12 contre près de 104 € fin octobre) grâce à un temps plus doux et au GNL américain ; un froid durable ou une nouvelle attaque sur les méthaniers qataris peut le relancer.",
+   "resume": "Les stocks européens restent au plus bas pour la saison (54,8 % le 26/12, Allemagne vers 45 %, France vers 50 %), presque au niveau record de 2021, mais ils se vident moins vite grâce à un mois de décembre doux et à des arrivées record de GNL américain. Le prix a nettement reculé (TTF sous 64 €/MWh le 29/12, plus bas depuis août, contre près de 104 € fin octobre) ; l'équilibre reste fragile avec la fin du GNL russe au 01/01, les attaques près d'Ormuz et le risque de froid.",
    "sources": [
+    "https://www.connaissancedesenergies.org/stockages-gaz-europe",
+    "https://www.energyconnects.com/news/gas-lng/2026/december/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels/",
+    "https://tradingeconomics.com/commodity/eu-natural-gas",
+    "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
     "https://www.dhnet.be/dernieres-depeches/2026/12/14/le-prix-du-gaz-europeen-au-plus-bas-depuis-fin-septembre-FGEWAESWWNBMTHZAG4T2TKQA44/",
-    "https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/",
-    "https://www.jechange.fr/energie/gaz/news/stockages-gaz-france-sous-60-pourcent-6-decembre-plus-bas-15-ans",
     "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
-    "https://energynews.pro/en/germany-says-gas-supply-is-secure-despite-storage-filled-to-615",
-    "https://www.energyconnects.com/news/gas-lng/2026/november/germany-misses-gas-storage-target-as-cold-snap-sets-in/",
-    "https://www.newsbytesapp.com/news/world/dutch-ttf-futures-hit-eur10278-amid-low-european-reserves/tldr",
-    "https://lenergeek.com/2026/10/29/gaz-europeen-ttf-100-euros-mwh-stocks-octobre-2026/"
+    "https://legrandcontinent.eu/fr/2026/12/04/les-reserves-francaises-de-gaz-sepuisent-a-un-rythme-sans-precedent/",
+    "https://www.jechange.fr/energie/gaz/news/stockages-gaz-france-sous-60-pourcent-6-decembre-plus-bas-15-ans"
    ],
    "surveiller": [
     "Vagues de froid en janvier et février",
+    "01/01/2027 : fin des importations de GNL russe dans l'UE",
     "Niveau des stocks de l'UE : scénario pessimiste de l'AIE sous 10 % fin mars 2027",
     "Livraisons de GNL qatari et attaques sur les méthaniers"
    ],
-   "tendance": "stable",
+   "tendance": "baisse",
    "titre": "Stocks de gaz européens bas en plein hiver",
    "valeurs": [
     {
@@ -492,10 +472,22 @@
      "effet": "Les fonderies nordiques consomment beaucoup d'électricité et de gaz, un hiver tendu renchérit leurs coûts."
     }
    ],
-   "majLe": "2026-10-28"
+   "majLe": "2026-12-29"
   },
   {
    "faits": [
+    {
+     "d": "26/12",
+     "t": "Zelensky dit que la Russie stocke des missiles pour une attaque massive dans les derniers jours de l'année et que Poutine a refusé de réunir les trois trêves en une seule (une seule source)."
+    },
+    {
+     "d": "25/12",
+     "t": "Trêve de Noël : le Kremlin dit qu'elle tient, mais Kyiv recense 101 combats, 4 033 drones kamikazes et 655 tirs d'artillerie russes en 24 heures, et Moscou 3 210 violations ukrainiennes ; des morts à Donetsk et dans la région de Kherson."
+    },
+    {
+     "d": "16/12",
+     "t": "Plus grand échange de prisonniers de la guerre, 502 de chaque côté en Biélorussie, sous supervision des émissaires américains."
+    },
     {
      "d": "14/12",
      "t": "La Russie annonce qu'elle respectera un cessez-le-feu en Ukraine les 24 et 25 décembre."
@@ -507,22 +499,6 @@
     {
      "d": "10/12",
      "t": "Ukrainiens, Américains et Européens alignent leurs positions pour le prochain cycle ; Rubio juge la guerre « pas près » d'être réglée."
-    },
-    {
-     "d": "09/12",
-     "t": "Le Kremlin n'a pas de plan pour reprendre les discussions à trois avant fin 2026 et espère une reprise début 2027."
-    },
-    {
-     "d": "11/11",
-     "t": "Fin du cycle de pourparlers d'Abou Dhabi sous médiation américaine, avec un accord sur un échange de prisonniers."
-    },
-    {
-     "d": "03/11",
-     "t": "Des drones ukrainiens touchent la raffinerie de Iaroslavl (environ 300 000 barils par jour) ; la Russie frappe des installations énergétiques dans dix régions ukrainiennes."
-    },
-    {
-     "d": "02/11",
-     "t": "L'émissaire américain annonce des négociations entre l'Ukraine et la Russie, avec médiation américaine, les 10 et 11/11 à Abou Dhabi ; Zelensky lie sa venue à l'absence d'escalade au Moyen-Orient."
     }
    ],
    "id": "russie-ukraine",
@@ -538,25 +514,25 @@
    ],
    "niveau": "moyen",
    "region": "Europe de l'Est",
-   "resume": "Après le cycle d'Abou Dhabi des 10 et 11/11, le Kremlin n'attend pas de nouvelles discussions à trois avant début 2027, mais Trump annonce des pauses de fin d'année acceptées par Poutine et un grand échange de prisonniers. Washington et Kyiv disent eux-mêmes qu'un accord n'est pas proche.",
+   "resume": "La trêve de Noël a globalement tenu selon le Kremlin mais chaque camp compte des milliers de violations, et deux autres pauses sont prévues au Nouvel An et au Noël orthodoxe. Le plus grand échange de prisonniers de la guerre a eu lieu le 16/12, mais aucune reprise des négociations n'est attendue avant 2027 et Kyiv craint une frappe massive en fin d'année.",
    "sources": [
-    "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
-    "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
-    "https://www.anews.com.tr/world/2026/12/09/kremlin-says-russia-hopes-trilateral-ukraine-talks-will-resume-by-early-2027",
-    "https://meduza.io/en/news/2026/11/03/trilateral-talks-between-russia-ukraine-and-us-set-for-november-10-11-in-abu-dhabi",
-    "https://www.themoscowtimes.com/2026/11/03/ukrainian-drones-hit-yaroslavl-oil-refinery-trigger-power-outages-in-crimea-a94162",
-    "https://www.aljazeera.com/video/newsfeed/2026/10/30/russian-oil-refinery-struck-as-ukraine-renews-drone-attacks",
-    "https://www.themoscowtimes.com/2026/10/30/3-killed-as-ukraine-renews-drone-strikes-against-oil-refineries-a94134",
-    "https://www.tribuneindia.com/news/world/ukraine-strikes-russian-oil-refinery-in-samara-ends-2-week-pause-reports",
-    "https://www.boursorama.com/actualite-economique/actualites/la-russie-respectera-un-cessez-le-feu-en-ukraine-les-24-et-25-decembre-0b10fd8c55e41bb28392f6081ae64a3b"
+    "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+    "https://abcnews.com/international/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+    "https://warhistory.org/maps/ukraine/2026-12-26/zelensky-says-russia-is-stockpiling-missiles-for-a-massive-attack-in-the-last-days-of-the-year-and-that-putin-refused-to-join-the-three-holiday-truces-into-one",
+    "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys",
+    "https://www.adn.com/nation-world/2026/12/16/russia-ukraine-conduct-their-biggest-prisoner-swap-as-us-envoys-watch/",
+    "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/",
+    "https://www.boursorama.com/actualite-economique/actualites/la-russie-respectera-un-cessez-le-feu-en-ukraine-les-24-et-25-decembre-0b10fd8c55e41bb28392f6081ae64a3b",
+    "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
    ],
    "surveiller": [
-    "Respect des trêves de fin d'année (24 au 26/12, 31/12 au 02/01, 06 au 08/01)",
-    "Date du prochain cycle de négociations et présence des Européens, contestée par Moscou",
+    "Trêves du Nouvel An et du Noël orthodoxe (31/12 au 02/01 et 06 au 08/01 selon Washington, 30/12 au 01/01 et 05 au 07/01 selon Moscou)",
+    "Éventuelle frappe massive russe en fin d'année sur l'énergie ukrainienne",
+    "Date du prochain cycle de négociations, attendu début 2027, et présence des Européens, contestée par Moscou",
     "Garanties de sécurité pour l'Ukraine et budgets de défense européens"
    ],
-   "tendance": "baisse",
-   "titre": "Russie / Ukraine : trêves de fêtes et négociations lentes",
+   "tendance": "stable",
+   "titre": "Russie / Ukraine : trêves de fêtes fragiles, négociations repoussées à 2027",
    "valeurs": [
     {
      "effet": "Sous-traitant électronique nordique et d'Europe centrale : la hausse des budgets de défense européens entretient la demande (lecture générale, à vérifier dans ses publications).",
@@ -578,6 +554,18 @@
   {
    "faits": [
     {
+     "d": "28/12",
+     "t": "Trump confirme qu'il laissera entrer en vigueur la loi durcissant les exportations de puces vers la Chine, ce qui peut relancer les tensions avec Pékin (une seule source pour cette étape)."
+    },
+    {
+     "d": "24/12",
+     "t": "Trump annonce qu'il signera la loi sur les puces (contrôles renforcés, suivi des puces, pression sur les alliés pour les équipements) ; l'ambassade de Chine promet des « contre-mesures résolues » et Pékin envisagerait des restrictions sur les terres rares, voire une interdiction (une seule source pour ce dernier point)."
+    },
+    {
+     "d": "23/12",
+     "t": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois, du 10/01 au 10/07/2027, selon Scott Bessent ; la prolongation ne couvre pas les contrôles à l'export."
+    },
+    {
      "d": "21/12",
      "t": "Le Sénat américain a adopté une loi limitant l'accès de la Chine aux semi-conducteurs sensibles, la Chambre doit l'examiner ; les marchés européens relativisent et montent quand même."
     },
@@ -586,24 +574,8 @@
      "t": "Rencontres Trump et Xi en marge du G20 en Floride : accueil chaleureux mais aucun accord formel sur les surcapacités ou l'IA."
     },
     {
-     "d": "10/12",
-     "t": "Trump annonce que la trêve qui devait finir le 10/01 sera prolongée, sans durée précisée."
-    },
-    {
      "d": "25/11",
      "t": "Washington propose de nouveaux droits (section 301) contre 14 partenaires accusés de surcapacités : 20 % pour la Chine, pouvant doubler à 40 % si les discussions échouent ; l'UE est visée et rejette l'accusation."
-    },
-    {
-     "d": "06/11",
-     "t": "La vente des valeurs liées à l'IA s'étend : Nasdaq -5,5 % et S&P 500 -4,4 % le 05/11, plus forte baisse des semi-conducteurs américains depuis 2020 ; Tokyo et Séoul perdent environ 6 % ce vendredi, sur la crainte d'un ralentissement des data centers après les élections américaines."
-    },
-    {
-     "d": "05/11",
-     "t": "Les valeurs liées à l'IA et aux data centers chutent encore à Wall Street (Nasdaq vers -4 %, semi-conducteurs vers -9 % à la clôture européenne) : le marché craint que la victoire démocrate freine la construction de data centers et durcisse les règles sur l'IA ; selon UBS, environ 30 % de la hausse prévue des capacités américaines d'ici 2028 pourrait être compromise."
-    },
-    {
-     "d": "05/11",
-     "t": "Rien de nouveau entre Pékin et Washington depuis le 28/10. Précision sur l'échéance du 10/11 : le 28/09, le ministère chinois du Commerce a annoncé que les arrangements commerciaux avec les États-Unis étaient prolongés jusqu'au 10/01/2027 ; le communiqué ne cite pas explicitement la suspension des contrôles sur les terres rares."
     }
    ],
    "id": "chine-usa",
@@ -619,25 +591,24 @@
    ],
    "niveau": "moyen",
    "region": "Asie / États-Unis",
-   "resume": "Trump a annoncé le 10/12 que la trêve commerciale qui expirait le 10/01 serait prolongée, sans en donner la durée, et le sommet du G20 à Miami avec Xi n'a pas produit d'accord formel. En parallèle, Washington a proposé fin novembre de nouveaux droits de douane visant 14 partenaires dont la Chine (20 %) et l'Union européenne.",
+   "resume": "Washington et Pékin ont prolongé le 23/12 leur trêve commerciale de six mois, jusqu'au 10/07/2027, mais sans toucher aux contrôles à l'export. Dans la foulée, Trump a choisi de laisser entrer en vigueur une loi votée à l'unanimité qui durcit l'accès de la Chine aux puces avancées : Pékin promet des « contre-mesures résolues », avec une menace possible sur les terres rares. Les nouveaux droits américains visant l'UE restent en suspens.",
    "sources": [
-    "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+    "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+    "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/",
+    "https://www.timesofisrael.com/trump-to-tighten-chinas-access-to-american-ai-chips-beijing-threatens-retaliation/",
+    "https://tribune.com.pk/story/2647403/china-vows-to-retaliate-against-us-chip-export-controls",
+    "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-faisant-fi-de-l-offensive-americaine-sur-cuba-et-des-craintes-sur-les-semi-conducteurs-le-cac-40-enchaine-une-septieme-hausse-consecutive-1176309.html",
     "https://ktar.com/national-news/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings",
-    "https://www.aljazeera.com/news/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble",
     "https://news.bgov.com/international-trade/us-targets-china-eu-with-new-tariffs-citing-overcapacity-1",
-    "https://www.euronews.com/2026/11/06/global-stock-rout-deepens-as-ai-data-centre-fears-fuel-worst-us-chip-sell-off-since-2020",
-    "https://rawmaterials.net/rare-earth-export-controls-china-confirms-extension-of-trade-arrangements-with-u-s/",
-    "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-la-debacle-des-valeurs-liees-a-l-ia-fait-chuter-le-nasdaq-de-4-le-cac-40-resiste-au-dessus-des-8200-points-1173263.html",
-    "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-baisse-deroute-a-wall-street-ff8371051e8f6d836a9bf8c95e2fe826",
-    "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-dans-une-journee-peu-fournie-en-actualites-le-cac-40-repasse-au-dessus-des-8200-points-1176075.html"
+    "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
    ],
    "surveiller": [
-    "Durée exacte et contenu de la prolongation de la trêve (échéance actuelle 10/01/2027)",
+    "Riposte chinoise à la loi sur les puces, notamment sur les licences de terres rares",
     "Taux et date d'entrée en vigueur des nouveaux droits américains sur l'UE",
-    "Licences chinoises sur les terres rares et contrôles américains sur les puces"
+    "Nouvelle échéance de la trêve : 10/07/2027"
    ],
-   "tendance": "stable",
-   "titre": "Chine / États-Unis : trêve prolongée, nouveaux droits en préparation",
+   "tendance": "hausse",
+   "titre": "Chine / États-Unis : trêve prolongée jusqu'en juillet, bras de fer sur les puces",
    "valeurs": [
     {
      "effet": "64 % du CA en Asie dont la Chine, semi-conducteurs auto : profite de la détente, mais les puces restent hors accord et les terres rares sont une arme possible pour Pékin.",
@@ -730,10 +701,22 @@
      "effet": "La demande chinoise fixe le prix du cuivre et du concentré vendu aux fonderies."
     }
    ],
-   "majLe": "2026-10-28"
+   "majLe": "2026-12-29"
   },
   {
    "faits": [
+    {
+     "d": "28/12",
+     "t": "Le cuivre à New York finit vers 5,49 $ la livre, environ +2 % sur la semaine selon le flux de prix de l'appli ; une autre source le donne vers 5,40 $ le 29/12."
+    },
+    {
+     "d": "24/12",
+     "t": "Anglo American prolonge de 15 jours ouvrés l'arrêt de sa mine chilienne de Los Bronces, suspendue après un rejet d'eaux usées ; les stocks chinois de cuivre reculent."
+    },
+    {
+     "d": "20/12",
+     "t": "Le Chili ordonne la suspension de Los Bronces pour dix jours après un incident de rejet d'eaux usées, avec une perte estimée à environ 5 000 tonnes de cuivre (une seule source pour ce chiffre)."
+    },
     {
      "d": "17/12",
      "t": "Le cuivre rebondit vers 5,40 $ la livre (environ +3,7 %) avec le rebond des valeurs technologiques (une seule source)."
@@ -745,18 +728,6 @@
     {
      "d": "04/12",
      "t": "Cuivre au comptant du LME à 12 106,5 $/t, contre 14 201 $ le 04/11 ; les fonds ont réduit leurs positions acheteuses de près des deux tiers ; stocks du LME à 343 825 t."
-    },
-    {
-     "d": "05/11",
-     "t": "Le cuivre se stabilise vers 6,39 $ la livre ; la prime au comptant à Shanghai est au plus haut depuis 2021, des fonderies chinoises réduisant leur production (une seule source)."
-    },
-    {
-     "d": "03/11",
-     "t": "Le cuivre recule encore vers 6,40 $ la livre à New York, freiné par la baisse des valeurs liées à l'IA ; l'offre reste tendue, la production chilienne du T3 étant la plus faible depuis au moins vingt ans et Cochilco ayant abaissé ses prévisions 2026 et 2027."
-    },
-    {
-     "d": "30/10",
-     "t": "Le cuivre recule pour la deuxième séance et se dirige vers sa première baisse mensuelle depuis juin, pénalisé par la chute des valeurs liées à l'IA ; l'offre reste tendue (Rio Tinto suspend les opérations souterraines d'Oyu Tolgoi après une activité sismique)."
     }
    ],
    "id": "metaux",
@@ -772,24 +743,25 @@
    ],
    "niveau": "moyen",
    "region": "Monde (États-Unis, Chili)",
-   "resume": "Le cuivre a perdu environ 20 à 25 % depuis son record de l'été et de septembre, touchant un plus bas d'un an mi-décembre, sous l'effet de la vente des valeurs liées à l'IA, de la hausse des taux de la Fed et du retour des stocks américains vers l'étranger. Washington n'a toujours pas tranché sur les droits sur le cuivre raffiné.",
+   "resume": "Après un plus bas d'un an mi-décembre, le cuivre s'est repris vers 5,4 à 5,5 $ la livre, aidé par l'arrêt de la grande mine chilienne de Los Bronces (Anglo American) et la baisse des stocks chinois, mais freiné par les doutes sur les dépenses liées à l'IA et la hausse des taux de la Fed. Washington n'a toujours pas tranché sur les droits sur le cuivre raffiné.",
    "sources": [
-    "https://kalkine.co.uk/news/general-news/why-copper-slid-14-to-12106-the-ai-trade-is-still-unwinding",
+    "https://www.businessday.co.za/companies/earnings/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/",
+    "https://news.metal.com/newscontent/5PQCQ74ROH5LKRJTZGCWTGMJCVRQDG4MJIJKFKY-anglo-american-extends-los-bronces-copper-mine-suspension-by-15-business-days",
+    "https://news.metal.com/newscontent/MJ3FADVDKWJT5HNB2YTMSNLFYOJQCKFXE5MI5KQ-chiles-los-bronces-copper-mine-ordered-to-suspend-operations-for-10-days-estimated-copper-output-loss-of-5000-tonnes",
+    "https://www.uniindia.com/international/river-pollution-chile-copper-mine-operations-suspended/283398",
     "https://tradingeconomics.com/commodity/copper",
+    "https://kalkine.co.uk/news/general-news/why-copper-slid-14-to-12106-the-ai-trade-is-still-unwinding",
     "https://www.miningweekly.com/article/cochilco-cuts-chilean-copper-forecast-for-2026-2027-2026-11-02",
-    "https://www.bloomberg.com/news/articles/2026-10-30/copper-declines-as-tech-selloff-oil-rally-dent-risk-appetite",
-    "https://www.brecorder.com/news/40446692/copper-set-for-first-monthly-loss-since-june-as-ai-spending-worries-weigh",
-    "https://www.brecorder.com/news/40446174/copper-climbs-on-china-demand-strength",
-    "https://www.kitco.com/news/off-the-wire/2026-10-27/copper-price-climbs-ai-rebound-china-demand-strength",
-    "https://www.tradingkey.com/news/market-movers/262226414-market-movers-mli-20261020"
+    "https://www.bloomberg.com/news/articles/2026-10-30/copper-declines-as-tech-selloff-oil-rally-dent-risk-appetite"
    ],
    "surveiller": [
+    "Date de redémarrage de Los Bronces",
     "Décision américaine sur les droits sur le cuivre raffiné",
     "Stocks du LME et sorties de stocks américains",
     "Sentiment sur les dépenses IA et data centers"
    ],
-   "tendance": "baisse",
-   "titre": "Cuivre : chute depuis le record, plus bas d'un an",
+   "tendance": "stable",
+   "titre": "Cuivre : rebond fragile après un plus bas d'un an, mine chilienne à l'arrêt",
    "valeurs": [
     {
      "effet": "Raccords et composants industriels : un cuivre plus cher renchérit une partie de ses matières premières.",
@@ -857,7 +829,7 @@
      "effet": "Le bénéfice suit directement le cuivre, et le zinc et l'argent réduisent le coût net : la chute du cuivre depuis son record pèse fortement sur l'action."
     }
    ],
-   "majLe": "2026-10-28"
+   "majLe": "2026-12-29"
   }
  ]
 }

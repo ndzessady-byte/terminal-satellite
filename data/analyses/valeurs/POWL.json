@@ -3,8 +3,8 @@
  "nom": "Powell Industries",
  "pays": "US",
  "secteur": "Équipements électriques (data centers, énergie)",
- "cours": 165.72,
- "coursLe": "2026-12-17",
+ "cours": 166.14,
+ "coursLe": "2026-12-28",
  "devise": "USD",
  "capi": "environ 6,7 Md$ (environ 5,9 Md€)",
  "per26": null,
@@ -37,30 +37,6 @@
  "yahoo": "POWL",
  "compte": "CTO",
  "histo": [
-  [
-   "05/12",
-   114.04
-  ],
-  [
-   "08/12",
-   114.29
-  ],
-  [
-   "09/12",
-   115.02
-  ],
-  [
-   "10/12",
-   119.95
-  ],
-  [
-   "11/12",
-   120.91
-  ],
-  [
-   "12/12",
-   112.36
-  ],
   [
    "15/12",
    109.31
@@ -1076,12 +1052,36 @@
   [
    "17/12",
    165.72
+  ],
+  [
+   "18/12",
+   166.88
+  ],
+  [
+   "21/12",
+   168.35
+  ],
+  [
+   "22/12",
+   165.78
+  ],
+  [
+   "23/12",
+   169.16
+  ],
+  [
+   "24/12",
+   166.42
+  ],
+  [
+   "28/12",
+   166.14
   ]
  ],
  "perf": {
-  "m1": 9.9,
-  "m3": -9.9,
-  "m12": 56.7
+  "m1": 7.2,
+  "m3": -11.3,
+  "m12": 46.2
  },
  "analyse": {
   "majLe": "2026-11-05",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2025 de 217,9 M$ / valeur d'entreprise d'environ 6,1 Md$) d'environ 3,6 % : profil défavorable sur la formule magique malgré un rendement du capital élevé. Piotroski non calculé (bilan complet non vérifié)."
   },
   "tech": {
-   "cours": 165.72,
-   "coursLe": "2026-12-17",
-   "mm50": 159.53,
-   "mm200": 211.18,
-   "rsi14": 53.6,
+   "cours": 166.14,
+   "coursLe": "2026-12-28",
+   "mm50": 157.79,
+   "mm200": 211.08,
+   "rsi14": 53.1,
    "haut52": 322.05,
-   "bas52": 105.77,
+   "bas52": 106.26,
    "support": 170.5,
    "resistance": 195.0,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 165,72 au-dessus de sa moyenne 50 jours (159,53) et en dessous de sa moyenne 200 jours (211,18). RSI 53,6 : élan neutre. Il se situe à 28 % de sa fourchette sur un an (de 105,77 à 322,05), performance sur 12 mois de 56,7 %. Clôture du 17/12/2026.",
+   "lecture": "Cours de 166,14 au-dessus de sa moyenne 50 jours (157,79) et en dessous de sa moyenne 200 jours (211,08). RSI 53,1 : élan neutre. Il se situe à 28 % de sa fourchette sur un an (de 106,26 à 322,05), performance sur 12 mois de 46,2 %. Clôture du 28/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1237,7 +1237,7 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "revueLe": "2026-11-05",
   "aReviser": true,
   "aReviserPour": "résultats annuels du T4 (novembre)",

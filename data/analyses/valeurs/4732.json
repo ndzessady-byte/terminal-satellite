@@ -3,8 +3,8 @@
  "nom": "USS",
  "pays": "JP",
  "secteur": "Enchères de voitures d'occasion",
- "cours": 1800.0,
- "coursLe": "2026-12-18",
+ "cours": 1780.5,
+ "coursLe": "2026-12-29",
  "devise": "JPY",
  "capi": "environ 815 Md¥ (environ 4,6 Md€)",
  "per26": 18.4,
@@ -37,34 +37,6 @@
  "yahoo": "4732.T",
  "compte": "CTO",
  "histo": [
-  [
-   "25/11",
-   1732.0
-  ],
-  [
-   "26/11",
-   1742.0
-  ],
-  [
-   "27/11",
-   1733.0
-  ],
-  [
-   "28/11",
-   1742.0
-  ],
-  [
-   "01/12",
-   1713.0
-  ],
-  [
-   "02/12",
-   1717.0
-  ],
-  [
-   "03/12",
-   1714.0
-  ],
   [
    "04/12",
    1717.5
@@ -1076,42 +1048,70 @@
   [
    "18/12",
    1800.0
+  ],
+  [
+   "21/12",
+   1796.5
+  ],
+  [
+   "22/12",
+   1822.5
+  ],
+  [
+   "23/12",
+   1810.0
+  ],
+  [
+   "24/12",
+   1803.5
+  ],
+  [
+   "25/12",
+   1811.0
+  ],
+  [
+   "28/12",
+   1786.0
+  ],
+  [
+   "29/12",
+   1780.5
   ]
  ],
  "perf": {
-  "m1": -1.2,
-  "m3": -6.5,
-  "m12": 5.7
+  "m1": -2.1,
+  "m3": -3.8,
+  "m12": 1.5
  },
  "analyse": {
   "majLe": "2026-10-28",
-  "verdict": "USS est une entreprise de très grande qualité : quasi-monopole de fait sur les enchères professionnelles de voitures d'occasion au Japon, marge opérationnelle supérieure à 50 %, pas de dette et une politique de redistribution très généreuse. La croissance est lente mais régulière (bénéfice net +10 à 14 % par an ces trois dernières années, en partie grâce aux rachats d'actions). Autour de 18 fois les bénéfices attendus, le prix est correct sans être bon marché ; le principal risque vient de l'export, qui soutient les prix des voitures vendues.",
+  "verdict": "Le premier semestre est record et la société relève ses prévisions pour la deuxième fois de l'année, avec un dividende encore en hausse (57,20 ¥ prévus) : le cœur de la thèse tient. La marge recule un peu mais reste au-dessus de 51 %, et le taux de vente plus faible qu'il y a un an reste le point à suivre, car il peut traduire des acheteurs à l'export plus prudents. Autour de 18,7 fois le bénéfice prévu, le prix est correct sans être bon marché, et le cours est revenu dans la zone d'intérêt.",
   "conviction": "moyenne",
   "revisions": "En hausse : la société a relevé ses prévisions annuelles et son dividende le 04/08 après un T1 record (montants exacts non lus). Le consensus MarketScreener (6 analystes) attend un bénéfice net de 44,4 Md¥ pour l'exercice en cours (contre 41,6 Md¥ guidés en mai) et 45,6 Md¥ pour le suivant. Objectif moyen 2 197 ¥ (environ +22 %).",
   "fonda": {
    "score": 8,
-   "justif": "Qualité exceptionnelle (marge, ROE, trésorerie nette, régularité du dividende) et position dominante ; la note est limitée par une croissance modeste et une valorisation déjà correcte.",
-   "qualite": "Marge opérationnelle de 50,1 % (mars 2024), 52,1 % (mars 2025) et 52,6 % (mars 2026). ROE de 17,0 %, 18,9 % puis 20,1 %. Le métier des enchères dégage à lui seul environ 98 % du résultat opérationnel. Avantage concurrentiel (Buffett) : effet de réseau, car les vendeurs vont là où il y a le plus d'acheteurs et inversement ; part de marché de 43,2 % et en hausse.",
-   "croissance": "CA : 97,6 Md¥ (mars 2024), 104,0 Md¥ (mars 2025), 113,9 Md¥ (mars 2026), 119,8 Md¥ prévus en mai puis relevés. Bénéfice net : 32,9, 37,6 puis 41,4 Md¥. BPA : 68,28 ¥, 78,65 ¥, 88,78 ¥ (+13 %/an environ, aidé par les rachats). Consensus : bénéfice net +7 % cette année puis +3 %. Au sens de Lynch : une valeur régulière (stalwart).",
+   "justif": "Qualité exceptionnelle (marge au-dessus de 50 %, ROE vers 20 %, trésorerie nette, dividende relevé chaque année) et position dominante confirmée par un S1 record ; la note reste limitée par une croissance des profits modeste (environ +7 % de BPA prévu) et une valorisation déjà correcte.",
+   "qualite": "Marge opérationnelle de 50,1 % (mars 2024), 52,1 % (mars 2025) et 52,6 % (mars 2026), puis 51,3 % au S1 de l'exercice en cours (53,2 % un an plus tôt) et 51,5 % prévus sur l'année : la marge reste très élevée mais recule un peu, car le CA progresse plus vite que les profits (marge brute du S1 60,8 % contre 63,4 %). ROE de 17,0 %, 18,9 % puis 20,1 %, objectif d'au moins 20 %. Avantage concurrentiel (Buffett) : effet de réseau ; objectif de part de marché de 45 % au plus vite et 50 % à long terme.",
+   "croissance": "CA : 97,6 Md¥ (mars 2024), 104,0 Md¥ (mars 2025), 113,9 Md¥ (mars 2026). S1 de l'exercice en cours (avril à septembre 2026) : CA 62,8 Md¥ (+16,3 %), résultat opérationnel 32,2 Md¥ (+12,1 %), bénéfice net 21,8 Md¥ (+9,3 %), BPA 47,58 ¥ contre 42,55 ¥. Prévision annuelle relevée une deuxième fois le 10/11 : CA 123,6 Md¥, résultat opérationnel 63,6 Md¥, bénéfice net 43,3 Md¥, BPA 94,99 ¥ (+7 % sur 88,78 ¥). Consensus : CA d'environ 125 Md¥ cette année et 128 Md¥ l'an prochain. Au sens de Lynch : une valeur régulière (stalwart).",
    "bilan": "Trésorerie nette très large : environ 111 Md¥ fin mars 2025 (113,2 Md¥ de dépôts pour 2,2 Md¥ d'emprunts) et environ 97 Md¥ selon MarketScreener aujourd'hui. Ratio de fonds propres de 76,7 %. Aucun risque de bilan au sens de Graham.",
-   "valo": "PER 18,4 (exercice en cours) et 17,5 (suivant), VE/CA 5,8 selon MarketScreener ; rendement du dividende d'environ 3,2 %. Valeur d'entreprise d'environ 718 Md¥, soit environ 12 fois le résultat opérationnel. Moyenne historique de PER non vérifiée.",
-   "peg": 2.6,
+   "valo": "Au cours de 1 780,50 ¥ : PER de 18,7 sur le BPA prévu par la société (94,99 ¥) et d'environ 17,7 sur un BPA d'environ 100 ¥ l'an prochain (consensus). Rendement du dividende prévu (57,20 ¥) de 3,2 %. Valeur d'entreprise d'environ 715 Md¥ (capitalisation d'environ 812 Md¥ moins environ 96,5 Md¥ de trésorerie nette), soit environ 11 fois le résultat opérationnel prévu. Objectif moyen des analystes d'environ 2 147 ¥ (6 analystes, MarketScreener). Moyenne historique de PER non vérifiée.",
+   "peg": 2.7,
    "piotroski": null,
-   "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 61 Md¥ / valeur d'entreprise de 718 Md¥) d'environ 8,5 % et rendement du capital d'environ 31 % (Stockopedia) : profil favorable sur la formule magique."
+   "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 63,6 Md¥ / valeur d'entreprise d'environ 715 Md¥) d'environ 8,9 % et rendement du capital d'environ 30 % (Stockopedia) : profil favorable sur la formule magique."
   },
   "tech": {
-   "cours": 1800.0,
-   "coursLe": "2026-12-18",
-   "mm50": 1808.31,
-   "mm200": 1841.17,
-   "rsi14": 49.4,
+   "cours": 1780.5,
+   "coursLe": "2026-12-29",
+   "mm50": 1808.65,
+   "mm200": 1838.69,
+   "rsi14": 44.5,
    "haut52": 2064.0,
    "bas52": 1643.5,
    "support": 1795,
    "resistance": 1910,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 1 800,00 en dessous de sa moyenne 50 jours (1 808,31) et en dessous de sa moyenne 200 jours (1 841,17). RSI 49,4 : élan neutre. Il se situe à 37 % de sa fourchette sur un an (de 1 643,50 à 2 064,00), performance sur 12 mois de 5,7 %. Clôture du 18/12/2026.",
+   "lecture": "Cours de 1 780,50 en dessous de sa moyenne 50 jours (1 808,65) et en dessous de sa moyenne 200 jours (1 838,69). RSI 44,5 : élan neutre. Il se situe à 33 % de sa fourchette sur un an (de 1 643,50 à 2 064,00), performance sur 12 mois de 1,5 %. Clôture du 29/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1146,12 +1146,20 @@
   ],
   "scenarios": [
    {
+    "horizon": "2 mois",
+    "unite": "JPY",
+    "bas": 1650,
+    "central": 1820,
+    "haut": 1950,
+    "hypotheses": "Catalyseurs : statistiques d'enchères d'octobre à décembre et résultats du T3 début février (date non confirmée). Central : BPA prévu de 94,99 ¥ × PER 19,2, retour vers la moyenne 200 jours (1 838,69 ¥). Bas : taux de vente qui continue de baisser, PER vers 17,4 (94,99 × 17,4), retour près du plus bas annuel (1 643,5 ¥). Haut : troisième relèvement de prévision au T3, PER vers 20,5 (94,99 × 20,5)."
+   },
+   {
     "horizon": "12 mois",
     "unite": "JPY",
     "bas": 1600,
-    "central": 1950,
+    "central": 1900,
     "haut": 2200,
-    "hypotheses": "Central : BPA de l'exercice suivant d'environ 100 ¥ valorisé environ 19,5 fois (moyenne approximative des derniers mois). Bas : chute de l'export et PER vers 16, retour vers le plus bas annuel. Haut : nouveau relèvement en novembre et marché qui rejoint l'objectif moyen des analystes (2 197 ¥)."
+    "hypotheses": "Central : BPA de l'exercice suivant d'environ 100 ¥ (bénéfice net de 45,6 Md¥ attendu par le consensus, nombre d'actions réduit par les rachats) × PER 19 = 1 900 ¥, plus environ 57 ¥ de dividende. Bas : export en baisse, BPA d'environ 100 ¥ × PER 16 = 1 600 ¥. Haut : nouveaux relèvements, BPA d'environ 105 ¥ × PER 21 = 2 200 ¥, proche de l'objectif moyen des analystes (environ 2 147 ¥)."
    },
    {
     "horizon": "5 ans",
@@ -1159,21 +1167,30 @@
     "bas": 1,
     "central": 8,
     "haut": 12,
-    "hypotheses": "Central : bénéfice net +4 %/an, rachats d'actions environ +1,5 %/an sur le BPA, dividende 3,2 %, PER stable = environ 8 %/an. Bas : volumes stables, export en baisse, PER vers 14 (environ -5 %/an) compensé en partie par le dividende = environ 1 %/an. Haut : part de marché vers 50 %, BPA +8 %/an, PER stable, dividende 3,5 % = environ 12 %/an."
+    "hypotheses": "Central : bénéfice net +4 %/an, rachats d'actions environ +1,5 %/an sur le BPA, dividende 3,2 %, PER stable vers 18,7 = environ 8 %/an. Bas : volumes stables, export en baisse, PER de 18,7 vers 14 (environ -5,6 %/an), BPA +3 %/an et dividende 3,2 % = environ 1 %/an. Haut : part de marché vers 45 à 50 %, BPA +8 %/an, PER stable, dividende 3,5 % = environ 12 %/an."
+   },
+   {
+    "horizon": "10-15 ans",
+    "unite": "%/an",
+    "bas": 2,
+    "central": 7,
+    "haut": 10,
+    "hypotheses": "Central : BPA +5 %/an (volumes, prix des commissions, rachats), dividende environ 3 %, PER qui revient doucement de 18,7 vers 15 sur 15 ans (environ -1,5 %/an) = environ 6,5 à 7 %/an. Bas : marché japonais de l'occasion qui stagne, BPA +2 %/an, PER vers 12 (environ -3 %/an), dividende 3 % = environ 2 %/an. Haut : BPA +7 %/an, PER stable, dividende 3 % = environ 10 %/an."
    }
   ],
   "zones": {
-   "interet": "1 650 à 1 800 ¥ : entre le plus bas annuel (1 643,5 ¥) et la moyenne 200 jours ; le PER sur le consensus y serait d'environ 16,5 à 18 et le rendement du dividende de 3,3 à 3,6 %.",
-   "invalidation": "Baisse des volumes d'enchères sur deux trimestres de suite ou perte de part de marché, ou clôture durable sous 1 640 ¥ (plus bas sur 52 semaines).",
+   "interet": "1 650 à 1 800 ¥ : au-dessus du plus bas annuel (1 643,5 ¥) et sous la moyenne 200 jours (1 838,69 ¥) ; le PER y serait d'environ 17,4 à 18,9 sur le BPA prévu de 94,99 ¥ (16,5 à 18 sur environ 100 ¥ l'an prochain) et le rendement du dividende prévu (57,20 ¥) de 3,2 à 3,5 %.",
+   "invalidation": "Baisse des volumes d'enchères sur deux trimestres de suite ou perte de part de marché, ou clôture durable sous 1 640 ¥ (plus bas sur 52 semaines : 1 643,5 ¥).",
    "sortie": [
     "Marge opérationnelle qui passe sous 48 %",
     "Baisse du dividende ou abandon de l'objectif de 60 % de distribution",
     "PER au-dessus de 25 sans accélération de la croissance"
    ],
    "catalyseurs": [
-    "Début novembre 2026 (date non confirmée) : résultats du premier semestre",
-    "Chaque mois : statistiques de volumes d'enchères publiées par la société",
-    "Mai 2027 : résultats annuels, dividende et nouveau programme de rachat"
+    "Début janvier 2027 (date non confirmée) : statistiques d'enchères du T3 (octobre à décembre)",
+    "Début février 2027 (date non confirmée) : résultats du T3 (avril à décembre)",
+    "Fin mars 2027 (date à confirmer) : détachement du dividende de fin d'année prévu à 29,00 ¥",
+    "Mai 2027 (date non confirmée) : résultats annuels, dividende et nouveau programme de rachat"
    ]
   },
   "cadres": [
@@ -1187,21 +1204,32 @@
    "Weinstein (stades)"
   ],
   "sources": [
-   "https://s.kabutan.jp/news/k202608040084/",
-   "https://www.rttnews.com/3712256/uss-co-ltd-h1-profit-advances.aspx",
+   "https://japanir.jp/en/company/company-4732/ir/4732-20261110-01_wp_financial_summary/",
+   "https://japanir.jp/en/company/company-4732/ir/4732-20261110-02_wp_financial_summary/",
    "https://quartr.com/events/uss-co-ltd-4732-q2-2027_F4WrbOc7",
-   "https://www.ad-hoc-news.de/boerse/news/nebenwerte/uss-reported-108-5-percent-q2-transactions-as-uss-stock-awaits-november-10-results/70407144",
+   "https://www.rttnews.com/3712256/uss-co-ltd-h1-profit-advances.aspx",
    "https://japanir.jp/en/company/company-4732/",
+   "https://www.marketscreener.com/quote/stock/USS-CO-LTD-6492353/",
+   "https://www.stockopedia.com/share-prices/uss-co-TYO:4732/",
+   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
+   "https://s.kabutan.jp/news/k202608040084/",
+   "https://www.ad-hoc-news.de/boerse/news/nebenwerte/uss-reported-108-5-percent-q2-transactions-as-uss-stock-awaits-november-10-results/70407144",
    "https://finance.biggo.jp/news/jpx_tdnet_140120260512524281",
    "https://finance.biggo.jp/news/JP_4732.T_2026-05-14",
    "https://www.tipranks.com/news/company-announcements/uss-co-lifts-earnings-and-dividend-forecasts-on-strong-auction-performance",
    "https://simplywall.st/stocks/jp/retail/tse-4732/uss-shares/news/did-strong-q1-results-and-higher-payout-targets-just-shift-u",
-   "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:3958085:0-uss-record-high-q1-sales-and-profits-led-to-an-upward-revision-of-fy2026-guidance-and-dividends/",
-   "https://www.marketscreener.com/quote/stock/USS-CO-LTD-6492353/",
-   "https://www.stockopedia.com/share-prices/uss-co-TYO:4732/",
-   "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
+   "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:3958085:0-uss-record-high-q1-sales-and-profits-led-to-an-upward-revision-of-fy2026-guidance-and-dividends/"
   ],
-  "aVerifier": "Montants exacts des prévisions et du dividende relevés le 04/08 non lus (document TDnet inaccessible) : seuls le sens de la révision, le CA (31,3 Md¥) et le bénéfice net (10,9 Md¥) du T1 sont confirmés. Date des résultats semestriels non publiée. PER, objectif de cours et trésorerie nette actuelle d'une seule source (MarketScreener). PEG calculé sur la croissance du BPA attendue (environ 7 %/an), approximatif. Piotroski non calculé. Moyennes mobiles et RSI issus du flux de cours. Capitalisation en euros approximative.",
+  "aVerifier": [
+   "Document TDnet original (kessan tanshin du 10/11) non lu en entier : chiffres du S1 et prévision relevée confirmés par deux résumés indépendants (Quartr et RTTNews) et par le résumé japanir.jp du document de la société.",
+   "Prévision précédente (août) du résultat opérationnel non lue ; seules les prévisions précédentes de CA (121,8 Md¥), résultat ordinaire (63,4 Md¥) et bénéfice net (42,6 Md¥) sont reprises de la fiche.",
+   "Ligne 2026e : CA de 125 Md¥ recoupé (MarketScreener 125 Md¥, Stockopedia 124,96 Md¥). Bénéfice net (MarketScreener : 44,1 Md¥ au 12/11) et trésorerie nette (96,52 Md¥) d'une seule source : anciennes valeurs conservées. Dividende 2026e laissé vide (prévision de la société 57,20 ¥, pas de consensus recoupé).",
+   "Trésorerie, emprunts et rachats d'actions au 30/09/2026 non lus : trésorerie nette d'environ 96,5 Md¥ d'une seule source (MarketScreener).",
+   "BPA de l'exercice suivant (environ 100 ¥) calculé : bénéfice net consensus de 45,6 Md¥ (MarketScreener) et croissance du BPA de +5,2 % (Stockopedia).",
+   "Dates des statistiques d'enchères du T3, des résultats du T3 et du détachement du dividende non confirmées par la société.",
+   "Objectif moyen des analystes (environ 2 147 ¥) et nombre d'analystes d'une seule source (MarketScreener).",
+   "Capitalisation (environ 812 Md¥) calculée avec environ 456 millions d'actions déduites du bénéfice net prévu et du BPA prévu."
+  ],
   "expoGeo": [
    {
     "facteur": "Droits de douane et sanctions",
@@ -1216,11 +1244,8 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17",
-  "revueLe": "2026-10-28",
-  "aReviser": true,
-  "aReviserPour": "résultats du S1 du 10/11",
-  "aReviserDepuis": "2026-12-17"
+  "veilleLe": "2026-12-29",
+  "revueLe": "2026-12-29"
  },
  "societe": {
   "resume": "USS organise chaque semaine des enchères de voitures d'occasion réservées aux professionnels de l'automobile au Japon, dans de grands centres et en ligne. Concrètement, un concessionnaire qui a repris la voiture d'un client la confie à USS, qui la fait inspecter puis la vend en quelques secondes à un autre garage ou à un exportateur ; USS touche une commission du vendeur et de l'acheteur. Le groupe reprend aussi des voitures aux particuliers (enseigne Rabbit) et recycle des véhicules.",
@@ -1310,7 +1335,7 @@
    },
    {
     "annee": "2026e",
-    "ca": 124000,
+    "ca": 125000,
     "rn": 44430,
     "margeOp": null,
     "detteNette": -96520,
@@ -1329,7 +1354,7 @@
   ],
   "suivi": {
    "le": "2026-12-17",
-   "bilan": "Les trois conditions tiennent ; le point à surveiller reste l'export, qui n'a pas encore pesé sur les volumes.",
+   "bilan": "Thèse intacte : S1 record, prévisions et dividende relevés une deuxième fois ; seuls le léger recul de la marge et le taux de vente à l'export sont à surveiller.",
    "croire": [
     {
      "c": "Que USS garde sa place de numéro un des enchères de voitures d'occasion entre professionnels au Japon et continue de gagner des parts de marché (43,2 % aujourd'hui, objectif 50 %).",
@@ -1393,7 +1418,7 @@
    "https://www.stockopedia.com/share-prices/uss-co-TYO:4732/"
   ],
   "aVerifier": "Exercices clos en mars : « 2024 » = avril 2023 à mars 2024 ; « 2026e » = exercice clos en mars 2027 (consensus MarketScreener, la prévision relevée de la société n'ayant pas été lue). Dividende 2024 ajusté de la division par 2 (75,40 ¥ publiés avant division). Dette nette = emprunts moins dépôts bancaires ; 2026 non calculée (emprunts fin mars 2026 non lus, dépôts d'environ 88,9 Md¥ en trésorerie et équivalents). Effectifs (1 211) et rendement du capital d'une seule source (Stockopedia). Année de création (1980), nom du dirigeant et liste des concurrents non recoupés. Répartition géographique : activité au Japon, mais une part des voitures vendues part à l'export (non chiffrée).",
-  "verifieLe": "2026-10-01",
+  "verifieLe": "2026-12-29",
   "corrections": []
  }
 }

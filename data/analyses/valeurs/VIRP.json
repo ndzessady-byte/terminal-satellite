@@ -112,14 +112,14 @@
   ],
   "tech": {
    "bas52": 302.0,
-   "cours": 373.5,
-   "coursLe": "2026-12-18",
+   "cours": 384.5,
+   "coursLe": "2026-12-24",
    "haut52": 386.5,
-   "lecture": "Cours de 373,50 au-dessus de sa moyenne 50 jours (353,79) et au-dessus de sa moyenne 200 jours (342,61). RSI 59,3 : élan neutre. Il se situe à 85 % de sa fourchette sur un an (de 302,00 à 386,50), performance sur 12 mois de 6,1 %. Clôture du 18/12/2026.",
-   "mm200": 342.61,
-   "mm50": 353.79,
+   "lecture": "Cours de 384,50 au-dessus de sa moyenne 50 jours (358,12) et au-dessus de sa moyenne 200 jours (343,60). RSI 65,5 : élan neutre. Il se situe à 98 % de sa fourchette sur un an (de 302,00 à 386,50), performance sur 12 mois de 8,8 %. Clôture du 24/12/2026.",
+   "mm200": 343.6,
+   "mm50": 358.12,
    "resistance": 317,
-   "rsi14": 59.3,
+   "rsi14": 65.5,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 296,
@@ -154,15 +154,15 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "revueLe": "2026-10-19",
   "aReviser": true,
   "aReviserPour": "rachat d'Axiota",
   "aReviserDepuis": "2026-12-17"
  },
  "capi": "2,54 Md€",
- "cours": 373.5,
- "coursLe": "2026-12-18",
+ "cours": 384.5,
+ "coursLe": "2026-12-24",
  "devise": "€",
  "faits": [
   {
@@ -183,22 +183,6 @@
   }
  ],
  "histo": [
-  [
-   "12/12",
-   339.0
-  ],
-  [
-   "15/12",
-   338.0
-  ],
-  [
-   "16/12",
-   345.0
-  ],
-  [
-   "17/12",
-   346.5
-  ],
   [
    "18/12",
    346.0
@@ -1221,7 +1205,23 @@
   ],
   [
    "18/12",
-   373.5
+   372.0
+  ],
+  [
+   "21/12",
+   380.0
+  ],
+  [
+   "22/12",
+   383.0
+  ],
+  [
+   "23/12",
+   384.0
+  ],
+  [
+   "24/12",
+   384.5
   ]
  ],
  "nom": "Virbac",
@@ -1230,9 +1230,9 @@
  "per26": 14.7,
  "per27": 13.2,
  "perf": {
-  "m1": 8.6,
-  "m3": 21.5,
-  "m12": 6.1
+  "m1": 12.4,
+  "m3": 25.0,
+  "m12": 8.8
  },
  "pub": null,
  "pubLabel": "Résultats annuels 2026 (date non encore publiée)",

@@ -1,75 +1,74 @@
 {
- "asOf": "2026-12-21",
+ "asOf": "2026-12-29",
  "attention": [
-  "Semaine écourtée : Bourse de Paris fermée jeudi 24/12 à 14h05, puis le 25/12 ; 23/12 : indice PCE américain, seul grand rendez-vous de la semaine, et entrée en vigueur du taux BCE à 2,75 %.",
-  "Budget 2027 adopté définitivement le 18/12 (motions rejetées), Conseil constitutionnel saisi, publication visée avant le 31/12 ; Vinci et Eiffage abaissent leurs objectifs 2026 à cause des contributions prévues.",
-  "Géopolitique : trêves en Ukraine (24 au 26/12, 31/12 au 02/01, 06 au 08/01) ; Golfe tendu (pétrolier touché au large d'Oman le 21/12, attaques visant l'Arabie saoudite) ; 22/12 : rencontre Trump et Eisenkot sur l'Iran ; 01/01/2027 : interdiction iranienne visant les navires liés aux ports israéliens.",
-  "OPA : Aubay (CGI à 80 €, 17/12) et Theon (Safran à 47 €, 03/12). En zone d'intérêt : Powell (T4 très solide), USS, Vidrala."
+  "Fin d'année courte : 30/12 à 20h, compte rendu de la dernière réunion de la Fed ; 31/12, demi-séance à Paris ; décision du Conseil constitutionnel sur les budgets 2027 attendue d'ici le 31/12 pour une application au 01/01/2027.",
+  "Golfe : attaques de pétroliers presque quotidiennes près d'Ormuz (deux touchés au large d'Oman le 28/12) et l'Iran refuse des discussions directes sans levée des sanctions et du blocus ; 01/01/2027 : interdiction iranienne visant les navires liés aux ports israéliens et fin des importations européennes de GNL russe ; frappe américaine à Cuba le 28/12.",
+  "Ukraine : trêve du Nouvel An puis du Noël orthodoxe (dates différentes selon les sources), après une trêve de Noël émaillée de milliers de violations ; Chine : riposte possible, notamment sur les terres rares, à la loi américaine sur les puces que Trump laisse entrer en vigueur."
  ],
  "etf": {
   "nom": "Amundi PEA Monde MSCI World (DCAM)",
-  "cours": 6.309,
-  "coursLe": "2026-12-18",
+  "cours": 6.42,
+  "coursLe": "2026-12-28",
   "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
  },
  "exclues": "Exail exclue : offre de Thales à 134 € par action, le cours suit le prix de l'offre. Theon : accord de Safran du 03/12 à 47 € par action, offre obligatoire à suivre, le cours suit le prix de l'offre. Aubay : offre amicale de CGI du 17/12 à 80 € par action, le cours suit le prix de l'offre.",
  "macro": [
   {
    "label": "CAC 40",
-   "valeur": "8 222",
-   "var": "+0,82 %",
+   "valeur": "8 401",
+   "var": "+0,23 %",
    "sens": 1,
-   "note": "clôture du 21/12 à 8 221,56 (deux sources), au-dessus de 8 200 ; 8 154 le 18/12 (+0,99 %), 8 074 le 17/12 ; 8 139 le 06/11"
+   "note": "clôture du 28/12 à 8 401,16 (deux sources ; une troisième donne 8 392), septième hausse de suite ; 8 382,20 le 24/12 ; le 29/12 en séance, plus haut de trois mois à 8 416 puis retour vers 8 400 ; +3,1 % depuis le 01/01"
   },
   {
    "label": "OAT 10 ans",
-   "valeur": "vers 4,55 %",
-   "var": "+0,03 pt",
+   "valeur": "4,71 %",
+   "var": "+0,16 pt",
    "sens": -1,
-   "note": "21/12 en séance, une seule source ; 4,52 % le 18/12, 4,41 % le 16/12 (plus bas de trois mois) ; plus de 5 % en octobre"
+   "note": "clôture du 28/12 (deux sources), variation depuis le 21/12 (4,55 %) ; vers 4,75 % en séance le 29/12, plus haut depuis fin novembre (une seule source) ; plus de 5 % en octobre"
   },
   {
    "label": "Écart OAT / Bund",
-   "valeur": "vers 135 pb",
-   "var": "stable",
-   "sens": 0,
-   "note": "21/12 par calcul (OAT 4,55 %, Bund 3,20 %, une seule source) ; 133,6 pb à la clôture du 18/12 ; vers 154 pb fin octobre"
+   "valeur": "144 pb",
+   "var": "+9 pb",
+   "sens": -1,
+   "note": "144,1 pb le 28/12 (OAT 4,71 %, Bund 3,27 %), une source directe et une deuxième par calcul (vers 143 pb) ; vers 135 pb le 21/12 ; seuil d'alerte de 110 pb toujours dépassé"
   },
   {
    "label": "BCE taux de dépôt",
    "valeur": "2,75 %",
-   "var": "+0,25 pt",
-   "sens": -1,
-   "note": "décision du 17/12, effet au 23/12 (source BCE) ; troisième hausse de l'année ; Banque du Japon à 1,5 % le 18/12, plus haut depuis 1995"
+   "var": "stable",
+   "sens": 0,
+   "note": "en vigueur depuis le 23/12 (décision du 17/12, source BCE), troisième hausse de l'année ; prochaine réunion début 2027"
   },
   {
    "label": "Brent",
-   "valeur": "vers 90,6 $",
-   "var": "+0,7 %",
-   "sens": 1,
-   "note": "clôture du 21/12 (contrat février), quatrième hausse de suite, deux sources ; plus bas vers 83 $ le 15/12 ; 117,6 $ le 30/10 ; excédent d'offre attendu en 2027 (AIE)"
+   "valeur": "90,15 $",
+   "var": "-0,7 %",
+   "sens": -1,
+   "note": "clôture du 28/12 (contrat le plus proche), deux sources ; vers 90 à 91 $ le 29/12 en séance ; 93,90 $ le 22/12 (+3,6 %), 90,80 $ le 24/12 ; une source donne 87,60 $ le 28/12, chiffre non retenu ; excédent d'offre attendu en 2027"
   },
   {
    "label": "EUR/USD",
-   "valeur": "vers 1,070",
-   "var": "+0,4 %",
-   "sens": 1,
-   "note": "21/12, deux sources ; gain post BCE effacé le 18/12 ; plus bas depuis février 2025 sous 1,07 le 16/12 ; 1,123 début novembre"
+   "valeur": "vers 1,067",
+   "var": "-0,3 %",
+   "sens": -1,
+   "note": "29/12, deux sources (1,0669 et 1,0677) ; pire année depuis 2015 (près de -9 %, deux sources) ; plus bas depuis mars 2025 (une seule source) ; 1,123 début novembre"
   },
   {
    "label": "CAC Mid & Small",
-   "valeur": "14 128",
-   "var": "+1,03 %",
-   "sens": 1,
-   "note": "clôture du 17/12, aucune source plus récente trouvée ; -2,05 % depuis le 01/01"
+   "valeur": "14 651",
+   "var": "-0,11 %",
+   "sens": -1,
+   "note": "dernière clôture affichée par deux sites, date non indiquée (probablement le 28/12) ; variation d'une seule source ; un site montre 14 777 (+0,86 %) en séance non datée ; 14 128 le 17/12"
   }
  ],
- "majLe": "2026-12-22T07:45:00+01:00",
- "semaine": "semaine du 21 au 24 décembre",
+ "majLe": "2026-12-29T17:18:00+01:00",
+ "semaine": "semaine du 28 au 31 décembre",
  "semaineTexte": [
-  "Lundi 21/12 : le CAC 40 gagne 0,82 % à 8 221,56 points, porté par l'automobile (Stellantis +5,4 %, Renault +4,5 %), ArcelorMittal (+5,1 %) et la défense (Airbus +3,9 %, Thales +3,5 %) ; Vinci (-3,75 %) et Eiffage (-2,2 %) reculent après des objectifs abaissés à cause du budget 2027. Brent au-dessus de 90 $ sur un pétrolier touché au large d'Oman.",
-  "Semaine du 14 au 18/12 : CAC 40 en repli d'environ 0,9 % malgré deux séances de hausse en fin de semaine (8 154 points vendredi, +0,99 %) ; BCE à 2,75 %, Banque du Japon à 1,5 %, budget 2027 adopté définitivement le 18/12 ; Société Générale +2,3 % vendredi, Nanobiotix -35 %.",
-  "Bilan depuis le 06/11 : CAC 40 en légère hausse (8 139 à 8 222) après un plus haut de trois mois vers 8 400 début décembre, Fed, BCE et Banque du Japon en hausse de taux, Brent en recul (de 97,5 $ à environ 90,6 $), OAT détendue par rapport à octobre, euro en baisse de 1,12 à 1,07 $."
+  "Lundi 28/12 : le CAC 40 gagne 0,23 % à 8 401,16 points, septième hausse de suite, porté par Thales (+1,1 %), BNP Paribas et TotalEnergies (environ +1 %) ; Stellantis (-2,4 %) et Renault (-1,4 %) reculent ; frappe américaine à Cuba, Brent à 90,15 $. Mardi 29/12 : plus haut de trois mois à 8 416 points en séance, puis hésitation autour de 8 400.",
+  "Semaine du 21 au 24/12 : CAC 40 +2,79 % en quatre séances (8 382,20 points jeudi), tiré par Stellantis (+10,7 %), Renault (+7,9 %), ArcelorMittal (+7,4 %), Safran, Airbus et Thales (plus de 5 %) ; inflation PCE américaine à 3,8 % ; trêve commerciale Chine et États-Unis prolongée jusqu'au 10/07/2027.",
+  "Bilan depuis le 18/12 : CAC 40 de 8 154 à 8 401 points (+3 %), +3,1 % depuis le 01/01 ; Brent autour de 90 $ malgré les attaques dans le Golfe ; OAT 10 ans remontée de 4,52 % à 4,71 % ; euro vers 1,067 $, en route vers sa pire année depuis 2015."
  ],
  "watchlistValidee": false
 }

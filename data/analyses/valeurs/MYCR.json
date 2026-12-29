@@ -3,8 +3,8 @@
  "nom": "Mycronic",
  "pays": "SE",
  "secteur": "Équipements pour l'électronique (graveurs de masques, assemblage de cartes)",
- "cours": 317.1,
- "coursLe": "2026-12-18",
+ "cours": 307.8,
+ "coursLe": "2026-12-23",
  "devise": "SEK",
  "capi": "environ 61,8 Md SEK (195,3 millions d'actions)",
  "per26": 29.5,
@@ -37,18 +37,6 @@
  "yahoo": "MYCR.ST",
  "compte": "PEA",
  "histo": [
-  [
-   "05/12",
-   219.55
-  ],
-  [
-   "08/12",
-   219.7
-  ],
-  [
-   "09/12",
-   216.75
-  ],
   [
    "10/12",
    216.8
@@ -1075,18 +1063,30 @@
   ],
   [
    "18/12",
-   317.1
+   315.6
+  ],
+  [
+   "21/12",
+   313.6
+  ],
+  [
+   "22/12",
+   304.6
+  ],
+  [
+   "23/12",
+   307.8
   ]
  ],
  "perf": {
-  "m1": 5.1,
-  "m3": -6.1,
-  "m12": 48.2
+  "m1": 6.7,
+  "m3": -7.8,
+  "m12": 40.2
  },
  "analyse": {
   "majLe": "2026-12-17",
   "revueLe": "2026-12-17",
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "verdict": "Mycronic est une société d'équipements très rentable (marge opérationnelle de 31 % sur 9 mois 2026, 2,9 Md SEK de trésorerie nette) qui domine les graveurs de masques pour écrans et progresse dans les semi-conducteurs. Le carnet de commandes est record (5,6 Md SEK) et les commandes de graveurs s'enchaînent depuis octobre. Le point faible est le prix : environ 28 fois les bénéfices 2027 attendus, pour une croissance des bénéfices prévue autour de 6 à 12 % par an après 2026. La thèse tient, mais la marge de sécurité est faible.",
   "conviction": "moyenne",
   "revisions": "Hausse : après le T3, plusieurs analystes ont relevé leurs prévisions de bénéfices (MarketScreener, 06/11) ; Nordea passe à l'achat le 18/11 et Danske Bank initie à l'achat le 16/12. Le consensus 2026 de chiffre d'affaires (9 747 M SEK) est désormais aligné sur l'objectif de la société (9,75 Md SEK), contre 9 346 M SEK début octobre. Objectif moyen 325,50 SEK (4 analystes, de 242 à 385 SEK).",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT 2026 attendu de 2 726 M SEK sur une valeur d'entreprise d'environ 59 Md SEK) proche de 4,6 %, calcul ; rendement du capital élevé (fonds propres rémunérés à plus de 20 %). Bon sur la qualité, moyen sur le prix."
   },
   "tech": {
-   "cours": 317.1,
-   "coursLe": "2026-12-18",
-   "mm50": 298.77,
-   "mm200": 297.89,
-   "rsi14": 61.1,
+   "cours": 307.8,
+   "coursLe": "2026-12-23",
+   "mm50": 297.26,
+   "mm200": 299.46,
+   "rsi14": 54.0,
    "haut52": 359.0,
    "bas52": 188.88,
    "support": 277,
    "resistance": 346,
-   "tendance": "haussiere",
-   "stade": 2,
-   "lecture": "Cours de 317,10 au-dessus de sa moyenne 50 jours (298,77) et au-dessus de sa moyenne 200 jours (297,89). RSI 61,1 : élan neutre. Il se situe à 75 % de sa fourchette sur un an (de 188,88 à 359,00), performance sur 12 mois de 48,2 %. Clôture du 18/12/2026.",
+   "tendance": "neutre",
+   "stade": 1,
+   "lecture": "Cours de 307,80 au-dessus de sa moyenne 50 jours (297,26) et au-dessus de sa moyenne 200 jours (299,46). RSI 54,0 : élan neutre. Il se situe à 70 % de sa fourchette sur un an (de 188,88 à 359,00), performance sur 12 mois de 40,2 %. Clôture du 23/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

@@ -3,6 +3,20 @@
   "aVerifier": "PER 2026 et 2027 du consensus non confirmés : 16,5 et 14,3 (ABC Bourse, 23/10) contre 17,7 et 16,2 (Zonebourse, 22/10), d'où per26 et per27 laissés vides. PER moyen sur 10 ans non trouvé (seuls repères : 19,2 en 2022 et plus de 33 en 2024, une seule source). Croissance par zone au T3 (Asie hors Japon -5 %, Japon +6 %, Europe +4 %) lue dans une seule source (Journal du Luxe) ; seul États-Unis +5 % est confirmé par une deuxième source (CNBC cité par Culture Financière) ; le communiqué LVMH ne donne pas de chiffre par zone ni pour la Chine. Plus haut et plus bas sur un an en séance d'ABC Bourse (654,70 et 375,65 €), en clôture 652,10 et 378,55 € selon Culture Financière. MM50, MM200 et RSI à jour non disponibles. Rendement du cash-flow fin 2025 calculé avec le cours de 645 € et environ 493 millions d'actions (estimation). Effet exact des droits de douane américains sur LVMH non publié. Chiffres 2026 de Kering, Richemont et Prada non vérifiés.",
   "actu": [
    {
+    "d": "28/12",
+    "fait": "Le titre reprend environ 5 % depuis son plus bas de six ans du 16/12, sans nouvelle sur l'activité ; Jefferies reste prudent.",
+    "impact": "neutre",
+    "horizon": "court",
+    "lecture": "Simple rebond après une forte baisse sectorielle ; les résultats annuels de fin janvier restent le vrai test."
+   },
+   {
+    "d": "23/12",
+    "fait": "La famille Arnault lance une offre de rachat à 426 € par action sur les actions Christian Dior qu'elle ne détient pas encore, dans une réorganisation qui fusionne la holding avec deux autres sociétés familiales. Après l'opération, Christian Dior (renommée Agache) détiendra directement 49,76 % du capital et 65,55 % des droits de vote de LVMH.",
+    "impact": "neutre",
+    "horizon": "long",
+    "lecture": "Ce n'est pas une offre sur LVMH : la famille simplifie et verrouille sa structure de contrôle. Cela confirme le contrôle familial de long terme, sans changer l'activité ni la thèse de reprise de la mode."
+   },
+   {
     "d": "16/12",
     "fait": "Le titre passe sous son plus bas d'octobre (375,6 €) dans une baisse générale du luxe européen, au plus bas depuis fin 2022, liée à une demande faible en Chine et aux États-Unis.",
     "impact": "negatif",
@@ -15,20 +29,6 @@
     "impact": "negatif",
     "horizon": "moyen",
     "lecture": "Les analystes repoussent la reprise du luxe à plus tard en 2027 et doutent de la marge de la Mode et Maroquinerie, deux points centraux de la thèse."
-   },
-   {
-    "d": "30/11",
-    "fait": "LVMH change le directeur général de Louis Vuitton : Damien Bertrand succède à Pietro Beccari au 01/01/2027. M. Beccari reste président de la marque et se concentre sur LVMH Fashion Group. Une revue de la direction en Chine serait aussi en cours (non confirmée).",
-    "impact": "neutre",
-    "horizon": "moyen",
-    "lecture": "La première marque du groupe change de patron en pleine baisse de la Mode et Maroquinerie : c'est un signe que le groupe veut relancer la marque, mais l'effet sur les ventes ne se verra pas avant plusieurs trimestres."
-   },
-   {
-    "d": "23/10",
-    "fait": "Les concurrents confirment un luxe à deux vitesses : Hermès ralentit à +4,3 % à changes constants au T3 (après +6,1 % au S1), Kering recule de 1 % en comparable avec Gucci à -6 %.",
-    "impact": "negatif",
-    "horizon": "moyen",
-    "lecture": "Même Hermès voit l'Asie stagner : la faiblesse chinoise touche tout le secteur, ce qui rend moins probable à court terme la reprise de la mode et maroquinerie de LVMH."
    }
   ],
   "cadres": [
@@ -72,6 +72,10 @@
    }
   ],
   "sources": [
+   "https://www.ideal-investisseur.fr/actions-b/laction-lvmh-se-reprend-au-lendemain-de-son-plus-bas-de-six-ans-devant-hermes/31977.html",
+   "https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-track-the-cac-40-while-hermes-and-kering-move-against-the-trend/32362.html",
+   "https://fashionunited.com/news/business/christian-dior-restructuring-arnault-family-announces-426-euro-per-share-cash-offer/2026122476457",
+   "https://www.abcbourse.com/marches/la-famille-arnault-lance-une-offre-publique-de-retrait-sur-le-solde-des-actions_708102",
    "https://ad-hoc-news.de/boerse/news/corporate-news/lvmh-mo-t-hennessy-louis-vuitton-stock-bernstein-cuts-rating/70683145",
    "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/lvmh-slips-to-within-0-6-prozent-of-its-52-week-low-as-brokers-turn-cautious-on-fashion-and-leather/70681181",
    "https://aktiencheck.de/artikel/warum-faellt-lvmh-aktie-heute-16-dezember-2026",
@@ -103,14 +107,14 @@
   ],
   "tech": {
    "bas52": 357.7,
-   "cours": 365.95,
-   "coursLe": "2026-12-18",
+   "cours": 373.2,
+   "coursLe": "2026-12-24",
    "haut52": 652.1,
-   "lecture": "Cours de 365,95 en dessous de sa moyenne 50 jours (391,90) et en dessous de sa moyenne 200 jours (444,22). RSI 34,6 : élan neutre. Il se situe à 3 % de sa fourchette sur un an (de 357,70 à 652,10), performance sur 12 mois de -42,1 %. Clôture du 18/12/2026.",
-   "mm200": 444.22,
-   "mm50": 391.9,
+   "lecture": "Cours de 373,20 en dessous de sa moyenne 50 jours (390,47) et en dessous de sa moyenne 200 jours (441,90). RSI 42,1 : élan neutre. Il se situe à 5 % de sa fourchette sur un an (de 357,70 à 652,10), performance sur 12 mois de -41,9 %. Clôture du 24/12/2026.",
+   "mm200": 441.9,
+   "mm50": 390.47,
    "resistance": 390,
-   "rsi14": 34.6,
+   "rsi14": 42.1,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 4,
    "support": 375.65,
@@ -153,49 +157,34 @@
     "point": "taux"
    }
   ],
-  "veilleLe": "2026-12-17",
-  "revueLe": "2026-10-29"
+  "veilleLe": "2026-12-29",
+  "revueLe": "2026-10-29",
+  "actuLe": "2026-12-29"
  },
  "capi": "188,8 Md€",
  "compte": "PEA",
- "cours": 365.95,
- "coursLe": "2026-12-18",
+ "cours": 373.2,
+ "coursLe": "2026-12-24",
  "devise": "€",
  "faits": [
   {
-   "d": "17/12",
-   "t": "Bernstein abaisse à son tour sa recommandation et son objectif, en citant la pression sur les clients de classe moyenne (une seule source, montants non repris)."
+   "d": "28/12",
+   "t": "Le titre remonte vers 375,5 €, environ 5 % au-dessus de son plus bas de six ans du 16/12 (357,7 € en clôture)."
   },
   {
-   "d": "16/12",
-   "t": "Le titre recule nettement avec tout le luxe européen et passe sous son plus bas d'octobre (375,6 €), sans nouvelle de la société ; plus de 40 % de baisse depuis janvier."
+   "d": "23/12",
+   "t": "La famille Arnault annonce une offre en numéraire à 426 € par action sur le solde de Christian Dior (elle en contrôle 96 %), sans retrait obligatoire ; Christian Dior, renommée Agache, détiendra 49,76 % du capital et 65,55 % des droits de vote de LVMH."
   },
   {
-   "d": "14/12",
-   "t": "Barclays abaisse son conseil de surpondérer à neutre et son objectif de 470 à 410 €, à cause des risques sur la croissance et la rentabilité de la Mode et Maroquinerie."
+   "d": "23/12",
+   "t": "Prix fixé à 95 % de l'actif net réévalué de Christian Dior, calculé sur un cours moyen de LVMH de 383,51 € ; assemblée de Christian Dior le 30/12 pour la transformer en société en commandite par actions, offre attendue au T1 2027 sous réserve de l'AMF."
   },
   {
-   "d": "30/11",
-   "t": "Louis Vuitton : Damien Bertrand, directeur général délégué, remplace Pietro Beccari comme directeur général au 01/01/2027 ; M. Beccari reste président de Louis Vuitton et dirige LVMH Fashion Group."
+   "d": "22/12",
+   "t": "Jefferies baisse légèrement son objectif et reste à conserver (une seule source, montant non repris)."
   }
  ],
  "histo": [
-  [
-   "12/12",
-   624.5
-  ],
-  [
-   "15/12",
-   626.1
-  ],
-  [
-   "16/12",
-   636.5
-  ],
-  [
-   "17/12",
-   631.7
-  ],
   [
    "18/12",
    637.4
@@ -1218,7 +1207,23 @@
   ],
   [
    "18/12",
-   365.95
+   368.05
+  ],
+  [
+   "21/12",
+   369.8
+  ],
+  [
+   "22/12",
+   367.5
+  ],
+  [
+   "23/12",
+   372.3
+  ],
+  [
+   "24/12",
+   373.2
   ]
  ],
  "nom": "LVMH Moët Hennessy Louis Vuitton",
@@ -1227,9 +1232,9 @@
  "per26": null,
  "per27": null,
  "perf": {
-  "m1": -6.6,
-  "m3": -9.0,
-  "m12": -42.1
+  "m1": -4.6,
+  "m3": -6.4,
+  "m12": -41.9
  },
  "pub": null,
  "pubLabel": "Résultats annuels 2026 (fin janvier 2027, date non encore publiée) ; détachement de l'acompte de 5,50 € le 01/12/2026",
@@ -1451,13 +1456,13 @@
     {
      "c": "Que la famille Arnault garde le contrôle et prépare une succession ordonnée, sans rupture de la stratégie de long terme.",
      "etat": "ok",
-     "preuve": "Assemblée générale du 23/04/2026 (La Libre Belgique).",
+     "preuve": "Annonce du 23/12/2026 : offre à 426 € par action Christian Dior, sans retrait obligatoire, assemblée le 30/12.",
      "prochain": "Assemblée générale 2027 (date non confirmée)",
-     "reponse": "Oui : la famille détient 50,01 % du capital et 65,94 % des droits de vote. Les cinq enfants occupent des postes clés (Delphine à la tête de Dior, Antoine à l'image du groupe, Alexandre chez Moët Hennessy, Frédéric chez Loro Piana, Jean chez Louis Vuitton). Bernard Arnault, 77 ans, ne désigne pas de successeur et renvoie le sujet à « 7-8 ans ».",
-     "source": "https://www.lalibre.be/economie/entreprises-startup/2026/04/23/succession-de-bernard-arnault-on-reparlera-de-tout-ca-dans-7-8-ans-lance-le-pdg-de-lvmh-devant-les-actionnaires-YFDMTCD4LVEZXAGX3JPYQKCJ44/"
+     "reponse": "Oui : la réorganisation de Christian Dior (future Agache) regroupe le contrôle familial, avec 49,76 % du capital et 65,55 % des droits de vote de LVMH détenus directement.",
+     "source": "https://www.abcbourse.com/marches/la-famille-arnault-lance-une-offre-publique-de-retrait-sur-le-solde-des-actions_708102"
     }
    ],
-   "le": "2026-12-17",
+   "le": "2026-12-29",
    "questions": [
     {
      "etat": "watch",

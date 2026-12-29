@@ -3,8 +3,8 @@
  "nom": "LeMaitre Vascular",
  "pays": "US",
  "secteur": "Santé, dispositifs de chirurgie vasculaire",
- "cours": 78.37,
- "coursLe": "2026-12-17",
+ "cours": 75.45,
+ "coursLe": "2026-12-28",
  "devise": "USD",
  "capi": "environ 1,8 Md$",
  "per26": 28.0,
@@ -13,6 +13,10 @@
  "these": "Spécialiste de niche des implants pour chirurgiens vasculaires (greffons biologiques, patchs, shunts) : croissance organique de 12 % au T3 2026 portée par les prix, marge opérationnelle élevée et environ 390 M$ de trésorerie. La thèse tient sur l'activité, mais la prévision de bénéfice 2026 a été abaissée deux fois.",
  "risque": "Les dépenses commerciales et de structure montent plus vite que les ventes : la marge opérationnelle recule (26 % au T3 contre 29 % au T2) et le BPA 2026 attendu est passé de 2,91 $ à 2,80 $.",
  "faits": [
+  {
+   "d": "17/12",
+   "t": "Rachat de l'activité de Wexler Surgical (instruments chirurgicaux, Houston) pour 31,75 M$, avec retenue et complément de prix ; 12,6 M$ de ventes en 2025, environ 13,0 M$ attendus en 2027, effet neutre sur le bénéfice 2027."
+  },
   {
    "d": "05/11",
    "t": "Cinq analystes baissent leur objectif (Stifel 105 $, Citizens JMP 110 $, Barrington 91 $, Wells Fargo 86 $ à conserver) ; objectif moyen 98 $ (TipRanks)."
@@ -24,10 +28,6 @@
   {
    "d": "04/11",
    "t": "Prévision 2026 abaissée : BPA 2,77 à 2,82 $ (contre 2,84 à 2,94 $ en août), ventes 274,8 à 276,8 M$ ; le président Dave Roberts quitte ses fonctions à la fin de l'année."
-  },
-  {
-   "d": "27/10",
-   "t": "Dividende trimestriel de 0,25 $ maintenu (versé le 03/12) ; rachat d'actifs vasculaires de B. Braun bouclé en octobre pour 19,2 M$ (9,4 M$ de ventes 2025 hors Amérique du Nord)."
   }
  ],
  "pub": null,
@@ -37,30 +37,6 @@
  "yahoo": "LMAT",
  "compte": "CTO",
  "histo": [
-  [
-   "05/12",
-   84.53
-  ],
-  [
-   "08/12",
-   82.93
-  ],
-  [
-   "09/12",
-   82.85
-  ],
-  [
-   "10/12",
-   83.66
-  ],
-  [
-   "11/12",
-   83.36
-  ],
-  [
-   "12/12",
-   84.0
-  ],
   [
    "15/12",
    82.77
@@ -1076,17 +1052,41 @@
   [
    "17/12",
    78.37
+  ],
+  [
+   "18/12",
+   77.17
+  ],
+  [
+   "21/12",
+   76.47
+  ],
+  [
+   "22/12",
+   75.37
+  ],
+  [
+   "23/12",
+   75.81
+  ],
+  [
+   "24/12",
+   76.41
+  ],
+  [
+   "28/12",
+   75.45
   ]
  ],
  "perf": {
-  "m1": 3.0,
-  "m3": -0.6,
-  "m12": -7.7
+  "m1": -1.4,
+  "m3": -8.4,
+  "m12": -9.9
  },
  "analyse": {
   "majLe": "2026-12-17",
   "revueLe": "2026-12-17",
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "verdict": "LeMaitre reste une très belle entreprise de niche : croissance organique de 12 %, marge brute de 72 %, pas de dette nette et un pouvoir de fixer les prix rare. Mais la direction a abaissé deux fois sa prévision de bénéfice 2026 car elle investit lourdement (commerciaux, filiales, contrôle qualité) et la marge recule. À environ 28 fois les bénéfices 2026, le titre a déjà perdu près d'un tiers depuis son sommet, mais il faut voir la marge se redresser avant de renforcer la conviction.",
   "conviction": "moyenne",
   "revisions": "En baisse : le BPA 2026 attendu est passé de 2,88 $ à 2,81 $ et le BPA 2027 de 3,20 $ à 3,15 $ en 90 jours, avec 4 révisions à la baisse et aucune à la hausse sur 30 jours (Yahoo, mi-novembre). Objectifs abaissés le 05/11 par cinq analystes ; objectif moyen 98 $ (3 achat, 2 conserver, TipRanks).",
@@ -1102,21 +1102,28 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2026 prévu de 75,4 M$ sur une valeur d'entreprise d'environ 1,56 Md$) proche de 4,8 %, faible ; rendement du capital élevé grâce à une activité peu gourmande en usines. Profil moyen sur la formule magique."
   },
   "tech": {
-   "cours": 78.37,
-   "coursLe": "2026-12-17",
-   "mm50": 78.73,
-   "mm200": 92.13,
-   "rsi14": 57.4,
+   "cours": 75.45,
+   "coursLe": "2026-12-28",
+   "mm50": 78.05,
+   "mm200": 91.18,
+   "rsi14": 47.9,
    "haut52": 117.39,
    "bas52": 70.98,
    "support": 73,
    "resistance": 86,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 78,37 en dessous de sa moyenne 50 jours (78,73) et en dessous de sa moyenne 200 jours (92,13). RSI 57,4 : élan neutre. Il se situe à 16 % de sa fourchette sur un an (de 70,98 à 117,39), performance sur 12 mois de -7,7 %. Clôture du 17/12/2026.",
+   "lecture": "Cours de 75,45 en dessous de sa moyenne 50 jours (78,05) et en dessous de sa moyenne 200 jours (91,18). RSI 47,9 : élan neutre. Il se situe à 10 % de sa fourchette sur un an (de 70,98 à 117,39), performance sur 12 mois de -9,9 %. Clôture du 28/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "17/12",
+    "fait": "LeMaitre achète l'activité de Wexler Surgical, spécialiste d'instruments pour la chirurgie cardiaque, thoracique et vasculaire, pour 31,75 M$. Environ 13 M$ de ventes attendues en 2027, sans effet sur le bénéfice 2027 ; l'impact complet sera donné avec les résultats du T4.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Acquisition petite et payée avec la trésorerie, dans la ligne du modèle habituel ; elle ajoute environ 5 % de ventes mais n'aide pas la marge, point faible actuel de la thèse."
+   },
    {
     "d": "05/11",
     "fait": "Cinq analystes abaissent leur objectif de cours (entre 86 et 110 $), trois restent à l'achat.",
@@ -1137,13 +1144,6 @@
     "impact": "neutre",
     "horizon": "moyen",
     "lecture": "Roberts pilotait les acquisitions : le rythme des rachats de gammes est à surveiller en 2027."
-   },
-   {
-    "d": "04/11",
-    "fait": "Annoncé avec le T3 : achat d'actifs vasculaires de B. Braun (19,2 M$, 9,4 M$ de ventes 2025 hors Amérique du Nord), transfert sur 18 à 24 mois.",
-    "impact": "positif",
-    "horizon": "long",
-    "lecture": "Acquisition typique du modèle LeMaitre (gamme délaissée par un grand groupe), qui renforce l'Europe ; marge brute plus faible au début et perte possible de clients pendant le transfert."
    }
   ],
   "scenarios": [
@@ -1205,6 +1205,8 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://easternherald.com/press-release/lemaitre-vascular-acquires-wexler-surgical/",
+   "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
    "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
    "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526332982/d320964dex991.htm",
    "https://www.sec.gov/Archives/edgar/data/1158895/000119312526071954/d23187dex991.htm",
@@ -1232,7 +1234,8 @@
     "effet": "Des taux plus hauts rapportent davantage sur la trésorerie mais pèsent sur la valorisation d'une valeur de croissance chère.",
     "point": "taux"
    }
-  ]
+  ],
+  "actuLe": "2026-12-29"
  },
  "societe": {
   "resume": "LeMaitre Vascular fabrique des dispositifs pour les chirurgiens vasculaires : greffons pour remplacer une artère abîmée, patchs pour refermer une artère opérée, petits tuyaux (shunts) qui maintiennent le sang vers le cerveau pendant une opération de la carotide. Par exemple, quand un patient sous dialyse a besoin d'un accès vasculaire, le chirurgien peut utiliser un greffon Artegraft, fait à partir d'une artère bovine traitée. La société vise des marchés trop petits pour les géants du secteur et y augmente ses prix chaque année.",
@@ -1367,7 +1370,7 @@
    "Le rachat d'actions de 100 M$ sera-t-il utilisé ou renouvelé alors que le titre a nettement baissé ?"
   ],
   "suivi": {
-   "le": "2026-12-17",
+   "le": "2026-12-29",
    "bilan": "La croissance tient (condition 1), le bilan est intact (condition 3), mais la marge recule (condition 2) et le sujet FDA reste ouvert.",
    "croire": [
     {
@@ -1389,9 +1392,9 @@
     {
      "c": "Que la trésorerie (environ 390 M$) sert à des acquisitions petites et rentables ou à des rachats d'actions, sans aventure coûteuse.",
      "etat": "ok",
-     "reponse": "Oui : trésorerie et placements d'environ 390 M$, acquisition B. Braun modeste (19,2 M$).",
-     "preuve": "Trésorerie 27,5 M$ et placements 362,2 M$ au 30/09/2026 ; convertibles 169,3 M$.",
-     "source": "https://www.sec.gov/Archives/edgar/data/0001158895/000119312526447467/d171050dex991.htm",
+     "reponse": "Oui : Wexler Surgical est une acquisition modeste (31,75 M$, environ 13 M$ de ventes), présentée comme neutre sur le bénéfice 2027.",
+     "preuve": "Communiqué du 17/12/2026 : prix 31,75 M$, ventes 2025 de 12,6 M$.",
+     "source": "https://www.rttnews.com/3724167/lemaitre-vascular-acquires-wexler-surgical-for-31-75-mln.aspx",
      "prochain": "Résultats du T4 2026"
     },
     {

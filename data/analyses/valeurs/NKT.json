@@ -3,8 +3,8 @@
  "nom": "NKT",
  "pays": "DK",
  "secteur": "Câbles haute tension",
- "cours": 779.5,
- "coursLe": "2026-12-18",
+ "cours": 783.0,
+ "coursLe": "2026-12-23",
  "devise": "DKK",
  "capi": "environ 42 Md DKK (environ 5,6 Md€)",
  "per26": null,
@@ -37,18 +37,6 @@
  "yahoo": "NKT.CO",
  "compte": "PEA",
  "histo": [
-  [
-   "03/12",
-   771.5
-  ],
-  [
-   "04/12",
-   786.5
-  ],
-  [
-   "05/12",
-   789.5
-  ],
   [
    "08/12",
    809.5
@@ -1075,18 +1063,30 @@
   ],
   [
    "18/12",
-   779.5
+   775.5
+  ],
+  [
+   "21/12",
+   769.0
+  ],
+  [
+   "22/12",
+   773.0
+  ],
+  [
+   "23/12",
+   783.0
   ]
  ],
  "perf": {
-  "m1": -4.9,
-  "m3": -18.1,
-  "m12": -0.8
+  "m1": 3.8,
+  "m3": -14.7,
+  "m12": 1.2
  },
  "analyse": {
   "majLe": "2026-12-17",
   "revueLe": "2026-12-17",
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "verdict": "NKT est un acteur clé d'un marché en pénurie de capacités : le carnet haute tension de 12,4 Md€ assure plusieurs années d'activité et la rentabilité progresse (marge d'EBITDA de 16,6 % au T3 contre 16,4 %). Le T3 a pourtant déçu sur le chiffre d'affaires et la trésorerie à cause du calendrier des projets, et le carnet a légèrement reculé faute de grosse commande au trimestre. Après une baisse d'environ 30 % depuis le sommet, la valorisation est redevenue plus raisonnable (environ 12 fois l'EBITDA 2026 attendu, en valeur d'entreprise), mais reste dépendante de la bonne exécution de 2027.",
   "conviction": "moyenne",
   "revisions": "La société a relevé sa prévision d'EBITDA en août (de 360 à 410 M€ à 400 à 430 M€) puis vise le haut de la fourchette depuis le 19/11, en ligne avec le consensus (environ 424 M€ selon HC Andersen Capital). Le chiffre d'affaires du T3 est ressorti nettement sous le consensus (673 contre 721 M€). En octobre, avis partagés : Bank of America (achat, 1 100 DKK), Danske Bank (achat, 1 100 DKK), Barclays (neutre, 955 DKK), Kepler Cheuvreux (conserver, 895 DKK) ; objectifs non mis à jour depuis le T3.",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire faible : EBIT 2025 de 257 M€ pour une valeur d'entreprise d'environ 5,15 Md€, soit environ 5 %. Le rendement du capital est appelé à monter (cible 2030 supérieure à 22 %) mais il est encore dilué par les usines en construction. Profil peu favorable sur la formule magique aujourd'hui."
   },
   "tech": {
-   "cours": 779.5,
-   "coursLe": "2026-12-18",
-   "mm50": 811.84,
-   "mm200": 898.75,
-   "rsi14": 48.3,
+   "cours": 783.0,
+   "coursLe": "2026-12-23",
+   "mm50": 806.71,
+   "mm200": 898.14,
+   "rsi14": 50.0,
    "haut52": 1112.0,
    "bas52": 710.5,
    "support": 710,
    "resistance": 870,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 779,50 en dessous de sa moyenne 50 jours (811,84) et en dessous de sa moyenne 200 jours (898,75). RSI 48,3 : élan neutre. Il se situe à 17 % de sa fourchette sur un an (de 710,50 à 1 112,00), performance sur 12 mois de -0,8 %. Clôture du 18/12/2026.",
+   "lecture": "Cours de 783,00 en dessous de sa moyenne 50 jours (806,71) et en dessous de sa moyenne 200 jours (898,14). RSI 50,0 : élan neutre. Il se situe à 18 % de sa fourchette sur un an (de 710,50 à 1 112,00), performance sur 12 mois de 1,2 %. Clôture du 23/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

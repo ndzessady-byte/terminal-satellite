@@ -114,18 +114,18 @@
   ],
   "tech": {
    "bas52": 31.8,
-   "cours": 36.8,
-   "coursLe": "2026-12-18",
+   "cours": 36.6,
+   "coursLe": "2026-12-23",
    "haut52": 45.7,
-   "lecture": "Cours de 36,80 en dessous de sa moyenne 50 jours (40,52) et en dessous de sa moyenne 200 jours (40,14). RSI 39,1 : élan neutre. Il se situe à 36 % de sa fourchette sur un an (de 31,80 à 45,70), performance sur 12 mois de -11,9 %. Clôture du 18/12/2026.",
-   "mm200": 40.14,
-   "mm50": 40.52,
+   "lecture": "Cours de 36,60 en dessous de sa moyenne 50 jours (40,07) et en dessous de sa moyenne 200 jours (40,15). RSI 38,9 : élan neutre. Il se situe à 35 % de sa fourchette sur un an (de 31,80 à 45,70), performance sur 12 mois de -12,0 %. Clôture du 23/12/2026.",
+   "mm200": 40.15,
+   "mm50": 40.07,
    "resistance": 47.65,
-   "rsi14": 39.1,
+   "rsi14": 38.9,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
-   "stade": 3,
+   "stade": 4,
    "support": 39.9,
-   "tendance": "neutre"
+   "tendance": "baissiere"
   },
   "verdict": "Harvia est le leader mondial des saunas, tres rentable et peu endette, avec une croissance forte tiree par l'Amerique du Nord (+38,6 % au T2, 44 % des ventes). Le prix (PER 2026 de 24,7) paie deja cette croissance et le trimestre a montre une marge plus faible (16,2 %) a cause d'un chantier informatique en usine et d'un produit mix moins favorable.",
   "zones": {
@@ -157,12 +157,12 @@
     "point": "chine-usa"
    }
   ],
-  "veilleLe": "2026-12-17",
+  "veilleLe": "2026-12-29",
   "revueLe": "2026-10-30"
  },
  "capi": "0,8 Md€",
- "cours": 36.8,
- "coursLe": "2026-12-18",
+ "cours": 36.6,
+ "coursLe": "2026-12-23",
  "devise": "€",
  "faits": [
   {
@@ -183,18 +183,6 @@
   }
  ],
  "histo": [
-  [
-   "05/12",
-   41.65
-  ],
-  [
-   "08/12",
-   41.15
-  ],
-  [
-   "09/12",
-   41.3
-  ],
   [
    "10/12",
    41.25
@@ -1221,7 +1209,19 @@
   ],
   [
    "18/12",
-   36.8
+   37.15
+  ],
+  [
+   "21/12",
+   37.3
+  ],
+  [
+   "22/12",
+   37.1
+  ],
+  [
+   "23/12",
+   36.6
   ]
  ],
  "nom": "Harvia",
@@ -1230,9 +1230,9 @@
  "per26": 23.8,
  "per27": 19.4,
  "perf": {
-  "m1": -7.9,
-  "m3": -17.5,
-  "m12": -11.9
+  "m1": -7.0,
+  "m3": -16.7,
+  "m12": -12.0
  },
  "pub": "2027-02-10",
  "pubLabel": "Résultats annuels 2026",
