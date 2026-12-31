@@ -3,6 +3,13 @@
   "aVerifier": "Capitalisation : 782 M€ selon Zonebourse (cours 21 €) contre 903 M€ dans la fiche d'origine. Plus bas sur 52 semaines de 15,02 € lu sur Investing.com et Zonebourse sans date précise. ROE calculé à partir des chiffres publiés, non donné par une source. Couverture des intérêts, PER moyen sur 5 ans, comparaison avec les pairs et Piotroski non trouvés. Détail de la sortie d'Apogy lu uniquement dans les titres Zonebourse.",
   "actu": [
    {
+    "d": "29/12",
+    "fait": "Lectra annule 4,28 % de ses actions, rachetées au fil de ses programmes de rachat.",
+    "impact": "positif",
+    "horizon": "moyen",
+    "lecture": "Chaque action restante représente une part un peu plus grande du bénéfice ; c'est un geste de retour aux actionnaires, sans lien avec les commandes de machines ou le SaaS, qui restent au coeur de la thèse."
+   },
+   {
     "d": "10/11",
     "fait": "Berenberg commence à suivre Lectra à l'achat : selon lui, la direction passe des acquisitions à l'exécution, le SaaS gagne des appels d'offres (dont Columbia Sportswear) et les commandes de machines sont près de leur point bas (une seule source).",
     "impact": "positif",
@@ -22,13 +29,6 @@
     "impact": "negatif",
     "horizon": "moyen",
     "lecture": "Le marché ne retient pas la hausse de marge mais le ralentissement du SaaS, cœur de la thèse. Le cours entre dans la zone d'intérêt (17 à 19 €) pour une raison qui touche la thèse : l'invalidation (ARR SaaS nettement sous +10 %) est proche, avec +8 % en comparable."
-   },
-   {
-    "d": "28/10",
-    "fait": "T3 : CA stable (-2 % en comparable), récurrent 78 % du CA, SaaS +12 %, commandes d'équipements -10 %, marge d'EBITDA courant 19,3 % (+200 points de base). 9 mois : CA -4 % en comparable, ARR SaaS 106,5 M€ (+8 % en comparable), cash-flow libre 36,4 M€. Lectra parle d'un environnement plus dégradé que prévu : la croissance du SaaS en 2026 sera sous la trajectoire de 15 %, mais la marge progressera plus que prévu.",
-    "impact": "negatif",
-    "horizon": "moyen",
-    "lecture": "La rentabilité s'améliore plus vite que prévu grâce aux économies et au récurrent, mais les commandes de machines baissent encore et le moteur SaaS ralentit : la thèse d'un groupe plus logiciel avance plus lentement que prévu."
    }
   ],
   "cadres": [
@@ -90,6 +90,8 @@
    }
   ],
   "sources": [
+   "https://www.24matins.fr/pr/lectra-reduction-du-capital-par-voie-dannulation-dactions-propres",
+   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-29-lectra.html",
    "https://www.24matins.fr/pr/lectra-programme-de-rachat-dactions-declaration-agregee-des-transactions-sur-actions-propres-realisees-du-14-decembre-au-18-decembre-2026",
    "https://live.euronext.com/en/listview/company-press-release/027703",
    "https://www.boursedirect.fr/fr/actualites/categorie/commentaires-sur-l-evolution-des-valeurs-en-cours-de-seance/berenberg-se-positionne-a-l-achat-sur-lectra-zone-bourse-fcea3e81d798a176a8242823a6585ae8c769ab49",
@@ -114,14 +116,14 @@
   ],
   "tech": {
    "bas52": 15.2,
-   "cours": 21.4,
-   "coursLe": "2026-12-29",
+   "cours": 22.05,
+   "coursLe": "2026-12-31",
    "haut52": 25.15,
-   "lecture": "Cours de 21,40 au-dessus de sa moyenne 50 jours (20,28) et au-dessus de sa moyenne 200 jours (19,07). RSI 59,7 : élan neutre. Il se situe à 62 % de sa fourchette sur un an (de 15,20 à 25,15), performance sur 12 mois de -13,7 %. Clôture du 29/12/2026.",
-   "mm200": 19.07,
-   "mm50": 20.28,
+   "lecture": "Cours de 22,05 au-dessus de sa moyenne 50 jours (20,29) et au-dessus de sa moyenne 200 jours (19,13). RSI 65,0 : élan neutre. Il se situe à 69 % de sa fourchette sur un an (de 15,20 à 25,15), performance sur 12 mois de -10,0 %. Clôture du 31/12/2026.",
+   "mm200": 19.13,
+   "mm50": 20.29,
    "resistance": 23.4,
-   "rsi14": 59.7,
+   "rsi14": 65.0,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 2,
    "support": 20.5,
@@ -156,14 +158,19 @@
     "point": "chine-usa"
    }
   ],
-  "veilleLe": "2026-12-29",
-  "revueLe": "2026-10-29"
+  "veilleLe": "2026-12-31",
+  "revueLe": "2026-10-29",
+  "actuLe": "2026-12-31"
  },
  "capi": "903 M€",
- "cours": 21.4,
- "coursLe": "2026-12-29",
+ "cours": 22.05,
+ "coursLe": "2026-12-31",
  "devise": "€",
  "faits": [
+  {
+   "d": "29/12",
+   "t": "Annulation de 1 628 955 actions autodétenues (4,28 % du capital), décidée par le conseil du 23/12 et effective au 28/12 ; le capital compte désormais 36 459 549 actions."
+  },
   {
    "d": "21/12",
    "t": "Rachats d'actions déclarés pour la semaine du 14 au 18/12 ; aucune autre publication."
@@ -175,21 +182,9 @@
   {
    "d": "10/11",
    "t": "Berenberg commence à suivre Lectra avec une recommandation à l'achat : SaaS porté par les appels d'offres de logiciels de mode, machines près du point bas (une seule source, objectif non repris)."
-  },
-  {
-   "d": "06/11",
-   "t": "Nouveau mandat de rachat d'actions confié à Natixis à partir du 09/11, pour 14,04 M€ au plus (dont 1,54 M€ restant du mandat précédent)."
   }
  ],
  "histo": [
-  [
-   "22/12",
-   23.4
-  ],
-  [
-   "23/12",
-   23.05
-  ],
   [
    "24/12",
    23.45
@@ -1220,7 +1215,15 @@
   ],
   [
    "29/12",
-   21.4
+   21.35
+  ],
+  [
+   "30/12",
+   21.5
+  ],
+  [
+   "31/12",
+   22.05
   ]
  ],
  "nom": "Lectra",
@@ -1229,9 +1232,9 @@
  "per26": 30.4,
  "per27": 23.4,
  "perf": {
-  "m1": 2.9,
-  "m3": 3.1,
-  "m12": -13.7
+  "m1": 8.1,
+  "m3": 8.6,
+  "m12": -10.0
  },
  "pub": "2027-02-10",
  "pubLabel": "Résultats annuels 2026 (après bourse)",

@@ -3,8 +3,8 @@
  "nom": "SHOEI",
  "pays": "JP",
  "secteur": "Casques moto haut de gamme",
- "cours": 2324.0,
- "coursLe": "2026-12-29",
+ "cours": 2287.0,
+ "coursLe": "2026-12-30",
  "devise": "JPY",
  "capi": "environ 112 Md¥ (environ 630 M€)",
  "per26": 17.0,
@@ -37,10 +37,6 @@
  "yahoo": "7839.T",
  "compte": "CTO",
  "histo": [
-  [
-   "04/12",
-   1859.0
-  ],
   [
    "05/12",
    1850.0
@@ -1075,13 +1071,17 @@
   ],
   [
    "29/12",
-   2324.0
+   2323.0
+  ],
+  [
+   "30/12",
+   2287.0
   ]
  ],
  "perf": {
-  "m1": -5.5,
-  "m3": 7.9,
-  "m12": 25.7
+  "m1": -7.0,
+  "m3": 9.6,
+  "m12": 25.8
  },
  "analyse": {
   "majLe": "2026-10-28",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel 2026 de 9,94 Md¥ / valeur d'entreprise d'environ 101 Md¥) proche de 10 % et ROE de 21,6 % malgré beaucoup de trésorerie inutilisée : profil favorable sur la formule magique."
   },
   "tech": {
-   "cours": 2324.0,
-   "coursLe": "2026-12-29",
-   "mm50": 2361.78,
-   "mm200": 1999.06,
-   "rsi14": 37.9,
+   "cours": 2287.0,
+   "coursLe": "2026-12-30",
+   "mm50": 2361.74,
+   "mm200": 2002.1,
+   "rsi14": 33.1,
    "haut52": 2505.0,
    "bas52": 1580.0,
    "support": 2040,
    "resistance": 2161,
    "tendance": "neutre",
    "stade": 3,
-   "lecture": "Cours de 2 324,00 en dessous de sa moyenne 50 jours (2 361,78) et au-dessus de sa moyenne 200 jours (1 999,06). RSI 37,9 : élan neutre. Il se situe à 80 % de sa fourchette sur un an (de 1 580,00 à 2 505,00), performance sur 12 mois de 25,7 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 2 287,00 en dessous de sa moyenne 50 jours (2 361,74) et au-dessus de sa moyenne 200 jours (2 002,10). RSI 33,1 : élan neutre. Il se situe à 76 % de sa fourchette sur un an (de 1 580,00 à 2 505,00), performance sur 12 mois de 25,8 %. Clôture du 30/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1251,7 +1251,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "revueLe": "2026-12-29"
  },
  "societe": {

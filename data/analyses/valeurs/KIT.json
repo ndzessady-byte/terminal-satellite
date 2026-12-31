@@ -116,14 +116,14 @@
   ],
   "tech": {
    "bas52": 72.7,
-   "cours": 98.25,
-   "coursLe": "2026-12-29",
+   "cours": 95.6,
+   "coursLe": "2026-12-30",
    "haut52": 114.3,
-   "lecture": "Cours de 98,25 au-dessus de sa moyenne 50 jours (90,67) et au-dessus de sa moyenne 200 jours (96,93). RSI 63,6 : élan neutre. Il se situe à 61 % de sa fourchette sur un an (de 72,70 à 114,30), performance sur 12 mois de 34,3 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 95,60 au-dessus de sa moyenne 50 jours (90,64) et en dessous de sa moyenne 200 jours (96,93). RSI 56,3 : élan neutre. Il se situe à 55 % de sa fourchette sur un an (de 72,70 à 114,30), performance sur 12 mois de 31,5 %. Clôture du 30/12/2026.",
    "mm200": 96.93,
-   "mm50": 90.67,
+   "mm50": 90.64,
    "resistance": 101.2,
-   "rsi14": 63.6,
+   "rsi14": 56.3,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 89.3,
@@ -165,7 +165,7 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "revueLe": "2026-12-29",
   "aVerifier": [
    "Aucun exercice clos depuis la dernière revue : lignes de chiffres annuels inchangées.",
@@ -177,8 +177,8 @@
   ]
  },
  "capi": "1,98 Md€",
- "cours": 98.25,
- "coursLe": "2026-12-29",
+ "cours": 95.6,
+ "coursLe": "2026-12-30",
  "devise": "NOK",
  "faits": [
   {
@@ -199,10 +199,6 @@
   }
  ],
  "histo": [
-  [
-   "12/12",
-   68.0
-  ],
   [
    "15/12",
    67.7
@@ -1238,6 +1234,10 @@
   [
    "29/12",
    98.25
+  ],
+  [
+   "30/12",
+   95.6
   ]
  ],
  "nom": "Kitron",
@@ -1246,9 +1246,9 @@
  "per26": 23.8,
  "per27": 19.7,
  "perf": {
-  "m1": 15.6,
-  "m3": 0.7,
-  "m12": 34.3
+  "m1": 9.8,
+  "m3": -2.5,
+  "m12": 31.5
  },
  "pub": "2027-02-11",
  "pubLabel": "Résultats du T4 2026 (exercice 2026)",

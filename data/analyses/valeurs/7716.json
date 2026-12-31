@@ -3,8 +3,8 @@
  "nom": "Nakanishi (NSK)",
  "pays": "JP",
  "secteur": "Santé : instruments dentaires et chirurgicaux",
- "cours": 1671.0,
- "coursLe": "2026-12-29",
+ "cours": 1657.0,
+ "coursLe": "2026-12-30",
  "devise": "JPY",
  "capi": "environ 246 Md¥ (environ 166 millions d'actions après la division par deux)",
  "per26": 18.2,
@@ -37,10 +37,6 @@
  "yahoo": "7716.T",
  "compte": "CTO",
  "histo": [
-  [
-   "04/12",
-   997.0
-  ],
   [
    "05/12",
    1002.5
@@ -1075,13 +1071,17 @@
   ],
   [
    "29/12",
-   1671.0
+   1687.0
+  ],
+  [
+   "30/12",
+   1657.0
   ]
  ],
  "perf": {
-  "m1": -5.0,
-  "m3": 11.6,
-  "m12": 71.6
+  "m1": -3.7,
+  "m3": 13.9,
+  "m12": 70.2
  },
  "analyse": {
   "majLe": "2026-10-28",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel visé de 18,6 Md¥ sur une valeur d'entreprise d'environ 250 Md¥) proche de 7,5 % : correct, en baisse avec la hausse du cours. Rendement du capital non calculé."
   },
   "tech": {
-   "cours": 1671.0,
-   "coursLe": "2026-12-29",
-   "mm50": 1548.78,
-   "mm200": 1497.83,
-   "rsi14": 58.1,
+   "cours": 1657.0,
+   "coursLe": "2026-12-30",
+   "mm50": 1554.06,
+   "mm200": 1499.21,
+   "rsi14": 55.2,
    "haut52": 1759.0,
    "bas52": 973.5,
    "support": 1450,
    "resistance": 1550,
    "tendance": "haussiere",
    "stade": 2,
-   "lecture": "Cours de 1 671,00 au-dessus de sa moyenne 50 jours (1 548,78) et au-dessus de sa moyenne 200 jours (1 497,83). RSI 58,1 : élan neutre. Il se situe à 89 % de sa fourchette sur un an (de 973,50 à 1 759,00), performance sur 12 mois de 71,6 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 1 657,00 au-dessus de sa moyenne 50 jours (1 554,06) et au-dessus de sa moyenne 200 jours (1 499,21). RSI 55,2 : élan neutre. Il se situe à 87 % de sa fourchette sur un an (de 973,50 à 1 759,00), performance sur 12 mois de 70,2 %. Clôture du 30/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1237,7 +1237,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "revueLe": "2026-12-29"
  },
  "societe": {

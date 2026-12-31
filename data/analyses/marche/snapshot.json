@@ -1,38 +1,38 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-31",
  "attention": [
-  "Fin d'année courte : 30/12 à 20h, compte rendu de la dernière réunion de la Fed ; 31/12, demi-séance à Paris ; décision du Conseil constitutionnel sur les budgets 2027 attendue d'ici le 31/12 pour une application au 01/01/2027.",
-  "Golfe : attaques de pétroliers presque quotidiennes près d'Ormuz (deux touchés au large d'Oman le 28/12) et l'Iran refuse des discussions directes sans levée des sanctions et du blocus ; 01/01/2027 : interdiction iranienne visant les navires liés aux ports israéliens et fin des importations européennes de GNL russe ; frappe américaine à Cuba le 28/12.",
-  "Ukraine : trêve du Nouvel An puis du Noël orthodoxe (dates différentes selon les sources), après une trêve de Noël émaillée de milliers de violations ; Chine : riposte possible, notamment sur les terres rares, à la loi américaine sur les puces que Trump laisse entrer en vigueur."
+  "01/01/2027 : entrée en vigueur du droit de douane américain de 15 % sur le cuivre raffiné, de la loi américaine sur les puces (riposte chinoise possible, notamment sur les terres rares), de la fin du GNL russe dans l'UE et de l'interdiction iranienne visant les navires liés aux ports israéliens.",
+  "Iran : Trump n'a pas encore décidé d'un retour aux frappes massives (« pas de décision » le 31/12) et Téhéran juge le risque d'escalade plus grand que les chances de négociation ; 03/01 : les démocrates prennent le contrôle du Congrès.",
+  "Début janvier : inflation de décembre en zone euro, première donnée après la hausse de la BCE ; réunion de la Fed les 26 et 27/01 ; trêve du Noël orthodoxe en Ukraine du 05 au 07/01 (dates selon Kyiv)."
  ],
  "etf": {
   "nom": "Amundi PEA Monde MSCI World (DCAM)",
-  "cours": 6.432,
-  "coursLe": "2026-12-29",
+  "cours": 6.394,
+  "coursLe": "2026-12-31",
   "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
  },
  "exclues": "Exail exclue : offre de Thales à 134 € par action, le cours suit le prix de l'offre. Theon : accord de Safran du 03/12 à 47 € par action, offre obligatoire à suivre, le cours suit le prix de l'offre. Aubay : offre amicale de CGI du 17/12 à 80 € par action, le cours suit le prix de l'offre.",
  "macro": [
   {
    "label": "CAC 40",
-   "valeur": "8 401",
-   "var": "+0,23 %",
-   "sens": 1,
-   "note": "clôture du 28/12 à 8 401,16 (deux sources ; une troisième donne 8 392), septième hausse de suite ; 8 382,20 le 24/12 ; le 29/12 en séance, plus haut de trois mois à 8 416 puis retour vers 8 400 ; +3,1 % depuis le 01/01"
+   "valeur": "8 378",
+   "var": "-0,32 %",
+   "sens": -1,
+   "note": "clôture de la demi-séance du 31/12 à 8 377,92 (deux sources) ; 8 396,09 le 29/12 (-0,06 %, fin de sept hausses de suite) et 8 405,01 le 30/12 (+0,11 %), deux sources chacun ; bilan 2026 : +2,80 % hors dividendes, +6,15 % dividendes bruts réinvestis (deux sources)"
   },
   {
    "label": "OAT 10 ans",
-   "valeur": "4,71 %",
-   "var": "+0,16 pt",
+   "valeur": "4,73 %",
+   "var": "+0,02 pt",
    "sens": -1,
-   "note": "clôture du 28/12 (deux sources), variation depuis le 21/12 (4,55 %) ; vers 4,75 % en séance le 29/12, plus haut depuis fin novembre (une seule source) ; plus de 5 % en octobre"
+   "note": "31/12 (deux sources), variation depuis la clôture du 28/12 (4,71 %) ; vers 4,75 % le 29/12, plus haut depuis fin novembre (deux sources, 4,75 et 4,76 %) ; 4,75 % le 30/12 (une seule source)"
   },
   {
    "label": "Écart OAT / Bund",
-   "valeur": "144 pb",
-   "var": "+9 pb",
+   "valeur": "145 pb",
+   "var": "+1 pb",
    "sens": -1,
-   "note": "144,1 pb le 28/12 (OAT 4,71 %, Bund 3,27 %), une source directe et une deuxième par calcul (vers 143 pb) ; vers 135 pb le 21/12 ; seuil d'alerte de 110 pb toujours dépassé"
+   "note": "145,1 pb le 30/12 (OAT 4,75 %, Bund 3,30 %), deux sources (la deuxième donne « proche de 145 pb ») ; vers 144 pb le 31/12 par calcul (OAT 4,73 %, Bund 3,29 %) ; 144,1 pb le 28/12 ; seuil d'alerte de 110 pb toujours dépassé"
   },
   {
    "label": "BCE taux de dépôt",
@@ -43,32 +43,32 @@
   },
   {
    "label": "Brent",
-   "valeur": "90,15 $",
-   "var": "-0,7 %",
-   "sens": -1,
-   "note": "clôture du 28/12 (contrat le plus proche), deux sources ; vers 90 à 91 $ le 29/12 en séance ; 93,90 $ le 22/12 (+3,6 %), 90,80 $ le 24/12 ; une source donne 87,60 $ le 28/12, chiffre non retenu ; excédent d'offre attendu en 2027"
+   "valeur": "vers 90 $",
+   "var": "environ +6 %",
+   "sens": 1,
+   "note": "31/12, contrat de mars : environ +6 % en séance (plusieurs sources) après un article du New York Times sur de possibles nouvelles frappes américaines contre l'Iran, clôture à 90,33 $ selon une seule source (90,16 $ dans le flux de l'appli) ; 84,32 $ le 30/12 (deux sources) après un gonflement des stocks américains ; plus forte hausse annuelle depuis 2021 (vers +47 à +48 %, deux sources)"
   },
   {
    "label": "EUR/USD",
-   "valeur": "vers 1,067",
-   "var": "-0,3 %",
+   "valeur": "vers 1,055",
+   "var": "-1,2 %",
    "sens": -1,
-   "note": "29/12, deux sources (1,0669 et 1,0677) ; pire année depuis 2015 (près de -9 %, deux sources) ; plus bas depuis mars 2025 (une seule source) ; 1,123 début novembre"
+   "note": "31/12 au soir (1,0546 selon une source, 1,054 dans le flux de l'appli), variation depuis le 29/12 (1,067) ; sous 1,06, plus bas depuis mars 2025 (trois sources) ; près de -10 % en 2026, pire année depuis 2015 (deux sources)"
   },
   {
    "label": "CAC Mid & Small",
-   "valeur": "14 651",
-   "var": "-0,11 %",
+   "valeur": "14 768",
+   "var": "-0,02 %",
    "sens": -1,
-   "note": "dernière clôture affichée par deux sites, date non indiquée (probablement le 28/12) ; variation d'une seule source ; un site montre 14 777 (+0,86 %) en séance non datée ; 14 128 le 17/12"
+   "note": "clôture du 31/12 à 14 767,90 (deux sources) ; 14 770,84 le 30/12 (deux sources) ; 14 777,68 le 29/12 (+0,87 %, une seule source) ; 14 650,76 le 28/12 ; +2,4 % sur 2026 (deux sources)"
   }
  ],
- "majLe": "2026-12-29T17:38:00+01:00",
+ "majLe": "2026-12-31T23:50:00+01:00",
  "semaine": "semaine du 28 au 31 décembre",
  "semaineTexte": [
-  "Lundi 28/12 : le CAC 40 gagne 0,23 % à 8 401,16 points, septième hausse de suite, porté par Thales (+1,1 %), BNP Paribas et TotalEnergies (environ +1 %) ; Stellantis (-2,4 %) et Renault (-1,4 %) reculent ; frappe américaine à Cuba, Brent à 90,15 $. Mardi 29/12 : plus haut de trois mois à 8 416 points en séance, puis hésitation autour de 8 400.",
-  "Semaine du 21 au 24/12 : CAC 40 +2,79 % en quatre séances (8 382,20 points jeudi), tiré par Stellantis (+10,7 %), Renault (+7,9 %), ArcelorMittal (+7,4 %), Safran, Airbus et Thales (plus de 5 %) ; inflation PCE américaine à 3,8 % ; trêve commerciale Chine et États-Unis prolongée jusqu'au 10/07/2027.",
-  "Bilan depuis le 18/12 : CAC 40 de 8 154 à 8 401 points (+3 %), +3,1 % depuis le 01/01 ; Brent autour de 90 $ malgré les attaques dans le Golfe ; OAT 10 ans remontée de 4,52 % à 4,71 % ; euro vers 1,067 $, en route vers sa pire année depuis 2015."
+  "Lundi 28/12 : +0,23 % à 8 401,16 points, septième hausse de suite. Mardi 29/12 : -0,06 % à 8 396,09, la série s'arrête. Mercredi 30/12 : +0,11 % à 8 405,01 ; le Conseil constitutionnel valide l'essentiel du budget 2027 et la loi de finances est promulguée ; le soir, le compte rendu de la Fed annonce d'autres hausses de taux en 2027.",
+  "Jeudi 31/12, demi-séance : -0,32 % à 8 377,92 points ; le Brent bondit d'environ 6 % sur un possible retour des frappes américaines contre l'Iran, le cuivre s'envole après un droit de douane américain de 15 % au 01/01 et l'euro passe sous 1,06 $. Sur la semaine, CAC 40 presque stable (-0,05 %), CAC Mid & Small +0,7 %.",
+  "Bilan 2026 : CAC 40 +2,80 % (+6,15 % dividendes réinvestis), loin du Stoxx 600 (environ +12 %) ; STMicroelectronics (+86 %) en tête, Stellantis (-69 %), Kering, Hermès et LVMH (-43 à -52 %) en queue ; Brent vers +47 %, euro près de -10 % face au dollar, OAT 10 ans à 4,73 %."
  ],
  "watchlistValidee": false
 }

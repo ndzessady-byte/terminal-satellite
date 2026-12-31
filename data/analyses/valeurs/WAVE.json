@@ -129,14 +129,14 @@
   ],
   "tech": {
    "bas52": 28.95,
-   "cours": 46.4,
-   "coursLe": "2026-12-29",
+   "cours": 47.0,
+   "coursLe": "2026-12-31",
    "haut52": 61.8,
-   "lecture": "Cours de 46,40 au-dessus de sa moyenne 50 jours (36,54) et au-dessus de sa moyenne 200 jours (38,31). RSI 89,6 : élan fort. Il se situe à 53 % de sa fourchette sur un an (de 28,95 à 61,80), performance sur 12 mois de -14,7 %. Clôture du 29/12/2026.",
-   "mm200": 38.31,
-   "mm50": 36.54,
+   "lecture": "Cours de 47,00 au-dessus de sa moyenne 50 jours (37,18) et au-dessus de sa moyenne 200 jours (38,33). RSI 90,3 : élan fort. Il se situe à 55 % de sa fourchette sur un an (de 28,95 à 61,80), performance sur 12 mois de -16,2 %. Clôture du 31/12/2026.",
+   "mm200": 38.33,
+   "mm50": 37.18,
    "resistance": 31.65,
-   "rsi14": 89.6,
+   "rsi14": 90.3,
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json",
    "stade": 1,
    "support": 28.65,
@@ -166,13 +166,13 @@
     "point": "france"
    }
   ],
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "revueLe": "2026-12-29",
   "actuLe": "2026-12-29"
  },
  "capi": "730 M€",
- "cours": 46.4,
- "coursLe": "2026-12-29",
+ "cours": 47.0,
+ "coursLe": "2026-12-31",
  "devise": "€",
  "faits": [
   {
@@ -193,14 +193,6 @@
   }
  ],
  "histo": [
-  [
-   "22/12",
-   55.4
-  ],
-  [
-   "23/12",
-   54.7
-  ],
   [
    "24/12",
    54.9
@@ -1232,6 +1224,14 @@
   [
    "29/12",
    46.4
+  ],
+  [
+   "30/12",
+   46.95
+  ],
+  [
+   "31/12",
+   47.0
   ]
  ],
  "nom": "Wavestone",
@@ -1240,9 +1240,9 @@
  "per26": 9.38,
  "per27": 8.09,
  "perf": {
-  "m1": 33.1,
-  "m3": 58.4,
-  "m12": -14.7
+  "m1": 32.8,
+  "m3": 61.8,
+  "m12": -16.2
  },
  "pub": "2027-02-01",
  "pubLabel": "Chiffre d'affaires du 3e trimestre 2026/27, après la clôture d'Euronext Paris",

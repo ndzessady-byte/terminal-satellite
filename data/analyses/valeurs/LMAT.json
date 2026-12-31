@@ -3,8 +3,8 @@
  "nom": "LeMaitre Vascular",
  "pays": "US",
  "secteur": "Santé, dispositifs de chirurgie vasculaire",
- "cours": 74.55,
- "coursLe": "2026-12-29",
+ "cours": 73.7,
+ "coursLe": "2026-12-31",
  "devise": "USD",
  "capi": "environ 1,8 Md$",
  "per26": 28.0,
@@ -37,14 +37,6 @@
  "yahoo": "LMAT",
  "compte": "CTO",
  "histo": [
-  [
-   "16/12",
-   83.41
-  ],
-  [
-   "17/12",
-   84.94
-  ],
   [
    "18/12",
    85.27
@@ -1075,18 +1067,26 @@
   ],
   [
    "29/12",
-   74.55
+   73.63
+  ],
+  [
+   "30/12",
+   74.39
+  ],
+  [
+   "31/12",
+   73.7
   ]
  ],
  "perf": {
-  "m1": -1.4,
-  "m3": -10.1,
-  "m12": -10.1
+  "m1": 1.6,
+  "m3": -8.1,
+  "m12": -9.1
  },
  "analyse": {
   "majLe": "2026-12-17",
   "revueLe": "2026-12-17",
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "verdict": "LeMaitre reste une très belle entreprise de niche : croissance organique de 12 %, marge brute de 72 %, pas de dette nette et un pouvoir de fixer les prix rare. Mais la direction a abaissé deux fois sa prévision de bénéfice 2026 car elle investit lourdement (commerciaux, filiales, contrôle qualité) et la marge recule. À environ 28 fois les bénéfices 2026, le titre a déjà perdu près d'un tiers depuis son sommet, mais il faut voir la marge se redresser avant de renforcer la conviction.",
   "conviction": "moyenne",
   "revisions": "En baisse : le BPA 2026 attendu est passé de 2,88 $ à 2,81 $ et le BPA 2027 de 3,20 $ à 3,15 $ en 90 jours, avec 4 révisions à la baisse et aucune à la hausse sur 30 jours (Yahoo, mi-novembre). Objectifs abaissés le 05/11 par cinq analystes ; objectif moyen 98 $ (3 achat, 2 conserver, TipRanks).",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2026 prévu de 75,4 M$ sur une valeur d'entreprise d'environ 1,56 Md$) proche de 4,8 %, faible ; rendement du capital élevé grâce à une activité peu gourmande en usines. Profil moyen sur la formule magique."
   },
   "tech": {
-   "cours": 74.55,
-   "coursLe": "2026-12-29",
-   "mm50": 77.92,
-   "mm200": 91.01,
-   "rsi14": 45.1,
+   "cours": 73.7,
+   "coursLe": "2026-12-31",
+   "mm50": 77.55,
+   "mm200": 90.63,
+   "rsi14": 43.2,
    "haut52": 117.39,
    "bas52": 70.98,
    "support": 73,
    "resistance": 86,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 74,55 en dessous de sa moyenne 50 jours (77,92) et en dessous de sa moyenne 200 jours (91,01). RSI 45,1 : élan neutre. Il se situe à 8 % de sa fourchette sur un an (de 70,98 à 117,39), performance sur 12 mois de -10,1 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 73,70 en dessous de sa moyenne 50 jours (77,55) et en dessous de sa moyenne 200 jours (90,63). RSI 43,2 : élan neutre. Il se situe à 6 % de sa fourchette sur un an (de 70,98 à 117,39), performance sur 12 mois de -9,1 %. Clôture du 31/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

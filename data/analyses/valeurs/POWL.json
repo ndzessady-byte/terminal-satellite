@@ -3,8 +3,8 @@
  "nom": "Powell Industries",
  "pays": "US",
  "secteur": "Équipements électriques (data centers, énergie)",
- "cours": 162.62,
- "coursLe": "2026-12-29",
+ "cours": 153.31,
+ "coursLe": "2026-12-31",
  "devise": "USD",
  "capi": "environ 6,7 Md$ (environ 5,9 Md€)",
  "per26": null,
@@ -37,14 +37,6 @@
  "yahoo": "POWL",
  "compte": "CTO",
  "histo": [
-  [
-   "16/12",
-   110.88
-  ],
-  [
-   "17/12",
-   105.77
-  ],
   [
    "18/12",
    109.59
@@ -1075,13 +1067,21 @@
   ],
   [
    "29/12",
-   162.62
+   161.62
+  ],
+  [
+   "30/12",
+   157.2
+  ],
+  [
+   "31/12",
+   153.31
   ]
  ],
  "perf": {
-  "m1": 2.6,
-  "m3": -13.7,
-  "m12": 45.2
+  "m1": -16.0,
+  "m3": -19.6,
+  "m12": 44.3
  },
  "analyse": {
   "majLe": "2026-11-05",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (résultat opérationnel 2026 de 265,0 M$ / valeur d'entreprise d'environ 5,2 Md$) d'environ 5,1 %, contre 3,6 % lors de la revue précédente, avec un rendement du capital élevé : profil en nette amélioration sur la formule magique, sans être bon marché. Piotroski non calculé."
   },
   "tech": {
-   "cours": 162.62,
-   "coursLe": "2026-12-29",
-   "mm50": 157.74,
-   "mm200": 211.06,
-   "rsi14": 50.4,
+   "cours": 153.31,
+   "coursLe": "2026-12-31",
+   "mm50": 157.32,
+   "mm200": 210.88,
+   "rsi14": 44.0,
    "haut52": 322.05,
    "bas52": 106.26,
    "support": 170.5,
    "resistance": 195.0,
-   "tendance": "neutre",
-   "stade": 1,
-   "lecture": "Cours de 162,62 au-dessus de sa moyenne 50 jours (157,74) et en dessous de sa moyenne 200 jours (211,06). RSI 50,4 : élan neutre. Il se situe à 26 % de sa fourchette sur un an (de 106,26 à 322,05), performance sur 12 mois de 45,2 %. Clôture du 29/12/2026.",
+   "tendance": "baissiere",
+   "stade": 4,
+   "lecture": "Cours de 153,31 en dessous de sa moyenne 50 jours (157,32) et en dessous de sa moyenne 200 jours (210,88). RSI 44,0 : élan neutre. Il se situe à 22 % de sa fourchette sur un an (de 106,26 à 322,05), performance sur 12 mois de 44,3 %. Clôture du 31/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1268,7 +1268,7 @@
     "point": "metaux"
    }
   ],
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "revueLe": "2026-12-29"
  },
  "societe": {

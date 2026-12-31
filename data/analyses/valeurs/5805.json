@@ -3,8 +3,8 @@
  "nom": "SWCC",
  "pays": "JP",
  "secteur": "Câbles électriques et de communication",
- "cours": 2116.0,
- "coursLe": "2026-12-29",
+ "cours": 2106.0,
+ "coursLe": "2026-12-30",
  "devise": "JPY",
  "capi": "environ 408 Md¥ (environ 2,3 Md€)",
  "per26": 17.4,
@@ -37,10 +37,6 @@
  "yahoo": "5805.T",
  "compte": "CTO",
  "histo": [
-  [
-   "04/12",
-   2240.0
-  ],
   [
    "05/12",
    2236.0
@@ -1075,13 +1071,17 @@
   ],
   [
    "29/12",
-   2116.0
+   2150.0
+  ],
+  [
+   "30/12",
+   2106.0
   ]
  ],
  "perf": {
-  "m1": 7.8,
-  "m3": -21.0,
-  "m12": 2.6
+  "m1": 4.8,
+  "m3": -18.9,
+  "m12": 1.2
  },
  "analyse": {
   "majLe": "2026-11-05",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 36 Md¥ sur une valeur d'entreprise d'environ 340 Md¥) proche de 10,5 % : bon niveau sur la formule magique, avec un ROIC qui progresse."
   },
   "tech": {
-   "cours": 2116.0,
-   "coursLe": "2026-12-29",
-   "mm50": 2031.07,
-   "mm200": 2557.36,
-   "rsi14": 55.5,
+   "cours": 2106.0,
+   "coursLe": "2026-12-30",
+   "mm50": 2024.71,
+   "mm200": 2553.39,
+   "rsi14": 54.2,
    "haut52": 3806.0,
    "bas52": 1596.5,
    "support": 2580,
    "resistance": 2940,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 2 116,00 au-dessus de sa moyenne 50 jours (2 031,07) et en dessous de sa moyenne 200 jours (2 557,36). RSI 55,5 : élan neutre. Il se situe à 24 % de sa fourchette sur un an (de 1 596,50 à 3 806,00), performance sur 12 mois de 2,6 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 2 106,00 au-dessus de sa moyenne 50 jours (2 024,71) et en dessous de sa moyenne 200 jours (2 553,39). RSI 54,2 : élan neutre. Il se situe à 23 % de sa fourchette sur un an (de 1 596,50 à 3 806,00), performance sur 12 mois de 1,2 %. Clôture du 30/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1257,7 +1257,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "revueLe": "2026-12-29"
  },
  "societe": {

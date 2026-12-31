@@ -3,8 +3,8 @@
  "nom": "Mycronic",
  "pays": "SE",
  "secteur": "Équipements pour l'électronique (graveurs de masques, assemblage de cartes)",
- "cours": 319.8,
- "coursLe": "2026-12-29",
+ "cours": 316.8,
+ "coursLe": "2026-12-30",
  "devise": "SEK",
  "capi": "environ 61,8 Md SEK (195,3 millions d'actions)",
  "per26": 29.5,
@@ -13,6 +13,10 @@
  "these": "Quasi seul fabricant mondial de graveurs de masques pour écrans et acteur montant des masques pour semi-conducteurs, avec une division Global Technologies tirée par l'IA ; très rentable et sans dette.",
  "risque": "Valorisation élevée (près de 28 fois les bénéfices 2027) pour une activité à commandes irrégulières, exposée à l'Asie et à la Chine.",
  "faits": [
+  {
+   "d": "28/12",
+   "t": "Commande de sept graveurs de masques SLX par un client existant pour 44 à 47 M$, livrés aux États-Unis, en Europe et en Asie : deux au T4 2027, trois en 2029, deux en 2030."
+  },
   {
    "d": "17/12",
    "t": "Deuxième commande d'un graveur Prexision 8000 Evo (écrans) par un client asiatique existant, pour 48 à 52 M$, livraison prévue au T2 2028. Le titre gagne 6,96 % à 316,40 SEK."
@@ -24,10 +28,6 @@
   {
    "d": "11/12",
    "t": "Nouvelle commande d'un graveur de masques SLX, la quatrième depuis le 29/10 (après celles des 29/10, 06/11 et 25/11)."
-  },
-  {
-   "d": "18/11",
-   "t": "Nordea relève sa recommandation à l'achat avec un objectif de 340 SEK (contre 314), avec des prévisions supérieures au consensus."
   }
  ],
  "pub": "2027-02-04",
@@ -37,10 +37,6 @@
  "yahoo": "MYCR.ST",
  "compte": "PEA",
  "histo": [
-  [
-   "12/12",
-   218.7
-  ],
   [
    "15/12",
    220.55
@@ -1075,18 +1071,22 @@
   ],
   [
    "29/12",
-   319.8
+   320.8
+  ],
+  [
+   "30/12",
+   316.8
   ]
  ],
  "perf": {
-  "m1": 12.6,
-  "m3": -5.2,
-  "m12": 43.8
+  "m1": 8.6,
+  "m3": -6.3,
+  "m12": 41.9
  },
  "analyse": {
   "majLe": "2026-12-17",
   "revueLe": "2026-12-17",
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "verdict": "Mycronic est une société d'équipements très rentable (marge opérationnelle de 31 % sur 9 mois 2026, 2,9 Md SEK de trésorerie nette) qui domine les graveurs de masques pour écrans et progresse dans les semi-conducteurs. Le carnet de commandes est record (5,6 Md SEK) et les commandes de graveurs s'enchaînent depuis octobre. Le point faible est le prix : environ 28 fois les bénéfices 2027 attendus, pour une croissance des bénéfices prévue autour de 6 à 12 % par an après 2026. La thèse tient, mais la marge de sécurité est faible.",
   "conviction": "moyenne",
   "revisions": "Hausse : après le T3, plusieurs analystes ont relevé leurs prévisions de bénéfices (MarketScreener, 06/11) ; Nordea passe à l'achat le 18/11 et Danske Bank initie à l'achat le 16/12. Le consensus 2026 de chiffre d'affaires (9 747 M SEK) est désormais aligné sur l'objectif de la société (9,75 Md SEK), contre 9 346 M SEK début octobre. Objectif moyen 325,50 SEK (4 analystes, de 242 à 385 SEK).",
@@ -1102,21 +1102,28 @@
    "greenblatt": "Rendement bénéficiaire (EBIT 2026 attendu de 2 726 M SEK sur une valeur d'entreprise d'environ 59 Md SEK) proche de 4,6 %, calcul ; rendement du capital élevé (fonds propres rémunérés à plus de 20 %). Bon sur la qualité, moyen sur le prix."
   },
   "tech": {
-   "cours": 319.8,
-   "coursLe": "2026-12-29",
-   "mm50": 297.9,
-   "mm200": 300.5,
-   "rsi14": 60.7,
+   "cours": 316.8,
+   "coursLe": "2026-12-30",
+   "mm50": 298.25,
+   "mm200": 301.01,
+   "rsi14": 58.1,
    "haut52": 359.0,
    "bas52": 188.88,
    "support": 277,
    "resistance": 346,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 319,80 au-dessus de sa moyenne 50 jours (297,90) et au-dessus de sa moyenne 200 jours (300,50). RSI 60,7 : élan neutre. Il se situe à 77 % de sa fourchette sur un an (de 188,88 à 359,00), performance sur 12 mois de 43,8 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 316,80 au-dessus de sa moyenne 50 jours (298,25) et au-dessus de sa moyenne 200 jours (301,01). RSI 58,1 : élan neutre. Il se situe à 75 % de sa fourchette sur un an (de 188,88 à 359,00), performance sur 12 mois de 41,9 %. Clôture du 30/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
+   {
+    "d": "28/12",
+    "fait": "Mycronic reçoit une commande groupée de sept graveurs SLX pour 44 à 47 M$, avec des livraisons étalées jusqu'en 2030.",
+    "impact": "positif",
+    "horizon": "long",
+    "lecture": "La plus grosse commande SLX de la série récente : elle confirme la demande pour les graveurs de semi-conducteurs et donne de la visibilité sur plusieurs années, même si une partie ne sera livrée qu'en 2029 et 2030."
+   },
    {
     "d": "17/12",
     "fait": "Deuxième commande d'un Prexision 8000 Evo (graveur de masques pour écrans) pour 48 à 52 M$, livrable au T2 2028.",
@@ -1130,13 +1137,6 @@
     "impact": "positif",
     "horizon": "moyen",
     "lecture": "Le flux de commandes de la division Pattern Generators reste soutenu après un T3 plus faible sur ses commandes (616 M SEK contre 789)."
-   },
-   {
-    "d": "22/10",
-    "fait": "T3 2026 : ventes 2 356 M SEK (+38 %), EBIT 610 M SEK (marge 26 % contre 15 %), objectif annuel relevé de 9,25 à 9,75 Md SEK, carnet record de 5 566 M SEK.",
-    "impact": "positif",
-    "horizon": "moyen",
-    "lecture": "Très bon trimestre, mais la direction prévient que Global Technologies ne doit pas être extrapolé et que la Chine faiblit."
    },
    {
     "d": "29/10",
@@ -1206,6 +1206,8 @@
    "Weinstein (stades)"
   ],
   "sources": [
+   "https://www.inderes.se/en/releases/mycronic-receives-order-for-seven-slx-mask-writers",
+   "https://mfn.se/all/a/mycronic/mycronic-receives-order-for-seven-slx-mask-writers",
    "https://mfn.se/a/mycronic/interim-report-january-september-2026",
    "https://storage.mfn.se/c676eee1-11d8-4cae-bdd6-52dc41e0bceb/interim-report-january-september-2026.pdf",
    "https://mfn.se/a/mycronic/mycronic-receives-second-order-for-a-prexision-8000-evo",
@@ -1232,7 +1234,8 @@
     "effet": "Grosses commandes libellées en dollars, comptes en couronnes.",
     "point": null
    }
-  ]
+  ],
+  "actuLe": "2026-12-31"
  },
  "societe": {
   "resume": "Mycronic est une société suédoise qui fabrique des machines de haute précision pour l'industrie électronique. Son produit phare est le graveur de masques : un masque est le « pochoir » qui sert à dessiner les circuits des écrans de téléphones, de télévisions et de puces. Concrètement, la plupart des grands écrans du monde sont fabriqués avec des masques gravés par une machine Mycronic. Le groupe vend aussi des machines d'assemblage de cartes électroniques et des équipements de test et de dosage.",
@@ -1369,15 +1372,15 @@
    "Les restrictions américaines d'exportation vers la Chine peuvent-elles toucher les graveurs de masques ?"
   ],
   "suivi": {
-   "le": "2026-12-17",
+   "le": "2026-12-31",
    "bilan": "3 conditions sur 4 tiennent (masques, rentabilité, bilan) ; Global Technologies reste à confirmer après un T3 que la direction qualifie elle-même d'exceptionnel.",
    "croire": [
     {
      "c": "Que Mycronic garde sa position quasi exclusive sur les graveurs de masques pour écrans et continue de gagner des commandes de graveurs pour les semi-conducteurs (gamme SLX).",
      "etat": "ok",
-     "reponse": "Oui : commandes de graveurs SLX et Prexision presque chaque semaine depuis fin octobre, dont une de 48 à 52 M$ le 17/12.",
-     "preuve": "Commande Prexision 8000 Evo de 48 à 52 M$ le 17/12/2026, livraison T2 2028.",
-     "source": "https://mfn.se/a/mycronic/mycronic-receives-second-order-for-a-prexision-8000-evo",
+     "reponse": "Oui : nouvelle commande de sept graveurs SLX le 28/12, après plusieurs commandes unitaires depuis fin octobre.",
+     "preuve": "Commande de sept SLX pour 44 à 47 M$ le 28/12/2026, livraisons de fin 2027 à 2030.",
+     "source": "https://mfn.se/all/a/mycronic/mycronic-receives-order-for-seven-slx-mask-writers",
      "prochain": "Résultats annuels le 04/02/2027"
     },
     {

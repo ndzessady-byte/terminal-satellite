@@ -3,8 +3,8 @@
  "nom": "USS",
  "pays": "JP",
  "secteur": "Enchères de voitures d'occasion",
- "cours": 1780.5,
- "coursLe": "2026-12-29",
+ "cours": 1766.5,
+ "coursLe": "2026-12-30",
  "devise": "JPY",
  "capi": "environ 815 Md¥ (environ 4,6 Md€)",
  "per26": 18.4,
@@ -37,10 +37,6 @@
  "yahoo": "4732.T",
  "compte": "CTO",
  "histo": [
-  [
-   "04/12",
-   1717.5
-  ],
   [
    "05/12",
    1703.5
@@ -1075,13 +1071,17 @@
   ],
   [
    "29/12",
-   1780.5
+   1775.0
+  ],
+  [
+   "30/12",
+   1766.5
   ]
  ],
  "perf": {
-  "m1": -2.1,
-  "m3": -3.8,
-  "m12": 1.5
+  "m1": -1.8,
+  "m3": -1.8,
+  "m12": 1.7
  },
  "analyse": {
   "majLe": "2026-10-28",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire calculé (résultat opérationnel prévu de 63,6 Md¥ / valeur d'entreprise d'environ 715 Md¥) d'environ 8,9 % et rendement du capital d'environ 30 % (Stockopedia) : profil favorable sur la formule magique."
   },
   "tech": {
-   "cours": 1780.5,
-   "coursLe": "2026-12-29",
-   "mm50": 1808.65,
-   "mm200": 1838.69,
-   "rsi14": 44.5,
+   "cours": 1766.5,
+   "coursLe": "2026-12-30",
+   "mm50": 1807.87,
+   "mm200": 1838.23,
+   "rsi14": 41.6,
    "haut52": 2064.0,
    "bas52": 1643.5,
    "support": 1795,
    "resistance": 1910,
    "tendance": "baissiere",
    "stade": 4,
-   "lecture": "Cours de 1 780,50 en dessous de sa moyenne 50 jours (1 808,65) et en dessous de sa moyenne 200 jours (1 838,69). RSI 44,5 : élan neutre. Il se situe à 33 % de sa fourchette sur un an (de 1 643,50 à 2 064,00), performance sur 12 mois de 1,5 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 1 766,50 en dessous de sa moyenne 50 jours (1 807,87) et en dessous de sa moyenne 200 jours (1 838,23). RSI 41,6 : élan neutre. Il se situe à 29 % de sa fourchette sur un an (de 1 643,50 à 2 064,00), performance sur 12 mois de 1,7 %. Clôture du 30/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1246,7 +1246,7 @@
     "point": null
    }
   ],
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "revueLe": "2026-12-29"
  },
  "societe": {

@@ -3,8 +3,8 @@
  "nom": "Sandfire Resources",
  "pays": "AU",
  "secteur": "Mines de cuivre (et zinc, argent)",
- "cours": 19.06,
- "coursLe": "2026-12-29",
+ "cours": 19.66,
+ "coursLe": "2026-12-31",
  "devise": "AUD",
  "capi": "environ 8,3 Md A$ (environ 467 M d'actions à 17,81 A$)",
  "per26": 16.6,
@@ -37,14 +37,6 @@
  "yahoo": "SFR.AX",
  "compte": "CTO",
  "histo": [
-  [
-   "18/12",
-   17.04
-  ],
-  [
-   "19/12",
-   16.89
-  ],
   [
    "22/12",
    17.6
@@ -1076,17 +1068,25 @@
   [
    "29/12",
    19.06
+  ],
+  [
+   "30/12",
+   18.89
+  ],
+  [
+   "31/12",
+   19.66
   ]
  ],
  "perf": {
-  "m1": 10.2,
-  "m3": -13.1,
-  "m12": 5.9
+  "m1": 7.1,
+  "m3": -9.0,
+  "m12": 3.5
  },
  "analyse": {
   "majLe": "2026-12-17",
   "revueLe": "2026-12-17",
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "verdict": "Sandfire est devenu une bonne machine à cash : coûts nets parmi les plus bas du secteur, trésorerie nette de 342 M$ US et objectifs tenus trimestre après trimestre. Mais son bénéfice dépend presque entièrement du cuivre : avec un cuivre de milieu de cycle, le bénéfice par action retomberait loin des niveaux de 2026, et l'action, même après 29 % de baisse, se paie encore plus de 16 fois les bénéfices d'un exercice record. La thèse opérationnelle est intacte ; le point d'entrée dépend du cuivre plus que de la société.",
   "conviction": "moyenne",
   "revisions": "Consensus d'octobre : 15 analystes, objectif moyen 22,57 A$ (19,20 à 26,00) chez MarketScreener et 23,05 A$ (recommandation « conserver ») chez StockAnalysis. Plusieurs relèvements de recommandation fin novembre (fool.com.au). Les estimations de l'exercice 2027 (BPA 1,56 à 1,65 A$) datent d'un cuivre vers 6,40 $ la livre ; avec un cuivre vers 5,40 $, une baisse des prévisions est probable mais non confirmée.",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT sous-jacent 2026 de 549 M$ US sur une valeur d'entreprise d'environ 5 Md$ US, conversion approximative) proche de 10 %, mais sur un EBIT record ; rendement du capital correct (actif net tangible de 4,30 $ US par action)."
   },
   "tech": {
-   "cours": 19.06,
-   "coursLe": "2026-12-29",
-   "mm50": 18.85,
-   "mm200": 19.39,
-   "rsi14": 55.1,
+   "cours": 19.66,
+   "coursLe": "2026-12-31",
+   "mm50": 18.8,
+   "mm200": 19.42,
+   "rsi14": 60.6,
    "haut52": 24.15,
    "bas52": 14.72,
    "support": 16.6,
    "resistance": 19.0,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 19,06 au-dessus de sa moyenne 50 jours (18,85) et en dessous de sa moyenne 200 jours (19,39). RSI 55,1 : élan neutre. Il se situe à 46 % de sa fourchette sur un an (de 14,72 à 24,15), performance sur 12 mois de 5,9 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 19,66 au-dessus de sa moyenne 50 jours (18,80) et au-dessus de sa moyenne 200 jours (19,42). RSI 60,6 : élan neutre. Il se situe à 52 % de sa fourchette sur un an (de 14,72 à 24,15), performance sur 12 mois de 3,5 %. Clôture du 31/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

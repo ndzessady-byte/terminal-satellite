@@ -3,8 +3,8 @@
  "nom": "Daihen",
  "pays": "JP",
  "secteur": "Transformateurs, stockage d'énergie, robots de soudage, alimentation pour semi-conducteurs",
- "cours": 2517.0,
- "coursLe": "2026-12-29",
+ "cours": 2522.0,
+ "coursLe": "2026-12-30",
  "devise": "JPY",
  "capi": "environ 289,5 Md¥",
  "per26": 13.7,
@@ -37,10 +37,6 @@
  "yahoo": "6622.T",
  "compte": "CTO",
  "histo": [
-  [
-   "04/12",
-   1856.0
-  ],
   [
    "05/12",
    1898.0
@@ -1075,18 +1071,22 @@
   ],
   [
    "29/12",
-   2517.0
+   2580.0
+  ],
+  [
+   "30/12",
+   2522.0
   ]
  ],
  "perf": {
-  "m1": 19.9,
-  "m3": -3.0,
-  "m12": 34.0
+  "m1": 17.0,
+  "m3": -0.8,
+  "m12": 31.2
  },
  "analyse": {
   "majLe": "2026-12-17",
   "revueLe": "2026-12-17",
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "verdict": "Daihen vit son meilleur exercice : prévision relevée de 20 % sur le résultat opérationnel, commandes en hausse de 43 % et objectifs du plan moyen terme dépassés un an en avance. Le marché ne lui accorde pourtant qu'environ 13,7 fois les bénéfices prévus, parce qu'une bonne part de la croissance vient des semi-conducteurs, dont il craint le retournement après la vente des valeurs liées à l'IA de novembre. La trésorerie d'exploitation s'est redressée, ce qui lève le principal doute de l'été ; le risque reste la volatilité et le cycle.",
   "conviction": "moyenne",
   "revisions": "Hausse nette des estimations de la société : le 29/10, ventes relevées de 280 à 300 Md¥, résultat opérationnel de 25 à 30 Md¥ et bénéfice net de 16,5 à 20 Md¥ (BPA de 139,79 à 169,42 ¥), confirmées le 05/11. Par division, le résultat opérationnel prévu passe de 14,1 à 18,5 Md¥ (Energy Management), de 2,0 à 4,5 Md¥ (Factory Automation) et de 7,4 à 12,5 Md¥ (Material Processing), comparé à l'exercice précédent. Consensus des analystes non trouvé.",
@@ -1102,18 +1102,18 @@
    "greenblatt": "Rendement bénéficiaire calculé d'environ 8,5 % (résultat opérationnel prévu de 30 Md¥ pour une valeur d'entreprise d'environ 350 Md¥, capitalisation plus dette nette et intérêts minoritaires estimés). Rendement du capital non calculé. Profil plutôt favorable sur la formule magique."
   },
   "tech": {
-   "cours": 2517.0,
-   "coursLe": "2026-12-29",
-   "mm50": 2201.64,
-   "mm200": 2710.3,
-   "rsi14": 64.0,
+   "cours": 2522.0,
+   "coursLe": "2026-12-30",
+   "mm50": 2200.84,
+   "mm200": 2710.25,
+   "rsi14": 62.3,
    "haut52": 3890.0,
    "bas52": 1733.0,
    "support": 1980,
    "resistance": 2650,
    "tendance": "neutre",
    "stade": 1,
-   "lecture": "Cours de 2 517,00 au-dessus de sa moyenne 50 jours (2 201,64) et en dessous de sa moyenne 200 jours (2 710,30). RSI 64,0 : élan neutre. Il se situe à 36 % de sa fourchette sur un an (de 1 733,00 à 3 890,00), performance sur 12 mois de 34,0 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 2 522,00 au-dessus de sa moyenne 50 jours (2 200,84) et en dessous de sa moyenne 200 jours (2 710,25). RSI 62,3 : élan neutre. Il se situe à 37 % de sa fourchette sur un an (de 1 733,00 à 3 890,00), performance sur 12 mois de 31,2 %. Clôture du 30/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [

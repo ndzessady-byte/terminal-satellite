@@ -3,8 +3,8 @@
  "nom": "Theon International",
  "pays": "CY",
  "secteur": "Défense (vision nocturne et optronique)",
- "cours": 44.68,
- "coursLe": "2026-12-29",
+ "cours": 44.8,
+ "coursLe": "2026-12-31",
  "devise": "€",
  "capi": "environ 2,3 Md€",
  "per26": 19.5,
@@ -37,14 +37,6 @@
  "yahoo": "THEON.AS",
  "compte": "PEA",
  "histo": [
-  [
-   "22/12",
-   27.9
-  ],
-  [
-   "23/12",
-   27.5
-  ],
   [
    "24/12",
    27.25
@@ -1075,13 +1067,21 @@
   ],
   [
    "29/12",
-   44.68
+   44.7
+  ],
+  [
+   "30/12",
+   44.7
+  ],
+  [
+   "31/12",
+   44.8
   ]
  ],
  "perf": {
-  "m1": 56.2,
-  "m3": 55.4,
-  "m12": 56.2
+  "m1": 53.5,
+  "m3": 51.2,
+  "m12": 44.5
  },
  "analyse": {
   "majLe": "2026-12-17",
@@ -1100,18 +1100,18 @@
    "greenblatt": "Rendement bénéficiaire (EBIT 2026 attendu / valeur d'entreprise) d'environ 6,2 % et rendement du capital élevé hors participations (peu d'investissements industriels) : profil correct mais pas exceptionnel sur la formule magique, car la valeur d'entreprise intègre désormais une dette et des participations financières."
   },
   "tech": {
-   "cours": 44.68,
-   "coursLe": "2026-12-29",
-   "mm50": 34.27,
-   "mm200": 32.65,
-   "rsi14": 81.0,
-   "haut52": 44.68,
+   "cours": 44.8,
+   "coursLe": "2026-12-31",
+   "mm50": 34.94,
+   "mm200": 32.77,
+   "rsi14": 81.3,
+   "haut52": 44.8,
    "bas52": 24.9,
    "support": 27.25,
    "resistance": 31.8,
    "tendance": "haussiere",
    "stade": 2,
-   "lecture": "Cours de 44,68 au-dessus de sa moyenne 50 jours (34,27) et au-dessus de sa moyenne 200 jours (32,65). RSI 81,0 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 24,90 à 44,68), performance sur 12 mois de 56,2 %. Clôture du 29/12/2026.",
+   "lecture": "Cours de 44,80 au-dessus de sa moyenne 50 jours (34,94) et au-dessus de sa moyenne 200 jours (32,77). RSI 81,3 : élan fort. Il se situe à 100 % de sa fourchette sur un an (de 24,90 à 44,80), performance sur 12 mois de 44,5 %. Clôture du 31/12/2026.",
    "source": "https://raw.githubusercontent.com/ndzessady-byte/terminal-satellite/main/data/prices.json"
   },
   "actu": [
@@ -1226,7 +1226,7 @@
     "point": "russie-ukraine"
    }
   ],
-  "veilleLe": "2026-12-29",
+  "veilleLe": "2026-12-31",
   "opa": {
    "initiateur": "Safran",
    "prix": 47,
